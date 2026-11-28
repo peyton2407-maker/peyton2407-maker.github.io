@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -14,
    "total": 51.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401856758": {
@@ -240,7 +240,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 43.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401856873": {
@@ -251,17 +251,17 @@
    "home": "ARIZ",
    "away": "ASU",
    "date": "2026-11-29T02:00Z",
-   "pick": "ASU",
-   "pick_line": "ASU +9.5",
-   "total_pick": "NO PLAY",
+   "pick": "NO PLAY",
+   "pick_line": null,
+   "total_pick": "UNDER 52.5",
    "side_play": false,
-   "our_margin": 9.35,
-   "our_total": 53.5,
+   "our_margin": 9.5,
+   "our_total": 52.9,
    "confidence": null,
    "total_play": false,
    "spread": -9.5,
-   "total": 53.5,
-   "lockedAt": "2026-11-28T18:46:59.721Z",
+   "total": 52.5,
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401856874": {
@@ -282,7 +282,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 56.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401856875": {
@@ -548,7 +548,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401858316": {
@@ -644,7 +644,7 @@
    "total_play": false,
    "spread": -23.5,
    "total": 52.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401858539": {
@@ -715,7 +715,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 51.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401858542": {
@@ -811,7 +811,12 @@
    "total_play": false,
    "spread": 21,
    "total": 77.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z"
+   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "close_spread": 21.5,
+   "close_total": 77.5,
+   "closeAt": "2026-11-28T22:01:47.555Z",
+   "clv_side": -0.5,
+   "clv_total": 0
   },
   "401860927": {
    "id": "401860927",
@@ -831,7 +836,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401860928": {
@@ -852,7 +857,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 53.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401860929": {
@@ -873,8 +878,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
-   "provisional": true
+   "lockedAt": "2026-11-28T22:01:47.555Z"
   },
   "401861969": {
    "id": "401861969",
@@ -1119,7 +1123,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "lockedAt": "2026-11-28T22:01:47.555Z",
    "provisional": true
   },
   "401864548": {
@@ -3949,7 +3953,7 @@
    }
   ]
  },
- "updated": "2026-11-28T21:46:53.720Z",
+ "updated": "2026-11-28T22:01:47.555Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8879,9 +8883,9 @@
    "ev": 0.072,
    "mev": 0.072,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "KENN 35, WKU 31",
+   "units": -1
   },
   {
    "id": "401862837|sp|home",
@@ -9505,17 +9509,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "LAC -4",
+   "label": "LAC -3",
    "game": "NE @ LAC",
    "kick": "2026-11-29T21:05Z",
-   "line": -4,
+   "line": -3,
    "mainLine": 3,
-   "price": 235,
+   "price": 200,
    "book": "Fanatics",
-   "win": 0.3159,
-   "mwin": 0.2862,
-   "ev": 0.0825,
-   "mev": -0.0182,
+   "win": 0.3245,
+   "mwin": 0.3023,
+   "ev": 0.0509,
+   "mev": -0.0178,
    "src": "proj",
    "result": null,
    "final": null,
@@ -10314,28 +10318,6 @@
    "mkt": 0.4077,
    "win": 0.514,
    "ev": 0.1565,
-   "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "key": "401873091|3117251",
-   "gid": "401873091",
-   "pid": "3117251",
-   "name": "Christian McCaffrey",
-   "pos": "RB",
-   "team": "SF",
-   "opp": "SEA",
-   "game": "SEA @ SF",
-   "kick": "2026-11-29T21:25Z",
-   "price": -125,
-   "book": "BetMGM",
-   "books": 5,
-   "ours": 0.4915,
-   "mkt": 0.5059,
-   "win": 0.5763,
-   "ev": 0.0373,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -14236,7 +14218,10 @@
    "ours": 3.3,
    "market": 3.5,
    "label": "WKU +3.5",
-   "lockedAt": "2026-11-28T16:31:31.280Z"
+   "lockedAt": "2026-11-28T16:31:31.280Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "KENN 35, WKU 31"
   },
   {
    "id": "401871102",
@@ -14691,6 +14676,22 @@
    "market": -6,
    "label": "OKST -6",
    "lockedAt": "2026-11-28T21:46:53.720Z"
+  },
+  {
+   "id": "401860929",
+   "league": "cfb",
+   "gid": "401860929",
+   "side": "home",
+   "team": "WSU",
+   "game": "TBD @ WSU",
+   "kick": "2026-11-28T23:30Z",
+   "line": -3.5,
+   "price": -110,
+   "book": "standard",
+   "ours": -5,
+   "market": -3.5,
+   "label": "WSU -3.5",
+   "lockedAt": "2026-11-28T22:01:47.555Z"
   }
  ]
 }
