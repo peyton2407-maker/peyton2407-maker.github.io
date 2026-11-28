@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -14,
    "total": 52.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401856758": {
@@ -240,8 +240,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 43.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
-   "provisional": true
+   "lockedAt": "2026-11-28T22:31:53.376Z"
   },
   "401856873": {
    "id": "401856873",
@@ -261,7 +260,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 52.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401856874": {
@@ -282,7 +281,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 56.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401856875": {
@@ -553,7 +552,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401858316": {
@@ -649,8 +648,7 @@
    "total_play": false,
    "spread": -23.5,
    "total": 52.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
-   "provisional": true
+   "lockedAt": "2026-11-28T22:31:53.376Z"
   },
   "401858539": {
    "id": "401858539",
@@ -720,7 +718,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 51.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401858542": {
@@ -841,7 +839,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401860928": {
@@ -862,7 +860,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 53.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401860929": {
@@ -883,7 +881,12 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z"
+   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "close_spread": -3.5,
+   "close_total": 46.5,
+   "closeAt": "2026-11-28T22:31:53.376Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401861969": {
    "id": "401861969",
@@ -1128,7 +1131,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-28T22:16:26.902Z",
+   "lockedAt": "2026-11-28T22:31:53.376Z",
    "provisional": true
   },
   "401864548": {
@@ -3958,7 +3961,7 @@
    }
   ]
  },
- "updated": "2026-11-28T22:16:26.902Z",
+ "updated": "2026-11-28T22:31:53.376Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8954,9 +8957,9 @@
    "ev": 0.056,
    "mev": 0.0639,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "UCF 28, COLO 47",
+   "units": 2.9
   },
   {
    "id": "401856875|tot|under",
@@ -8976,9 +8979,9 @@
    "ev": 0.0863,
    "mev": 0.0506,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "UCF 28, COLO 47",
+   "units": -1
   },
   {
    "id": "401871063|sp|home",
@@ -8998,9 +9001,9 @@
    "ev": 0.0571,
    "mev": 0.0371,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "LIB 52, MOST 29",
+   "units": -1
   },
   {
    "id": "401869947|tot|under",
@@ -9064,9 +9067,9 @@
    "ev": 0.0352,
    "mev": 0.0276,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "UL 40, GAST 38",
+   "units": -1
   },
   {
    "id": "401862841|tot|under",
@@ -14280,7 +14283,10 @@
    "ours": 1.8,
    "market": 2.5,
    "label": "UCF +2.5",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "UCF 28, COLO 47"
   },
   {
    "id": "401856878",
@@ -14353,7 +14359,10 @@
    "ours": 3.5,
    "market": 4.5,
    "label": "GAST +4.5",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "UL 40, GAST 38"
   },
   {
    "id": "401871063",
@@ -14369,7 +14378,10 @@
    "ours": 16.7,
    "market": 18.5,
    "label": "MOST +18.5",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "LIB 52, MOST 29"
   },
   {
    "id": "401871082",
@@ -14385,7 +14397,10 @@
    "ours": 10.5,
    "market": 11.5,
    "label": "SHSU +11.5",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "SHSU 16, FIU 28"
   },
   {
    "id": "401871083",
@@ -14401,7 +14416,10 @@
    "ours": -3.3,
    "market": -3,
    "label": "MTSU -3",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "NMSU 35, MTSU 49"
   },
   {
    "id": "401856764",
@@ -14706,6 +14724,38 @@
    "market": -3.5,
    "label": "WSU -3.5",
    "lockedAt": "2026-11-28T22:01:47.555Z"
+  },
+  {
+   "id": "401856765",
+   "league": "cfb",
+   "gid": "401856765",
+   "side": "home",
+   "team": "VAN",
+   "game": "TENN @ VAN",
+   "kick": "2026-11-29T00:00Z",
+   "line": 13.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 13.1,
+   "market": 13.5,
+   "label": "VAN +13.5",
+   "lockedAt": "2026-11-28T22:31:53.376Z"
+  },
+  {
+   "id": "401858538",
+   "league": "cfb",
+   "gid": "401858538",
+   "side": "away",
+   "team": "PUR",
+   "game": "PUR @ IU",
+   "kick": "2026-11-29T00:00Z",
+   "line": 23.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 22.1,
+   "market": 23.5,
+   "label": "PUR +23.5",
+   "lockedAt": "2026-11-28T22:31:53.376Z"
   }
  ]
 }
