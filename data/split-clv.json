@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-28T20:01:24Z",
+ "updated": "2026-11-28T21:01:45Z",
  "about": "Every side The Split took: the line when first picked, the closing line, and how many points the line moved toward our side (clv). Only picks still standing at kickoff count (counts: true); ones The Split dropped before the game are listed but not counted. Positive average CLV over a season is the sign of a real edge; win-loss needs far more games.",
  "summary": {
   "record": {
    "picks": 146,
-   "n": 62,
-   "avg_clv": -0.23,
-   "beat_close": 15,
-   "even": 17,
-   "lost_close": 30,
+   "n": 65,
+   "avg_clv": -0.2,
+   "beat_close": 16,
+   "even": 18,
+   "lost_close": 31,
    "at_first": {
     "w": 64,
     "l": 73,
@@ -185,11 +185,11 @@
    },
    "2026-11-23": {
     "picks": 6,
-    "n": 3,
-    "avg_clv": -0.33,
-    "beat_close": 0,
-    "even": 2,
-    "lost_close": 1,
+    "n": 6,
+    "avg_clv": 0.08,
+    "beat_close": 1,
+    "even": 3,
+    "lost_close": 2,
     "at_first": {
      "w": 1,
      "l": 0,
@@ -212,16 +212,16 @@
    "even": 1,
    "lost_close": 0,
    "at_first": {
-    "w": 3,
+    "w": 4,
     "l": 10,
     "p": 0,
-    "pct": 0.231
+    "pct": 0.286
    },
    "at_close": {
-    "w": 1,
+    "w": 2,
     "l": 10,
     "p": 0,
-    "pct": 0.091
+    "pct": 0.167
    }
   }
  },
@@ -3941,9 +3941,9 @@
    "close": -4.5,
    "close_src": "last look",
    "clv": 2.0,
-   "final": null,
-   "ats_first": null,
-   "ats_close": null,
+   "final": "ILL 17 - NU 31",
+   "ats_first": "W",
+   "ats_close": "W",
    "counts": false
   },
   {
