@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -14,
    "total": 51.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401856758": {
@@ -240,7 +240,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 43.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401856873": {
@@ -282,7 +282,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 56.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401856875": {
@@ -353,8 +353,7 @@
    "total_play": false,
    "spread": -6,
    "total": 65.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
-   "provisional": true
+   "lockedAt": "2026-11-28T21:46:53.720Z"
   },
   "401856878": {
    "id": "401856878",
@@ -549,7 +548,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401858316": {
@@ -645,7 +644,7 @@
    "total_play": false,
    "spread": -23.5,
    "total": 52.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401858539": {
@@ -716,7 +715,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 51.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401858542": {
@@ -832,7 +831,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401860928": {
@@ -853,7 +852,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 53.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401860929": {
@@ -874,7 +873,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401861969": {
@@ -1120,7 +1119,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-28T21:31:54.727Z",
+   "lockedAt": "2026-11-28T21:46:53.720Z",
    "provisional": true
   },
   "401864548": {
@@ -3814,9 +3813,9 @@
     "hitPct": 54,
     "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 58.5. At -110 the price needs 52%; we count it at 54%, so it's 3.7% better than the price.",
     "label": "Best chance to hit · Saturday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "FAU 42 – ECU 16",
+    "resultWhy": "It hit. UNDER 58.5 cashed. Final was FAU 42 – ECU 16.",
     "units": 1,
     "price": -110,
     "book": "standard -110",
@@ -3833,7 +3832,8 @@
     "close_line": 58.5,
     "closeAt": "2026-11-28T17:01:58.663Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "Final total 58, 0.5 under 58.5"
    }
   ]
  },
@@ -3949,7 +3949,7 @@
    }
   ]
  },
- "updated": "2026-11-28T21:31:54.727Z",
+ "updated": "2026-11-28T21:46:53.720Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5025,9 +5025,9 @@
    "from": 1.5,
    "to": 7.5,
    "book": null,
-   "win": 0.7491,
-   "bookWin": 0.749,
-   "total": 42.5,
+   "win": 0.749,
+   "bookWin": 0.7489,
+   "total": 41.5,
    "result": null,
    "final": null
   }
@@ -8901,9 +8901,9 @@
    "ev": 0.0397,
    "mev": 0.0397,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "FAU 42, ECU 16",
+   "units": -1
   },
   {
    "id": "401871102|tot|over",
@@ -14217,7 +14217,10 @@
    "ours": 2.4,
    "market": 2.5,
    "label": "FAU +2.5",
-   "lockedAt": "2026-11-28T16:31:31.280Z"
+   "lockedAt": "2026-11-28T16:31:31.280Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "FAU 42, ECU 16"
   },
   {
    "id": "401870804",
@@ -14672,6 +14675,22 @@
    "market": 21,
    "label": "CSU +21",
    "lockedAt": "2026-11-28T21:31:54.727Z"
+  },
+  {
+   "id": "401856877",
+   "league": "cfb",
+   "gid": "401856877",
+   "side": "home",
+   "team": "OKST",
+   "game": "KU @ OKST",
+   "kick": "2026-11-28T23:15Z",
+   "line": -6,
+   "price": -110,
+   "book": "standard",
+   "ours": -6.2,
+   "market": -6,
+   "label": "OKST -6",
+   "lockedAt": "2026-11-28T21:46:53.720Z"
   }
  ]
 }
