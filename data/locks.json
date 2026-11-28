@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -14,
    "total": 51.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401856758": {
@@ -240,7 +240,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 42.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401856873": {
@@ -332,7 +332,7 @@
    "total_play": false,
    "spread": -5.5,
    "total": 65.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401856878": {
@@ -528,7 +528,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401858316": {
@@ -624,7 +624,7 @@
    "total_play": false,
    "spread": -23.5,
    "total": 52.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401858539": {
@@ -695,7 +695,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 51.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401858542": {
@@ -718,10 +718,10 @@
    "total": 45.5,
    "lockedAt": "2026-11-28T19:46:43.097Z",
    "close_spread": 2.5,
-   "close_total": 45.5,
-   "closeAt": "2026-11-28T20:17:02.991Z",
+   "close_total": 46.5,
+   "closeAt": "2026-11-28T20:31:46.018Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401858543": {
    "id": "401858543",
@@ -791,7 +791,7 @@
    "total_play": false,
    "spread": 21,
    "total": 76.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401860927": {
@@ -812,7 +812,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401860928": {
@@ -833,7 +833,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 53.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401860929": {
@@ -854,7 +854,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401861969": {
@@ -1100,7 +1100,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-28T20:17:02.991Z",
+   "lockedAt": "2026-11-28T20:31:46.018Z",
    "provisional": true
   },
   "401864548": {
@@ -3929,7 +3929,7 @@
    }
   ]
  },
- "updated": "2026-11-28T20:17:02.991Z",
+ "updated": "2026-11-28T20:31:46.018Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8749,9 +8749,9 @@
    "ev": 0.0537,
    "mev": 0.0422,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "MICH 0, OSU 45",
+   "units": 2.55
   },
   {
    "id": "401858314|tot|under",
@@ -8815,9 +8815,9 @@
    "ev": 0.0525,
    "mev": 0.0441,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "MICH 0, OSU 45",
+   "units": -1
   },
   {
    "id": "401856758|tot|under",
@@ -13944,7 +13944,10 @@
    "ours": -3.5,
    "market": -3,
    "label": "LOU -3",
-   "lockedAt": "2026-11-28T15:31:42.993Z"
+   "lockedAt": "2026-11-28T15:31:42.993Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "LOU 21, UK 24"
   },
   {
    "id": "401858314",
@@ -13979,7 +13982,10 @@
    "ours": -25.4,
    "market": -24.5,
    "label": "MIA -24.5",
-   "lockedAt": "2026-11-28T15:31:42.993Z"
+   "lockedAt": "2026-11-28T15:31:42.993Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "BC 11, MIA 45"
   },
   {
    "id": "401858540",
@@ -13995,7 +14001,10 @@
    "ours": -11.3,
    "market": -10,
    "label": "OSU -10",
-   "lockedAt": "2026-11-28T15:31:42.993Z"
+   "lockedAt": "2026-11-28T15:31:42.993Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "MICH 0, OSU 45"
   },
   {
    "id": "401858313",
@@ -14106,7 +14115,10 @@
    "ours": -6,
    "market": -5.5,
    "label": "NU -5.5",
-   "lockedAt": "2026-11-28T16:02:09.812Z"
+   "lockedAt": "2026-11-28T16:02:09.812Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "ILL 17, NU 31"
   },
   {
    "id": "401856758",
