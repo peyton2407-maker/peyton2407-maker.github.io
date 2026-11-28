@@ -36,15 +36,15 @@
    "date": "2026-11-29T00:30Z",
    "pick": "AUB",
    "pick_line": "AUB +14.0",
-   "total_pick": "NO PLAY",
+   "total_pick": "OVER 52.5",
    "side_play": false,
    "our_margin": 13.7,
-   "our_total": 51.5,
+   "our_total": 52.1,
    "confidence": null,
    "total_play": false,
    "spread": -14,
-   "total": 51.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "total": 52.5,
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401856758": {
@@ -240,7 +240,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 43.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401856873": {
@@ -261,7 +261,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 52.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401856874": {
@@ -282,7 +282,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 56.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401856875": {
@@ -353,7 +353,12 @@
    "total_play": false,
    "spread": -6,
    "total": 65.5,
-   "lockedAt": "2026-11-28T21:46:53.720Z"
+   "lockedAt": "2026-11-28T21:46:53.720Z",
+   "close_spread": -6,
+   "close_total": 65.5,
+   "closeAt": "2026-11-28T22:16:26.902Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401856878": {
    "id": "401856878",
@@ -548,7 +553,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401858316": {
@@ -644,7 +649,7 @@
    "total_play": false,
    "spread": -23.5,
    "total": 52.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401858539": {
@@ -715,7 +720,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 51.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401858542": {
@@ -836,7 +841,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401860928": {
@@ -857,7 +862,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 53.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401860929": {
@@ -1123,7 +1128,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-28T22:01:47.555Z",
+   "lockedAt": "2026-11-28T22:16:26.902Z",
    "provisional": true
   },
   "401864548": {
@@ -3953,7 +3958,7 @@
    }
   ]
  },
- "updated": "2026-11-28T22:01:47.555Z",
+ "updated": "2026-11-28T22:16:26.902Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9015,9 +9020,9 @@
    "ev": 0.0505,
    "mev": 0.0505,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CCU 10, JMU 66",
+   "units": -1
   },
   {
    "id": "401869947|sp|away",
@@ -9037,9 +9042,9 @@
    "ev": 0.0412,
    "mev": 0.0288,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CCU 10, JMU 66",
+   "units": -1
   },
   {
    "id": "401869959|sp|home",
@@ -9081,9 +9086,9 @@
    "ev": 0.0319,
    "mev": 0.0319,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "ARMY 35, RICE 17",
+   "units": -1
   },
   {
    "id": "401856764|tot|under",
@@ -14291,7 +14296,10 @@
    "ours": 4.3,
    "market": 5.5,
    "label": "KSU +5.5",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "KSU 20, ISU 38"
   },
   {
    "id": "401862841",
@@ -14307,7 +14315,10 @@
    "ours": 4.2,
    "market": 4.5,
    "label": "RICE +4.5",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "ARMY 35, RICE 17"
   },
   {
    "id": "401869947",
@@ -14323,7 +14334,10 @@
    "ours": 16.3,
    "market": 17.5,
    "label": "CCU +17.5",
-   "lockedAt": "2026-11-28T17:31:44.621Z"
+   "lockedAt": "2026-11-28T17:31:44.621Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "CCU 10, JMU 66"
   },
   {
    "id": "401869959",
