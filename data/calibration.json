@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:32:21Z",
+ "updated": "2026-11-29T20:52:20Z",
  "method": "Every game since Sept 21: the last board posted before kickoff, the chance it gave each side, and the final score. keep = how much of the board's lean over the market's price held up.",
  "leagues": {
   "nfl": {
@@ -168,31 +168,31 @@
   },
   "cfb": {
    "spread": {
-    "n": 491,
-    "lean_hits": 256,
-    "lean_rate": 0.521,
+    "n": 542,
+    "lean_hits": 278,
+    "lean_rate": 0.513,
     "keep": 0.0,
-    "keep_se": 0.3,
+    "keep_se": 0.24,
     "buckets": [
      {
       "from": 0.5,
       "to": 0.55,
-      "n": 330,
+      "n": 369,
       "board": 0.52,
-      "actual": 0.542
+      "actual": 0.534
      },
      {
       "from": 0.55,
       "to": 0.6,
-      "n": 109,
+      "n": 119,
       "board": 0.57,
-      "actual": 0.477
+      "actual": 0.462
      },
      {
       "from": 0.6,
       "to": 0.65,
-      "n": 35,
-      "board": 0.624,
+      "n": 37,
+      "board": 0.623,
       "actual": 0.514
      },
      {
@@ -212,18 +212,18 @@
     ]
    },
    "total": {
-    "n": 504,
-    "lean_hits": 233,
-    "lean_rate": 0.462,
-    "keep": 0.26,
+    "n": 556,
+    "lean_hits": 264,
+    "lean_rate": 0.475,
+    "keep": 0.27,
     "keep_se": 0.36,
     "buckets": [
      {
       "from": 0.5,
       "to": 0.55,
-      "n": 393,
+      "n": 445,
       "board": 0.508,
-      "actual": 0.443
+      "actual": 0.461
      },
      {
       "from": 0.55,
@@ -256,11 +256,11 @@
     ]
    },
    "ml": {
-    "n": 495,
-    "lean_hits": 220,
-    "lean_rate": 0.444,
+    "n": 543,
+    "lean_hits": 243,
+    "lean_rate": 0.448,
     "keep": 0.0,
-    "keep_se": 0.19,
+    "keep_se": 0.21,
     "buckets": []
    }
   }
