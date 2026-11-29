@@ -4042,7 +4042,7 @@
    }
   ]
  },
- "updated": "2026-11-29T03:02:04.255Z",
+ "updated": "2026-11-29T03:31:19.818Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9412,9 +9412,9 @@
    "ev": 0.0699,
    "mev": 0.0614,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "PUR 14, IU 41",
+   "units": -1
   },
   {
    "id": "401856765|tot|over",
@@ -14912,7 +14912,10 @@
    "ours": 22.1,
    "market": 23.5,
    "label": "PUR +23.5",
-   "lockedAt": "2026-11-28T22:31:53.376Z"
+   "lockedAt": "2026-11-28T22:31:53.376Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "PUR 14, IU 41"
   },
   {
    "id": "401856757",
