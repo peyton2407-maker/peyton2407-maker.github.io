@@ -1895,7 +1895,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T19:47:08.161Z",
+   "lockedAt": "2026-11-29T20:01:16.275Z",
    "provisional": true
   },
   "401873087": {
@@ -2010,14 +2010,13 @@
    "pick_line": "SF +1.5",
    "total_pick": "UNDER 40.5",
    "side_play": false,
-   "our_margin": -1.07,
+   "our_margin": -0.44,
    "our_total": 40.4,
    "confidence": null,
    "total_play": false,
    "spread": 1.5,
    "total": 40.5,
-   "lockedAt": "2026-11-29T19:47:08.161Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T20:01:16.275Z"
   },
   "401873092": {
    "id": "401873092",
@@ -2028,17 +2027,16 @@
    "away": "WSH",
    "date": "2026-11-29T21:25Z",
    "pick": "ARI",
-   "pick_line": "ARI +6.5",
+   "pick_line": "ARI +6.0",
    "total_pick": "OVER 42.5",
    "side_play": false,
-   "our_margin": -5.32,
+   "our_margin": -4.97,
    "our_total": 43.6,
    "confidence": null,
    "total_play": false,
-   "spread": 6.5,
+   "spread": 6,
    "total": 42.5,
-   "lockedAt": "2026-11-29T19:47:08.161Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T20:01:16.275Z"
   },
   "401873093": {
    "id": "401873093",
@@ -4347,7 +4345,7 @@
    }
   ]
  },
- "updated": "2026-11-29T19:47:08.161Z",
+ "updated": "2026-11-29T20:01:16.275Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5019,7 +5017,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T19:47:08.161Z",
+      "at": "2026-11-29T20:01:16.275Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
@@ -5547,9 +5545,9 @@
    "from": 1.5,
    "to": 7.5,
    "book": null,
-   "win": 0.749,
-   "bookWin": 0.7489,
-   "total": 41.5,
+   "win": 0.7563,
+   "bookWin": 0.749,
+   "total": 40.5,
    "result": null,
    "final": null
   }
@@ -10097,12 +10095,12 @@
    "game": "WSH @ ARI",
    "kick": "2026-11-29T21:25Z",
    "line": -1.5,
-   "mainLine": 6.5,
+   "mainLine": 6,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.2706,
+   "win": 0.2685,
    "mwin": 0.2576,
-   "ev": 0.0419,
+   "ev": 0.0338,
    "mev": -0.0081,
    "src": "proj",
    "result": null,
@@ -10110,22 +10108,22 @@
    "units": null
   },
   {
-   "id": "401873091|sp|away",
+   "id": "401873091|sp|home",
    "gid": "401873091",
    "league": "nfl",
    "kind": "sp",
-   "side": "away",
-   "label": "SEA -7.5",
+   "side": "home",
+   "label": "SF -6.5",
    "game": "SEA @ SF",
    "kick": "2026-11-29T21:25Z",
-   "line": -7.5,
-   "mainLine": -1.5,
-   "price": 300,
-   "book": "ESPN BET",
-   "win": 0.2631,
-   "mwin": 0.2632,
-   "ev": 0.0524,
-   "mev": 0.0526,
+   "line": -6.5,
+   "mainLine": 1.5,
+   "price": 250,
+   "book": "Fanatics",
+   "win": 0.2968,
+   "mwin": 0.2892,
+   "ev": 0.0387,
+   "mev": 0.0123,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -15678,6 +15676,38 @@
    "market": 3,
    "label": "LAC +3",
    "lockedAt": "2026-11-29T19:47:08.161Z"
+  },
+  {
+   "id": "401873092",
+   "league": "nfl",
+   "gid": "401873092",
+   "side": "home",
+   "team": "ARI",
+   "game": "WSH @ ARI",
+   "kick": "2026-11-29T21:25Z",
+   "line": 6,
+   "price": -110,
+   "book": "standard",
+   "ours": 5,
+   "market": 6,
+   "label": "ARI +6",
+   "lockedAt": "2026-11-29T20:01:16.275Z"
+  },
+  {
+   "id": "401873091",
+   "league": "nfl",
+   "gid": "401873091",
+   "side": "home",
+   "team": "SF",
+   "game": "SEA @ SF",
+   "kick": "2026-11-29T21:25Z",
+   "line": 1.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 0.4,
+   "market": 1.5,
+   "label": "SF +1.5",
+   "lockedAt": "2026-11-29T20:01:16.275Z"
   }
  ]
 }
