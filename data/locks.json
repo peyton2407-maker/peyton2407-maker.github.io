@@ -4042,7 +4042,7 @@
    }
   ]
  },
- "updated": "2026-11-29T04:16:26.126Z",
+ "updated": "2026-11-29T04:31:29.459Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9456,9 +9456,9 @@
    "ev": 0.0523,
    "mev": 0.0523,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "WASH 33, ORE 27",
+   "units": -1
   },
   {
    "id": "401856757|tot|over",
@@ -9478,9 +9478,9 @@
    "ev": 0.0307,
    "mev": 0.0378,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "AUB 30, ALA 23",
+   "units": -1
   },
   {
    "id": "401856873|sp|home",
@@ -15003,7 +15003,10 @@
    "ours": 13.4,
    "market": 13.5,
    "label": "AUB +13.5",
-   "lockedAt": "2026-11-28T23:01:54.065Z"
+   "lockedAt": "2026-11-28T23:01:54.065Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "AUB 30, ALA 23"
   },
   {
    "id": "401858541",
@@ -15019,7 +15022,10 @@
    "ours": 12.9,
    "market": 13.5,
    "label": "WASH +13.5",
-   "lockedAt": "2026-11-28T23:01:54.065Z"
+   "lockedAt": "2026-11-28T23:01:54.065Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "WASH 33, ORE 27"
   },
   {
    "id": "401858315",
