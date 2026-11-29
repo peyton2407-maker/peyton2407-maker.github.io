@@ -861,7 +861,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-29T00:31:34.287Z",
+   "lockedAt": "2026-11-29T00:46:59.393Z",
    "provisional": true
   },
   "401860928": {
@@ -882,7 +882,7 @@
    "total_play": false,
    "spread": 7,
    "total": 53.5,
-   "lockedAt": "2026-11-29T00:31:34.287Z",
+   "lockedAt": "2026-11-29T00:46:59.393Z",
    "provisional": true
   },
   "401860929": {
@@ -1153,7 +1153,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-29T00:31:34.287Z",
+   "lockedAt": "2026-11-29T00:46:59.393Z",
    "provisional": true
   },
   "401864548": {
@@ -3983,7 +3983,7 @@
    }
   ]
  },
- "updated": "2026-11-29T00:31:34.287Z",
+ "updated": "2026-11-29T00:46:59.393Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9309,9 +9309,9 @@
    "ev": 0.0625,
    "mev": 0.0558,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "OU 34, MIZ 31",
+   "units": -1
   },
   {
    "id": "401856765|sp|away",
@@ -14789,7 +14789,10 @@
    "ours": 0.3,
    "market": 1.5,
    "label": "MIZ +1.5",
-   "lockedAt": "2026-11-28T19:46:43.097Z"
+   "lockedAt": "2026-11-28T19:46:43.097Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "OU 34, MIZ 31"
   },
   {
    "id": "401858542",
@@ -14805,7 +14808,10 @@
    "ours": 1.7,
    "market": 2.5,
    "label": "RUTG +2.5",
-   "lockedAt": "2026-11-28T19:46:43.097Z"
+   "lockedAt": "2026-11-28T19:46:43.097Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "MSU 25, RUTG 21"
   },
   {
    "id": "401860926",
