@@ -1845,7 +1845,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T06:01:53.494Z",
+   "lockedAt": "2026-11-29T06:17:05.799Z",
    "provisional": true
   },
   "401873085": {
@@ -1866,7 +1866,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T06:01:53.494Z",
+   "lockedAt": "2026-11-29T06:17:05.799Z",
    "provisional": true
   },
   "401873087": {
@@ -1887,7 +1887,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T06:01:53.494Z",
+   "lockedAt": "2026-11-29T06:17:05.799Z",
    "provisional": true
   },
   "401873088": {
@@ -1908,7 +1908,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T06:01:53.494Z",
+   "lockedAt": "2026-11-29T06:17:05.799Z",
    "provisional": true
   },
   "401873089": {
@@ -1929,7 +1929,7 @@
    "total_play": false,
    "spread": 6,
    "total": 39.5,
-   "lockedAt": "2026-11-29T06:01:53.494Z",
+   "lockedAt": "2026-11-29T06:17:05.799Z",
    "provisional": true
   },
   "401873090": {
@@ -1950,7 +1950,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 48.5,
-   "lockedAt": "2026-11-29T06:01:53.494Z",
+   "lockedAt": "2026-11-29T06:17:05.799Z",
    "provisional": true
   }
  },
@@ -4204,7 +4204,7 @@
    }
   ]
  },
- "updated": "2026-11-29T06:01:53.494Z",
+ "updated": "2026-11-29T06:17:05.799Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4809,14 +4809,39 @@
    "book": "DraftKings",
    "tier": "value",
    "stake": 1,
-   "size": 0.5,
+   "size": 0.75,
    "american": 573,
-   "dec": 6.7262,
-   "chance": 0.1675,
-   "breakEven": 0.1487,
-   "ev": 0.1267,
+   "dec": 6.7323,
+   "chance": 0.1743,
+   "breakEven": 0.1485,
+   "ev": 0.1734,
    "firstKick": "2026-11-29T18:00:00.000Z",
    "legs": [
+    {
+     "id": "401873084|pp|4565185|rec|under",
+     "label": "Tai Felton under 2.5 receptions",
+     "kind": "pp",
+     "game_id": "401873084",
+     "game": "ATL @ MIN",
+     "league": "nfl",
+     "kick": "2026-11-29T18:00Z",
+     "price": -103,
+     "line": 2.5,
+     "win": 0.5429,
+     "bookWin": 0.5242,
+     "value": 0.07,
+     "cat": "prop",
+     "why": "We project 2.6 receptions against 2.5; our checked chance on the under is 54%, the books' 52%. ATL is middle of the pack here: 24th of 32 in receptions allowed to WRs (13 a game; league average 11).",
+     "alt": null,
+     "prop": {
+      "pid": "4565185",
+      "stat": "rec",
+      "side": "under",
+      "line": 2.5,
+      "name": "Tai Felton"
+     },
+     "result": null
+    },
     {
      "id": "401873086|pp|3122840|rush_yds|under",
      "label": "Deshaun Watson under 26.5 rush yds",
@@ -4843,52 +4868,27 @@
      "result": null
     },
     {
-     "id": "401873088|pp|4242335|rush_yds|under",
-     "label": "Jonathan Taylor under 70.5 rush yds",
+     "id": "401873087|pp|3116389|rec|under",
+     "label": "Samaje Perine under 1.5 receptions",
      "kind": "pp",
-     "game_id": "401873088",
-     "game": "NYG @ IND",
+     "game_id": "401873087",
+     "game": "NO @ CIN",
      "league": "nfl",
      "kick": "2026-11-29T18:00Z",
-     "price": -111,
-     "line": 70.5,
-     "win": 0.551,
-     "bookWin": 0.5004,
-     "value": 0.0474,
+     "price": -122,
+     "line": 1.5,
+     "win": 0.5748,
+     "bookWin": 0.554,
+     "value": 0.0459,
      "cat": "prop",
-     "why": "We project 64 rush yds against 70.5; our checked chance on the under is 57%, the books' 50%. NYG is middle of the pack here: 12th of 32 in rush yds allowed to RBs (88 a game; league average 93).",
+     "why": "We project 1.4 receptions against 1.5; our checked chance on the under is 58%, the books' 55%. NO is middle of the pack here: 18th of 32 in receptions allowed to RBs (4.6 a game; league average 4.4).",
      "alt": null,
      "prop": {
-      "pid": "4242335",
-      "stat": "rush_yds",
+      "pid": "3116389",
+      "stat": "rec",
       "side": "under",
-      "line": 70.5,
-      "name": "Jonathan Taylor"
-     },
-     "result": null
-    },
-    {
-     "id": "401873093|pp|4569173|rush_yds|under",
-     "label": "Rhamondre Stevenson under 50.5 rush yds",
-     "kind": "pp",
-     "game_id": "401873093",
-     "game": "NE @ LAC",
-     "league": "nfl",
-     "kick": "2026-11-29T21:05Z",
-     "price": -113,
-     "line": 50.5,
-     "win": 0.5443,
-     "bookWin": 0.5091,
-     "value": 0.0259,
-     "cat": "prop",
-     "why": "We project 50 rush yds against 50.5; our checked chance on the under is 54%, the books' 51%. LAC is middle of the pack here: 19th of 32 in rush yds allowed to RBs (102 a game; league average 93).",
-     "alt": null,
-     "prop": {
-      "pid": "4569173",
-      "stat": "rush_yds",
-      "side": "under",
-      "line": 50.5,
-      "name": "Rhamondre Stevenson"
+      "line": 1.5,
+      "name": "Samaje Perine"
      },
      "result": null
     }
@@ -4897,7 +4897,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-11-29T06:01:53.494Z"
+   "lockedAt": "2026-11-29T06:17:05.799Z"
   }
  ],
  "teasers": [
@@ -10681,13 +10681,13 @@
    "opp": "NO",
    "game": "NO @ CIN",
    "kick": "2026-11-29T18:00Z",
-   "price": -105,
+   "price": 100,
    "book": "DraftKings",
    "books": 6,
-   "ours": 0.3882,
-   "mkt": 0.4274,
+   "ours": 0.3871,
+   "mkt": 0.4216,
    "win": 0.5819,
-   "ev": 0.1361,
+   "ev": 0.1638,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -15329,7 +15329,10 @@
    "ours": 3.5,
    "market": 3.5,
    "label": "BAY +3.5",
-   "lockedAt": "2026-11-29T01:01:58.932Z"
+   "lockedAt": "2026-11-29T01:01:58.932Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "BAY 27, HOU 30"
   },
   {
    "id": "401860927",
