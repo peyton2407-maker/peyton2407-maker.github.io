@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-28T03:30:09Z",
+ "checked_at": "2026-11-29T02:36:31Z",
  "errors": [],
  "console": [
   "Failed to load resource: the server responded with a status of 404 ()",
@@ -16,30 +16,40 @@
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: net::ERR_TIMED_OUT",
+  "Failed to load resource: net::ERR_TIMED_OUT",
+  "Failed to load resource: net::ERR_TIMED_OUT",
+  "Failed to load resource: net::ERR_TIMED_OUT",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()"
  ],
- "failed_requests": {},
+ "failed_requests": {
+  "api.open-meteo.com": {
+   "count": 10,
+   "example": "https://api.open-meteo.com/v1/forecast?latitude=33.2083&longitude=-87.5502&hourly=temperature_2m,precipitation_probability,precipitation,weathercode,windspeed_10m,windgusts_10m,relativehumidity_2m&dai",
+   "reason": "net::ERR_ABORTED"
+  }
+ },
  "bad_status": {
   "a.espncdn.com": {
    "count": 19,
    "statuses": {
     "404": 19
    },
-   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
+   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png"
   }
  },
  "screens": {
   "home": {
    "visible": true,
-   "count": 35,
+   "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 2291,
-   "images": 63,
+   "chars": 2830,
+   "images": 80,
    "broken_images": []
   },
   "nfl": {
@@ -47,26 +57,26 @@
    "count": 11,
    "summary": [],
    "empty": [],
-   "chars": 4972,
-   "images": 32,
+   "chars": 5175,
+   "images": 31,
    "broken_images": []
   },
   "cfb": {
    "visible": true,
-   "count": 64,
+   "count": 21,
    "summary": [],
    "empty": [],
-   "chars": 9780,
-   "images": 110,
+   "chars": 4887,
+   "images": 32,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 24,
+   "count": 25,
    "summary": [],
    "empty": [],
-   "chars": 2408,
-   "images": 23,
+   "chars": 2434,
+   "images": 42,
    "broken_images": []
   },
   "season": {
@@ -74,7 +84,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3198,
+   "chars": 3213,
    "images": 42,
    "broken_images": []
   },
@@ -83,7 +93,7 @@
    "count": 595,
    "summary": [],
    "empty": [],
-   "chars": 39153,
+   "chars": 39198,
    "images": 0,
    "broken_images": []
   },
@@ -92,7 +102,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3546,
+   "chars": 3385,
    "images": 35,
    "broken_images": []
   },
@@ -101,7 +111,7 @@
    "count": 8,
    "summary": [],
    "empty": [],
-   "chars": 805,
+   "chars": 784,
    "images": 15,
    "broken_images": []
   },
@@ -110,8 +120,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 6795,
-   "images": 12,
+   "chars": 6203,
+   "images": 13,
    "broken_images": []
   },
   "tds": {
@@ -119,7 +129,7 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 3992,
+   "chars": 3997,
    "images": 28,
    "broken_images": []
   },
@@ -128,7 +138,7 @@
    "count": 25,
    "summary": [],
    "empty": [],
-   "chars": 4072,
+   "chars": 4073,
    "images": 5,
    "broken_images": []
   },
@@ -136,19 +146,19 @@
    "visible": true,
    "count": 72,
    "summary": [
-    "282 value tickets in this filter 95 TD plus-money 11 spread / dog sides 92% b"
+    "301 value tickets in this filter 96 TD plus-money 12 spread / dog sides 92% b"
    ],
    "empty": [],
-   "chars": 3402,
-   "images": 37,
+   "chars": 3415,
+   "images": 38,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 4,
+   "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 3800,
+   "chars": 3567,
    "images": 0,
    "broken_images": []
   },
@@ -157,21 +167,21 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 2917,
-   "images": 15,
+   "chars": 4426,
+   "images": 21,
    "broken_images": []
   },
   "nflinj": {
    "visible": true,
    "count": 61,
    "summary": [
-    "519 listed THU \u00b7 11:50 PM ET 540 listed FRI \u00b7 10:18 PM ET 510 listed S",
-    "36 listed CHI @ DET 38 listed PHI @ DAL 28 listed KC @ BUF 26 listed ",
-    "31 listed NO @ CIN 90 min before kick NYG @ IND 90 min before kick NY",
-    "510 listed 0 probable \u00b7 75% 63 questionable / GTD \u00b7 50% 2 doubtful \u00b7 2"
+    "519 listed THU \u00b7 11:50 PM ET 540 listed FRI \u00b7 11:48 PM ET 510 listed S",
+    "505 listed SUN Not posted GB @ LAR 36 listed CHI @ DET 38 listed PHI @",
+    "28 listed KC @ BUF 26 listed DEN @ PIT 31 listed NO @ CIN 90 min befo",
+    "505 listed 0 probable \u00b7 75% 59 questionable / GTD \u00b7 50% 2 doubtful \u00b7 2"
    ],
    "empty": [],
-   "chars": 4402,
+   "chars": 4468,
    "images": 3,
    "broken_images": []
   },
@@ -180,7 +190,7 @@
    "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 5135,
+   "chars": 4854,
    "images": 32,
    "broken_images": []
   },
@@ -189,17 +199,17 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4079,
+   "chars": 4019,
    "images": 2,
    "broken_images": []
   },
   "cfbpicks": {
    "visible": true,
-   "count": 18,
+   "count": 13,
    "summary": [],
    "empty": [],
-   "chars": 7025,
-   "images": 28,
+   "chars": 6835,
+   "images": 23,
    "broken_images": []
   }
  },
