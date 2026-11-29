@@ -1845,7 +1845,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T07:31:45.567Z",
+   "lockedAt": "2026-11-29T08:17:08.525Z",
    "provisional": true
   },
   "401873085": {
@@ -1866,7 +1866,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T07:31:45.567Z",
+   "lockedAt": "2026-11-29T08:17:08.525Z",
    "provisional": true
   },
   "401873087": {
@@ -1887,7 +1887,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T07:31:45.567Z",
+   "lockedAt": "2026-11-29T08:17:08.525Z",
    "provisional": true
   },
   "401873088": {
@@ -1908,7 +1908,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T07:31:45.567Z",
+   "lockedAt": "2026-11-29T08:17:08.525Z",
    "provisional": true
   },
   "401873089": {
@@ -1929,7 +1929,7 @@
    "total_play": false,
    "spread": 6,
    "total": 40.5,
-   "lockedAt": "2026-11-29T07:31:45.567Z",
+   "lockedAt": "2026-11-29T08:17:08.525Z",
    "provisional": true
   },
   "401873090": {
@@ -1950,7 +1950,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 48.5,
-   "lockedAt": "2026-11-29T07:31:45.567Z",
+   "lockedAt": "2026-11-29T08:17:08.525Z",
    "provisional": true
   }
  },
@@ -3099,13 +3099,13 @@
     "game": "NO @ CIN",
     "kind": "Player prop",
     "line": "Samaje Perine under 1.5 receptions",
-    "hitPct": 59,
-    "why": "We project Samaje Perine for 1.4 receptions against a line of 1.5. Our checked chance on the under is 59%; the books' own chance is 57%. At -135 (ESPN BET) that is 2.7% better than the price. NO is middle of the pack here: 18th of 32 in receptions allowed to RBs (4.6 a game; league average 4.4). The under hit in 5 of his last 8 games at this line.",
+    "hitPct": 58,
+    "why": "We project Samaje Perine for 1.4 receptions against a line of 1.5. Our checked chance on the under is 58%; the books' own chance is 55%. At -122 (DraftKings) that is 5.7% better than the price. NO is middle of the pack here: 18th of 32 in receptions allowed to RBs (4.6 a game; league average 4.4). The under hit in 5 of his last 8 games at this line.",
     "label": "Best of Sunday's 9 games",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1,
+    "units": 1.75,
     "prop": {
      "pid": "3116389",
      "name": "Samaje Perine",
@@ -3113,18 +3113,18 @@
      "side": "under",
      "line": 1.5
     },
-    "price": -135,
-    "book": "ESPN BET",
-    "ev": 0.027,
+    "price": -122,
+    "book": "DraftKings",
+    "ev": 0.057,
     "ours": "CIN -9.8 · total 46.8",
     "score": "NO 18.5 – CIN 28.3",
     "market": "CIN -9.5 · total 47.5",
-    "lockedAt": "2026-11-29T06:01:53.540Z",
+    "lockedAt": "2026-11-29T08:17:08.579Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-11-29T18:00Z",
     "big": true,
-    "savedAt": 1795932113540
+    "savedAt": 1795940228579
    }
   ],
   "cfb": [
@@ -4205,7 +4205,7 @@
    }
   ]
  },
- "updated": "2026-11-29T07:31:45.567Z",
+ "updated": "2026-11-29T08:17:08.525Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4811,38 +4811,13 @@
    "tier": "value",
    "stake": 1,
    "size": 0.75,
-   "american": 573,
-   "dec": 6.7323,
-   "chance": 0.1743,
-   "breakEven": 0.1485,
-   "ev": 0.1734,
+   "american": 549,
+   "dec": 6.4932,
+   "chance": 0.1765,
+   "breakEven": 0.154,
+   "ev": 0.1459,
    "firstKick": "2026-11-29T18:00:00.000Z",
    "legs": [
-    {
-     "id": "401873084|pp|4565185|rec|under",
-     "label": "Tai Felton under 2.5 receptions",
-     "kind": "pp",
-     "game_id": "401873084",
-     "game": "ATL @ MIN",
-     "league": "nfl",
-     "kick": "2026-11-29T18:00Z",
-     "price": -103,
-     "line": 2.5,
-     "win": 0.5429,
-     "bookWin": 0.5242,
-     "value": 0.07,
-     "cat": "prop",
-     "why": "We project 2.6 receptions against 2.5; our checked chance on the under is 54%, the books' 52%. ATL is middle of the pack here: 24th of 32 in receptions allowed to WRs (13 a game; league average 11).",
-     "alt": null,
-     "prop": {
-      "pid": "4565185",
-      "stat": "rec",
-      "side": "under",
-      "line": 2.5,
-      "name": "Tai Felton"
-     },
-     "result": null
-    },
     {
      "id": "401873086|pp|3122840|rush_yds|under",
      "label": "Deshaun Watson under 26.5 rush yds",
@@ -4892,13 +4867,38 @@
       "name": "Samaje Perine"
      },
      "result": null
+    },
+    {
+     "id": "401873088|pp|4242335|rush_yds|under",
+     "label": "Jonathan Taylor under 70.5 rush yds",
+     "kind": "pp",
+     "game_id": "401873088",
+     "game": "NYG @ IND",
+     "league": "nfl",
+     "kick": "2026-11-29T18:00Z",
+     "price": -111,
+     "line": 70.5,
+     "win": 0.5497,
+     "bookWin": 0.4979,
+     "value": 0.0449,
+     "cat": "prop",
+     "why": "We project 64 rush yds against 70.5; our checked chance on the under is 56%, the books' 50%. NYG is middle of the pack here: 12th of 32 in rush yds allowed to RBs (88 a game; league average 93).",
+     "alt": null,
+     "prop": {
+      "pid": "4242335",
+      "stat": "rush_yds",
+      "side": "under",
+      "line": 70.5,
+      "name": "Jonathan Taylor"
+     },
+     "result": null
     }
    ],
    "result": null,
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-11-29T07:31:45.567Z"
+   "lockedAt": "2026-11-29T08:17:08.525Z"
   }
  ],
  "teasers": [
@@ -10704,13 +10704,13 @@
    "opp": "SF",
    "game": "SEA @ SF",
    "kick": "2026-11-29T21:25Z",
-   "price": 125,
+   "price": 130,
    "book": "FanDuel",
    "books": 6,
    "ours": 0.4214,
-   "mkt": 0.4142,
+   "mkt": 0.4126,
    "win": 0.508,
-   "ev": 0.143,
+   "ev": 0.1684,
    "rule": "likely",
    "result": null,
    "final": null,
