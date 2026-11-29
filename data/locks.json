@@ -296,7 +296,12 @@
    "spread": -3.5,
    "total": 56.5,
    "lockedAt": "2026-11-28T22:46:42.619Z",
-   "provisional": true
+   "provisional": true,
+   "close_spread": -3.5,
+   "close_total": 56.5,
+   "closeAt": "2026-11-29T01:31:21.632Z",
+   "clv_side": null,
+   "clv_total": 0
   },
   "401856875": {
    "id": "401856875",
@@ -866,8 +871,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-29T01:16:33.778Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T01:31:21.632Z"
   },
   "401860928": {
    "id": "401860928",
@@ -887,7 +891,12 @@
    "total_play": false,
    "spread": 7,
    "total": 53.5,
-   "lockedAt": "2026-11-29T01:01:58.932Z"
+   "lockedAt": "2026-11-29T01:01:58.932Z",
+   "close_spread": 7,
+   "close_total": 53.5,
+   "closeAt": "2026-11-29T01:31:21.632Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401860929": {
    "id": "401860929",
@@ -1157,7 +1166,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-29T01:16:33.778Z",
+   "lockedAt": "2026-11-29T01:31:21.632Z",
    "provisional": true
   },
   "401864548": {
@@ -3992,7 +4001,7 @@
    }
   ]
  },
- "updated": "2026-11-29T01:16:33.778Z",
+ "updated": "2026-11-29T01:31:21.632Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -15013,6 +15022,22 @@
    "market": 3.5,
    "label": "BAY +3.5",
    "lockedAt": "2026-11-29T01:01:58.932Z"
+  },
+  {
+   "id": "401860927",
+   "league": "cfb",
+   "gid": "401860927",
+   "side": "home",
+   "team": "FRES",
+   "game": "TBD @ FRES",
+   "kick": "2026-11-29T03:00Z",
+   "line": -1.5,
+   "price": -110,
+   "book": "standard",
+   "ours": -2.8,
+   "market": -1.5,
+   "label": "FRES -1.5",
+   "lockedAt": "2026-11-29T01:31:21.632Z"
   }
  ]
 }
