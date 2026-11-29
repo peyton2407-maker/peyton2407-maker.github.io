@@ -1895,7 +1895,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T19:32:07.974Z",
+   "lockedAt": "2026-11-29T19:47:08.161Z",
    "provisional": true
   },
   "401873087": {
@@ -2016,7 +2016,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 40.5,
-   "lockedAt": "2026-11-29T19:32:07.974Z",
+   "lockedAt": "2026-11-29T19:47:08.161Z",
    "provisional": true
   },
   "401873092": {
@@ -2037,7 +2037,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 42.5,
-   "lockedAt": "2026-11-29T19:32:07.974Z",
+   "lockedAt": "2026-11-29T19:47:08.161Z",
    "provisional": true
   },
   "401873093": {
@@ -2058,8 +2058,7 @@
    "total_play": false,
    "spread": 3,
    "total": 36.5,
-   "lockedAt": "2026-11-29T19:32:07.974Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T19:47:08.161Z"
   }
  },
  "potd": {
@@ -3263,12 +3262,11 @@
     "ours": "NE -1.2 · total 35.8",
     "score": "NE 18.5 – LAC 17.3",
     "market": "NE -3.0 · total 36.5",
-    "lockedAt": "2026-11-29T19:32:07.999Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-11-29T19:47:08.184Z",
+    "locked": true,
     "kick": "2026-11-29T21:05Z",
     "big": false,
-    "savedAt": 1795980727999
+    "savedAt": 1795981628184
    }
   ],
   "cfb": [
@@ -4349,7 +4347,7 @@
    }
   ]
  },
- "updated": "2026-11-29T19:32:07.974Z",
+ "updated": "2026-11-29T19:47:08.161Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5021,7 +5019,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T19:32:07.974Z",
+      "at": "2026-11-29T19:47:08.161Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
@@ -15664,6 +15662,22 @@
    "market": 13.5,
    "label": "TEN +13.5",
    "lockedAt": "2026-11-29T16:31:41.427Z"
+  },
+  {
+   "id": "401873093",
+   "league": "nfl",
+   "gid": "401873093",
+   "side": "home",
+   "team": "LAC",
+   "game": "NE @ LAC",
+   "kick": "2026-11-29T21:05Z",
+   "line": 3,
+   "price": -110,
+   "book": "standard",
+   "ours": 1.2,
+   "market": 3,
+   "label": "LAC +3",
+   "lockedAt": "2026-11-29T19:47:08.161Z"
   }
  ]
 }
