@@ -1895,7 +1895,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T21:01:21.675Z",
+   "lockedAt": "2026-11-29T21:16:34.419Z",
    "provisional": true
   },
   "401873087": {
@@ -2043,10 +2043,10 @@
    "total": 42.5,
    "lockedAt": "2026-11-29T20:01:16.275Z",
    "close_spread": 6,
-   "close_total": 42.5,
-   "closeAt": "2026-11-29T20:32:01.199Z",
+   "close_total": 41.5,
+   "closeAt": "2026-11-29T21:16:34.419Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401873093": {
    "id": "401873093",
@@ -3284,6 +3284,41 @@
     "closeAt": "2026-11-29T20:16:54.965Z",
     "close_src": "board",
     "clv": 1
+   },
+   {
+    "key": "game:401873092",
+    "week": 12,
+    "day": "2026-11-29",
+    "league": "nfl",
+    "id": "401873092",
+    "game": "WSH @ ARI",
+    "kind": "Player prop",
+    "line": "Stefon Diggs under 4.5 receptions",
+    "hitPct": 59,
+    "why": "We project Stefon Diggs for 4.1 receptions against a line of 4.5. Our checked chance on the under is 59%; the books' own chance is 56%. At -139 (DraftKings) that is 0.8% better than the price. ARI is middle of the pack here: 9th of 32 in receptions allowed to WRs (10 a game; league average 11). The under hit in 4 of his last 7 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 0.25,
+    "prop": {
+     "pid": "2976212",
+     "name": "Stefon Diggs",
+     "stat": "rec",
+     "side": "under",
+     "line": 4.5
+    },
+    "price": -139,
+    "book": "DraftKings",
+    "ev": 0.008,
+    "ours": "WSH -5.0 · total 42.9",
+    "score": "WSH 23.9 – ARI 19.0",
+    "market": "WSH -6.0 · total 41.5",
+    "lockedAt": "2026-11-29T21:16:34.447Z",
+    "locked": true,
+    "kick": "2026-11-29T21:25Z",
+    "big": false,
+    "savedAt": 1795986994447
    }
   ],
   "cfb": [
@@ -4364,7 +4399,7 @@
    }
   ]
  },
- "updated": "2026-11-29T21:01:21.675Z",
+ "updated": "2026-11-29T21:16:34.419Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5036,7 +5071,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T21:01:21.675Z",
+      "at": "2026-11-29T21:16:34.419Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
@@ -10034,9 +10069,9 @@
    "ev": 0.1205,
    "mev": -0.0119,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "NYG 34, IND 30",
+   "units": -1
   },
   {
    "id": "401873087|tot|under",
@@ -10056,9 +10091,9 @@
    "ev": 0.0373,
    "mev": 0.0226,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "NO 9, CIN 19",
+   "units": 2.7
   },
   {
    "id": "401873084|tot|under",
@@ -10121,28 +10156,6 @@
    "mwin": 0.3147,
    "ev": 0.0442,
    "mev": 0.0069,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873091|sp|away",
-   "gid": "401873091",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "SEA -7.5",
-   "game": "SEA @ SF",
-   "kick": "2026-11-29T21:25Z",
-   "line": -7.5,
-   "mainLine": -1.5,
-   "price": 300,
-   "book": "ESPN BET",
-   "win": 0.2601,
-   "mwin": 0.2603,
-   "ev": 0.0406,
-   "mev": 0.0411,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -10891,10 +10904,10 @@
    "game": "SEA @ SF",
    "kick": "2026-11-29T21:25Z",
    "price": 115,
-   "book": "Caesars",
+   "book": "DraftKings",
    "books": 6,
-   "ours": 0.413,
-   "mkt": 0.4285,
+   "ours": 0.4056,
+   "mkt": 0.4314,
    "win": 0.508,
    "ev": 0.0922,
    "rule": "likely",
@@ -10913,10 +10926,10 @@
    "game": "SEA @ SF",
    "kick": "2026-11-29T21:25Z",
    "price": -125,
-   "book": "DraftKings",
+   "book": "BetRivers",
    "books": 6,
-   "ours": 0.4621,
-   "mkt": 0.4859,
+   "ours": 0.4554,
+   "mkt": 0.4926,
    "win": 0.5669,
    "ev": 0.0204,
    "rule": "likely",
@@ -15598,7 +15611,10 @@
    "ours": -9.8,
    "market": -9.5,
    "label": "CIN -9.5",
-   "lockedAt": "2026-11-29T16:31:41.427Z"
+   "lockedAt": "2026-11-29T16:31:41.427Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "NO 9, CIN 19"
   },
   {
    "id": "401873088",
@@ -15614,7 +15630,10 @@
    "ours": 3.3,
    "market": 4.5,
    "label": "IND +4.5",
-   "lockedAt": "2026-11-29T16:31:41.427Z"
+   "lockedAt": "2026-11-29T16:31:41.427Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "NYG 34, IND 30"
   },
   {
    "id": "401873089",
@@ -15681,7 +15700,10 @@
    "ours": 13.3,
    "market": 13.5,
    "label": "TEN +13.5",
-   "lockedAt": "2026-11-29T16:31:41.427Z"
+   "lockedAt": "2026-11-29T16:31:41.427Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "TEN 20, JAX 37"
   },
   {
    "id": "401873093",
