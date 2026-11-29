@@ -1170,7 +1170,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-29T02:01:50.089Z",
+   "lockedAt": "2026-11-29T02:16:34.602Z",
    "provisional": true
   },
   "401864548": {
@@ -3749,7 +3749,11 @@
     "locked": true,
     "kick": "2026-11-29T03:00Z",
     "big": false,
-    "savedAt": 1795917710138
+    "savedAt": 1795917710138,
+    "close_line": 59.5,
+    "closeAt": "2026-11-29T02:16:34.602Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfbHit": [
@@ -4034,7 +4038,7 @@
    }
   ]
  },
- "updated": "2026-11-29T02:01:50.089Z",
+ "updated": "2026-11-29T02:16:34.602Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9491,28 +9495,6 @@
    "mwin": 0.2842,
    "ev": 0.0372,
    "mev": 0.0372,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401856874|tot|under",
-   "gid": "401856874",
-   "league": "cfb",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 45.5",
-   "game": "BAY @ HOU",
-   "kick": "2026-11-29T02:30Z",
-   "line": 45.5,
-   "mainLine": 56.5,
-   "price": 285,
-   "book": "FanDuel",
-   "win": 0.2687,
-   "mwin": 0.2687,
-   "ev": 0.0343,
-   "mev": 0.0343,
    "src": "mkt",
    "result": null,
    "final": null,
