@@ -1890,12 +1890,12 @@
    "total_pick": "UNDER 37.5",
    "side_play": false,
    "our_margin": 5.71,
-   "our_total": 36.3,
+   "our_total": 35.4,
    "confidence": null,
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T17:01:50.698Z",
+   "lockedAt": "2026-11-29T17:16:56.742Z",
    "provisional": true
   },
   "401873087": {
@@ -2008,15 +2008,15 @@
    "date": "2026-11-29T21:25Z",
    "pick": "SF",
    "pick_line": "SF +1.5",
-   "total_pick": "UNDER 41.5",
+   "total_pick": "UNDER 40.5",
    "side_play": false,
    "our_margin": -1.07,
-   "our_total": 41.1,
+   "our_total": 40.4,
    "confidence": null,
    "total_play": false,
    "spread": 1.5,
-   "total": 41.5,
-   "lockedAt": "2026-11-29T17:01:50.698Z",
+   "total": 40.5,
+   "lockedAt": "2026-11-29T17:16:56.742Z",
    "provisional": true
   },
   "401873092": {
@@ -2037,7 +2037,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 42.5,
-   "lockedAt": "2026-11-29T17:01:50.698Z",
+   "lockedAt": "2026-11-29T17:16:56.742Z",
    "provisional": true
   },
   "401873093": {
@@ -2058,7 +2058,7 @@
    "total_play": false,
    "spread": 3,
    "total": 36.5,
-   "lockedAt": "2026-11-29T17:01:50.698Z",
+   "lockedAt": "2026-11-29T17:16:56.742Z",
    "provisional": true
   }
  },
@@ -3224,15 +3224,15 @@
     "price": -165,
     "book": "Fanatics",
     "ev": 0.011,
-    "ours": "SEA -1.1 · total 41.1",
-    "score": "SEA 21.1 – SF 20.0",
-    "market": "SEA -1.5 · total 41.5",
-    "lockedAt": "2026-11-29T17:01:50.745Z",
+    "ours": "SEA -1.1 · total 40.4",
+    "score": "SEA 20.7 – SF 19.7",
+    "market": "SEA -1.5 · total 40.5",
+    "lockedAt": "2026-11-29T17:16:56.790Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-11-29T21:25Z",
     "big": true,
-    "savedAt": 1795971710745
+    "savedAt": 1795972616790
    }
   ],
   "cfb": [
@@ -4313,7 +4313,7 @@
    }
   ]
  },
- "updated": "2026-11-29T17:01:50.698Z",
+ "updated": "2026-11-29T17:16:56.742Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4951,11 +4951,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T17:01:50.698Z",
-      "line": 17.5,
-      "price": -111,
+      "at": "2026-11-29T17:16:56.742Z",
+      "line": 16.5,
+      "price": -109,
       "book": "DraftKings",
-      "fair": 0.5,
+      "fair": null,
       "push": 0,
       "src": "books"
      }
@@ -4985,11 +4985,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T17:01:50.698Z",
-      "line": 26.5,
-      "price": -115,
+      "at": "2026-11-29T17:16:56.742Z",
+      "line": 25.5,
+      "price": -113,
       "book": "DraftKings",
-      "fair": 0.5167,
+      "fair": null,
       "push": 0,
       "src": "books"
      }
@@ -5019,11 +5019,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T17:01:50.698Z",
+      "at": "2026-11-29T17:16:56.742Z",
       "line": 70.5,
-      "price": -110,
+      "price": -113,
       "book": "DraftKings",
-      "fair": 0.4958,
+      "fair": 0.5021,
       "push": 0,
       "src": "books"
      }
@@ -10044,9 +10044,9 @@
    "mainLine": 37.5,
    "price": 290,
    "book": "ESPN BET",
-   "win": 0.2735,
+   "win": 0.279,
    "mwin": 0.2663,
-   "ev": 0.0665,
+   "ev": 0.0882,
    "mev": 0.0386,
    "src": "mkt",
    "result": null,
