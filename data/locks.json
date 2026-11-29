@@ -1845,7 +1845,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873085": {
@@ -1866,7 +1866,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873086": {
@@ -1887,7 +1887,7 @@
    "total_play": false,
    "spread": -6,
    "total": 38.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873087": {
@@ -1903,12 +1903,12 @@
    "total_pick": "UNDER 48.5",
    "side_play": false,
    "our_margin": 9.84,
-   "our_total": 48.4,
+   "our_total": 47.5,
    "confidence": null,
    "total_play": false,
    "spread": -9.5,
    "total": 48.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873088": {
@@ -1929,7 +1929,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873089": {
@@ -1950,7 +1950,7 @@
    "total_play": false,
    "spread": 6,
    "total": 39.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873090": {
@@ -1971,7 +1971,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873091": {
@@ -1992,7 +1992,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873092": {
@@ -2013,7 +2013,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   },
   "401873093": {
@@ -2034,7 +2034,7 @@
    "total_play": false,
    "spread": 3,
    "total": 36.5,
-   "lockedAt": "2026-11-29T15:16:54.823Z",
+   "lockedAt": "2026-11-29T15:31:26.002Z",
    "provisional": true
   }
  },
@@ -3203,12 +3203,12 @@
     "ours": "NYJ -5.6 · total 39.7",
     "score": "NYJ 22.7 – MIA 17.1",
     "market": "NYJ -6.0 · total 39.5",
-    "lockedAt": "2026-11-29T15:16:54.874Z",
+    "lockedAt": "2026-11-29T15:31:26.054Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-11-29T18:00Z",
     "big": true,
-    "savedAt": 1795965414874
+    "savedAt": 1795966286054
    }
   ],
   "cfb": [
@@ -4289,7 +4289,7 @@
    }
   ]
  },
- "updated": "2026-11-29T15:16:54.823Z",
+ "updated": "2026-11-29T15:31:26.002Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4982,7 +4982,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-11-29T15:16:54.823Z"
+   "lockedAt": "2026-11-29T15:31:26.002Z"
   }
  ],
  "teasers": [
@@ -9954,6 +9954,28 @@
    "ev": 0.1197,
    "mev": -0.0106,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873087|tot|under",
+   "gid": "401873087",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 39.5",
+   "game": "NO @ CIN",
+   "kick": "2026-11-29T18:00Z",
+   "line": 39.5,
+   "mainLine": 48.5,
+   "price": 290,
+   "book": "ESPN BET",
+   "win": 0.2687,
+   "mwin": 0.2632,
+   "ev": 0.0478,
+   "mev": 0.0265,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
