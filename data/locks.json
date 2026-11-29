@@ -1895,7 +1895,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T20:46:57.822Z",
+   "lockedAt": "2026-11-29T21:01:21.675Z",
    "provisional": true
   },
   "401873087": {
@@ -4364,7 +4364,7 @@
    }
   ]
  },
- "updated": "2026-11-29T20:46:57.822Z",
+ "updated": "2026-11-29T21:01:21.675Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5036,7 +5036,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T20:46:57.822Z",
+      "at": "2026-11-29T21:01:21.675Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
@@ -10012,9 +10012,9 @@
    "ev": 0.0628,
    "mev": 0,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "ATL 14, MIN 28",
+   "units": 2.2
   },
   {
    "id": "401873088|sp|home",
@@ -10078,9 +10078,9 @@
    "ev": 0.0368,
    "mev": 0.0062,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "ATL 14, MIN 28",
+   "units": -1
   },
   {
    "id": "401873093|sp|home",
@@ -15646,7 +15646,10 @@
    "ours": -7.2,
    "market": -6.5,
    "label": "MIN -6.5",
-   "lockedAt": "2026-11-29T16:31:41.427Z"
+   "lockedAt": "2026-11-29T16:31:41.427Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "ATL 14, MIN 28"
   },
   {
    "id": "401873085",
