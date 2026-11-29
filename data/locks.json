@@ -1845,7 +1845,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873085": {
@@ -1866,7 +1866,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873086": {
@@ -1879,15 +1879,15 @@
    "date": "2026-11-30T01:20Z",
    "pick": "LV",
    "pick_line": "LV +6.0",
-   "total_pick": "UNDER 38.5",
+   "total_pick": "UNDER 37.5",
    "side_play": false,
    "our_margin": 5.71,
-   "our_total": 37,
+   "our_total": 36.3,
    "confidence": null,
    "total_play": false,
    "spread": -6,
-   "total": 38.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "total": 37.5,
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873087": {
@@ -1908,7 +1908,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 48.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873088": {
@@ -1929,7 +1929,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873089": {
@@ -1950,7 +1950,7 @@
    "total_play": false,
    "spread": 6,
    "total": 39.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873090": {
@@ -1971,7 +1971,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873091": {
@@ -1992,7 +1992,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873092": {
@@ -2013,7 +2013,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   },
   "401873093": {
@@ -2034,7 +2034,7 @@
    "total_play": false,
    "spread": 3,
    "total": 36.5,
-   "lockedAt": "2026-11-29T15:31:26.002Z",
+   "lockedAt": "2026-11-29T15:46:55.461Z",
    "provisional": true
   }
  },
@@ -3203,12 +3203,12 @@
     "ours": "NYJ -5.6 · total 39.7",
     "score": "NYJ 22.7 – MIA 17.1",
     "market": "NYJ -6.0 · total 39.5",
-    "lockedAt": "2026-11-29T15:31:26.054Z",
+    "lockedAt": "2026-11-29T15:46:55.508Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-11-29T18:00Z",
     "big": true,
-    "savedAt": 1795966286054
+    "savedAt": 1795967215508
    }
   ],
   "cfb": [
@@ -4289,7 +4289,7 @@
    }
   ]
  },
- "updated": "2026-11-29T15:31:26.002Z",
+ "updated": "2026-11-29T15:46:55.461Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4897,9 +4897,9 @@
    "size": 0.75,
    "american": 578,
    "dec": 6.7846,
-   "chance": 0.1695,
+   "chance": 0.17,
    "breakEven": 0.1474,
-   "ev": 0.1501,
+   "ev": 0.1536,
    "firstKick": "2026-11-29T18:00:00.000Z",
    "legs": [
     {
@@ -4928,6 +4928,31 @@
      "result": null
     },
     {
+     "id": "401873086|pp|3122840|rush_yds|under",
+     "label": "Deshaun Watson under 26.5 rush yds",
+     "kind": "pp",
+     "game_id": "401873086",
+     "game": "LV @ CLE",
+     "league": "nfl",
+     "kick": "2026-11-30T01:20Z",
+     "price": -115,
+     "line": 26.5,
+     "win": 0.5611,
+     "bookWin": 0.5167,
+     "value": 0.0491,
+     "cat": "prop",
+     "why": "We project 24 rush yds against 26.5; our checked chance on the under is 58%, the books' 52%. LV is middle of the pack here: 14th of 32 in rush yds allowed to QBs (15 a game; league average 16).",
+     "alt": null,
+     "prop": {
+      "pid": "3122840",
+      "stat": "rush_yds",
+      "side": "under",
+      "line": 26.5,
+      "name": "Deshaun Watson"
+     },
+     "result": null
+    },
+    {
      "id": "401873088|pp|4242335|rush_yds|under",
      "label": "Jonathan Taylor under 70.5 rush yds",
      "kind": "pp",
@@ -4951,38 +4976,13 @@
       "name": "Jonathan Taylor"
      },
      "result": null
-    },
-    {
-     "id": "401873086|pp|3122840|rush_yds|under",
-     "label": "Deshaun Watson under 26.5 rush yds",
-     "kind": "pp",
-     "game_id": "401873086",
-     "game": "LV @ CLE",
-     "league": "nfl",
-     "kick": "2026-11-30T01:20Z",
-     "price": -115,
-     "line": 26.5,
-     "win": 0.5594,
-     "bookWin": 0.5168,
-     "value": 0.0459,
-     "cat": "prop",
-     "why": "We project 24 rush yds against 26.5; our checked chance on the under is 58%, the books' 52%. LV is middle of the pack here: 14th of 32 in rush yds allowed to QBs (15 a game; league average 16).",
-     "alt": null,
-     "prop": {
-      "pid": "3122840",
-      "stat": "rush_yds",
-      "side": "under",
-      "line": 26.5,
-      "name": "Deshaun Watson"
-     },
-     "result": null
     }
    ],
    "result": null,
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-11-29T15:31:26.002Z"
+   "lockedAt": "2026-11-29T15:46:55.461Z"
   }
  ],
  "teasers": [
@@ -10034,12 +10034,12 @@
    "game": "LV @ CLE",
    "kick": "2026-11-30T01:20Z",
    "line": 30.5,
-   "mainLine": 38.5,
+   "mainLine": 37.5,
    "price": 290,
    "book": "ESPN BET",
-   "win": 0.275,
+   "win": 0.2735,
    "mwin": 0.2663,
-   "ev": 0.0724,
+   "ev": 0.0665,
    "mev": 0.0386,
    "src": "mkt",
    "result": null,
