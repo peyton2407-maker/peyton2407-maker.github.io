@@ -1886,16 +1886,16 @@
    "away": "LV",
    "date": "2026-11-30T01:20Z",
    "pick": "LV",
-   "pick_line": "LV +5.5",
+   "pick_line": "LV +6.0",
    "total_pick": "UNDER 38.5",
    "side_play": false,
-   "our_margin": 5.36,
+   "our_margin": 5.71,
    "our_total": 36.1,
    "confidence": null,
    "total_play": false,
-   "spread": -5.5,
+   "spread": -6,
    "total": 38.5,
-   "lockedAt": "2026-11-29T21:46:44.116Z",
+   "lockedAt": "2026-11-29T22:01:43.533Z",
    "provisional": true
   },
   "401873087": {
@@ -3335,7 +3335,7 @@
     "kind": "Player prop",
     "line": "Deshaun Watson under 25.5 rush yds",
     "hitPct": 57,
-    "why": "We project Deshaun Watson for 24 rush yds against a line of 25.5. Our checked chance on the under is 57%; the books' own chance is 50%. At -113 (DraftKings) that is 7% better than the price. LV is middle of the pack here: 14th of 32 in rush yds allowed to QBs (15 a game; league average 16). The under hit in 3 of his last 7 games at this line.",
+    "why": "We project Deshaun Watson for 24 rush yds against a line of 25.5. Our checked chance on the under is 57%; the books' own chance is 50%. At -113 (DraftKings) that is 6.8% better than the price. LV is middle of the pack here: 14th of 32 in rush yds allowed to QBs (15 a game; league average 16). The under hit in 3 of his last 7 games at this line.",
     "label": "Sunday · next game",
     "result": null,
     "final": null,
@@ -3350,16 +3350,16 @@
     },
     "price": -113,
     "book": "DraftKings",
-    "ev": 0.07,
-    "ours": "CLE -5.4 · total 36.1",
-    "score": "LV 15.4 – CLE 20.7",
-    "market": "CLE -5.5 · total 38.5",
-    "lockedAt": "2026-11-29T21:46:44.151Z",
+    "ev": 0.068,
+    "ours": "CLE -5.7 · total 36.1",
+    "score": "LV 15.2 – CLE 20.9",
+    "market": "CLE -6.0 · total 38.5",
+    "lockedAt": "2026-11-29T22:01:43.568Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-11-30T01:20Z",
     "big": false,
-    "savedAt": 1795988804151
+    "savedAt": 1795989703568
    }
   ],
   "cfb": [
@@ -4440,7 +4440,7 @@
    }
   ]
  },
- "updated": "2026-11-29T21:46:44.116Z",
+ "updated": "2026-11-29T22:01:43.533Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5076,7 +5076,7 @@
       "line": 17.5,
       "name": "Tony Pollard"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-11-29T17:47:03.220Z",
       "line": 16.5,
@@ -5085,7 +5085,9 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 17,
+     "final": "Tony Pollard: 17 rec yds"
     },
     {
      "id": "401873086|pp|3122840|rush_yds|under",
@@ -5112,7 +5114,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T21:46:44.116Z",
+      "at": "2026-11-29T22:01:43.533Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
@@ -5144,7 +5146,7 @@
       "line": 70.5,
       "name": "Jonathan Taylor"
      },
-     "result": null,
+     "result": "MISS",
      "close": {
       "at": "2026-11-29T17:47:03.220Z",
       "line": 70.5,
@@ -5153,11 +5155,13 @@
       "fair": 0.5021,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 133,
+     "final": "Jonathan Taylor: 133 rush yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-11-29T16:31:41.427Z"
