@@ -270,7 +270,12 @@
    "spread": -9.5,
    "total": 52.5,
    "lockedAt": "2026-11-28T22:46:42.619Z",
-   "provisional": true
+   "provisional": true,
+   "close_spread": -9.5,
+   "close_total": 52.5,
+   "closeAt": "2026-11-29T01:01:58.932Z",
+   "clv_side": null,
+   "clv_total": 0
   },
   "401856874": {
    "id": "401856874",
@@ -861,7 +866,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-29T00:46:59.393Z",
+   "lockedAt": "2026-11-29T01:01:58.932Z",
    "provisional": true
   },
   "401860928": {
@@ -882,8 +887,7 @@
    "total_play": false,
    "spread": 7,
    "total": 53.5,
-   "lockedAt": "2026-11-29T00:46:59.393Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T01:01:58.932Z"
   },
   "401860929": {
    "id": "401860929",
@@ -1153,7 +1157,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-29T00:46:59.393Z",
+   "lockedAt": "2026-11-29T01:01:58.932Z",
    "provisional": true
   },
   "401864548": {
@@ -1174,7 +1178,12 @@
    "total_play": false,
    "spread": -4,
    "total": 44.5,
-   "lockedAt": "2026-11-29T00:31:34.287Z"
+   "lockedAt": "2026-11-29T00:31:34.287Z",
+   "close_spread": -4,
+   "close_total": 44.5,
+   "closeAt": "2026-11-29T01:01:58.932Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401864549": {
    "id": "401864549",
@@ -3983,7 +3992,7 @@
    }
   ]
  },
- "updated": "2026-11-29T00:46:59.393Z",
+ "updated": "2026-11-29T01:01:58.932Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14972,6 +14981,38 @@
    "market": -4,
    "label": "UNLV -4",
    "lockedAt": "2026-11-29T00:31:34.287Z"
+  },
+  {
+   "id": "401860928",
+   "league": "cfb",
+   "gid": "401860928",
+   "side": "home",
+   "team": "USU",
+   "game": "TBD @ USU",
+   "kick": "2026-11-29T02:30Z",
+   "line": 7,
+   "price": -110,
+   "book": "standard",
+   "ours": 5.2,
+   "market": 7,
+   "label": "USU +7",
+   "lockedAt": "2026-11-29T01:01:58.932Z"
+  },
+  {
+   "id": "401856874",
+   "league": "cfb",
+   "gid": "401856874",
+   "side": "away",
+   "team": "BAY",
+   "game": "BAY @ HOU",
+   "kick": "2026-11-29T02:30Z",
+   "line": 3.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 3.5,
+   "market": 3.5,
+   "label": "BAY +3.5",
+   "lockedAt": "2026-11-29T01:01:58.932Z"
   }
  ]
 }
