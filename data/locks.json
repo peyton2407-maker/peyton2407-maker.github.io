@@ -1895,7 +1895,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T21:16:34.419Z",
+   "lockedAt": "2026-11-29T21:31:29.795Z",
    "provisional": true
   },
   "401873087": {
@@ -3240,11 +3240,12 @@
     "score": "SEA 20.7 – SF 19.7",
     "market": "SEA -1.5 · total 40.5",
     "lockedAt": "2026-11-29T17:47:03.268Z",
-    "locked": false,
-    "provisional": true,
+    "locked": true,
+    "provisional": false,
     "kick": "2026-11-29T21:25Z",
     "big": true,
-    "savedAt": 1795974423268
+    "savedAt": 1795974423268,
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
    },
    {
     "key": "game:401873093",
@@ -3318,7 +3319,47 @@
     "locked": true,
     "kick": "2026-11-29T21:25Z",
     "big": false,
-    "savedAt": 1795986994447
+    "savedAt": 1795986994447,
+    "close_line": 4.5,
+    "closeAt": "2026-11-29T21:31:29.795Z",
+    "close_src": "board",
+    "clv": 0
+   },
+   {
+    "key": "game:401873086",
+    "week": 12,
+    "day": "2026-11-29",
+    "league": "nfl",
+    "id": "401873086",
+    "game": "LV @ CLE",
+    "kind": "Player prop",
+    "line": "Deshaun Watson under 25.5 rush yds",
+    "hitPct": 57,
+    "why": "We project Deshaun Watson for 24 rush yds against a line of 25.5. Our checked chance on the under is 57%; the books' own chance is 50%. At -113 (DraftKings) that is 7.1% better than the price. LV is middle of the pack here: 14th of 32 in rush yds allowed to QBs (15 a game; league average 16). The under hit in 3 of his last 7 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 2,
+    "prop": {
+     "pid": "3122840",
+     "name": "Deshaun Watson",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 25.5
+    },
+    "price": -113,
+    "book": "DraftKings",
+    "ev": 0.071,
+    "ours": "CLE -5.7 · total 35.4",
+    "score": "LV 14.8 – CLE 20.6",
+    "market": "CLE -6.0 · total 37.5",
+    "lockedAt": "2026-11-29T21:31:29.817Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-11-30T01:20Z",
+    "big": false,
+    "savedAt": 1795987889817
    }
   ],
   "cfb": [
@@ -4399,7 +4440,7 @@
    }
   ]
  },
- "updated": "2026-11-29T21:16:34.419Z",
+ "updated": "2026-11-29T21:31:29.795Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5071,7 +5112,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T21:16:34.419Z",
+      "at": "2026-11-29T21:31:29.795Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
@@ -10003,9 +10044,9 @@
    "ev": 0.0973,
    "mev": 0.027,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "BAL 23, HOU 26",
+   "units": -1
   },
   {
    "id": "401873085|tot|under",
@@ -10025,9 +10066,9 @@
    "ev": 0.0367,
    "mev": -0.0042,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "BAL 23, HOU 26",
+   "units": -1
   },
   {
    "id": "401873084|sp|home",
@@ -15649,7 +15690,10 @@
    "ours": 5.6,
    "market": 6,
    "label": "MIA +6",
-   "lockedAt": "2026-11-29T16:31:41.427Z"
+   "lockedAt": "2026-11-29T16:31:41.427Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "NYJ 23, MIA 12"
   },
   {
    "id": "401873084",
@@ -15684,7 +15728,10 @@
    "ours": -7.7,
    "market": -6.5,
    "label": "HOU -6.5",
-   "lockedAt": "2026-11-29T16:31:41.427Z"
+   "lockedAt": "2026-11-29T16:31:41.427Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "BAL 23, HOU 26"
   },
   {
    "id": "401873090",
