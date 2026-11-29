@@ -870,7 +870,12 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-29T01:31:21.632Z"
+   "lockedAt": "2026-11-29T01:31:21.632Z",
+   "close_spread": -1.5,
+   "close_total": 59.5,
+   "closeAt": "2026-11-29T02:01:50.089Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401860928": {
    "id": "401860928",
@@ -1165,7 +1170,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-29T01:52:06.397Z",
+   "lockedAt": "2026-11-29T02:01:50.089Z",
    "provisional": true
   },
   "401864548": {
@@ -3716,6 +3721,35 @@
     "close_src": "board",
     "clv": 1,
     "by": "Final total 69, 8.5 over 60.5"
+   },
+   {
+    "key": "game:401860927",
+    "week": 13,
+    "day": "2026-11-28",
+    "league": "cfb",
+    "id": "401860927",
+    "game": "TBD @ FRES",
+    "kind": "Under",
+    "line": "UNDER 59.5",
+    "hitPct": 54,
+    "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 59.5. At -110 the price needs 52%; we count it at 54%, so it's 3.6% better than the price. Under plays are 5-7 on the play of the day, so that record is in the pick.",
+    "label": "Saturday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -110,
+    "book": "standard -110",
+    "bookPct": 50,
+    "ev": 0.036,
+    "ours": "FRES -2.8 · total 59.5",
+    "score": "TBD 28.4 – FRES 31.1",
+    "market": "FRES -1.5 · total 59.5",
+    "lockedAt": "2026-11-29T02:01:50.138Z",
+    "locked": true,
+    "kick": "2026-11-29T03:00Z",
+    "big": false,
+    "savedAt": 1795917710138
    }
   ],
   "cfbHit": [
@@ -4000,7 +4034,7 @@
    }
   ]
  },
- "updated": "2026-11-29T01:52:06.397Z",
+ "updated": "2026-11-29T02:01:50.089Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
