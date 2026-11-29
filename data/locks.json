@@ -861,7 +861,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 59.5,
-   "lockedAt": "2026-11-29T00:01:48.123Z",
+   "lockedAt": "2026-11-29T00:16:58.484Z",
    "provisional": true
   },
   "401860928": {
@@ -873,16 +873,16 @@
    "away": "TBD",
    "date": "2026-11-29T02:30Z",
    "pick": "USU",
-   "pick_line": "USU +7.5",
+   "pick_line": "USU +7.0",
    "total_pick": "NO PLAY",
    "side_play": false,
    "our_margin": -5.2,
    "our_total": 53.5,
    "confidence": null,
    "total_play": false,
-   "spread": 7.5,
+   "spread": 7,
    "total": 53.5,
-   "lockedAt": "2026-11-29T00:01:48.123Z",
+   "lockedAt": "2026-11-29T00:16:58.484Z",
    "provisional": true
   },
   "401860929": {
@@ -1153,7 +1153,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 39.5,
-   "lockedAt": "2026-11-29T00:01:48.123Z",
+   "lockedAt": "2026-11-29T00:16:58.484Z",
    "provisional": true
   },
   "401864548": {
@@ -1174,7 +1174,7 @@
    "total_play": false,
    "spread": -4,
    "total": 44.5,
-   "lockedAt": "2026-11-29T00:01:48.123Z",
+   "lockedAt": "2026-11-29T00:16:58.484Z",
    "provisional": true
   },
   "401864549": {
@@ -3679,9 +3679,9 @@
     "hitPct": 54,
     "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 60.5. At -110 the price needs 52%; we count it at 54%, so it's 3.7% better than the price.",
     "label": "Best of Saturday's 29 games",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "SMU 34 – STAN 35",
+    "resultWhy": "It missed. UNDER 60.5 did not cash. Final was SMU 34 – STAN 35.",
     "units": 1,
     "price": -110,
     "book": "standard -110",
@@ -3698,7 +3698,8 @@
     "close_line": 59.5,
     "closeAt": "2026-11-28T20:17:02.991Z",
     "close_src": "board",
-    "clv": 1
+    "clv": 1,
+    "by": "Final total 69, 8.5 over 60.5"
    }
   ],
   "cfbHit": [
@@ -3983,7 +3984,7 @@
    }
   ]
  },
- "updated": "2026-11-29T00:01:48.123Z",
+ "updated": "2026-11-29T00:16:58.484Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9221,9 +9222,9 @@
    "ev": 0.038,
    "mev": 0.0272,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "SMU 34, STAN 35",
+   "units": -1
   },
   {
    "id": "401862839|tot|under",
@@ -9265,9 +9266,9 @@
    "ev": 0.0647,
    "mev": 0.0186,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "UAB 8, UNT 23",
+   "units": 2.56
   },
   {
    "id": "401862843|tot|under",
@@ -9287,9 +9288,9 @@
    "ev": 0.0404,
    "mev": 0.0238,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "UAB 8, UNT 23",
+   "units": 2.15
   },
   {
    "id": "401856763|sp|home",
@@ -14618,7 +14619,10 @@
    "ours": -7.6,
    "market": -7,
    "label": "SMU -7",
-   "lockedAt": "2026-11-28T19:02:03.825Z"
+   "lockedAt": "2026-11-28T19:02:03.825Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "SMU 34, STAN 35"
   },
   {
    "id": "401858543",
@@ -14767,7 +14771,10 @@
    "ours": -5.5,
    "market": -2.5,
    "label": "UNT -2.5",
-   "lockedAt": "2026-11-28T19:31:46.951Z"
+   "lockedAt": "2026-11-28T19:31:46.951Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "UAB 8, UNT 23"
   },
   {
    "id": "401856763",
