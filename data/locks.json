@@ -1845,7 +1845,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873085": {
@@ -1866,7 +1866,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873087": {
@@ -1887,7 +1887,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873088": {
@@ -1908,7 +1908,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873089": {
@@ -1929,7 +1929,7 @@
    "total_play": false,
    "spread": 6,
    "total": 39.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873090": {
@@ -1950,7 +1950,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 48.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873091": {
@@ -1971,7 +1971,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873092": {
@@ -1992,7 +1992,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   },
   "401873093": {
@@ -2013,7 +2013,7 @@
    "total_play": false,
    "spread": 3,
    "total": 35.5,
-   "lockedAt": "2026-11-29T12:32:00.788Z",
+   "lockedAt": "2026-11-29T13:16:51.717Z",
    "provisional": true
   }
  },
@@ -3182,12 +3182,12 @@
     "ours": "SEA -1.1 · total 41.1",
     "score": "SEA 21.1 – SF 20.0",
     "market": "SEA -1.5 · total 41.5",
-    "lockedAt": "2026-11-29T12:32:00.844Z",
+    "lockedAt": "2026-11-29T13:16:51.769Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-11-29T21:25Z",
     "big": true,
-    "savedAt": 1795955520844
+    "savedAt": 1795958211769
    }
   ],
   "cfb": [
@@ -4268,7 +4268,7 @@
    }
   ]
  },
- "updated": "2026-11-29T12:32:00.788Z",
+ "updated": "2026-11-29T13:16:51.717Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4874,35 +4874,60 @@
    "tier": "value",
    "stake": 1,
    "size": 0.75,
-   "american": 566,
-   "dec": 6.6618,
-   "chance": 0.1714,
-   "breakEven": 0.1501,
-   "ev": 0.1421,
+   "american": 587,
+   "dec": 6.8724,
+   "chance": 0.1671,
+   "breakEven": 0.1455,
+   "ev": 0.1481,
    "firstKick": "2026-11-29T18:00:00.000Z",
    "legs": [
     {
-     "id": "401873087|pp|3116389|rec|under",
-     "label": "Samaje Perine under 1.5 receptions",
+     "id": "401873090|pp|3916148|rec_yds|under",
+     "label": "Tony Pollard under 17.5 rec yds",
      "kind": "pp",
-     "game_id": "401873087",
-     "game": "NO @ CIN",
+     "game_id": "401873090",
+     "game": "TEN @ JAX",
      "league": "nfl",
      "kick": "2026-11-29T18:00Z",
-     "price": -122,
-     "line": 1.5,
-     "win": 0.5748,
-     "bookWin": 0.554,
-     "value": 0.0459,
+     "price": -111,
+     "line": 17.5,
+     "win": 0.5519,
+     "bookWin": 0.5005,
+     "value": 0.0491,
      "cat": "prop",
-     "why": "We project 1.4 receptions against 1.5; our checked chance on the under is 58%, the books' 55%. NO is middle of the pack here: 18th of 32 in receptions allowed to RBs (4.6 a game; league average 4.4).",
+     "why": "We project 18 rec yds against 17.5; our checked chance on the under is 55%, the books' 50%. JAX is middle of the pack here: 18th of 32 in rec yds allowed to RBs (34 a game; league average 32).",
      "alt": null,
      "prop": {
-      "pid": "3116389",
-      "stat": "rec",
+      "pid": "3916148",
+      "stat": "rec_yds",
       "side": "under",
-      "line": 1.5,
-      "name": "Samaje Perine"
+      "line": 17.5,
+      "name": "Tony Pollard"
+     },
+     "result": null
+    },
+    {
+     "id": "401873088|pp|4242335|rush_yds|under",
+     "label": "Jonathan Taylor under 71.5 rush yds",
+     "kind": "pp",
+     "game_id": "401873088",
+     "game": "NYG @ IND",
+     "league": "nfl",
+     "kick": "2026-11-29T18:00Z",
+     "price": -114,
+     "line": 71.5,
+     "win": 0.5579,
+     "bookWin": 0.5042,
+     "value": 0.0472,
+     "cat": "prop",
+     "why": "We project 64 rush yds against 71.5; our checked chance on the under is 57%, the books' 50%. NYG is middle of the pack here: 12th of 32 in rush yds allowed to RBs (88 a game; league average 93).",
+     "alt": null,
+     "prop": {
+      "pid": "4242335",
+      "stat": "rush_yds",
+      "side": "under",
+      "line": 71.5,
+      "name": "Jonathan Taylor"
      },
      "result": null
     },
@@ -4930,38 +4955,13 @@
       "name": "Deshaun Watson"
      },
      "result": null
-    },
-    {
-     "id": "401873088|pp|4242335|rush_yds|under",
-     "label": "Jonathan Taylor under 70.5 rush yds",
-     "kind": "pp",
-     "game_id": "401873088",
-     "game": "NYG @ IND",
-     "league": "nfl",
-     "kick": "2026-11-29T18:00Z",
-     "price": -111,
-     "line": 70.5,
-     "win": 0.5497,
-     "bookWin": 0.4979,
-     "value": 0.0449,
-     "cat": "prop",
-     "why": "We project 64 rush yds against 70.5; our checked chance on the under is 56%, the books' 50%. NYG is middle of the pack here: 12th of 32 in rush yds allowed to RBs (88 a game; league average 93).",
-     "alt": null,
-     "prop": {
-      "pid": "4242335",
-      "stat": "rush_yds",
-      "side": "under",
-      "line": 70.5,
-      "name": "Jonathan Taylor"
-     },
-     "result": null
     }
    ],
    "result": null,
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-11-29T12:32:00.788Z"
+   "lockedAt": "2026-11-29T13:16:51.717Z"
   }
  ],
  "teasers": [
@@ -10723,13 +10723,13 @@
    "opp": "NO",
    "game": "NO @ CIN",
    "kick": "2026-11-29T18:00Z",
-   "price": 100,
+   "price": 105,
    "book": "DraftKings",
    "books": 6,
-   "ours": 0.3871,
-   "mkt": 0.4216,
+   "ours": 0.4194,
+   "mkt": 0.4192,
    "win": 0.5819,
-   "ev": 0.1638,
+   "ev": 0.1929,
    "rule": "likely",
    "result": null,
    "final": null,
