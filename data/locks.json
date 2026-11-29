@@ -4042,7 +4042,7 @@
    }
   ]
  },
- "updated": "2026-11-29T04:01:40.916Z",
+ "updated": "2026-11-29T04:16:26.126Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9654,6 +9654,28 @@
    "ev": 0.0353,
    "mev": 0.0159,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873088|sp|home",
+   "gid": "401873088",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "IND -1.5",
+   "game": "NYG @ IND",
+   "kick": "2026-11-29T18:00Z",
+   "line": -1.5,
+   "mainLine": 4.5,
+   "price": 235,
+   "book": "ESPN BET",
+   "win": 0.3286,
+   "mwin": 0.2897,
+   "ev": 0.1009,
+   "mev": -0.0295,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
