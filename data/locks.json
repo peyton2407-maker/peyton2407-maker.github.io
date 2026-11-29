@@ -1895,7 +1895,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T17:47:03.220Z",
+   "lockedAt": "2026-11-29T18:01:45.398Z",
    "provisional": true
   },
   "401873087": {
@@ -2016,7 +2016,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 40.5,
-   "lockedAt": "2026-11-29T17:47:03.220Z",
+   "lockedAt": "2026-11-29T18:01:45.398Z",
    "provisional": true
   },
   "401873092": {
@@ -2037,7 +2037,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 42.5,
-   "lockedAt": "2026-11-29T17:47:03.220Z",
+   "lockedAt": "2026-11-29T18:01:45.398Z",
    "provisional": true
   },
   "401873093": {
@@ -2058,7 +2058,7 @@
    "total_play": false,
    "spread": 3,
    "total": 36.5,
-   "lockedAt": "2026-11-29T17:47:03.220Z",
+   "lockedAt": "2026-11-29T18:01:45.398Z",
    "provisional": true
   }
  },
@@ -3233,6 +3233,42 @@
     "kick": "2026-11-29T21:25Z",
     "big": true,
     "savedAt": 1795974423268
+   },
+   {
+    "key": "game:401873093",
+    "week": 12,
+    "day": "2026-11-29",
+    "league": "nfl",
+    "id": "401873093",
+    "game": "NE @ LAC",
+    "kind": "Player prop",
+    "line": "Rhamondre Stevenson under 50.5 rush yds",
+    "hitPct": 54,
+    "why": "We project Rhamondre Stevenson for 50 rush yds against a line of 50.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -111 (DraftKings) that is 3.3% better than the price. LAC is middle of the pack here: 19th of 32 in rush yds allowed to RBs (102 a game; league average 93). The under hit in 6 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "prop": {
+     "pid": "4569173",
+     "name": "Rhamondre Stevenson",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 50.5
+    },
+    "price": -111,
+    "book": "DraftKings",
+    "ev": 0.033,
+    "ours": "NE -1.2 · total 35.8",
+    "score": "NE 18.5 – LAC 17.3",
+    "market": "NE -3.0 · total 36.5",
+    "lockedAt": "2026-11-29T18:01:45.444Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-11-29T21:05Z",
+    "big": false,
+    "savedAt": 1795975305444
    }
   ],
   "cfb": [
@@ -4313,7 +4349,7 @@
    }
   ]
  },
- "updated": "2026-11-29T17:47:03.220Z",
+ "updated": "2026-11-29T18:01:45.398Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4985,7 +5021,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T17:47:03.220Z",
+      "at": "2026-11-29T18:01:45.398Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
