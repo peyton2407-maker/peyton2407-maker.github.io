@@ -1895,7 +1895,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T20:16:54.965Z",
+   "lockedAt": "2026-11-29T20:32:01.199Z",
    "provisional": true
   },
   "401873087": {
@@ -2016,7 +2016,12 @@
    "total_play": false,
    "spread": 1.5,
    "total": 40.5,
-   "lockedAt": "2026-11-29T20:01:16.275Z"
+   "lockedAt": "2026-11-29T20:01:16.275Z",
+   "close_spread": 1.5,
+   "close_total": 40.5,
+   "closeAt": "2026-11-29T20:32:01.199Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873092": {
    "id": "401873092",
@@ -2036,7 +2041,12 @@
    "total_play": false,
    "spread": 6,
    "total": 42.5,
-   "lockedAt": "2026-11-29T20:01:16.275Z"
+   "lockedAt": "2026-11-29T20:01:16.275Z",
+   "close_spread": 6,
+   "close_total": 42.5,
+   "closeAt": "2026-11-29T20:32:01.199Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873093": {
    "id": "401873093",
@@ -4354,7 +4364,7 @@
    }
   ]
  },
- "updated": "2026-11-29T20:16:54.965Z",
+ "updated": "2026-11-29T20:32:01.199Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5026,7 +5036,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T20:16:54.965Z",
+      "at": "2026-11-29T20:32:01.199Z",
       "line": 25.5,
       "price": -113,
       "book": "DraftKings",
