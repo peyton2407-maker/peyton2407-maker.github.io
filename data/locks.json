@@ -1845,8 +1845,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   },
   "401873085": {
    "id": "401873085",
@@ -1866,8 +1865,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   },
   "401873086": {
    "id": "401873086",
@@ -1887,7 +1885,7 @@
    "total_play": false,
    "spread": -6,
    "total": 37.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
+   "lockedAt": "2026-11-29T16:31:41.427Z",
    "provisional": true
   },
   "401873087": {
@@ -1908,8 +1906,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 48.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   },
   "401873088": {
    "id": "401873088",
@@ -1923,14 +1920,13 @@
    "pick_line": "IND +4.5",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": -2.67,
+   "our_margin": -3.3,
    "our_total": 41.5,
    "confidence": null,
    "total_play": false,
    "spread": 4.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   },
   "401873089": {
    "id": "401873089",
@@ -1950,8 +1946,7 @@
    "total_play": false,
    "spread": 6,
    "total": 39.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   },
   "401873090": {
    "id": "401873090",
@@ -1971,8 +1966,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 47.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
-   "provisional": true
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   },
   "401873091": {
    "id": "401873091",
@@ -1986,13 +1980,13 @@
    "pick_line": "SF +1.5",
    "total_pick": "UNDER 41.5",
    "side_play": false,
-   "our_margin": -1.07,
+   "our_margin": -0.44,
    "our_total": 41.1,
    "confidence": null,
    "total_play": false,
    "spread": 1.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
+   "lockedAt": "2026-11-29T16:31:41.427Z",
    "provisional": true
   },
   "401873092": {
@@ -2013,7 +2007,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 41.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
+   "lockedAt": "2026-11-29T16:31:41.427Z",
    "provisional": true
   },
   "401873093": {
@@ -2034,7 +2028,7 @@
    "total_play": false,
    "spread": 3,
    "total": 36.5,
-   "lockedAt": "2026-11-29T16:16:43.434Z",
+   "lockedAt": "2026-11-29T16:31:41.427Z",
    "provisional": true
   }
  },
@@ -3200,15 +3194,15 @@
     "price": -165,
     "book": "Fanatics",
     "ev": 0.011,
-    "ours": "SEA -1.1 · total 41.1",
-    "score": "SEA 21.1 – SF 20.0",
+    "ours": "SEA -0.4 · total 41.1",
+    "score": "SEA 20.8 – SF 20.3",
     "market": "SEA -1.5 · total 41.5",
-    "lockedAt": "2026-11-29T16:16:43.498Z",
+    "lockedAt": "2026-11-29T16:31:41.480Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-11-29T21:25Z",
     "big": true,
-    "savedAt": 1795969003498
+    "savedAt": 1795969901480
    }
   ],
   "cfb": [
@@ -4289,7 +4283,7 @@
    }
   ]
  },
- "updated": "2026-11-29T16:16:43.434Z",
+ "updated": "2026-11-29T16:31:41.427Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4925,7 +4919,16 @@
       "line": 17.5,
       "name": "Tony Pollard"
      },
-     "result": null
+     "result": null,
+     "close": {
+      "at": "2026-11-29T16:31:41.427Z",
+      "line": 17.5,
+      "price": -111,
+      "book": "DraftKings",
+      "fair": 0.5,
+      "push": 0,
+      "src": "books"
+     }
     },
     {
      "id": "401873086|pp|3122840|rush_yds|under",
@@ -4950,7 +4953,16 @@
       "line": 26.5,
       "name": "Deshaun Watson"
      },
-     "result": null
+     "result": null,
+     "close": {
+      "at": "2026-11-29T16:31:41.427Z",
+      "line": 26.5,
+      "price": -115,
+      "book": "DraftKings",
+      "fair": 0.5167,
+      "push": 0,
+      "src": "books"
+     }
     },
     {
      "id": "401873088|pp|4242335|rush_yds|under",
@@ -4975,14 +4987,23 @@
       "line": 70.5,
       "name": "Jonathan Taylor"
      },
-     "result": null
+     "result": null,
+     "close": {
+      "at": "2026-11-29T16:31:41.427Z",
+      "line": 70.5,
+      "price": -110,
+      "book": "DraftKings",
+      "fair": 0.4958,
+      "push": 0,
+      "src": "books"
+     }
     }
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-11-29T16:16:43.434Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   }
  ],
  "teasers": [
@@ -5462,7 +5483,7 @@
    "from": 1.5,
    "to": 7.5,
    "book": null,
-   "win": 0.749,
+   "win": 0.7562,
    "bookWin": 0.7489,
    "total": 41.5,
    "result": null,
@@ -9909,28 +9930,6 @@
    "mwin": 0.263,
    "ev": 0.0682,
    "mev": -0.0007,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873088|sp|home",
-   "gid": "401873088",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "IND -2.5",
-   "game": "NYG @ IND",
-   "kick": "2026-11-29T18:00Z",
-   "line": -2.5,
-   "mainLine": 4.5,
-   "price": 255,
-   "book": "ESPN BET",
-   "win": 0.3149,
-   "mwin": 0.2771,
-   "ev": 0.1179,
-   "mev": -0.0164,
    "src": "proj",
    "result": null,
    "final": null,
@@ -15415,6 +15414,102 @@
    "result": "MISS",
    "units": -1,
    "final": "SAC 13, HAW 16"
+  },
+  {
+   "id": "401873087",
+   "league": "nfl",
+   "gid": "401873087",
+   "side": "home",
+   "team": "CIN",
+   "game": "NO @ CIN",
+   "kick": "2026-11-29T18:00Z",
+   "line": -9.5,
+   "price": -110,
+   "book": "standard",
+   "ours": -9.8,
+   "market": -9.5,
+   "label": "CIN -9.5",
+   "lockedAt": "2026-11-29T16:31:41.427Z"
+  },
+  {
+   "id": "401873088",
+   "league": "nfl",
+   "gid": "401873088",
+   "side": "home",
+   "team": "IND",
+   "game": "NYG @ IND",
+   "kick": "2026-11-29T18:00Z",
+   "line": 4.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 3.3,
+   "market": 4.5,
+   "label": "IND +4.5",
+   "lockedAt": "2026-11-29T16:31:41.427Z"
+  },
+  {
+   "id": "401873089",
+   "league": "nfl",
+   "gid": "401873089",
+   "side": "home",
+   "team": "MIA",
+   "game": "NYJ @ MIA",
+   "kick": "2026-11-29T18:00Z",
+   "line": 6,
+   "price": -110,
+   "book": "standard",
+   "ours": 5.6,
+   "market": 6,
+   "label": "MIA +6",
+   "lockedAt": "2026-11-29T16:31:41.427Z"
+  },
+  {
+   "id": "401873084",
+   "league": "nfl",
+   "gid": "401873084",
+   "side": "home",
+   "team": "MIN",
+   "game": "ATL @ MIN",
+   "kick": "2026-11-29T18:00Z",
+   "line": -6.5,
+   "price": -110,
+   "book": "standard",
+   "ours": -7.2,
+   "market": -6.5,
+   "label": "MIN -6.5",
+   "lockedAt": "2026-11-29T16:31:41.427Z"
+  },
+  {
+   "id": "401873085",
+   "league": "nfl",
+   "gid": "401873085",
+   "side": "home",
+   "team": "HOU",
+   "game": "BAL @ HOU",
+   "kick": "2026-11-29T18:00Z",
+   "line": -6.5,
+   "price": -110,
+   "book": "standard",
+   "ours": -7.7,
+   "market": -6.5,
+   "label": "HOU -6.5",
+   "lockedAt": "2026-11-29T16:31:41.427Z"
+  },
+  {
+   "id": "401873090",
+   "league": "nfl",
+   "gid": "401873090",
+   "side": "away",
+   "team": "TEN",
+   "game": "TEN @ JAX",
+   "kick": "2026-11-29T18:00Z",
+   "line": 13.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 13.3,
+   "market": 13.5,
+   "label": "TEN +13.5",
+   "lockedAt": "2026-11-29T16:31:41.427Z"
   }
  ]
 }
