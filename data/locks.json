@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 43.5,
-   "lockedAt": "2026-11-30T20:01:49.512Z",
+   "lockedAt": "2026-11-30T21:16:17.344Z",
    "provisional": true
   }
  },
@@ -1699,33 +1699,33 @@
     "id": "401873094",
     "game": "CAR @ TB",
     "kind": "Player prop",
-    "line": "Baker Mayfield under 1.5 pass TDs",
-    "hitPct": 59,
-    "why": "We project Baker Mayfield for 1.3 pass TDs against a line of 1.5. Our checked chance on the under is 59%; the books' own chance is 56%. At -132 (BetRivers) that is 3.2% better than the price. CAR is middle of the pack here: 13th of 32 in pass TDs allowed to QBs (1.4 a game; league average 1.5). The under hit in 4 of his last 5 games at this line.",
+    "line": "Emeka Egbuka under 40.5 rec yds",
+    "hitPct": 56,
+    "why": "We project Emeka Egbuka for 40 rec yds against a line of 40.5. Our checked chance on the under is 56%; the books' own chance is 53%. At -110 (DraftKings) that is 6.3% better than the price. CAR is middle of the pack here: 18th of 32 in rec yds allowed to WRs (149 a game; league average 147). The under hit in 4 of his last 6 games at this line.",
     "label": "Monday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1,
+    "units": 1.75,
     "prop": {
-     "pid": "3052587",
-     "name": "Baker Mayfield",
-     "stat": "pass_td",
+     "pid": "4567750",
+     "name": "Emeka Egbuka",
+     "stat": "rec_yds",
      "side": "under",
-     "line": 1.5
+     "line": 40.5
     },
-    "price": -132,
-    "book": "BetRivers",
-    "ev": 0.032,
+    "price": -110,
+    "book": "DraftKings",
+    "ev": 0.063,
     "ours": "TB -4.2 · total 43.4",
     "score": "CAR 19.6 – TB 23.8",
     "market": "TB -3.5 · total 43.5",
-    "lockedAt": "2026-11-30T20:01:49.534Z",
+    "lockedAt": "2026-11-30T21:16:17.373Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-01T01:15Z",
     "big": false,
-    "savedAt": 1796068909535
+    "savedAt": 1796073377373
    }
   ],
   "cfb": [
@@ -2741,7 +2741,7 @@
    }
   ]
  },
- "updated": "2026-11-30T20:01:49.512Z",
+ "updated": "2026-11-30T21:16:17.344Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8528,28 +8528,6 @@
    "result": "HIT",
    "final": "LV 16, CLE 13",
    "units": 2.65
-  },
-  {
-   "id": "401873096|sp|home",
-   "gid": "401873096",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "LAR -4.5",
-   "game": "KC @ LAR",
-   "kick": "2026-12-04T01:15Z",
-   "line": -4.5,
-   "mainLine": 1.5,
-   "price": 210,
-   "book": "Fanatics",
-   "win": 0.3339,
-   "mwin": 0.3256,
-   "ev": 0.0351,
-   "mev": 0.0093,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
   },
   {
    "id": "401873101|sp|home",
