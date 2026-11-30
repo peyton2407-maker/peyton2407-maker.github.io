@@ -3343,9 +3343,9 @@
     "hitPct": 61,
     "why": "We project Quinshon Judkins for 1.2 receptions against a line of 1.5. Our checked chance on the under is 61%; the books' own chance is 57%. At -154 (FanDuel) that is 0.6% better than the price. LV is a tough defense here: it allows the 2nd-fewest receptions to RBs (3.4 a game; league average 4.4). The under hit in 2 of his last 7 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Quinshon Judkins: 2 receptions",
+    "resultWhy": "It missed. Quinshon Judkins under 1.5 receptions did not cash.",
     "units": 0.25,
     "prop": {
      "pid": "4685702",
@@ -3368,7 +3368,8 @@
     "close_line": 1.5,
     "closeAt": "2026-11-30T00:31:29.281Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "0.5 over 1.5"
    }
   ],
   "cfb": [
@@ -4449,7 +4450,7 @@
    }
   ]
  },
- "updated": "2026-11-30T04:32:13.381Z",
+ "updated": "2026-11-30T05:16:10.384Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10236,28 +10237,6 @@
    "result": "HIT",
    "final": "LV 16, CLE 13",
    "units": 2.65
-  },
-  {
-   "id": "401873094|sp|home",
-   "gid": "401873094",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "TB -7.5",
-   "game": "CAR @ TB",
-   "kick": "2026-12-01T01:15Z",
-   "line": -7.5,
-   "mainLine": -3.5,
-   "price": 200,
-   "book": "Fanatics",
-   "win": 0.3472,
-   "mwin": 0.3374,
-   "ev": 0.0416,
-   "mev": 0.0121,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
   }
  ],
  "tdPicks": [
