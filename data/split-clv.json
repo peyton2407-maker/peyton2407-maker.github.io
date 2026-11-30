@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T16:01:33Z",
+ "updated": "2026-11-30T16:57:14Z",
  "about": "Every side The Split took: the line when first picked, the closing line, and how many points the line moved toward our side (clv). Only picks still standing at kickoff count (counts: true); ones The Split dropped before the game are listed but not counted. Positive average CLV over a season is the sign of a real edge; win-loss needs far more games.",
  "summary": {
   "record": {
-   "picks": 146,
+   "picks": 147,
    "n": 65,
    "avg_clv": -0.2,
    "beat_close": 17,
@@ -201,6 +201,26 @@
      "l": 3,
      "p": 0,
      "pct": 0.5
+    }
+   },
+   "2026-11-30": {
+    "picks": 1,
+    "n": 0,
+    "avg_clv": null,
+    "beat_close": 0,
+    "even": 0,
+    "lost_close": 0,
+    "at_first": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "pct": null
+    },
+    "at_close": {
+     "w": 0,
+     "l": 0,
+     "p": 0,
+     "pct": null
     }
    }
   },
@@ -4064,6 +4084,30 @@
    "final": "UAB 8 - UNT 23",
    "ats_first": "W",
    "ats_close": "W",
+   "counts": true
+  },
+  {
+   "id": "401869532",
+   "short": "UNT @ UTSA",
+   "date": "2026-12-06T01:00Z",
+   "home": "UTSA",
+   "away": "UNT",
+   "side": "away",
+   "team": "UNT",
+   "first": -7.5,
+   "first_pick": "UNT +7.5",
+   "first_at": "2026-11-30T16:57:14Z",
+   "hours_before": 128.0,
+   "last": -7.5,
+   "last_at": "2026-11-30T16:57:14Z",
+   "dropped": false,
+   "flipped": false,
+   "close": null,
+   "close_src": null,
+   "clv": null,
+   "final": null,
+   "ats_first": null,
+   "ats_close": null,
    "counts": true
   }
  ]
