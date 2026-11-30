@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 43.5,
-   "lockedAt": "2026-11-30T13:17:07.053Z",
+   "lockedAt": "2026-11-30T14:17:07.286Z",
    "provisional": true
   }
  },
@@ -1690,6 +1690,42 @@
     "close_src": "board",
     "clv": 0,
     "by": "0.5 over 1.5"
+   },
+   {
+    "key": "game:401873094",
+    "week": 12,
+    "day": "2026-11-30",
+    "league": "nfl",
+    "id": "401873094",
+    "game": "CAR @ TB",
+    "kind": "Player prop",
+    "line": "Bucky Irving under 16.5 rec yds",
+    "hitPct": 55,
+    "why": "We project Bucky Irving for 16 rec yds against a line of 16.5. Our checked chance on the under is 55%; the books' own chance is 49%. At -109 (DraftKings) that is 5.5% better than the price. CAR is middle of the pack here: 12th of 32 in rec yds allowed to RBs (31 a game; league average 32). The under hit in 6 of his last 8 games at this line.",
+    "label": "Monday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.5,
+    "prop": {
+     "pid": "4596448",
+     "name": "Bucky Irving",
+     "stat": "rec_yds",
+     "side": "under",
+     "line": 16.5
+    },
+    "price": -109,
+    "book": "DraftKings",
+    "ev": 0.055,
+    "ours": "TB -4.2 · total 43.4",
+    "score": "CAR 19.6 – TB 23.8",
+    "market": "TB -3.5 · total 43.5",
+    "lockedAt": "2026-11-30T14:17:07.309Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-01T01:15Z",
+    "big": false,
+    "savedAt": 1796048227309
    }
   ],
   "cfb": [
@@ -2705,7 +2741,7 @@
    }
   ]
  },
- "updated": "2026-11-30T13:17:07.053Z",
+ "updated": "2026-11-30T14:17:07.286Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8492,6 +8528,28 @@
    "result": "HIT",
    "final": "LV 16, CLE 13",
    "units": 2.65
+  },
+  {
+   "id": "401873096|sp|home",
+   "gid": "401873096",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "LAR -4.5",
+   "game": "KC @ LAR",
+   "kick": "2026-12-04T01:15Z",
+   "line": -4.5,
+   "mainLine": 1.5,
+   "price": 210,
+   "book": "Fanatics",
+   "win": 0.3339,
+   "mwin": 0.3256,
+   "ev": 0.0351,
+   "mev": 0.0093,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   }
  ],
  "tdPicks": [
@@ -9236,10 +9294,10 @@
    "game": "CAR @ TB",
    "kick": "2026-12-01T01:15Z",
    "price": 100,
-   "book": "Caesars",
+   "book": "DraftKings",
    "books": 6,
    "ours": 0.5556,
-   "mkt": 0.4714,
+   "mkt": 0.4694,
    "win": 0.531,
    "ev": 0.062,
    "rule": "likely",
