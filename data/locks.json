@@ -1889,14 +1889,13 @@
    "pick_line": "LV +6.5",
    "total_pick": "UNDER 37.5",
    "side_play": false,
-   "our_margin": 6.06,
+   "our_margin": 6.02,
    "our_total": 35.4,
    "confidence": null,
    "total_play": false,
    "spread": -6.5,
    "total": 37.5,
-   "lockedAt": "2026-11-29T23:46:18.549Z",
-   "provisional": true
+   "lockedAt": "2026-11-30T00:01:22.195Z"
   },
   "401873087": {
    "id": "401873087",
@@ -4440,7 +4439,7 @@
    }
   ]
  },
- "updated": "2026-11-29T23:46:18.549Z",
+ "updated": "2026-11-30T00:01:22.195Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5114,11 +5113,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-29T23:46:18.549Z",
-      "line": 25.5,
-      "price": -113,
+      "at": "2026-11-30T00:01:22.195Z",
+      "line": 26.5,
+      "price": -116,
       "book": "DraftKings",
-      "fair": null,
+      "fair": 0.5076,
       "push": 0,
       "src": "books"
      }
@@ -10212,17 +10211,17 @@
    "league": "nfl",
    "kind": "tot",
    "side": "under",
-   "label": "Under 30.5",
+   "label": "Under 29.5",
    "game": "LV @ CLE",
    "kick": "2026-11-30T01:20Z",
-   "line": 30.5,
+   "line": 29.5,
    "mainLine": 37.5,
-   "price": 260,
+   "price": 280,
    "book": "ESPN BET",
-   "win": 0.2891,
-   "mwin": 0.2763,
-   "ev": 0.0407,
-   "mev": -0.0052,
+   "win": 0.2737,
+   "mwin": 0.2614,
+   "ev": 0.04,
+   "mev": -0.0066,
    "src": "proj",
    "result": null,
    "final": null,
@@ -15803,6 +15802,22 @@
    "market": 1.5,
    "label": "SF +1.5",
    "lockedAt": "2026-11-29T20:01:16.275Z"
+  },
+  {
+   "id": "401873086",
+   "league": "nfl",
+   "gid": "401873086",
+   "side": "away",
+   "team": "LV",
+   "game": "LV @ CLE",
+   "kick": "2026-11-30T01:20Z",
+   "line": 6.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 6,
+   "market": 6.5,
+   "label": "LV +6.5",
+   "lockedAt": "2026-11-30T00:01:22.195Z"
   }
  ]
 }
