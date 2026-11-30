@@ -3226,9 +3226,9 @@
     "hitPct": 64,
     "why": "We project Sam Darnold for 1.2 pass TDs against a line of 1.5. Our checked chance on the under is 64%; the books' own chance is 62%. At -170 (Fanatics) that is 1.4% better than the price. SF is middle of the pack here: 18th of 32 in pass TDs allowed to QBs (1.6 a game; league average 1.5). The under hit in 3 of his last 6 games at this line.",
     "label": "Best of Sunday's 9 games",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Sam Darnold: 2 pass TDs",
+    "resultWhy": "It missed. Sam Darnold under 1.5 pass TDs did not cash.",
     "units": 0.5,
     "prop": {
      "pid": "3912547",
@@ -3245,11 +3245,11 @@
     "market": "SEA -1.5 · total 40.5",
     "lockedAt": "2026-11-29T17:47:03.268Z",
     "locked": true,
-    "provisional": false,
     "kick": "2026-11-29T21:25Z",
     "big": true,
     "savedAt": 1795974423268,
-    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
+    "by": "0.5 over 1.5"
    },
    {
     "key": "game:401873093",
@@ -3263,9 +3263,9 @@
     "hitPct": 55,
     "why": "We project Rhamondre Stevenson for 50 rush yds against a line of 51.5. Our checked chance on the under is 55%; the books' own chance is 52%. At -115 (DraftKings) that is 3.1% better than the price. LAC is middle of the pack here: 19th of 32 in rush yds allowed to RBs (102 a game; league average 93). The under hit in 6 of his last 8 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Rhamondre Stevenson: 109 rush yds",
+    "resultWhy": "It missed. Rhamondre Stevenson under 51.5 rush yds did not cash.",
     "units": 1,
     "prop": {
      "pid": "4569173",
@@ -3288,7 +3288,8 @@
     "close_line": 50.5,
     "closeAt": "2026-11-29T20:16:54.965Z",
     "close_src": "board",
-    "clv": 1
+    "clv": 1,
+    "by": "57.5 over 51.5"
    },
    {
     "key": "game:401873092",
@@ -3302,9 +3303,9 @@
     "hitPct": 59,
     "why": "We project Stefon Diggs for 4.1 receptions against a line of 4.5. Our checked chance on the under is 59%; the books' own chance is 56%. At -139 (DraftKings) that is 0.8% better than the price. ARI is middle of the pack here: 9th of 32 in receptions allowed to WRs (10 a game; league average 11). The under hit in 4 of his last 7 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Stefon Diggs: 7 receptions",
+    "resultWhy": "It missed. Stefon Diggs under 4.5 receptions did not cash.",
     "units": 0.25,
     "prop": {
      "pid": "2976212",
@@ -3327,7 +3328,8 @@
     "close_line": 4.5,
     "closeAt": "2026-11-29T21:31:29.795Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "2.5 over 4.5"
    },
    {
     "key": "game:401873086",
@@ -4447,7 +4449,7 @@
    }
   ]
  },
- "updated": "2026-11-30T00:42:12.319Z",
+ "updated": "2026-11-30T01:16:18.440Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5121,11 +5123,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-30T00:42:12.319Z",
-      "line": 26.5,
-      "price": -116,
+      "at": "2026-11-30T01:16:18.440Z",
+      "line": 25.5,
+      "price": -108,
       "book": "DraftKings",
-      "fair": 0.5078,
+      "fair": null,
       "push": 0,
       "src": "books"
      }
@@ -10212,6 +10214,28 @@
    "result": "MISS",
    "final": "WSH 27, ARI 17",
    "units": -1
+  },
+  {
+   "id": "401873086|sp|away",
+   "gid": "401873086",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "LV -1.5",
+   "game": "LV @ CLE",
+   "kick": "2026-11-30T01:20Z",
+   "line": -1.5,
+   "mainLine": 6.5,
+   "price": 265,
+   "book": "ESPN BET",
+   "win": 0.2858,
+   "mwin": 0.2793,
+   "ev": 0.043,
+   "mev": 0.0196,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401873094|sp|home",
