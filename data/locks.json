@@ -394,8 +394,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 43.5,
-   "lockedAt": "2026-11-30T23:16:51.063Z",
-   "provisional": true
+   "lockedAt": "2026-11-30T23:47:00.200Z"
   }
  },
  "potd": {
@@ -1720,12 +1719,11 @@
     "ours": "TB -4.2 · total 43.4",
     "score": "CAR 19.6 – TB 23.8",
     "market": "TB -3.5 · total 43.5",
-    "lockedAt": "2026-11-30T23:16:51.085Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-11-30T23:47:00.221Z",
+    "locked": true,
     "kick": "2026-12-01T01:15Z",
     "big": false,
-    "savedAt": 1796080611085
+    "savedAt": 1796082420221
    }
   ],
   "cfb": [
@@ -2741,7 +2739,7 @@
    }
   ]
  },
- "updated": "2026-11-30T23:16:51.063Z",
+ "updated": "2026-11-30T23:47:00.200Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8552,6 +8550,28 @@
    "units": null
   },
   {
+   "id": "401873096|sp|home",
+   "gid": "401873096",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "LAR -6",
+   "game": "KC @ LAR",
+   "kick": "2026-12-04T01:15Z",
+   "line": -6,
+   "mainLine": 2.5,
+   "price": 265,
+   "book": "Fanatics",
+   "win": 0.273,
+   "mwin": 0.258,
+   "ev": 0.0329,
+   "mev": -0.023,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401873101|sp|home",
    "gid": "401873101",
    "league": "nfl",
@@ -8630,33 +8650,11 @@
    "mainLine": 3.5,
    "price": 290,
    "book": "BetMGM",
-   "win": 0.2683,
+   "win": 0.2814,
    "mwin": 0.2562,
-   "ev": 0.0466,
+   "ev": 0.0976,
    "mev": -0.0009,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873100|sp|home",
-   "gid": "401873100",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "CHI -11.5",
-   "game": "JAX @ CHI",
-   "kick": "2026-12-06T18:00Z",
-   "line": -11.5,
-   "mainLine": -3.5,
-   "price": 275,
-   "book": "BetMGM",
-   "win": 0.2779,
-   "mwin": 0.2912,
-   "ev": 0.0422,
-   "mev": 0.0918,
-   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -14264,6 +14262,22 @@
    "result": "HIT",
    "units": 0.9091,
    "final": "LV 16, CLE 13"
+  },
+  {
+   "id": "401873094",
+   "league": "nfl",
+   "gid": "401873094",
+   "side": "home",
+   "team": "TB",
+   "game": "CAR @ TB",
+   "kick": "2026-12-01T01:15Z",
+   "line": -3.5,
+   "price": -110,
+   "book": "standard",
+   "ours": -4.2,
+   "market": -3.5,
+   "label": "TB -3.5",
+   "lockedAt": "2026-11-30T23:47:00.200Z"
   }
  ]
 }
