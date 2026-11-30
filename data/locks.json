@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 43.5,
-   "lockedAt": "2026-11-30T18:16:39.165Z",
+   "lockedAt": "2026-11-30T20:01:49.512Z",
    "provisional": true
   }
  },
@@ -1720,12 +1720,12 @@
     "ours": "TB -4.2 · total 43.4",
     "score": "CAR 19.6 – TB 23.8",
     "market": "TB -3.5 · total 43.5",
-    "lockedAt": "2026-11-30T18:16:39.187Z",
+    "lockedAt": "2026-11-30T20:01:49.534Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-01T01:15Z",
     "big": false,
-    "savedAt": 1796062599187
+    "savedAt": 1796068909535
    }
   ],
   "cfb": [
@@ -2741,7 +2741,7 @@
    }
   ]
  },
- "updated": "2026-11-30T18:16:39.165Z",
+ "updated": "2026-11-30T20:01:49.512Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8583,12 +8583,12 @@
    "game": "DET @ ATL",
    "kick": "2026-12-06T18:00Z",
    "line": -11.5,
-   "mainLine": -4.5,
+   "mainLine": -5.5,
    "price": 240,
    "book": "BetMGM",
-   "win": 0.3141,
+   "win": 0.32,
    "mwin": 0.305,
-   "ev": 0.0681,
+   "ev": 0.088,
    "mev": 0.037,
    "src": "mkt",
    "result": null,
@@ -8657,6 +8657,28 @@
    "ev": 0.0422,
    "mev": 0.0918,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873097|sp|away",
+   "gid": "401873097",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "CIN -17.5",
+   "game": "CIN @ CLE",
+   "kick": "2026-12-06T18:00Z",
+   "line": -17.5,
+   "mainLine": -7,
+   "price": 290,
+   "book": "BetMGM",
+   "win": 0.2685,
+   "mwin": 0.2513,
+   "ev": 0.0472,
+   "mev": -0.0198,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
