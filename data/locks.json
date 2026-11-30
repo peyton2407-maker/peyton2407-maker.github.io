@@ -4449,7 +4449,7 @@
    }
   ]
  },
- "updated": "2026-11-30T02:17:16.609Z",
+ "updated": "2026-11-30T04:32:13.381Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10233,9 +10233,9 @@
    "ev": 0.043,
    "mev": 0.0196,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "LV 16, CLE 13",
+   "units": 2.65
   },
   {
    "id": "401873094|sp|home",
@@ -15836,7 +15836,10 @@
    "ours": 6,
    "market": 6.5,
    "label": "LV +6.5",
-   "lockedAt": "2026-11-30T00:01:22.195Z"
+   "lockedAt": "2026-11-30T00:01:22.195Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "LV 16, CLE 13"
   }
  ]
 }
