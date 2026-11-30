@@ -1895,7 +1895,12 @@
    "total_play": false,
    "spread": -6.5,
    "total": 37.5,
-   "lockedAt": "2026-11-30T00:01:22.195Z"
+   "lockedAt": "2026-11-30T00:01:22.195Z",
+   "close_spread": -6.5,
+   "close_total": 37.5,
+   "closeAt": "2026-11-30T00:31:29.281Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873087": {
    "id": "401873087",
@@ -3357,7 +3362,11 @@
     "locked": true,
     "kick": "2026-11-30T01:20Z",
     "big": false,
-    "savedAt": 1795997818431
+    "savedAt": 1795997818431,
+    "close_line": 1.5,
+    "closeAt": "2026-11-30T00:31:29.281Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -4438,7 +4447,7 @@
    }
   ]
  },
- "updated": "2026-11-30T00:16:58.408Z",
+ "updated": "2026-11-30T00:31:29.281Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5112,7 +5121,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-11-30T00:16:58.408Z",
+      "at": "2026-11-30T00:31:29.281Z",
       "line": 26.5,
       "price": -116,
       "book": "DraftKings",
@@ -10200,9 +10209,9 @@
    "ev": 0.0442,
    "mev": 0.0069,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "WSH 27, ARI 17",
+   "units": -1
   },
   {
    "id": "401873094|sp|home",
@@ -15765,7 +15774,10 @@
    "ours": 5,
    "market": 6,
    "label": "ARI +6",
-   "lockedAt": "2026-11-29T20:01:16.275Z"
+   "lockedAt": "2026-11-29T20:01:16.275Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "WSH 27, ARI 17"
   },
   {
    "id": "401873091",
