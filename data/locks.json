@@ -2748,7 +2748,7 @@
    }
   ]
  },
- "updated": "2026-12-01T01:47:16.378Z",
+ "updated": "2026-12-01T02:17:02.243Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8796,6 +8796,28 @@
    "ev": 0.0399,
    "mev": 0.0399,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873107|sp|home",
+   "gid": "401873107",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "PIT -4.5",
+   "game": "HOU @ PIT",
+   "kick": "2026-12-07T01:20Z",
+   "line": -4.5,
+   "mainLine": 3,
+   "price": 250,
+   "book": "BetMGM",
+   "win": 0.3051,
+   "mwin": 0.2837,
+   "ev": 0.0677,
+   "mev": -0.0069,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
