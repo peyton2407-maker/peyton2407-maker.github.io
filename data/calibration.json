@@ -1,28 +1,28 @@
 {
- "updated": "2026-11-29T20:52:20Z",
+ "updated": "2026-12-01T03:06:37Z",
  "method": "Every game since Sept 21: the last board posted before kickoff, the chance it gave each side, and the final score. keep = how much of the board's lean over the market's price held up.",
  "leagues": {
   "nfl": {
    "spread": {
-    "n": 132,
-    "lean_hits": 74,
-    "lean_rate": 0.561,
-    "keep": 1.2,
+    "n": 142,
+    "lean_hits": 78,
+    "lean_rate": 0.549,
+    "keep": 1.16,
     "keep_se": 0.79,
     "buckets": [
      {
       "from": 0.5,
       "to": 0.55,
-      "n": 99,
+      "n": 106,
       "board": 0.519,
-      "actual": 0.545
+      "actual": 0.538
      },
      {
       "from": 0.55,
       "to": 0.6,
-      "n": 22,
-      "board": 0.577,
-      "actual": 0.5
+      "n": 25,
+      "board": 0.575,
+      "actual": 0.48
      },
      {
       "from": 0.6,
@@ -48,25 +48,25 @@
     ]
    },
    "total": {
-    "n": 135,
-    "lean_hits": 67,
-    "lean_rate": 0.496,
+    "n": 145,
+    "lean_hits": 72,
+    "lean_rate": 0.497,
     "keep": 0.0,
-    "keep_se": 0.85,
+    "keep_se": 0.75,
     "buckets": [
      {
       "from": 0.5,
       "to": 0.55,
-      "n": 129,
+      "n": 137,
       "board": 0.517,
-      "actual": 0.512
+      "actual": 0.511
      },
      {
       "from": 0.55,
       "to": 0.6,
-      "n": 4,
-      "board": 0.564,
-      "actual": 0.0
+      "n": 6,
+      "board": 0.563,
+      "actual": 0.167
      },
      {
       "from": 0.6,
@@ -78,91 +78,91 @@
     ]
    },
    "ml": {
-    "n": 118,
-    "lean_hits": 57,
-    "lean_rate": 0.483,
+    "n": 128,
+    "lean_hits": 60,
+    "lean_rate": 0.469,
     "keep": 1.2,
-    "keep_se": 0.94,
+    "keep_se": 0.87,
     "buckets": []
    },
    "props": {
-    "n": 946,
-    "lean_hits": 516,
-    "lean_rate": 0.545,
-    "keep": 0.21,
-    "keep_se": 0.13,
+    "n": 1071,
+    "lean_hits": 576,
+    "lean_rate": 0.538,
+    "keep": 0.18,
+    "keep_se": 0.12,
     "buckets": []
    },
    "props_over": {
-    "n": 312,
-    "lean_hits": 155,
-    "lean_rate": 0.497,
+    "n": 360,
+    "lean_hits": 178,
+    "lean_rate": 0.494,
     "keep": 0.0,
-    "keep_se": 0.18,
+    "keep_se": 0.11,
     "buckets": []
    },
    "props_under": {
-    "n": 634,
-    "lean_hits": 361,
-    "lean_rate": 0.569,
-    "keep": 0.33,
-    "keep_se": 0.15,
+    "n": 711,
+    "lean_hits": 398,
+    "lean_rate": 0.56,
+    "keep": 0.34,
+    "keep_se": 0.14,
     "buckets": []
    },
    "props_over_rec": {
-    "n": 99,
-    "lean_hits": 45,
-    "lean_rate": 0.455,
+    "n": 120,
+    "lean_hits": 55,
+    "lean_rate": 0.458,
     "keep": 0.0,
-    "keep_se": 0.55,
+    "keep_se": 0.2,
     "buckets": []
    },
    "props_under_rec": {
-    "n": 246,
-    "lean_hits": 140,
-    "lean_rate": 0.569,
-    "keep": 0.25,
+    "n": 276,
+    "lean_hits": 155,
+    "lean_rate": 0.562,
+    "keep": 0.33,
     "keep_se": 0.25,
     "buckets": []
    },
    "props_over_rec_yds": {
-    "n": 106,
-    "lean_hits": 58,
-    "lean_rate": 0.547,
-    "keep": 0.06,
-    "keep_se": 0.32,
-    "buckets": []
-   },
-   "props_under_rec_yds": {
-    "n": 205,
-    "lean_hits": 114,
-    "lean_rate": 0.556,
-    "keep": 0.45,
-    "keep_se": 0.29,
-    "buckets": []
-   },
-   "props_over_rush_yds": {
-    "n": 66,
-    "lean_hits": 33,
-    "lean_rate": 0.5,
-    "keep": 0.0,
-    "keep_se": 0.31,
-    "buckets": []
-   },
-   "props_under_rush_yds": {
-    "n": 123,
-    "lean_hits": 75,
-    "lean_rate": 0.61,
-    "keep": 0.61,
+    "n": 120,
+    "lean_hits": 66,
+    "lean_rate": 0.55,
+    "keep": 0.08,
     "keep_se": 0.3,
     "buckets": []
    },
-   "props_under_pass_td": {
-    "n": 54,
-    "lean_hits": 29,
-    "lean_rate": 0.537,
+   "props_under_rec_yds": {
+    "n": 231,
+    "lean_hits": 125,
+    "lean_rate": 0.541,
+    "keep": 0.34,
+    "keep_se": 0.27,
+    "buckets": []
+   },
+   "props_over_rush_yds": {
+    "n": 74,
+    "lean_hits": 37,
+    "lean_rate": 0.5,
     "keep": 0.0,
-    "keep_se": 0.34,
+    "keep_se": 0.27,
+    "buckets": []
+   },
+   "props_under_rush_yds": {
+    "n": 138,
+    "lean_hits": 84,
+    "lean_rate": 0.609,
+    "keep": 0.61,
+    "keep_se": 0.29,
+    "buckets": []
+   },
+   "props_under_pass_td": {
+    "n": 58,
+    "lean_hits": 31,
+    "lean_rate": 0.534,
+    "keep": 0.03,
+    "keep_se": 0.37,
     "buckets": []
    }
   },
