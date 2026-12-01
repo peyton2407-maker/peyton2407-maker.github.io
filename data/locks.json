@@ -2748,7 +2748,7 @@
    }
   ]
  },
- "updated": "2026-12-01T03:17:11.034Z",
+ "updated": "2026-12-01T03:46:19.337Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8818,6 +8818,28 @@
    "ev": 0.0667,
    "mev": -0.0069,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873107|tot|under",
+   "gid": "401873107",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 32.5",
+   "game": "HOU @ PIT",
+   "kick": "2026-12-07T01:20Z",
+   "line": 32.5,
+   "mainLine": 40.5,
+   "price": 290,
+   "book": "FanDuel",
+   "win": 0.2691,
+   "mwin": 0.2647,
+   "ev": 0.0494,
+   "mev": 0.0322,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
