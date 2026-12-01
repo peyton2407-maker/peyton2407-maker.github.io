@@ -2347,7 +2347,7 @@
    }
   ]
  },
- "updated": "2026-12-01T04:32:03.211Z",
+ "updated": "2026-12-01T05:02:11.133Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3570,6 +3570,22 @@
    "win": 0.7603,
    "bookWin": 0.7528,
    "total": 43.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873107|sp|home",
+   "gid": "401873107",
+   "team": "PIT",
+   "side": "home",
+   "game": "HOU @ PIT",
+   "kick": "2026-12-07T01:20Z",
+   "from": 2.5,
+   "to": 8.5,
+   "book": null,
+   "win": 0.7603,
+   "bookWin": 0.7528,
+   "total": 40.5,
    "result": null,
    "final": null
   }
@@ -8183,12 +8199,12 @@
    "game": "LAC @ TB",
    "kick": "2026-12-06T18:00Z",
    "line": -15.5,
-   "mainLine": -6.5,
+   "mainLine": -7,
    "price": 275,
    "book": "BetMGM",
-   "win": 0.2892,
+   "win": 0.28,
    "mwin": 0.2711,
-   "ev": 0.0845,
+   "ev": 0.0501,
    "mev": 0.0166,
    "src": "mkt",
    "result": null,
@@ -8411,28 +8427,6 @@
    "ev": 0.0399,
    "mev": 0.0399,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873107|sp|home",
-   "gid": "401873107",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "PIT -4.5",
-   "game": "HOU @ PIT",
-   "kick": "2026-12-07T01:20Z",
-   "line": -4.5,
-   "mainLine": 3,
-   "price": 250,
-   "book": "BetMGM",
-   "win": 0.3048,
-   "mwin": 0.2837,
-   "ev": 0.0667,
-   "mev": -0.0069,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
