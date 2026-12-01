@@ -2739,7 +2739,7 @@
    }
   ]
  },
- "updated": "2026-11-30T23:47:00.200Z",
+ "updated": "2026-12-01T00:02:13.871Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8550,28 +8550,6 @@
    "units": null
   },
   {
-   "id": "401873096|sp|home",
-   "gid": "401873096",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "LAR -6",
-   "game": "KC @ LAR",
-   "kick": "2026-12-04T01:15Z",
-   "line": -6,
-   "mainLine": 2.5,
-   "price": 265,
-   "book": "Fanatics",
-   "win": 0.273,
-   "mwin": 0.258,
-   "ev": 0.0329,
-   "mev": -0.023,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873101|sp|home",
    "gid": "401873101",
    "league": "nfl",
@@ -8650,9 +8628,9 @@
    "mainLine": 3.5,
    "price": 290,
    "book": "BetMGM",
-   "win": 0.2814,
+   "win": 0.2683,
    "mwin": 0.2562,
-   "ev": 0.0976,
+   "ev": 0.0466,
    "mev": -0.0009,
    "src": "proj",
    "result": null,
@@ -8677,6 +8655,28 @@
    "ev": 0.0472,
    "mev": -0.0198,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873100|sp|home",
+   "gid": "401873100",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "CHI -11.5",
+   "game": "JAX @ CHI",
+   "kick": "2026-12-06T18:00Z",
+   "line": -11.5,
+   "mainLine": -3.5,
+   "price": 275,
+   "book": "BetMGM",
+   "win": 0.2779,
+   "mwin": 0.2912,
+   "ev": 0.0422,
+   "mev": 0.0918,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
