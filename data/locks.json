@@ -2348,7 +2348,7 @@
    }
   ]
  },
- "updated": "2026-12-01T22:01:48.241Z",
+ "updated": "2026-12-01T23:06:06.669Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8191,6 +8191,28 @@
    "units": -1
   },
   {
+   "id": "401873096|sp|home",
+   "gid": "401873096",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "LAR -6.5",
+   "game": "KC @ LAR",
+   "kick": "2026-12-04T01:15Z",
+   "line": -6.5,
+   "mainLine": 2.5,
+   "price": 285,
+   "book": "BetRivers",
+   "win": 0.2706,
+   "mwin": 0.2632,
+   "ev": 0.0416,
+   "mev": 0.0132,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401873098|sp|away",
    "gid": "401873098",
    "league": "nfl",
@@ -9244,9 +9266,9 @@
    "book": "FanDuel",
    "books": 6,
    "ours": 0,
-   "mkt": 0.494,
-   "win": 0.5829,
-   "ev": 0.0687,
+   "mkt": 0.4865,
+   "win": 0.5708,
+   "ev": 0.0465,
    "rule": "likely",
    "result": null,
    "final": null,
