@@ -2348,7 +2348,7 @@
    }
   ]
  },
- "updated": "2026-12-01T15:19:16.565Z",
+ "updated": "2026-12-01T15:32:32.615Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8340,6 +8340,28 @@
    "ev": 0.0352,
    "mev": -0.0194,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873095|tot|under",
+   "gid": "401873095",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 37.5",
+   "game": "SF @ NYG",
+   "kick": "2026-12-06T18:00Z",
+   "line": 37.5,
+   "mainLine": 46.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2711,
+   "mwin": 0.2716,
+   "ev": 0.03,
+   "mev": 0.032,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
