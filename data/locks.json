@@ -2348,7 +2348,7 @@
    }
   ]
  },
- "updated": "2026-12-02T19:01:32.517Z",
+ "updated": "2026-12-02T19:46:40.356Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8313,10 +8313,32 @@
    "mainLine": 44.5,
    "price": 225,
    "book": "ESPN BET",
-   "win": 0.321,
+   "win": 0.3247,
    "mwin": 0.3114,
-   "ev": 0.0434,
+   "ev": 0.0554,
    "mev": 0.0122,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873100|tot|under",
+   "gid": "401873100",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 39.5",
+   "game": "JAX @ CHI",
+   "kick": "2026-12-06T18:00Z",
+   "line": 39.5,
+   "mainLine": 45.5,
+   "price": 220,
+   "book": "ESPN BET",
+   "win": 0.3267,
+   "mwin": 0.3152,
+   "ev": 0.0453,
+   "mev": 0.0087,
    "src": "mkt",
    "result": null,
    "final": null,
