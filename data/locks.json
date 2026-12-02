@@ -2348,7 +2348,7 @@
    }
   ]
  },
- "updated": "2026-12-02T19:46:40.356Z",
+ "updated": "2026-12-02T20:01:49.238Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8340,6 +8340,28 @@
    "ev": 0.0453,
    "mev": 0.0087,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873101|sp|home",
+   "gid": "401873101",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "TB -12.5",
+   "game": "LAC @ TB",
+   "kick": "2026-12-06T18:00Z",
+   "line": -12.5,
+   "mainLine": -6.5,
+   "price": 182,
+   "book": "FanDuel",
+   "win": 0.368,
+   "mwin": 0.3485,
+   "ev": 0.0379,
+   "mev": -0.0172,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
