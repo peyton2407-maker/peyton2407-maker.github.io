@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T10:10:12Z",
+ "checked_at": "2026-12-02T17:00:31Z",
  "errors": [],
  "console": [
   "Failed to load resource: the server responded with a status of 404 ()",
@@ -16,29 +16,21 @@
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: net::ERR_TIMED_OUT",
-  "Failed to load resource: net::ERR_TIMED_OUT",
-  "Failed to load resource: net::ERR_TIMED_OUT",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: net::ERR_TIMED_OUT",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()"
  ],
- "failed_requests": {
-  "api.open-meteo.com": {
-   "count": 9,
-   "example": "https://api.open-meteo.com/v1/forecast?latitude=37.414&longitude=-79.142&hourly=temperature_2m,precipitation_probability,precipitation,weathercode,windspeed_10m,windgusts_10m,relativehumidity_2m&daily",
-   "reason": "net::ERR_ABORTED"
-  }
- },
+ "failed_requests": {},
  "bad_status": {
   "a.espncdn.com": {
-   "count": 20,
+   "count": 22,
    "statuses": {
-    "404": 20
+    "404": 22
    },
    "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
   }
@@ -49,7 +41,7 @@
    "count": 12,
    "summary": [],
    "empty": [],
-   "chars": 1079,
+   "chars": 1077,
    "images": 13,
    "broken_images": []
   },
@@ -58,7 +50,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 5896,
+   "chars": 4682,
    "images": 38,
    "broken_images": []
   },
@@ -67,17 +59,17 @@
    "count": 10,
    "summary": [],
    "empty": [],
-   "chars": 4359,
+   "chars": 4372,
    "images": 17,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 14,
+   "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 2521,
-   "images": 28,
+   "chars": 2533,
+   "images": 30,
    "broken_images": []
   },
   "season": {
@@ -103,7 +95,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3630,
+   "chars": 3252,
    "images": 35,
    "broken_images": []
   },
@@ -121,8 +113,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 6283,
-   "images": 12,
+   "chars": 6385,
+   "images": 13,
    "broken_images": []
   },
   "tds": {
@@ -130,36 +122,36 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 3891,
-   "images": 25,
+   "chars": 4011,
+   "images": 26,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 14,
+   "count": 29,
    "summary": [],
    "empty": [],
-   "chars": 3785,
-   "images": 5,
+   "chars": 3934,
+   "images": 6,
    "broken_images": []
   },
   "value": {
    "visible": true,
    "count": 72,
    "summary": [
-    "151 value tickets in this filter 124 TD plus-money 8 spread / dog sides 84% b"
+    "157 value tickets in this filter 120 TD plus-money 10 spread / dog sides 81% "
    ],
    "empty": [],
-   "chars": 3567,
-   "images": 34,
+   "chars": 4099,
+   "images": 39,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 5,
+   "count": 3,
    "summary": [],
    "empty": [],
-   "chars": 2654,
+   "chars": 1960,
    "images": 0,
    "broken_images": []
   },
@@ -168,7 +160,7 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 2493,
+   "chars": 2491,
    "images": 10,
    "broken_images": []
   },
@@ -176,14 +168,12 @@
    "visible": true,
    "count": 61,
    "summary": [
-    "519 listed THU \u00b7 11:50 PM ET 540 listed FRI \u00b7 11:48 PM ET 510 listed S",
-    "505 listed SUN \u00b7 11:46 PM ET 600 listed TUE \u00b7 4:16 AM ET 607 listed GB",
-    "36 listed CHI @ DET 38 listed PHI @ DAL 28 listed KC @ BUF 26 listed ",
-    "31 listed NO @ CIN 26 listed NYG @ IND 35 listed NYJ @ MIA 29 listed "
+    "500 listed THU Not posted FRI Not posted SAT Not posted SUN Not posted",
+    "500 listed 0 probable \u00b7 75% 137 questionable / GTD \u00b7 50% 6 doubtful \u00b7 "
    ],
    "empty": [],
-   "chars": 5195,
-   "images": 5,
+   "chars": 4383,
+   "images": 3,
    "broken_images": []
   },
   "nflwx": {
@@ -191,7 +181,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4363,
+   "chars": 4503,
    "images": 28,
    "broken_images": []
   },
@@ -200,8 +190,8 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4423,
-   "images": 2,
+   "chars": 3664,
+   "images": 0,
    "broken_images": []
   },
   "cfbpicks": {
@@ -209,7 +199,7 @@
    "count": 10,
    "summary": [],
    "empty": [],
-   "chars": 6813,
+   "chars": 6804,
    "images": 7,
    "broken_images": []
   }
@@ -227,6 +217,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 14,
- "nfl_games_upcoming": 14
+ "games_with_props": 29,
+ "nfl_games_upcoming": 29
 }
