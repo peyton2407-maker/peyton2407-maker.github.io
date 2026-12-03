@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 43.5,
-   "lockedAt": "2026-12-03T17:08:47.033Z",
+   "lockedAt": "2026-12-03T17:31:25.414Z",
    "provisional": true
   }
  },
@@ -2406,7 +2406,7 @@
    }
   ]
  },
- "updated": "2026-12-03T17:08:47.033Z",
+ "updated": "2026-12-03T17:31:25.414Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3372,7 +3372,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-03T17:08:47.033Z"
+   "lockedAt": "2026-12-03T17:31:25.414Z"
   }
  ],
  "teaserLegs": [
@@ -3677,6 +3677,22 @@
    "win": 0.7562,
    "bookWin": 0.749,
    "total": 42.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873105|sp|away",
+   "gid": "401873105",
+   "team": "BUF",
+   "side": "away",
+   "game": "BUF @ NE",
+   "kick": "2026-12-06T21:25Z",
+   "from": -8.5,
+   "to": -2.5,
+   "book": null,
+   "win": 0.7432,
+   "bookWin": 0.7434,
+   "total": 43.5,
    "result": null,
    "final": null
   },
@@ -8445,28 +8461,6 @@
    "mwin": 0.3162,
    "ev": 0.0379,
    "mev": -0.004,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873100|tot|under",
-   "gid": "401873100",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 40.5",
-   "game": "JAX @ CHI",
-   "kick": "2026-12-06T18:00Z",
-   "line": 40.5,
-   "mainLine": 45.5,
-   "price": 175,
-   "book": "ESPN BET",
-   "win": 0.3762,
-   "mwin": 0.3644,
-   "ev": 0.0344,
-   "mev": 0.0021,
    "src": "proj",
    "result": null,
    "final": null,
