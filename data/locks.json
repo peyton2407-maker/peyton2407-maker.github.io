@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 43.5,
-   "lockedAt": "2026-12-03T18:16:42.850Z",
+   "lockedAt": "2026-12-03T19:16:31.286Z",
    "provisional": true
   }
  },
@@ -2360,9 +2360,9 @@
   ]
  },
  "card": {
-  "weekKey": "nfl-12|cfb-14",
+  "weekKey": "nfl-13|cfb-14",
   "frozen": true,
-  "lockedAt": "2026-11-30T11:02:14.100Z",
+  "lockedAt": "2026-12-03T19:16:31.286Z",
   "title": "Double Gs weekly card",
   "legs": [
    {
@@ -2372,41 +2372,15 @@
     "date": "2026-12-05T01:00Z",
     "home": "BOIS",
     "away": "SDSU",
-    "text": "OVER 57.5",
+    "text": "UNDER 57.5",
     "pick": "NO PLAY",
-    "total": "OVER 57.5",
-    "proj": "SDSU 21.4 – BOIS 38.4",
-    "edge": 0.5
-   },
-   {
-    "id": "401869535",
-    "league": "cfb",
-    "short": "JXST @ LIB",
-    "date": "2026-12-04T23:00Z",
-    "home": "LIB",
-    "away": "JXST",
-    "text": "OVER 51.5",
-    "pick": "NO PLAY",
-    "total": "OVER 51.5",
-    "proj": "JXST 20.5 – LIB 33.7",
-    "edge": -0.35
-   },
-   {
-    "id": "401858318",
-    "league": "cfb",
-    "short": "WAKE VS MIA",
-    "date": "2026-12-05T17:00Z",
-    "home": "MIA",
-    "away": "WAKE",
-    "text": "OVER 58.5",
-    "pick": "NO PLAY",
-    "total": "OVER 58.5",
-    "proj": "WAKE 29.3 – MIA 32.4",
-    "edge": 0.1
+    "total": "UNDER 57.5",
+    "proj": "SDSU 19.5 – BOIS 36",
+    "edge": -1
    }
   ]
  },
- "updated": "2026-12-03T18:16:42.850Z",
+ "updated": "2026-12-03T19:16:31.286Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3372,7 +3346,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-03T18:16:42.850Z"
+   "lockedAt": "2026-12-03T19:16:31.286Z"
   }
  ],
  "teaserLegs": [
@@ -8357,6 +8331,28 @@
    "units": null
   },
   {
+   "id": "401869535|tot|under",
+   "gid": "401869535",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 40.5",
+   "game": "JXST @ LIB",
+   "kick": "2026-12-04T23:00Z",
+   "line": 40.5,
+   "mainLine": 51.5,
+   "price": 300,
+   "book": "FanDuel",
+   "win": 0.2608,
+   "mwin": 0.255,
+   "ev": 0.0431,
+   "mev": 0.0201,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401869542|sp|away",
    "gid": "401869542",
    "league": "cfb",
@@ -8391,9 +8387,9 @@
    "mainLine": 57.5,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2781,
+   "win": 0.2843,
    "mwin": 0.2732,
-   "ev": 0.0567,
+   "ev": 0.0802,
    "mev": 0.0383,
    "src": "mkt",
    "result": null,
@@ -8567,9 +8563,9 @@
    "mainLine": 38.5,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2752,
+   "win": 0.2719,
    "mwin": 0.2735,
-   "ev": 0.0456,
+   "ev": 0.0333,
    "mev": 0.0394,
    "src": "mkt",
    "result": null,
