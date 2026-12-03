@@ -1,11 +1,7 @@
 {
- "checked_at": "2026-12-02T17:00:31Z",
+ "checked_at": "2026-12-03T21:09:37Z",
  "errors": [],
  "console": [
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
@@ -28,11 +24,11 @@
  "failed_requests": {},
  "bad_status": {
   "a.espncdn.com": {
-   "count": 22,
+   "count": 18,
    "statuses": {
-    "404": 22
+    "404": 18
    },
-   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
+   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png"
   }
  },
  "screens": {
@@ -41,8 +37,8 @@
    "count": 12,
    "summary": [],
    "empty": [],
-   "chars": 1077,
-   "images": 13,
+   "chars": 1295,
+   "images": 15,
    "broken_images": []
   },
   "nfl": {
@@ -50,7 +46,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4682,
+   "chars": 4786,
    "images": 38,
    "broken_images": []
   },
@@ -59,7 +55,7 @@
    "count": 10,
    "summary": [],
    "empty": [],
-   "chars": 4372,
+   "chars": 4329,
    "images": 17,
    "broken_images": []
   },
@@ -68,7 +64,7 @@
    "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 2533,
+   "chars": 2498,
    "images": 30,
    "broken_images": []
   },
@@ -86,7 +82,7 @@
    "count": 603,
    "summary": [],
    "empty": [],
-   "chars": 39573,
+   "chars": 39558,
    "images": 0,
    "broken_images": []
   },
@@ -95,17 +91,17 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3252,
+   "chars": 3246,
    "images": 35,
    "broken_images": []
   },
   "card": {
    "visible": true,
-   "count": 0,
+   "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 415,
-   "images": 0,
+   "chars": 435,
+   "images": 2,
    "broken_images": []
   },
   "props": {
@@ -113,8 +109,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 6385,
-   "images": 13,
+   "chars": 6796,
+   "images": 14,
    "broken_images": []
   },
   "tds": {
@@ -122,8 +118,8 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4011,
-   "images": 26,
+   "chars": 4157,
+   "images": 28,
    "broken_images": []
   },
   "charts": {
@@ -132,26 +128,26 @@
    "summary": [],
    "empty": [],
    "chars": 3934,
-   "images": 6,
+   "images": 4,
    "broken_images": []
   },
   "value": {
    "visible": true,
    "count": 72,
    "summary": [
-    "157 value tickets in this filter 120 TD plus-money 10 spread / dog sides 81% "
+    "234 value tickets in this filter 125 TD plus-money 8 spread / dog sides 81% b"
    ],
    "empty": [],
-   "chars": 4099,
-   "images": 39,
+   "chars": 3432,
+   "images": 47,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 3,
+   "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 1960,
+   "chars": 3520,
    "images": 0,
    "broken_images": []
   },
@@ -160,20 +156,20 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 2491,
-   "images": 10,
+   "chars": 2383,
+   "images": 12,
    "broken_images": []
   },
   "nflinj": {
    "visible": true,
    "count": 61,
    "summary": [
-    "500 listed THU Not posted FRI Not posted SAT Not posted SUN Not posted",
-    "500 listed 0 probable \u00b7 75% 137 questionable / GTD \u00b7 50% 6 doubtful \u00b7 "
+    "558 listed THU \u00b7 4:01 PM ET 568 listed FRI Not posted SAT Not posted S",
+    "568 listed 0 probable \u00b7 75% 198 questionable / GTD \u00b7 50% 7 doubtful \u00b7 "
    ],
    "empty": [],
-   "chars": 4383,
-   "images": 3,
+   "chars": 4513,
+   "images": 4,
    "broken_images": []
   },
   "nflwx": {
@@ -181,7 +177,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4503,
+   "chars": 4649,
    "images": 28,
    "broken_images": []
   },
@@ -190,8 +186,8 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 3664,
-   "images": 0,
+   "chars": 4522,
+   "images": 2,
    "broken_images": []
   },
   "cfbpicks": {
