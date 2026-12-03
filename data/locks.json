@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 43.5,
-   "lockedAt": "2026-12-03T14:17:14.111Z",
+   "lockedAt": "2026-12-03T15:16:44.294Z",
    "provisional": true
   }
  },
@@ -1366,12 +1366,12 @@
     "kind": "Player prop",
     "line": "Matthew Stafford under 1.5 pass TDs",
     "hitPct": 67,
-    "why": "We project Matthew Stafford for 1.1 pass TDs against a line of 1.5. Our checked chance on the under is 67%; the books' own chance is 65%. At -186 (BetRivers) that is 2.7% better than the price. KC is a tough defense here: it allows the 1st-fewest pass TDs to QBs (0.7 a game; league average 1.5). The under hit in 4 of his last 8 games at this line.",
+    "why": "We project Matthew Stafford for 1.1 pass TDs against a line of 1.5. Our checked chance on the under is 67%; the books' own chance is 65%. At -195 (BetRivers) that is 1% better than the price. KC is a tough defense here: it allows the 1st-fewest pass TDs to QBs (0.7 a game; league average 1.5). The under hit in 4 of his last 8 games at this line.",
     "label": "Thursday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1.25,
+    "units": 0.5,
     "prop": {
      "pid": "12483",
      "name": "Matthew Stafford",
@@ -1379,18 +1379,18 @@
      "side": "under",
      "line": 1.5
     },
-    "price": -186,
+    "price": -195,
     "book": "BetRivers",
-    "ev": 0.027,
+    "ev": 0.01,
     "ours": "KC -0.5 · total 44.2",
     "score": "KC 22.3 – LAR 21.9",
     "market": "KC -1.5 · total 43.5",
-    "lockedAt": "2026-12-03T14:17:14.132Z",
+    "lockedAt": "2026-12-03T15:16:44.321Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-04T01:15Z",
     "big": false,
-    "savedAt": 1796307434132
+    "savedAt": 1796311004321
    }
   ],
   "cfb": [
@@ -2406,7 +2406,7 @@
    }
   ]
  },
- "updated": "2026-12-03T14:17:14.111Z",
+ "updated": "2026-12-03T15:16:44.294Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3372,7 +3372,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-03T14:17:14.111Z"
+   "lockedAt": "2026-12-03T15:16:44.294Z"
   }
  ],
  "teaserLegs": [
@@ -8460,12 +8460,12 @@
    "game": "CIN @ CLE",
    "kick": "2026-12-06T18:00Z",
    "line": -15.5,
-   "mainLine": -6.5,
+   "mainLine": -7,
    "price": 273,
    "book": "DraftKings",
-   "win": 0.2826,
+   "win": 0.2783,
    "mwin": 0.2647,
-   "ev": 0.0541,
+   "ev": 0.0379,
    "mev": -0.0128,
    "src": "proj",
    "result": null,
@@ -9368,13 +9368,13 @@
    "opp": "LAR",
    "game": "KC @ LAR",
    "kick": "2026-12-04T01:15Z",
-   "price": -111,
-   "book": "BetMGM",
+   "price": -120,
+   "book": "FanDuel",
    "books": 6,
-   "ours": 0.6411,
-   "mkt": 0.4929,
+   "ours": 0.6461,
+   "mkt": 0.4987,
    "win": 0.5708,
-   "ev": 0.085,
+   "ev": 0.0465,
    "rule": "likely",
    "result": null,
    "final": null,
