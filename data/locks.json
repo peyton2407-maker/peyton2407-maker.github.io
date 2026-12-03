@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 43.5,
-   "lockedAt": "2026-12-03T22:17:18.792Z",
+   "lockedAt": "2026-12-03T23:16:35.444Z",
    "provisional": true
   }
  },
@@ -2380,7 +2380,7 @@
    }
   ]
  },
- "updated": "2026-12-03T22:17:18.792Z",
+ "updated": "2026-12-03T23:16:35.444Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3346,7 +3346,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-03T22:17:18.792Z"
+   "lockedAt": "2026-12-03T23:16:35.444Z"
   }
  ],
  "teaserLegs": [
@@ -8287,28 +8287,6 @@
    "units": -1
   },
   {
-   "id": "401869535|sp|home",
-   "gid": "401869535",
-   "league": "cfb",
-   "kind": "sp",
-   "side": "home",
-   "label": "LIB -23.5",
-   "game": "JXST @ LIB",
-   "kick": "2026-12-04T23:00Z",
-   "line": -23.5,
-   "mainLine": -13.5,
-   "price": 280,
-   "book": "FanDuel",
-   "win": 0.2776,
-   "mwin": 0.279,
-   "ev": 0.0549,
-   "mev": 0.0601,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401869542|sp|away",
    "gid": "401869542",
    "league": "cfb",
@@ -8457,50 +8435,6 @@
    "mwin": 0.3304,
    "ev": 0.0371,
    "mev": 0.0243,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873106|tot|under",
-   "gid": "401873106",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 39.5",
-   "game": "CAR @ MIN",
-   "kick": "2026-12-06T21:25Z",
-   "line": 39.5,
-   "mainLine": 44.5,
-   "price": 185,
-   "book": "ESPN BET",
-   "win": 0.3644,
-   "mwin": 0.3595,
-   "ev": 0.0386,
-   "mev": 0.0246,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873106|sp|away",
-   "gid": "401873106",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "CAR +1.5",
-   "game": "CAR @ MIN",
-   "kick": "2026-12-06T21:25Z",
-   "line": 1.5,
-   "mainLine": 7,
-   "price": 245,
-   "book": "ESPN BET",
-   "win": 0.3026,
-   "mwin": 0.2941,
-   "ev": 0.044,
-   "mev": 0.0147,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -9315,10 +9249,10 @@
    "game": "KC @ LAR",
    "kick": "2026-12-04T01:15Z",
    "price": -125,
-   "book": "BetMGM",
+   "book": "DraftKings",
    "books": 6,
    "ours": 0.6461,
-   "mkt": 0.5087,
+   "mkt": 0.509,
    "win": 0.5708,
    "ev": 0.0274,
    "rule": "likely",
