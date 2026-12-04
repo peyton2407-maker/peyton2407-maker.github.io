@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 62.5,
-   "lockedAt": "2026-12-04T20:01:53.706Z",
+   "lockedAt": "2026-12-04T20:17:19.777Z",
    "provisional": true
   },
   "401869535": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -11.5,
    "total": 50.5,
-   "lockedAt": "2026-12-04T20:01:53.706Z",
+   "lockedAt": "2026-12-04T20:17:19.777Z",
    "provisional": true
   },
   "401869542": {
@@ -61,7 +61,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 57.5,
-   "lockedAt": "2026-12-04T20:01:53.706Z",
+   "lockedAt": "2026-12-04T20:17:19.777Z",
    "provisional": true
   },
   "401869546": {
@@ -82,7 +82,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 50.5,
-   "lockedAt": "2026-12-04T20:01:53.706Z",
+   "lockedAt": "2026-12-04T20:17:19.777Z",
    "provisional": true
   },
   "401873096": {
@@ -128,7 +128,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 38.5,
-   "lockedAt": "2026-12-04T20:01:53.706Z",
+   "lockedAt": "2026-12-04T20:17:19.777Z",
    "provisional": true
   }
  },
@@ -2324,12 +2324,12 @@
     "ours": "Utah -1.7 · total 62.5",
     "score": "TBD 30.4 – Utah 32.1",
     "market": "Utah -1.5 · total 62.5",
-    "lockedAt": "2026-12-04T20:01:53.758Z",
+    "lockedAt": "2026-12-04T20:17:19.829Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-05T01:00Z",
     "big": true,
-    "savedAt": 1796414513758
+    "savedAt": 1796415439829
    }
   ],
   "cfbHit": [
@@ -2523,7 +2523,7 @@
    }
   ]
  },
- "updated": "2026-12-04T20:01:53.706Z",
+ "updated": "2026-12-04T20:17:19.777Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8556,6 +8556,28 @@
    "mwin": 0.3089,
    "ev": 0.0391,
    "mev": 0.0113,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873102|tot|under",
+   "gid": "401873102",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 38.5",
+   "game": "WSH @ TEN",
+   "kick": "2026-12-06T18:00Z",
+   "line": 38.5,
+   "mainLine": 43.5,
+   "price": 175,
+   "book": "ESPN BET",
+   "win": 0.3775,
+   "mwin": 0.3658,
+   "ev": 0.0382,
+   "mev": 0.0059,
    "src": "mkt",
    "result": null,
    "final": null,
