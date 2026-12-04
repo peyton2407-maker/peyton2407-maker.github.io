@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 61.5,
-   "lockedAt": "2026-12-04T16:46:41.509Z",
+   "lockedAt": "2026-12-04T17:17:06.281Z",
    "provisional": true
   },
   "401869535": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -11.5,
    "total": 51.5,
-   "lockedAt": "2026-12-04T16:46:41.509Z",
+   "lockedAt": "2026-12-04T17:17:06.281Z",
    "provisional": true
   },
   "401869542": {
@@ -61,7 +61,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 57.5,
-   "lockedAt": "2026-12-04T16:46:41.509Z",
+   "lockedAt": "2026-12-04T17:17:06.281Z",
    "provisional": true
   },
   "401869546": {
@@ -82,7 +82,7 @@
    "total_play": false,
    "spread": -3,
    "total": 50.5,
-   "lockedAt": "2026-12-04T16:46:41.509Z",
+   "lockedAt": "2026-12-04T17:17:06.281Z",
    "provisional": true
   },
   "401873096": {
@@ -128,7 +128,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 38.5,
-   "lockedAt": "2026-12-04T16:46:41.509Z",
+   "lockedAt": "2026-12-04T17:17:06.281Z",
    "provisional": true
   }
  },
@@ -2324,12 +2324,12 @@
     "ours": "Utah -2.5 · total 61.5",
     "score": "TBD 29.5 – Utah 32.0",
     "market": "Utah -1.5 · total 61.5",
-    "lockedAt": "2026-12-04T16:46:41.561Z",
+    "lockedAt": "2026-12-04T17:17:06.334Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-05T01:00Z",
     "big": true,
-    "savedAt": 1796402801561
+    "savedAt": 1796404626334
    }
   ],
   "cfbHit": [
@@ -2523,7 +2523,7 @@
    }
   ]
  },
- "updated": "2026-12-04T16:46:41.509Z",
+ "updated": "2026-12-04T17:17:06.281Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8452,28 +8452,6 @@
    "units": 2.55
   },
   {
-   "id": "401858318|tot|under",
-   "gid": "401858318",
-   "league": "cfb",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 45.5",
-   "game": "WAKE VS MIA",
-   "kick": "2026-12-05T17:00Z",
-   "line": 45.5,
-   "mainLine": 57.5,
-   "price": 300,
-   "book": "FanDuel",
-   "win": 0.2576,
-   "mwin": 0.2576,
-   "ev": 0.0305,
-   "mev": 0.0305,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873100|sp|away",
    "gid": "401873100",
    "league": "nfl",
@@ -8556,6 +8534,28 @@
    "mwin": 0.2687,
    "ev": 0.0309,
    "mev": 0.029,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873095|sp|home",
+   "gid": "401873095",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "NYG +2",
+   "game": "SF @ NYG",
+   "kick": "2026-12-06T18:00Z",
+   "line": 2,
+   "mainLine": 7,
+   "price": 220,
+   "book": "BetRivers",
+   "win": 0.3175,
+   "mwin": 0.3089,
+   "ev": 0.0391,
+   "mev": 0.0113,
    "src": "mkt",
    "result": null,
    "final": null,
