@@ -19,8 +19,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 62.5,
-   "lockedAt": "2026-12-04T23:16:47.402Z",
-   "provisional": true
+   "lockedAt": "2026-12-04T23:31:42.863Z"
   },
   "401869535": {
    "id": "401869535",
@@ -65,8 +64,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 55.5,
-   "lockedAt": "2026-12-04T23:16:47.402Z",
-   "provisional": true
+   "lockedAt": "2026-12-04T23:31:42.863Z"
   },
   "401869546": {
    "id": "401869546",
@@ -136,7 +134,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 38.5,
-   "lockedAt": "2026-12-04T23:16:47.402Z",
+   "lockedAt": "2026-12-04T23:31:42.863Z",
    "provisional": true
   }
  },
@@ -2332,12 +2330,11 @@
     "ours": "Utah -1.7 · total 62.5",
     "score": "TBD 30.4 – Utah 32.1",
     "market": "Utah -1.5 · total 62.5",
-    "lockedAt": "2026-12-04T23:16:47.457Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-04T23:31:42.927Z",
+    "locked": true,
     "kick": "2026-12-05T01:00Z",
     "big": true,
-    "savedAt": 1796426207457
+    "savedAt": 1796427102927
    }
   ],
   "cfbHit": [
@@ -2531,7 +2528,7 @@
    }
   ]
  },
- "updated": "2026-12-04T23:16:47.402Z",
+ "updated": "2026-12-04T23:31:42.863Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9539,9 +9536,9 @@
    "win": 0.5708,
    "ev": 0.0274,
    "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "1 TD",
+   "units": 0.8
   },
   {
    "key": "401873098|4429795",
@@ -9578,10 +9575,10 @@
    "price": -210,
    "book": "FanDuel",
    "books": 6,
-   "ours": 0.5482,
-   "mkt": 0.5864,
-   "win": 0.6977,
-   "ev": 0.0299,
+   "ours": 0.5529,
+   "mkt": 0.6061,
+   "win": 0.7018,
+   "ev": 0.036,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -9600,10 +9597,10 @@
    "price": 100,
    "book": "BetRivers",
    "books": 6,
-   "ours": 0.5324,
-   "mkt": 0.4511,
-   "win": 0.5621,
-   "ev": 0.1242,
+   "ours": 0.5308,
+   "mkt": 0.4441,
+   "win": 0.5517,
+   "ev": 0.1034,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -14550,6 +14547,38 @@
    "market": -3.5,
    "label": "TBD -3.5",
    "lockedAt": "2026-12-04T22:31:49.488Z"
+  },
+  {
+   "id": "401869542",
+   "league": "cfb",
+   "gid": "401869542",
+   "side": "away",
+   "team": "SDSU",
+   "game": "SDSU @ BOIS",
+   "kick": "2026-12-05T01:00Z",
+   "line": 17.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 16.5,
+   "market": 17.5,
+   "label": "SDSU +17.5",
+   "lockedAt": "2026-12-04T23:31:42.863Z"
+  },
+  {
+   "id": "401869533",
+   "league": "cfb",
+   "gid": "401869533",
+   "side": "home",
+   "team": "Utah",
+   "game": "TBD VS TBD",
+   "kick": "2026-12-05T01:00Z",
+   "line": -1.5,
+   "price": -110,
+   "book": "standard",
+   "ours": -1.7,
+   "market": -1.5,
+   "label": "Utah -1.5",
+   "lockedAt": "2026-12-04T23:31:42.863Z"
   }
  ]
 }
