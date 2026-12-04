@@ -10,16 +10,16 @@
    "away": "JXST",
    "date": "2026-12-04T23:00Z",
    "pick": "JXST",
-   "pick_line": "JXST +12.5",
-   "total_pick": "NO PLAY",
+   "pick_line": "JXST +11.5",
+   "total_pick": "OVER 51.5",
    "side_play": false,
-   "our_margin": 11.7,
-   "our_total": 50.5,
+   "our_margin": 11.05,
+   "our_total": 51.1,
    "confidence": null,
    "total_play": false,
-   "spread": -12.5,
-   "total": 50.5,
-   "lockedAt": "2026-12-04T13:02:09.978Z",
+   "spread": -11.5,
+   "total": 51.5,
+   "lockedAt": "2026-12-04T13:16:20.471Z",
    "provisional": true
   },
   "401869542": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 57.5,
-   "lockedAt": "2026-12-04T13:02:09.978Z",
+   "lockedAt": "2026-12-04T13:16:20.471Z",
    "provisional": true
   },
   "401869546": {
@@ -61,7 +61,7 @@
    "total_play": false,
    "spread": -3,
    "total": 51.5,
-   "lockedAt": "2026-12-04T13:02:09.978Z",
+   "lockedAt": "2026-12-04T13:16:20.471Z",
    "provisional": true
   },
   "401873096": {
@@ -2282,12 +2282,12 @@
     "ours": "Utah -2.5 · total 61.5",
     "score": "TBD 29.5 – Utah 32.0",
     "market": "Utah -2.5 · total 61.5",
-    "lockedAt": "2026-12-04T13:02:10.027Z",
+    "lockedAt": "2026-12-04T13:16:20.535Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-05T01:00Z",
     "big": true,
-    "savedAt": 1796389330027
+    "savedAt": 1796390180535
    }
   ],
   "cfbHit": [
@@ -2481,7 +2481,7 @@
    }
   ]
  },
- "updated": "2026-12-04T13:02:09.978Z",
+ "updated": "2026-12-04T13:16:20.471Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8444,9 +8444,9 @@
    "mainLine": 3,
    "price": 245,
    "book": "ESPN BET",
-   "win": 0.3038,
+   "win": 0.2994,
    "mwin": 0.2861,
-   "ev": 0.048,
+   "ev": 0.033,
    "mev": -0.0129,
    "src": "proj",
    "result": null,
@@ -8471,28 +8471,6 @@
    "ev": 0.0475,
    "mev": 0.0242,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873098|sp|away",
-   "gid": "401873098",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "DET -11.5",
-   "game": "DET @ ATL",
-   "kick": "2026-12-06T18:00Z",
-   "line": -11.5,
-   "mainLine": -5.5,
-   "price": 230,
-   "book": "FanDuel",
-   "win": 0.3149,
-   "mwin": 0.3001,
-   "ev": 0.0392,
-   "mev": -0.0095,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
