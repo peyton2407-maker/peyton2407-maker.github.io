@@ -1372,9 +1372,9 @@
     "hitPct": 56,
     "why": "We project Blake Corum for 65 rush yds against a line of 70.5. Our checked chance on the under is 56%; the books' own chance is 50%. At -112 (DraftKings) that is 5.4% better than the price. KC is a tough defense here: it allows the 7th-fewest rush yds to RBs (77 a game; league average 93). The under hit in 4 of his last 8 games at this line.",
     "label": "Thursday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Blake Corum: 107 rush yds",
+    "resultWhy": "It missed. Blake Corum under 70.5 rush yds did not cash.",
     "units": 1.5,
     "prop": {
      "pid": "4429096",
@@ -1397,7 +1397,8 @@
     "close_line": 70.5,
     "closeAt": "2026-12-04T01:01:55.265Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "36.5 over 70.5"
    }
   ],
   "cfb": [
@@ -2387,7 +2388,7 @@
    }
   ]
  },
- "updated": "2026-12-04T03:23:10.611Z",
+ "updated": "2026-12-04T04:32:01.119Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3345,8 +3346,8 @@
      "win": 0.7573,
      "bookWin": 0.749,
      "total": 43.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "KC 17, LAR 10"
     }
    ],
    "result": null,
@@ -3658,8 +3659,8 @@
    "win": 0.749,
    "bookWin": 0.7489,
    "total": 43.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "KC 17, LAR 10"
   },
   {
    "id": "401873105|sp|away",
@@ -8311,9 +8312,9 @@
    "ev": 0.0653,
    "mev": 0.0648,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "KC 17, LAR 10",
+   "units": 2.55
   },
   {
    "id": "401873100|sp|away",
@@ -14172,7 +14173,10 @@
    "ours": -0.2,
    "market": 1.5,
    "label": "LAR +1.5",
-   "lockedAt": "2026-12-03T23:46:20.347Z"
+   "lockedAt": "2026-12-03T23:46:20.347Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "KC 17, LAR 10"
   }
  ]
 }
