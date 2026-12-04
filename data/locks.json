@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 62.5,
-   "lockedAt": "2026-12-04T21:16:35.654Z",
+   "lockedAt": "2026-12-04T21:32:12.401Z",
    "provisional": true
   },
   "401869535": {
@@ -40,8 +40,7 @@
    "total_play": false,
    "spread": -11.5,
    "total": 50.5,
-   "lockedAt": "2026-12-04T21:16:35.654Z",
-   "provisional": true
+   "lockedAt": "2026-12-04T21:32:12.401Z"
   },
   "401869542": {
    "id": "401869542",
@@ -61,7 +60,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 57.5,
-   "lockedAt": "2026-12-04T21:16:35.654Z",
+   "lockedAt": "2026-12-04T21:32:12.401Z",
    "provisional": true
   },
   "401869546": {
@@ -82,7 +81,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 50.5,
-   "lockedAt": "2026-12-04T21:16:35.654Z",
+   "lockedAt": "2026-12-04T21:32:12.401Z",
    "provisional": true
   },
   "401873096": {
@@ -120,15 +119,15 @@
    "date": "2026-12-05T02:00Z",
    "pick": "TBD",
    "pick_line": "TBD +9.5",
-   "total_pick": "NO PLAY",
+   "total_pick": "UNDER 37.5",
    "side_play": false,
    "our_margin": 8.9,
-   "our_total": 38.5,
+   "our_total": 37.9,
    "confidence": null,
    "total_play": false,
    "spread": -9.5,
-   "total": 38.5,
-   "lockedAt": "2026-12-04T21:16:35.654Z",
+   "total": 37.5,
+   "lockedAt": "2026-12-04T21:32:12.401Z",
    "provisional": true
   }
  },
@@ -2324,12 +2323,12 @@
     "ours": "Utah -1.7 · total 62.5",
     "score": "TBD 30.4 – Utah 32.1",
     "market": "Utah -1.5 · total 62.5",
-    "lockedAt": "2026-12-04T21:16:35.725Z",
+    "lockedAt": "2026-12-04T21:32:12.452Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-05T01:00Z",
     "big": true,
-    "savedAt": 1796418995725
+    "savedAt": 1796419932452
    }
   ],
   "cfbHit": [
@@ -2523,7 +2522,7 @@
    }
   ]
  },
- "updated": "2026-12-04T21:16:35.654Z",
+ "updated": "2026-12-04T21:32:12.401Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14444,6 +14443,22 @@
    "result": "MISS",
    "units": -1,
    "final": "KC 17, LAR 10"
+  },
+  {
+   "id": "401869535",
+   "league": "cfb",
+   "gid": "401869535",
+   "side": "away",
+   "team": "JXST",
+   "game": "JXST @ LIB",
+   "kick": "2026-12-04T23:00Z",
+   "line": 11.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 11.1,
+   "market": 11.5,
+   "label": "JXST +11.5",
+   "lockedAt": "2026-12-04T21:32:12.401Z"
   }
  ]
 }
