@@ -1,7 +1,13 @@
 {
- "checked_at": "2026-12-03T21:09:37Z",
+ "checked_at": "2026-12-04T10:48:32Z",
  "errors": [],
  "console": [
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
@@ -24,9 +30,9 @@
  "failed_requests": {},
  "bad_status": {
   "a.espncdn.com": {
-   "count": 18,
+   "count": 24,
    "statuses": {
-    "404": 18
+    "404": 24
    },
    "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png"
   }
@@ -34,20 +40,20 @@
  "screens": {
   "home": {
    "visible": true,
-   "count": 12,
+   "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 1295,
-   "images": 15,
+   "chars": 1424,
+   "images": 19,
    "broken_images": []
   },
   "nfl": {
    "visible": true,
-   "count": 14,
+   "count": 13,
    "summary": [],
    "empty": [],
-   "chars": 4786,
-   "images": 38,
+   "chars": 4664,
+   "images": 36,
    "broken_images": []
   },
   "cfb": {
@@ -55,17 +61,17 @@
    "count": 10,
    "summary": [],
    "empty": [],
-   "chars": 4329,
+   "chars": 4302,
    "images": 17,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 15,
+   "count": 14,
    "summary": [],
    "empty": [],
    "chars": 2498,
-   "images": 30,
+   "images": 28,
    "broken_images": []
   },
   "season": {
@@ -73,7 +79,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3219,
+   "chars": 3229,
    "images": 42,
    "broken_images": []
   },
@@ -82,7 +88,7 @@
    "count": 603,
    "summary": [],
    "empty": [],
-   "chars": 39558,
+   "chars": 39523,
    "images": 0,
    "broken_images": []
   },
@@ -91,7 +97,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3246,
+   "chars": 3331,
    "images": 35,
    "broken_images": []
   },
@@ -109,8 +115,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 6796,
-   "images": 14,
+   "chars": 6668,
+   "images": 16,
    "broken_images": []
   },
   "tds": {
@@ -118,16 +124,16 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4157,
+   "chars": 4072,
    "images": 28,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 29,
+   "count": 28,
    "summary": [],
    "empty": [],
-   "chars": 3934,
+   "chars": 3879,
    "images": 4,
    "broken_images": []
   },
@@ -135,19 +141,19 @@
    "visible": true,
    "count": 72,
    "summary": [
-    "234 value tickets in this filter 125 TD plus-money 8 spread / dog sides 81% b"
+    "305 value tickets in this filter 118 TD plus-money 5 spread / dog sides 89% b"
    ],
    "empty": [],
-   "chars": 3432,
-   "images": 47,
+   "chars": 3431,
+   "images": 44,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 5,
+   "count": 3,
    "summary": [],
    "empty": [],
-   "chars": 3520,
+   "chars": 2031,
    "images": 0,
    "broken_images": []
   },
@@ -156,20 +162,21 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 2383,
-   "images": 12,
+   "chars": 2500,
+   "images": 10,
    "broken_images": []
   },
   "nflinj": {
    "visible": true,
    "count": 61,
    "summary": [
-    "558 listed THU \u00b7 4:01 PM ET 568 listed FRI Not posted SAT Not posted S",
-    "568 listed 0 probable \u00b7 75% 198 questionable / GTD \u00b7 50% 7 doubtful \u00b7 "
+    "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 5:31 AM ET 574 listed SA",
+    "38 listed DET @ ATL 90 min before kick JAX @ CHI 90 min before kick C",
+    "574 listed 0 probable \u00b7 75% 198 questionable / GTD \u00b7 50% 7 doubtful \u00b7 "
    ],
    "empty": [],
-   "chars": 4513,
-   "images": 4,
+   "chars": 4747,
+   "images": 5,
    "broken_images": []
   },
   "nflwx": {
@@ -177,7 +184,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4649,
+   "chars": 4774,
    "images": 28,
    "broken_images": []
   },
@@ -186,7 +193,7 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4522,
+   "chars": 4605,
    "images": 2,
    "broken_images": []
   },
@@ -195,7 +202,7 @@
    "count": 10,
    "summary": [],
    "empty": [],
-   "chars": 6804,
+   "chars": 6811,
    "images": 7,
    "broken_images": []
   }
@@ -213,6 +220,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 29,
- "nfl_games_upcoming": 29
+ "games_with_props": 28,
+ "nfl_games_upcoming": 28
 }
