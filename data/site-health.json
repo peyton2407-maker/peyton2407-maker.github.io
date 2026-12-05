@@ -1,13 +1,7 @@
 {
- "checked_at": "2026-12-04T10:48:32Z",
+ "checked_at": "2026-12-05T03:02:35Z",
  "errors": [],
  "console": [
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
@@ -30,9 +24,9 @@
  "failed_requests": {},
  "bad_status": {
   "a.espncdn.com": {
-   "count": 24,
+   "count": 18,
    "statuses": {
-    "404": 24
+    "404": 18
    },
    "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png"
   }
@@ -40,11 +34,11 @@
  "screens": {
   "home": {
    "visible": true,
-   "count": 14,
+   "count": 21,
    "summary": [],
    "empty": [],
-   "chars": 1424,
-   "images": 19,
+   "chars": 1699,
+   "images": 31,
    "broken_images": []
   },
   "nfl": {
@@ -52,26 +46,26 @@
    "count": 13,
    "summary": [],
    "empty": [],
-   "chars": 4664,
+   "chars": 4956,
    "images": 36,
    "broken_images": []
   },
   "cfb": {
    "visible": true,
-   "count": 10,
+   "count": 9,
    "summary": [],
    "empty": [],
-   "chars": 4302,
-   "images": 17,
+   "chars": 4019,
+   "images": 15,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 14,
+   "count": 27,
    "summary": [],
    "empty": [],
    "chars": 2498,
-   "images": 28,
+   "images": 50,
    "broken_images": []
   },
   "season": {
@@ -79,7 +73,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3229,
+   "chars": 3225,
    "images": 42,
    "broken_images": []
   },
@@ -88,7 +82,7 @@
    "count": 603,
    "summary": [],
    "empty": [],
-   "chars": 39523,
+   "chars": 39561,
    "images": 0,
    "broken_images": []
   },
@@ -97,7 +91,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3331,
+   "chars": 3261,
    "images": 35,
    "broken_images": []
   },
@@ -115,8 +109,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 6668,
-   "images": 16,
+   "chars": 7019,
+   "images": 14,
    "broken_images": []
   },
   "tds": {
@@ -124,7 +118,7 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4072,
+   "chars": 4052,
    "images": 28,
    "broken_images": []
   },
@@ -133,27 +127,27 @@
    "count": 28,
    "summary": [],
    "empty": [],
-   "chars": 3879,
-   "images": 4,
+   "chars": 4102,
+   "images": 6,
    "broken_images": []
   },
   "value": {
    "visible": true,
    "count": 72,
    "summary": [
-    "305 value tickets in this filter 118 TD plus-money 5 spread / dog sides 89% b"
+    "342 value tickets in this filter 112 TD plus-money 10 spread / dog sides 90% "
    ],
    "empty": [],
-   "chars": 3431,
-   "images": 44,
+   "chars": 3445,
+   "images": 43,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 3,
+   "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 2031,
+   "chars": 3510,
    "images": 0,
    "broken_images": []
   },
@@ -162,7 +156,7 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 2500,
+   "chars": 3090,
    "images": 10,
    "broken_images": []
   },
@@ -170,12 +164,12 @@
    "visible": true,
    "count": 61,
    "summary": [
-    "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 5:31 AM ET 574 listed SA",
+    "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 9:15 PM ET 524 listed SA",
     "38 listed DET @ ATL 90 min before kick JAX @ CHI 90 min before kick C",
-    "574 listed 0 probable \u00b7 75% 198 questionable / GTD \u00b7 50% 7 doubtful \u00b7 "
+    "524 listed 0 probable \u00b7 75% 109 questionable / GTD \u00b7 50% 1 doubtful \u00b7 "
    ],
    "empty": [],
-   "chars": 4747,
+   "chars": 4678,
    "images": 5,
    "broken_images": []
   },
@@ -184,7 +178,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4774,
+   "chars": 4786,
    "images": 28,
    "broken_images": []
   },
@@ -193,17 +187,17 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4605,
+   "chars": 4529,
    "images": 2,
    "broken_images": []
   },
   "cfbpicks": {
    "visible": true,
-   "count": 10,
+   "count": 9,
    "summary": [],
    "empty": [],
-   "chars": 6811,
-   "images": 7,
+   "chars": 6700,
+   "images": 5,
    "broken_images": []
   }
  },
@@ -211,7 +205,7 @@
   "open": true,
   "hero": true,
   "shown_twice": false,
-  "logos_ok": 16
+  "logos_ok": 14
  },
  "split": {
   "games": 4,
