@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -3,
    "total": 58.5,
-   "lockedAt": "2026-12-05T13:01:42.126Z",
+   "lockedAt": "2026-12-05T13:16:18.872Z",
    "provisional": true
   },
   "401869532": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 57.5,
-   "lockedAt": "2026-12-05T13:01:42.126Z",
+   "lockedAt": "2026-12-05T13:16:18.872Z",
    "provisional": true
   },
   "401869533": {
@@ -86,7 +86,7 @@
    "total_play": false,
    "spread": -14,
    "total": 38.5,
-   "lockedAt": "2026-12-05T13:01:42.126Z",
+   "lockedAt": "2026-12-05T13:16:18.872Z",
    "provisional": true
   },
   "401869535": {
@@ -124,15 +124,15 @@
    "date": "2026-12-05T17:00Z",
    "pick": "TBD",
    "pick_line": "TBD +7.5",
-   "total_pick": "NO PLAY",
+   "total_pick": "UNDER 48.5",
    "side_play": false,
    "our_margin": -7.1,
-   "our_total": 49.5,
+   "our_total": 48.9,
    "confidence": null,
    "total_play": false,
    "spread": 7.5,
-   "total": 49.5,
-   "lockedAt": "2026-12-05T13:01:42.126Z",
+   "total": 48.5,
+   "lockedAt": "2026-12-05T13:16:18.872Z",
    "provisional": true
   },
   "401869542": {
@@ -178,7 +178,7 @@
    "total_play": false,
    "spread": -8.5,
    "total": 43.5,
-   "lockedAt": "2026-12-05T13:01:42.126Z",
+   "lockedAt": "2026-12-05T13:16:18.872Z",
    "provisional": true
   },
   "401869546": {
@@ -2517,12 +2517,12 @@
     "ours": "MIA -2.1 · total 58.1",
     "score": "WAKE 28.0 – MIA 30.1",
     "market": "MIA -3.0 · total 58.5",
-    "lockedAt": "2026-12-05T13:01:42.180Z",
+    "lockedAt": "2026-12-05T13:16:18.922Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-05T17:00Z",
     "big": false,
-    "savedAt": 1796475702180
+    "savedAt": 1796476578922
    }
   ],
   "cfbHit": [
@@ -2716,7 +2716,7 @@
    }
   ]
  },
- "updated": "2026-12-05T13:01:42.126Z",
+ "updated": "2026-12-05T13:16:18.872Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8643,50 +8643,6 @@
    "result": "HIT",
    "final": "KC 17, LAR 10",
    "units": 2.55
-  },
-  {
-   "id": "401858318|tot|over",
-   "gid": "401858318",
-   "league": "cfb",
-   "kind": "tot",
-   "side": "over",
-   "label": "Over 64.5",
-   "game": "WAKE VS MIA",
-   "kick": "2026-12-05T17:00Z",
-   "line": 64.5,
-   "mainLine": 58.5,
-   "price": 196,
-   "book": "FanDuel",
-   "win": 0.3504,
-   "mwin": 0.3528,
-   "ev": 0.0371,
-   "mev": 0.0442,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401858318|tot|under",
-   "gid": "401858318",
-   "league": "cfb",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 53.5",
-   "game": "WAKE VS MIA",
-   "kick": "2026-12-05T17:00Z",
-   "line": 53.5,
-   "mainLine": 58.5,
-   "price": 150,
-   "book": "ESPN BET",
-   "win": 0.4124,
-   "mwin": 0.41,
-   "ev": 0.0311,
-   "mev": 0.0249,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
   },
   {
    "id": "401873100|sp|away",
