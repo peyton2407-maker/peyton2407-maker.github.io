@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -3,
    "total": 57.5,
-   "lockedAt": "2026-12-05T05:17:03.670Z",
+   "lockedAt": "2026-12-05T06:16:24.883Z",
    "provisional": true
   },
   "401869533": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 49.5,
-   "lockedAt": "2026-12-05T05:17:03.670Z",
+   "lockedAt": "2026-12-05T06:16:24.883Z",
    "provisional": true
   },
   "401869542": {
@@ -2623,7 +2623,7 @@
    }
   ]
  },
- "updated": "2026-12-05T05:17:03.670Z",
+ "updated": "2026-12-05T06:16:24.883Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8550,6 +8550,28 @@
    "result": "HIT",
    "final": "KC 17, LAR 10",
    "units": 2.55
+  },
+  {
+   "id": "401858318|tot|over",
+   "gid": "401858318",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 64.5",
+   "game": "WAKE VS MIA",
+   "kick": "2026-12-05T17:00Z",
+   "line": 64.5,
+   "mainLine": 57.5,
+   "price": 196,
+   "book": "FanDuel",
+   "win": 0.3528,
+   "mwin": 0.3528,
+   "ev": 0.0442,
+   "mev": 0.0442,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401873100|sp|away",
@@ -14635,7 +14657,10 @@
    "ours": -8.9,
    "market": -8.5,
    "label": "TBD -8.5",
-   "lockedAt": "2026-12-05T00:31:20.392Z"
+   "lockedAt": "2026-12-05T00:31:20.392Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "TBD 27, TBD 30"
   }
  ]
 }
