@@ -36,15 +36,15 @@
    "date": "2026-12-06T01:00Z",
    "pick": "UNT",
    "pick_line": "UNT +4.5",
-   "total_pick": "NO PLAY",
+   "total_pick": "OVER 58.5",
    "side_play": false,
    "our_margin": 2.9,
-   "our_total": 57.5,
+   "our_total": 58.1,
    "confidence": null,
    "total_play": false,
    "spread": -4.5,
-   "total": 57.5,
-   "lockedAt": "2026-12-05T21:46:43.827Z",
+   "total": 58.5,
+   "lockedAt": "2026-12-05T22:01:35.607Z",
    "provisional": true
   },
   "401869533": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": -14,
    "total": 40.5,
-   "lockedAt": "2026-12-05T21:46:43.827Z",
+   "lockedAt": "2026-12-05T22:01:35.607Z",
    "provisional": true
   },
   "401869535": {
@@ -2539,6 +2539,36 @@
     "close_src": "board",
     "clv": 0,
     "by": "Final total 65, 6.5 over 58.5"
+   },
+   {
+    "key": "game:401869532",
+    "week": 14,
+    "day": "2026-12-05",
+    "league": "cfb",
+    "id": "401869532",
+    "game": "TBD @ TBD",
+    "kind": "Under",
+    "line": "UNDER 58.5",
+    "hitPct": 54,
+    "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 58.5. At -110 the price needs 52%; we count it at 54%, so it's 3.5% better than the price. Under plays are 5-7 on the play of the day, so that record is in the pick.",
+    "label": "Saturday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -110,
+    "book": "standard -110",
+    "bookPct": 50,
+    "ev": 0.035,
+    "ours": "TBD -2.9 · total 58.1",
+    "score": "TBD 27.6 – TBD 30.5",
+    "market": "TBD -4.5 · total 58.5",
+    "lockedAt": "2026-12-05T22:01:35.684Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-06T01:00Z",
+    "big": false,
+    "savedAt": 1796508095684
    }
   ],
   "cfbHit": [
@@ -2708,6 +2738,36 @@
     "close_src": "board",
     "clv": 0,
     "by": "Final total 58, 0.5 under 58.5"
+   },
+   {
+    "key": "game:401869532",
+    "week": 14,
+    "day": "2026-12-05",
+    "league": "cfbHit",
+    "id": "401869532",
+    "game": "TBD @ TBD",
+    "kind": "Under",
+    "line": "UNDER 58.5",
+    "hitPct": 54,
+    "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 58.5. At -110 the price needs 52%; we count it at 54%, so it's 3.5% better than the price.",
+    "label": "Best chance to hit · Saturday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -110,
+    "book": "standard -110",
+    "bookPct": 50,
+    "ev": 0.035,
+    "ours": "TBD -2.9 · total 58.1",
+    "score": "TBD 27.6 – TBD 30.5",
+    "market": "TBD -4.5 · total 58.5",
+    "lockedAt": "2026-12-05T22:01:35.687Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-06T01:00Z",
+    "big": false,
+    "savedAt": 1796508095687
    }
   ]
  },
@@ -2732,7 +2792,7 @@
    }
   ]
  },
- "updated": "2026-12-05T21:46:43.827Z",
+ "updated": "2026-12-05T22:01:35.607Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
