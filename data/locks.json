@@ -19,8 +19,7 @@
    "total_play": false,
    "spread": -3,
    "total": 58.5,
-   "lockedAt": "2026-12-05T15:16:21.904Z",
-   "provisional": true
+   "lockedAt": "2026-12-05T15:31:52.848Z"
   },
   "401869532": {
    "id": "401869532",
@@ -40,7 +39,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 57.5,
-   "lockedAt": "2026-12-05T15:16:21.904Z",
+   "lockedAt": "2026-12-05T15:31:52.848Z",
    "provisional": true
   },
   "401869533": {
@@ -86,7 +85,7 @@
    "total_play": false,
    "spread": -14,
    "total": 38.5,
-   "lockedAt": "2026-12-05T15:16:21.904Z",
+   "lockedAt": "2026-12-05T15:31:52.848Z",
    "provisional": true
   },
   "401869535": {
@@ -132,8 +131,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 48.5,
-   "lockedAt": "2026-12-05T15:16:21.904Z",
-   "provisional": true
+   "lockedAt": "2026-12-05T15:31:52.848Z"
   },
   "401869542": {
    "id": "401869542",
@@ -178,7 +176,7 @@
    "total_play": false,
    "spread": -8.5,
    "total": 43.5,
-   "lockedAt": "2026-12-05T15:16:21.904Z",
+   "lockedAt": "2026-12-05T15:31:52.848Z",
    "provisional": true
   },
   "401869546": {
@@ -2517,12 +2515,11 @@
     "ours": "MIA -2.1 · total 58.5",
     "score": "WAKE 28.2 – MIA 30.3",
     "market": "MIA -3.0 · total 58.5",
-    "lockedAt": "2026-12-05T15:16:21.975Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-05T15:31:52.902Z",
+    "locked": true,
     "kick": "2026-12-05T17:00Z",
     "big": false,
-    "savedAt": 1796483781975
+    "savedAt": 1796484712902
    }
   ],
   "cfbHit": [
@@ -2716,7 +2713,7 @@
    }
   ]
  },
- "updated": "2026-12-05T15:16:21.904Z",
+ "updated": "2026-12-05T15:31:52.848Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14754,6 +14751,38 @@
    "result": "MISS",
    "units": -1,
    "final": "TBD 27, TBD 30"
+  },
+  {
+   "id": "401858318",
+   "league": "cfb",
+   "gid": "401858318",
+   "side": "away",
+   "team": "WAKE",
+   "game": "WAKE VS MIA",
+   "kick": "2026-12-05T17:00Z",
+   "line": 3,
+   "price": -110,
+   "book": "standard",
+   "ours": 2.1,
+   "market": 3,
+   "label": "WAKE +3",
+   "lockedAt": "2026-12-05T15:31:52.848Z"
+  },
+  {
+   "id": "401869536",
+   "league": "cfb",
+   "gid": "401869536",
+   "side": "home",
+   "team": "TBD",
+   "game": "TBD VS TBD",
+   "kick": "2026-12-05T17:00Z",
+   "line": 7.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 7.1,
+   "market": 7.5,
+   "label": "TBD +7.5",
+   "lockedAt": "2026-12-05T15:31:52.848Z"
   }
  ]
 }
