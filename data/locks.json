@@ -1,6 +1,27 @@
 {
  "v": 1,
  "plays": {
+  "401858318": {
+   "id": "401858318",
+   "league": "cfb",
+   "week": 14,
+   "short": "WAKE VS MIA",
+   "home": "MIA",
+   "away": "WAKE",
+   "date": "2026-12-05T17:00Z",
+   "pick": "WAKE",
+   "pick_line": "WAKE +3.0",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 2.1,
+   "our_total": 57.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -3,
+   "total": 57.5,
+   "lockedAt": "2026-12-05T05:02:03.068Z",
+   "provisional": true
+  },
   "401869533": {
    "id": "401869533",
    "league": "cfb",
@@ -50,6 +71,27 @@
    "closeAt": "2026-12-04T22:01:37.275Z",
    "clv_side": 0,
    "clv_total": null
+  },
+  "401869536": {
+   "id": "401869536",
+   "league": "cfb",
+   "week": 14,
+   "short": "TBD VS TBD",
+   "home": "TBD",
+   "away": "TBD",
+   "date": "2026-12-05T17:00Z",
+   "pick": "TBD",
+   "pick_line": "TBD +7.5",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": -7.1,
+   "our_total": 49.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": 7.5,
+   "total": 49.5,
+   "lockedAt": "2026-12-05T05:02:03.068Z",
+   "provisional": true
   },
   "401869542": {
    "id": "401869542",
@@ -2333,9 +2375,9 @@
     "hitPct": 54,
     "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 62.5. At -110 the price needs 52%; we count it at 54%, so it's 3.7% better than the price. Under plays are 5-7 on the play of the day, so that record is in the pick.",
     "label": "Best of Friday's 4 games",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "TBD 33 – Utah 34",
+    "resultWhy": "It missed. UNDER 62.5 did not cash. Final was TBD 33 – Utah 34.",
     "units": 1,
     "price": -110,
     "book": "standard -110",
@@ -2352,7 +2394,8 @@
     "close_line": 62.5,
     "closeAt": "2026-12-05T00:02:29.403Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "Final total 67, 4.5 over 62.5"
    },
    {
     "key": "game:401869533",
@@ -2366,9 +2409,9 @@
     "hitPct": 54,
     "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 62.5. At -110 the price needs 52%; we count it at 54%, so it's 3.7% better than the price. Under plays are 5-7 on the play of the day, so that record is in the pick.",
     "label": "Friday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "TBD 33 – Utah 34",
+    "resultWhy": "It missed. UNDER 62.5 did not cash. Final was TBD 33 – Utah 34.",
     "units": 1,
     "price": -110,
     "book": "standard -110",
@@ -2385,7 +2428,8 @@
     "close_line": 62.5,
     "closeAt": "2026-12-05T00:16:55.935Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "Final total 67, 4.5 over 62.5"
    }
   ],
   "cfbHit": [
@@ -2579,7 +2623,7 @@
    }
   ]
  },
- "updated": "2026-12-05T04:31:21.503Z",
+ "updated": "2026-12-05T05:02:03.068Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14638,7 +14682,10 @@
    "ours": -1.7,
    "market": -1.5,
    "label": "Utah -1.5",
-   "lockedAt": "2026-12-04T23:31:42.863Z"
+   "lockedAt": "2026-12-04T23:31:42.863Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "TBD 33, Utah 34"
   },
   {
    "id": "401874049",
