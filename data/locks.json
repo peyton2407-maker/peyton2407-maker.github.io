@@ -144,7 +144,12 @@
    "total_play": false,
    "spread": -8.5,
    "total": 37.5,
-   "lockedAt": "2026-12-05T00:31:20.392Z"
+   "lockedAt": "2026-12-05T00:31:20.392Z",
+   "close_spread": -8.5,
+   "close_total": 37.5,
+   "closeAt": "2026-12-05T01:02:06.571Z",
+   "clv_side": 0,
+   "clv_total": 0
   }
  },
  "potd": {
@@ -2574,7 +2579,7 @@
    }
   ]
  },
- "updated": "2026-12-05T00:47:11.399Z",
+ "updated": "2026-12-05T01:02:06.571Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8585,28 +8590,6 @@
    "mwin": 0.2992,
    "ev": 0.0628,
    "mev": 0.0173,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873102|tot|under",
-   "gid": "401873102",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 38.5",
-   "game": "WSH @ TEN",
-   "kick": "2026-12-06T18:00Z",
-   "line": 38.5,
-   "mainLine": 43.5,
-   "price": 175,
-   "book": "ESPN BET",
-   "win": 0.3775,
-   "mwin": 0.3658,
-   "ev": 0.0382,
-   "mev": 0.0059,
    "src": "mkt",
    "result": null,
    "final": null,
