@@ -36,16 +36,15 @@
    "date": "2026-12-06T01:00Z",
    "pick": "UNT",
    "pick_line": "UNT +4.5",
-   "total_pick": "NO PLAY",
+   "total_pick": "OVER 58.5",
    "side_play": false,
    "our_margin": 2.9,
-   "our_total": 57.5,
+   "our_total": 58.1,
    "confidence": null,
    "total_play": false,
    "spread": -4.5,
-   "total": 57.5,
-   "lockedAt": "2026-12-05T23:16:57.046Z",
-   "provisional": true
+   "total": 58.5,
+   "lockedAt": "2026-12-05T23:31:37.370Z"
   },
   "401869533": {
    "id": "401869533",
@@ -90,8 +89,7 @@
    "total_play": false,
    "spread": -14,
    "total": 40.5,
-   "lockedAt": "2026-12-05T23:16:57.046Z",
-   "provisional": true
+   "lockedAt": "2026-12-05T23:31:37.370Z"
   },
   "401869535": {
    "id": "401869535",
@@ -2563,12 +2561,11 @@
     "ours": "TBD -2.9 · total 58.1",
     "score": "TBD 27.6 – TBD 30.5",
     "market": "TBD -4.5 · total 58.5",
-    "lockedAt": "2026-12-05T22:16:43.752Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-05T23:31:37.431Z",
+    "locked": true,
     "kick": "2026-12-06T01:00Z",
     "big": false,
-    "savedAt": 1796509003752
+    "savedAt": 1796513497431
    }
   ],
   "cfbHit": [
@@ -2792,7 +2789,7 @@
    }
   ]
  },
- "updated": "2026-12-05T23:16:57.046Z",
+ "updated": "2026-12-05T23:31:37.370Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14862,6 +14859,38 @@
    "market": 7.5,
    "label": "TBD +7.5",
    "lockedAt": "2026-12-05T19:32:04.650Z"
+  },
+  {
+   "id": "401869532",
+   "league": "cfb",
+   "gid": "401869532",
+   "side": "away",
+   "team": "TBD",
+   "game": "TBD @ TBD",
+   "kick": "2026-12-06T01:00Z",
+   "line": 4.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 2.9,
+   "market": 4.5,
+   "label": "TBD +4.5",
+   "lockedAt": "2026-12-05T23:31:37.370Z"
+  },
+  {
+   "id": "401869534",
+   "league": "cfb",
+   "gid": "401869534",
+   "side": "away",
+   "team": "TBD",
+   "game": "TBD VS TBD",
+   "kick": "2026-12-06T01:00Z",
+   "line": 14,
+   "price": -110,
+   "book": "standard",
+   "ours": 11.5,
+   "market": 14,
+   "label": "TBD +14",
+   "lockedAt": "2026-12-05T23:31:37.370Z"
   }
  ]
 }
