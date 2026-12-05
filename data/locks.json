@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 57.5,
-   "lockedAt": "2026-12-05T19:16:56.800Z",
+   "lockedAt": "2026-12-05T19:32:04.650Z",
    "provisional": true
   },
   "401869533": {
@@ -82,15 +82,15 @@
    "date": "2026-12-06T01:00Z",
    "pick": "TBD",
    "pick_line": "TBD +14.0",
-   "total_pick": "OVER 39.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
    "our_margin": 11.5,
-   "our_total": 39.1,
+   "our_total": 39.5,
    "confidence": null,
    "total_play": false,
    "spread": -14,
    "total": 39.5,
-   "lockedAt": "2026-12-05T19:16:56.800Z",
+   "lockedAt": "2026-12-05T19:32:04.650Z",
    "provisional": true
   },
   "401869535": {
@@ -176,18 +176,17 @@
    "home": "UGA",
    "away": "TBD",
    "date": "2026-12-05T21:00Z",
-   "pick": "UGA",
-   "pick_line": "UGA -8.5",
+   "pick": "TBD",
+   "pick_line": "TBD +7.5",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": 9.4,
+   "our_margin": 7.05,
    "our_total": 43.5,
    "confidence": null,
    "total_play": false,
-   "spread": -8.5,
+   "spread": -7.5,
    "total": 43.5,
-   "lockedAt": "2026-12-05T19:16:56.800Z",
-   "provisional": true
+   "lockedAt": "2026-12-05T19:32:04.650Z"
   },
   "401869546": {
    "id": "401869546",
@@ -2727,7 +2726,7 @@
    }
   ]
  },
- "updated": "2026-12-05T19:16:56.800Z",
+ "updated": "2026-12-05T19:32:04.650Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14753,6 +14752,22 @@
    "market": 7.5,
    "label": "TBD +7.5",
    "lockedAt": "2026-12-05T15:31:52.848Z"
+  },
+  {
+   "id": "401869545",
+   "league": "cfb",
+   "gid": "401869545",
+   "side": "away",
+   "team": "TBD",
+   "game": "TBD VS UGA",
+   "kick": "2026-12-05T21:00Z",
+   "line": 7.5,
+   "price": -110,
+   "book": "standard",
+   "ours": 7,
+   "market": 7.5,
+   "label": "TBD +7.5",
+   "lockedAt": "2026-12-05T19:32:04.650Z"
   }
  ]
 }
