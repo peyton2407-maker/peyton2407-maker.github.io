@@ -19,7 +19,12 @@
    "total_play": false,
    "spread": -1.5,
    "total": 62.5,
-   "lockedAt": "2026-12-04T23:31:42.863Z"
+   "lockedAt": "2026-12-04T23:31:42.863Z",
+   "close_spread": -1.5,
+   "close_total": 62.5,
+   "closeAt": "2026-12-05T00:02:29.403Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401869535": {
    "id": "401869535",
@@ -64,7 +69,12 @@
    "total_play": false,
    "spread": -17.5,
    "total": 55.5,
-   "lockedAt": "2026-12-04T23:31:42.863Z"
+   "lockedAt": "2026-12-04T23:31:42.863Z",
+   "close_spread": -16.5,
+   "close_total": 55.5,
+   "closeAt": "2026-12-05T00:02:29.403Z",
+   "clv_side": 1,
+   "clv_total": 0
   },
   "401869546": {
    "id": "401869546",
@@ -134,7 +144,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 38.5,
-   "lockedAt": "2026-12-04T23:31:42.863Z",
+   "lockedAt": "2026-12-05T00:02:29.403Z",
    "provisional": true
   }
  },
@@ -2334,7 +2344,40 @@
     "locked": true,
     "kick": "2026-12-05T01:00Z",
     "big": true,
-    "savedAt": 1796427102927
+    "savedAt": 1796427102927,
+    "close_line": 62.5,
+    "closeAt": "2026-12-05T00:02:29.403Z",
+    "close_src": "board",
+    "clv": 0
+   },
+   {
+    "key": "game:401869533",
+    "week": 14,
+    "day": "2026-12-04",
+    "league": "cfb",
+    "id": "401869533",
+    "game": "TBD VS TBD",
+    "kind": "Under",
+    "line": "UNDER 62.5",
+    "hitPct": 54,
+    "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 62.5. At -110 the price needs 52%; we count it at 54%, so it's 3.7% better than the price. Under plays are 5-7 on the play of the day, so that record is in the pick.",
+    "label": "Friday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -110,
+    "book": "standard -110",
+    "bookPct": 50,
+    "ev": 0.037,
+    "ours": "Utah -1.7 · total 62.5",
+    "score": "TBD 30.4 – Utah 32.1",
+    "market": "Utah -1.5 · total 62.5",
+    "lockedAt": "2026-12-05T00:02:29.454Z",
+    "locked": true,
+    "kick": "2026-12-05T01:00Z",
+    "big": false,
+    "savedAt": 1796428949454
    }
   ],
   "cfbHit": [
@@ -2528,7 +2571,7 @@
    }
   ]
  },
- "updated": "2026-12-04T23:31:42.863Z",
+ "updated": "2026-12-05T00:02:29.403Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3825,12 +3868,12 @@
    "side": "home",
    "game": "HOU @ PIT",
    "kick": "2026-12-07T01:20Z",
-   "from": 2.5,
-   "to": 8.5,
+   "from": 1.5,
+   "to": 7.5,
    "book": null,
-   "win": 0.7601,
-   "bookWin": 0.7528,
-   "total": 37.5,
+   "win": 0.756,
+   "bookWin": 0.749,
+   "total": 36.5,
    "result": null,
    "final": null
   }
@@ -8664,12 +8707,12 @@
    "game": "PHI @ ARI",
    "kick": "2026-12-06T21:05Z",
    "line": -2.5,
-   "mainLine": 4.5,
+   "mainLine": 3.5,
    "price": 225,
    "book": "ESPN BET",
-   "win": 0.3192,
+   "win": 0.3244,
    "mwin": 0.3106,
-   "ev": 0.0374,
+   "ev": 0.0542,
    "mev": 0.0093,
    "src": "mkt",
    "result": null,
@@ -8730,12 +8773,12 @@
    "game": "HOU @ PIT",
    "kick": "2026-12-07T01:20Z",
    "line": 44.5,
-   "mainLine": 37.5,
+   "mainLine": 36.5,
    "price": 240,
    "book": "FanDuel",
-   "win": 0.3059,
+   "win": 0.3075,
    "mwin": 0.3059,
-   "ev": 0.04,
+   "ev": 0.0455,
    "mev": 0.04,
    "src": "mkt",
    "result": null,
