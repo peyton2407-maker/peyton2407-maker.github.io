@@ -17349,7 +17349,13 @@ function renderHome() {
   if (!board) return;
   const sameDay = (g) => new Date(g.date).toDateString() === new Date().toDateString();
   const playsOnly = homePlaysOnly();
-  const keep = (g) => !playsOnly || hasPlay(g);
+  // "a pick" is any pick the site has saved on the game, not only a board side or total
+  const LK = window.GG_LOCKS || {}, pickIds = new Set();
+  ["nfl", "cfb"].forEach((lg) => ((LK.potd && LK.potd[lg]) || []).forEach((x) => { if (x) pickIds.add(String(x.id)); }));
+  (LK.tdPicks || []).concat(LK.teaserLegs || []).forEach((x) => { if (x) pickIds.add(String(x.gid)); });
+  (LK.ladder || []).forEach((x) => ((x && x.legs) || []).forEach((l) => pickIds.add(String(l.game_id))));
+  (LK.q1 || []).forEach((x) => { if (x && x.best) pickIds.add(String(x.id)); });
+  const keep = (g) => !playsOnly || hasPlay(g) || pickIds.has(String(g.id));
   const liveAll = games.filter((g) => typeof isLiveGame === "function" && isLiveGame(g));
   const todayAll = games.filter((g) => !liveAll.includes(g) && !g.completed && sameDay(g));
   const shown = new Set(liveAll.concat(todayAll).map((g) => String(g.id)));
