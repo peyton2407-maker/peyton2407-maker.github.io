@@ -544,7 +544,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T22:01:33.291Z",
+   "lockedAt": "2026-12-06T22:17:00.025Z",
    "provisional": true
   },
   "401874049": {
@@ -2053,12 +2053,12 @@
     "ours": "HOU -1.1 · total 37.4",
     "score": "HOU 19.3 – PIT 18.1",
     "market": "HOU -2.5 · total 36.5",
-    "lockedAt": "2026-12-06T22:01:33.322Z",
+    "lockedAt": "2026-12-06T22:17:00.053Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-07T01:20Z",
     "big": false,
-    "savedAt": 1796594493322
+    "savedAt": 1796595420053
    }
   ],
   "cfb": [
@@ -3215,7 +3215,7 @@
    }
   ]
  },
- "updated": "2026-12-06T22:01:33.291Z",
+ "updated": "2026-12-06T22:17:00.025Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4017,7 +4017,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T22:01:33.291Z",
+      "at": "2026-12-06T22:17:00.025Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -15619,9 +15619,9 @@
    "ouLine": 9.5,
    "ouP": 0.5455,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "MISS",
+   "final": "CAR 0, MIN 10",
    "lockedAt": "2026-12-06T20:01:23.862Z"
   },
   {
@@ -15639,9 +15639,9 @@
    "ouLine": 9.5,
    "ouP": 0.5455,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "PUSH",
+   "ouResult": "MISS",
+   "final": "BUF 7, NE 7",
    "lockedAt": "2026-12-06T20:01:23.862Z"
   },
   {
