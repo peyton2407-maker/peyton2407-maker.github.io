@@ -494,7 +494,12 @@
    "total_play": false,
    "spread": 8.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T20:01:23.862Z"
+   "lockedAt": "2026-12-06T20:01:23.862Z",
+   "close_spread": 8.5,
+   "close_total": 44.5,
+   "closeAt": "2026-12-06T20:31:38.057Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401873106": {
    "id": "401873106",
@@ -514,7 +519,12 @@
    "total_play": false,
    "spread": -6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T20:01:23.862Z"
+   "lockedAt": "2026-12-06T20:01:23.862Z",
+   "close_spread": -6.5,
+   "close_total": 44.5,
+   "closeAt": "2026-12-06T20:31:38.057Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873107": {
    "id": "401873107",
@@ -534,7 +544,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T20:16:36.448Z",
+   "lockedAt": "2026-12-06T20:31:38.057Z",
    "provisional": true
   },
   "401874049": {
@@ -1969,7 +1979,11 @@
     "locked": true,
     "kick": "2026-12-06T21:25Z",
     "big": true,
-    "savedAt": 1796587283896
+    "savedAt": 1796587283896,
+    "close_line": 1.5,
+    "closeAt": "2026-12-06T20:31:38.057Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3126,7 +3140,7 @@
    }
   ]
  },
- "updated": "2026-12-06T20:16:36.448Z",
+ "updated": "2026-12-06T20:31:38.057Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3926,7 +3940,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T20:16:36.448Z",
+      "at": "2026-12-06T20:31:38.057Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -3960,7 +3974,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T20:16:36.448Z",
+      "at": "2026-12-06T20:31:38.057Z",
       "line": 85.5,
       "price": -114,
       "book": "DraftKings",
