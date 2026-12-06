@@ -245,10 +245,10 @@
    "spread": 7,
    "total": 47.5,
    "lockedAt": "2026-12-06T16:31:43.969Z",
-   "close_spread": 7.5,
+   "close_spread": 7,
    "close_total": 47.5,
-   "closeAt": "2026-12-06T17:01:50.750Z",
-   "clv_side": 0.5,
+   "closeAt": "2026-12-06T17:16:25.947Z",
+   "clv_side": 0,
    "clv_total": 0
   },
   "401873096": {
@@ -444,7 +444,7 @@
    "total_play": false,
    "spread": -16.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T17:01:50.750Z",
+   "lockedAt": "2026-12-06T17:16:25.947Z",
    "provisional": true
   },
   "401873104": {
@@ -465,7 +465,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-06T17:01:50.750Z",
+   "lockedAt": "2026-12-06T17:16:25.947Z",
    "provisional": true
   },
   "401873105": {
@@ -486,7 +486,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T17:01:50.750Z",
+   "lockedAt": "2026-12-06T17:16:25.947Z",
    "provisional": true
   },
   "401873106": {
@@ -507,7 +507,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-06T17:01:50.750Z",
+   "lockedAt": "2026-12-06T17:16:25.947Z",
    "provisional": true
   },
   "401873107": {
@@ -528,7 +528,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T17:01:50.750Z",
+   "lockedAt": "2026-12-06T17:16:25.947Z",
    "provisional": true
   },
   "401874049": {
@@ -1959,12 +1959,12 @@
     "ours": "MIN -6.7 · total 43.6",
     "score": "CAR 18.5 – MIN 25.1",
     "market": "MIN -7.0 · total 44.5",
-    "lockedAt": "2026-12-06T17:01:50.809Z",
+    "lockedAt": "2026-12-06T17:16:26.010Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-06T21:25Z",
     "big": true,
-    "savedAt": 1796576510809
+    "savedAt": 1796577386010
    }
   ],
   "cfb": [
@@ -3121,7 +3121,7 @@
    }
   ]
  },
- "updated": "2026-12-06T17:01:50.750Z",
+ "updated": "2026-12-06T17:16:25.947Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3887,7 +3887,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T17:01:50.750Z",
+      "at": "2026-12-06T17:16:25.947Z",
       "line": 58.5,
       "price": -111,
       "book": "DraftKings",
@@ -3921,7 +3921,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T17:01:50.750Z",
+      "at": "2026-12-06T17:16:25.947Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -3955,7 +3955,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T17:01:50.750Z",
+      "at": "2026-12-06T17:16:25.947Z",
       "line": 84.5,
       "price": -114,
       "book": "DraftKings",
@@ -4518,22 +4518,6 @@
    "total": 43.5,
    "result": "HIT",
    "final": "KC 17, LAR 10"
-  },
-  {
-   "id": "401873095|sp|away",
-   "gid": "401873095",
-   "team": "SF",
-   "side": "away",
-   "game": "SF @ NYG",
-   "kick": "2026-12-06T18:00Z",
-   "from": -7.5,
-   "to": -1.5,
-   "book": null,
-   "win": 0.7428,
-   "bookWin": 0.7428,
-   "total": 47.5,
-   "result": null,
-   "final": null
   },
   {
    "id": "401873105|sp|away",
@@ -9294,28 +9278,6 @@
    "mwin": 0.2749,
    "ev": 0.0307,
    "mev": 0.0053,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873095|sp|home",
-   "gid": "401873095",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "NYG +1.5",
-   "game": "SF @ NYG",
-   "kick": "2026-12-06T18:00Z",
-   "line": 1.5,
-   "mainLine": 7.5,
-   "price": 275,
-   "book": "BetRivers",
-   "win": 0.2815,
-   "mwin": 0.2815,
-   "ev": 0.0556,
-   "mev": 0.0556,
    "src": "mkt",
    "result": null,
    "final": null,
