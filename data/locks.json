@@ -236,15 +236,15 @@
    "date": "2026-12-06T18:00Z",
    "pick": "NYG",
    "pick_line": "NYG +7.5",
-   "total_pick": "UNDER 47.5",
+   "total_pick": "OVER 47.5",
    "side_play": false,
    "our_margin": -6.63,
-   "our_total": 47.3,
+   "our_total": 48.2,
    "confidence": null,
    "total_play": false,
    "spread": 7.5,
    "total": 47.5,
-   "lockedAt": "2026-12-06T07:31:41.579Z",
+   "lockedAt": "2026-12-06T08:16:17.530Z",
    "provisional": true
   },
   "401873096": {
@@ -285,12 +285,12 @@
    "total_pick": "OVER 40.5",
    "side_play": false,
    "our_margin": -7.98,
-   "our_total": 40.8,
+   "our_total": 41.7,
    "confidence": null,
    "total_play": false,
    "spread": 7,
    "total": 40.5,
-   "lockedAt": "2026-12-06T07:31:41.579Z",
+   "lockedAt": "2026-12-06T08:16:17.530Z",
    "provisional": true
   },
   "401873098": {
@@ -311,7 +311,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 53.5,
-   "lockedAt": "2026-12-06T07:31:41.579Z",
+   "lockedAt": "2026-12-06T08:16:17.530Z",
    "provisional": true
   },
   "401873099": {
@@ -332,7 +332,7 @@
    "total_play": false,
    "spread": 5.5,
    "total": 43.5,
-   "lockedAt": "2026-12-06T07:31:41.579Z",
+   "lockedAt": "2026-12-06T08:16:17.530Z",
    "provisional": true
   },
   "401873100": {
@@ -353,7 +353,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-06T07:31:41.579Z",
+   "lockedAt": "2026-12-06T08:16:17.530Z",
    "provisional": true
   },
   "401873101": {
@@ -369,12 +369,12 @@
    "total_pick": "UNDER 41.5",
    "side_play": false,
    "our_margin": 6.8,
-   "our_total": 40.4,
+   "our_total": 40.8,
    "confidence": null,
    "total_play": false,
    "spread": -6,
    "total": 41.5,
-   "lockedAt": "2026-12-06T07:31:41.579Z",
+   "lockedAt": "2026-12-06T08:16:17.530Z",
    "provisional": true
   },
   "401873102": {
@@ -390,12 +390,12 @@
    "total_pick": "UNDER 42.5",
    "side_play": false,
    "our_margin": -2.96,
-   "our_total": 42.4,
+   "our_total": 41.5,
    "confidence": null,
    "total_play": false,
    "spread": 3.5,
    "total": 42.5,
-   "lockedAt": "2026-12-06T07:31:41.579Z",
+   "lockedAt": "2026-12-06T08:16:17.530Z",
    "provisional": true
   },
   "401874049": {
@@ -2952,7 +2952,7 @@
    }
   ]
  },
- "updated": "2026-12-06T07:31:41.579Z",
+ "updated": "2026-12-06T08:16:17.530Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3688,9 +3688,9 @@
    "size": 0.5,
    "american": 573,
    "dec": 6.7262,
-   "chance": 0.1676,
+   "chance": 0.1683,
    "breakEven": 0.1487,
-   "ev": 0.1273,
+   "ev": 0.1319,
    "firstKick": "2026-12-06T18:00:00.000Z",
    "legs": [
     {
@@ -3703,9 +3703,9 @@
      "kick": "2026-12-07T01:20Z",
      "price": -111,
      "line": 60.5,
-     "win": 0.5507,
+     "win": 0.5529,
      "bookWin": 0.494,
-     "value": 0.0468,
+     "value": 0.0511,
      "cat": "prop",
      "why": "We project 56 rush yds against 60.5; our checked chance on the under is 56%, the books' 49%. HOU is middle of the pack here: 13th of 32 in rush yds allowed to RBs (87 a game; league average 94).",
      "alt": null,
@@ -3773,7 +3773,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-06T07:31:41.579Z"
+   "lockedAt": "2026-12-06T08:16:17.530Z"
   }
  ],
  "teasers": [
@@ -9050,54 +9050,10 @@
    "mainLine": 42.5,
    "price": 240,
    "book": "ESPN BET",
-   "win": 0.3045,
+   "win": 0.3096,
    "mwin": 0.304,
-   "ev": 0.0353,
+   "ev": 0.0527,
    "mev": 0.0334,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873097|tot|under",
-   "gid": "401873097",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 32.5",
-   "game": "CIN @ CLE",
-   "kick": "2026-12-06T18:00Z",
-   "line": 32.5,
-   "mainLine": 40.5,
-   "price": 280,
-   "book": "FanDuel",
-   "win": 0.2728,
-   "mwin": 0.2744,
-   "ev": 0.0366,
-   "mev": 0.0427,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873101|tot|under",
-   "gid": "401873101",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 35.5",
-   "game": "LAC @ TB",
-   "kick": "2026-12-06T18:00Z",
-   "line": 35.5,
-   "mainLine": 41.5,
-   "price": 225,
-   "book": "ESPN BET",
-   "win": 0.3174,
-   "mwin": 0.3109,
-   "ev": 0.0314,
-   "mev": 0.0104,
    "src": "mkt",
    "result": null,
    "final": null,
