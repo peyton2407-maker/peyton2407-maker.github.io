@@ -28,6 +28,7 @@ SNAP = ROOT / "data" / "snapshot.json"
 OUT = ROOT / "data" / "books.json"
 HIST = ROOT / "data" / "line-history.json"
 FEED = "https://api.actionnetwork.com/web/v1/scoreboard/{league}"
+FEED2 = "https://api.actionnetwork.com/web/v2/scoreboard/{league}"   # the v1 address has been 404 since Nov 10, 2026
 LEAGUES = {"nfl": "nfl", "cfb": "ncaaf"}
 # Action Network's ids for the books we show.
 BOOKS = {68: "DraftKings", 69: "FanDuel", 75: "BetMGM", 123: "Caesars", 79: "bet365", 71: "BetRivers"}
@@ -39,6 +40,31 @@ def get_json(url, params):
     req = urllib.request.Request(url + q, headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0 (Double Gs line check)"})
     with urllib.request.urlopen(req, timeout=30) as res:
         return json.loads(res.read().decode("utf-8"))
+
+
+def v2_to_v1(payload):
+    """The v2 scoreboard in v1's shape: games[].markets[book id].event.{spread,total,moneyline}
+    becomes games[].odds[]."""
+    for g in (payload or {}).get("games") or []:
+        odds = []
+        for book, mk in (g.get("markets") or {}).items():
+            ev = (mk or {}).get("event") or {}
+            o = {"book_id": int(book) if str(book).isdigit() else None, "type": "game"}
+            for x in ev.get("spread") or []:
+                if x.get("side") in ("home", "away"):
+                    if x["side"] == "home":
+                        o["spread_home"] = x.get("value")
+                    o[f"spread_{x['side']}_line"] = x.get("odds")
+            for x in ev.get("total") or []:
+                if x.get("side") in ("over", "under"):
+                    o["total"] = x.get("value")
+                    o[x["side"]] = x.get("odds")
+            for x in ev.get("moneyline") or []:
+                if x.get("side") in ("home", "away"):
+                    o[f"ml_{x['side']}"] = x.get("odds")
+            odds.append(o)
+        g["odds"] = odds
+    return payload
 
 
 def norm(s):
@@ -153,6 +179,11 @@ def main():
                     payloads.append(get_json(FEED.format(league=feed_lg), {"period": "game", "bookIds": ",".join(str(b) for b in BOOKS)}))
                 except Exception as e:
                     print(f"{lg}: feed error {e}", file=sys.stderr)
+            if not payloads:
+                try:
+                    payloads.append(v2_to_v1(get_json(FEED2.format(league=feed_lg), {"periods": "event", "bookIds": ",".join(str(b) for b in BOOKS)})))
+                except Exception as e:
+                    print(f"{lg}: v2 feed error {e}", file=sys.stderr)
         an = merge_feeds(payloads)
         matched = match(an, [g for g in upcoming if g.get("league") == lg])
         n_books = 0

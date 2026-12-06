@@ -1326,7 +1326,7 @@ function crPickPotdOne(lg, q) {
   if (r && r.market) facts.push(`Market ${pbEsc(r.market)}`);
   if (r && r.score) facts.push(`Our score ${pbEsc(r.score)}`);
   const status = r ? (r.result ? `<b>${r.result === "HIT" ? "Hit" : r.result === "MISS" ? "Missed" : r.result === "PUSH" ? "Pushed" : "Void"}</b>${r.final ? " · " + pbEsc(r.final) : ""}` : r.provisional ? "Saved, not locked yet: it can change until 90 minutes before kickoff." : "Locked 90 minutes before kickoff.") : "Our pick right now; it's saved from 12 hours before kickoff and locked 90 minutes before.";
-  const rule = lg === "cfb" ? "The college rule since Nov 4: an under on a total of 58 or more (561-458, 55.1%, on 2021-2026 FBS games at the closing total) or where the forecast takes 1.5+ points off, priced at the best book, only when it beats that price." : "Any NFL bet can be the play: a side, a total, a moneyline or a player prop. It's the one that beats its best price by the most, weighted by how that kind of play has done.";
+  const rule = lg === "cfb" ? "The college rule since Nov 4: an under on a total of 58 or more (" + cfbHighText() + ") or where the forecast takes 1.5+ points off, priced at the best book, only when it beats that price." : "Any NFL bet can be the play: a side, a total, a moneyline or a player prop. It's the likeliest proven prop under that beats its price, or the best side, total or moneyline when there isn't one.";
   let deep = "";
   if (g && !pbStarted(g) && lg === "cfb") {
     // the college play stands on the angle's long-run rate, not our power rating, so "now" is

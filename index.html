@@ -1945,6 +1945,20 @@ body[data-section="record"] .mainnav a[data-section="record"] { color: var(--sun
 }
 @media (max-width: 979px) { .home-aside .home-banner { display: none; } }
 #homeFeature:not(.on) { display: none; }
+.home-main { display: grid; gap: 16px; align-content: start; min-width: 0; }
+.home-best { background: var(--card); border: 1px solid var(--line-2); border-radius: 16px; padding: 18px; }
+.home-best[hidden] { display: none; }
+.home-best header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 12px; margin-bottom: 4px; }
+.home-best h2 { margin: 0; font: 800 28px var(--display); }
+.home-best section { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 18px; padding: 12px 0; border-top: 1px solid var(--line); }
+.hb-kind { color: inherit; text-decoration: none; }
+.hb-kind b { display: block; color: var(--sun); font-size: 15px; }
+.hb-kind span, .home-best li span { color: var(--muted); font-size: 14px; }
+.home-best ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.home-best li { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.home-best li div { min-width: 0; } .home-best li b { display: block; font-size: 17px; }
+.home-best li em { font: 800 22px var(--display); color: var(--ink); }
+@media (max-width: 640px) { .home-best { padding: 14px; } .home-best section { grid-template-columns: 1fr; } .hb-kind { display: flex; justify-content: space-between; gap: 10px; } }
 .ladder-board { display: grid; gap: 14px; }
 .nav-short { display: none; }
 @media (max-width: 979px) { .nav-long { display: none; } .nav-short { display: inline; } .mainnav a[data-section] { font-size: 11px; } }
@@ -2064,8 +2078,6 @@ body[data-section="record"] .mainnav a[data-section="record"] { color: var(--sun
 .q1-card button { justify-self: start; background: none; border: 0; padding: 6px 0; color: var(--turf); font-weight: 600; }
 .q1-board .alt-rec-stats { grid-template-columns: repeat(3, 1fr); }
 .q1-card { align-content: start; }
-.q1-tile[hidden] { display: none; }
-.q1-tile ul { margin: 6px 0; padding-left: 18px; }
 .es-chip { display: inline-block; margin-top: 4px; padding: 2px 8px; border: 1px dashed var(--line); border-radius: 999px; color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap; }
 .es-chip b { margin-left: 4px; }
 .es-chip .es-hit { color: var(--good, #6fd08c); }
@@ -2824,10 +2836,12 @@ table.props b.down { color: var(--muted); font-weight: 600; }
 
     <section id="homeSection">
       <div class="home-top">
-        <article class="home-feature" id="homeFeature"></article>
+        <div class="home-main">
+          <article class="home-best" id="homeBest" hidden></article>
+          <article class="home-feature" id="homeFeature"></article>
+        </div>
         <aside class="home-aside">
           <article class="share-card ladder-tile" id="homeLadderTile"></article>
-          <article class="share-card q1-tile" id="homeQ1Tile"></article>
           <h2 class="sec-h">This week's card</h2>
           <article class="share-card" id="homeCardTeaser"></article>
         </aside>
@@ -2956,7 +2970,6 @@ table.props b.down { color: var(--muted); font-weight: 600; }
         </div>
         <select id="valKind">
           <option value="mix">All underdogs</option>
-          <option value="td">Touchdown longshots</option>
           <option value="over">Overs</option>
           <option value="under">Unders</option>
           <option value="spread">Game winners / totals</option>
@@ -7923,7 +7936,28 @@ function valuePrice(gid, kind, side, stat, line, name) {
     return pick ? { odds: Math.round(pick.odds), source: pick.book } : { odds: null, source: "No price yet" };
   } catch (e) { return { odds: null, source: "No price yet" }; }
 }
+// What the Underdogs page and strips show: games that haven't kicked off, at the checked chance
+// (the same one the parlay builder uses), and only where that chance beats the price. Until Dec 6,
+// 2026 they showed the raw simulation, which put 60%+ on totals our own record calls a coin flip.
 function collectValueDogs() {
+  const stat = {};
+  Object.keys(VAL_LBL).forEach((k) => { stat[VAL_LBL[k]] = k; });
+  const now = Date.now(), out = [];
+  collectValueRaw().forEach((r) => {
+    const g = pbGame(r.game_id);
+    if (!g || isTbdGame(g) || !(Date.parse(g.date) > now)) return;
+    if (r.kind === "td") return;   // no book price behind these; the real touchdown picks are on Who scores TDs
+    const side = String(r.side).toLowerCase();
+    const id = r.market === "spread" ? `${g.id}|sp|${r.team === g.home.abbr ? "home" : "away"}` : r.market === "total" ? `${g.id}|tot|${side}` : stat[r.market] ? `${g.id}|pp|${r.id}|${stat[r.market]}|${side}` : null;
+    const leg = id ? pbLeg({ id }) : null;
+    if (!leg || leg.started || !(leg.value > 0)) return;
+    out.push(Object.assign({}, r, { line: leg.line, odds: leg.price, source: leg.priceSource === "standard" ? "typical price" : leg.priceSource, hit: +(leg.win / (1 - leg.push)).toFixed(3),
+      name: r.pos === "TEAM" ? leg.label : r.name, score: 1000 + leg.value * 100,
+      why: `Our checked chance is ${(100 * leg.win / (1 - leg.push)).toFixed(1)}%; ${pbAm(leg.price)} needs ${(100 / leg.dec).toFixed(1)}%.` }));
+  });
+  return out.sort((a, b) => b.score - a.score);
+}
+function collectValueRaw() {
   const out = [];
   const push = (r) => out.push(r);
   (DATA.games || []).forEach((g) => {
@@ -9131,13 +9165,6 @@ function renderQ1() {
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-q1game]"); if (b) openGame(b.dataset.q1game); });
   }
 }
-function q1TileHtml() {
-  const { open } = q1List();
-  if (!open.length) return "";
-  const day = potdDayKey(open[0].kick);
-  const top = open.filter((x) => potdDayKey(x.kick) === day).sort((a, b) => b.sideP - a.sideP).slice(0, 3);
-  return `<div class="lbl">1st quarter · ${potdDayName(open[0].kick)}</div><ul>${top.map((x) => `<li>${pbEsc(x.team)} 1Q moneyline <span class="subn">${Math.round(x.sideP * 100)}% · ${pbEsc(x.game)}</span></li>`).join("")}</ul><a href="#q1" data-view="q1" class="ladder-link">All 1st quarter picks</a>`;
-}
 function everySideTally(rows) {
   const w = rows.filter((x) => x.result === "HIT").length, l = rows.filter((x) => x.result === "MISS").length, p = rows.filter((x) => x.result === "PUSH").length;
   return { w, l, p, n: w + l + p, u: rows.reduce((a, x) => a + Number(x.units || 0), 0) };
@@ -9462,11 +9489,26 @@ function renderPropParlays() {
 function currentCfbWeekNumber() {
   return memoWeek("cfb", () => rollMonday(collegeWeekOf(etYmd()) || 1));
 }
+// The college week the pages show: this week's, or the next one with games in the next 9 days
+// once every game this week has kicked off (Saturday night to Tuesday used to be an empty page).
+// The records and the weekly card still turn over on the normal day.
+function cfbShownWeek() {
+  const cur = currentCfbWeekNumber(), now = Date.now(), games = DATA.games || [], m = cfbShownWeek.m;
+  if (m && m.cur === cur && m.games === games && m.n === games.length && now - m.at < 5000 && now >= m.at) return m.v;
+  const v = cfbNextWeek(cur, now);
+  cfbShownWeek.m = { cur, games, n: games.length, at: now, v };
+  return v;
+}
+function cfbNextWeek(cur, now) {
+  const up = (DATA.games || []).filter((g) => g && g.league === "cfb" && !g.completed && !isTbdGame(g) && g.odds && Number(g.week) >= cur && Date.parse(g.date) > now - 5 * 36e5 && Date.parse(g.date) < now + 9 * 864e5);
+  if (!up.length || up.some((g) => Number(g.week) === cur)) return cur;
+  return Math.min(...up.map((g) => Number(g.week)));
+}
 function isThisCfbWeek(g) {
   if (!g || g.league !== "cfb") return true;
   if (g.completed) return false;
   const w = Number(g.week);
-  if (Number.isFinite(w)) return w === currentCfbWeekNumber();
+  if (Number.isFinite(w)) return w === cfbShownWeek();
   const kick = g.date ? new Date(g.date).getTime() : 0;
   if (!kick) return false;
   const days = (kick - Date.now()) / 86400000;
@@ -9979,11 +10021,12 @@ function valueTileHtml(r) {
   </article>`;
 }
 function valueStripHtml() {
-  const rows = collectValueDogs().slice(0, 10);
+  const lg = view === "cfb" ? "cfb" : "nfl";
+  const rows = collectValueDogs().filter((r) => r.kind === "spread" && (r.league || "nfl") === lg).slice(0, 6);
   if (!rows.length) return "";
   return `<div class="card board-card" style="margin-bottom:14px">
     <h3 style="margin:0 0 8px">Underdogs we still like</h3>
-    <p class="subn" style="margin:0 0 10px">Not the popular pick. We still think they can cash.</p>
+    <p class="subn" style="margin:0 0 10px">Teams getting points whose chance to cover beats the price.</p>
     <div class="value-strip">${rows.map(valueTileHtml).join("")}</div>
   </div>`;
 }
@@ -10024,8 +10067,7 @@ function renderValueDogs() {
   }
   const stats = document.getElementById("valStats");
   if (stats) stats.innerHTML = `
-    <div class="stat"><b>${rows.length}</b><span>value tickets in this filter</span></div>
-    <div class="stat"><b>${rows.filter(r=>r.kind==="td").length}</b><span>TD plus-money</span></div>
+    <div class="stat"><b>${rows.length}</b><span>bets that beat their price</span></div>
     <div class="stat"><b>${rows.filter(r=>r.kind==="spread").length}</b><span>spread / dog sides</span></div>
     <div class="stat"><b>${rows[0] ? Math.round(rows[0].hit * 100) + "%" : "—"}</b><span>best our hit rate</span></div>`;
   const stamp = document.getElementById("valStamp");
@@ -10034,7 +10076,7 @@ function renderValueDogs() {
       ? "Thursday night underdogs only. Kickoff is on Eastern time."
       : when === "mnf"
         ? "Monday night underdogs only. Kickoff is on Eastern time."
-        : "These are underdogs. Vegas isn't in love with them. We still think they have a real chance.";
+        : "Underdogs, totals and props whose chance beats the price.";
   }
   box.innerHTML = rows.slice(0, 72).map(valueTileHtml).join("") || `<div class="empty">Nothing in this hit-rate filter. Try Best projected hit rate, or drop the percent.</div>`;
   box.querySelectorAll("[data-id]").forEach((el) => el.addEventListener("click", () => openGame(el.dataset.id)));
@@ -11851,7 +11893,7 @@ function renderBoard() {
     });
   }
   if (!games.length) {
-    $("#board").innerHTML = `<div class="empty">No games in this filter. Switch the dropdown to “Upcoming only” or “All games”.</div>`;
+    $("#board").innerHTML = `<div class="empty">${view === "cfb" ? "No college games left this week. The next ones show up here about nine days out." : "No games match this filter."}</div>`;
     return;
   }
   const kickList = view === "cfb" ? `<div class="card board-card" style="margin-bottom:14px"><h3 style="margin:0 0 10px">College Week ${currentCfbWeekNumber()} by start time</h3><table class="ratings"><tbody>${games.map((g) => `<tr data-id="${g.id}"><td><b>${fmt.when(g.date)}</b></td><td>${g.away.abbr} @ ${g.home.abbr}</td><td>${(g.odds && g.odds.details) || ""}</td></tr>`).join("")}</tbody></table></div>` : "";
@@ -13737,7 +13779,7 @@ function renderCfbPicks() {
     <div class="stat"><b>${list.length}</b><span>${day === "best" ? "games shown" : "games in this filter"}</span></div>
     <div class="stat"><b>${topPlay ? pbEsc(topPlay._angle.play.line) : "—"}</b><span>${topPlay ? pbEsc(topPlay.short_name) + ", the best price" : "no play yet"}</span></div>
     <div class="stat"><b>Info only</b><span>spread and total leans off our rating</span></div>`;
-  const note = `<p class="cfb-rule">The college plays are unders from the two angles that have held up over years: a total of ${CFB_HIGH_TOTAL} or more (561-458, 55.1%, at the closing total on 2021-2026 FBS games), or a forecast that takes 1.5+ points off the total. Each is priced at the best book and is a play only when it beats that price. Our spread and total leans are on every card for information: picks off our rating went 47.7% on spreads over five seasons and 44% on totals, so they aren't plays.</p>`;
+  const note = `<p class="cfb-rule">The college plays are unders from the two angles that have held up over years: a total of ${CFB_HIGH_TOTAL} or more (${cfbHighText()}), or a forecast that takes 1.5+ points off the total. Each is priced at the best book and is a play only when it beats that price. Our spread and total leans are on every card for information: picks off our rating went 47.7% on spreads over five seasons and 44% on totals, so they aren't plays.</p>`;
   if (!list.length) {
     $("#cfbPickBoard").innerHTML = note + `<div class="empty">No college games in this filter.</div>`;
     return;
@@ -13782,7 +13824,16 @@ function renderCfbPicks() {
   $$("#cfbPickBoard .prop-card").forEach((el) => el.addEventListener("click", () => openGame(el.dataset.id)));
 }
 
+// Both teams in ESPN's FBS ratings. The name list below missed some (Wofford at Ole Miss was a
+// play of the day on Nov 21); every backtest here is FBS against FBS.
+function cfbBothFbs(g) {
+  const list = (DATA.ratings && DATA.ratings.cfb) || [];
+  if (list.length < 100) return true;
+  if (cfbBothFbs.src !== list) { cfbBothFbs.src = list; cfbBothFbs.ids = new Set(list.map((r) => String(r.id))); }
+  return cfbBothFbs.ids.has(String(g.home.id)) && cfbBothFbs.ids.has(String(g.away.id));
+}
 function cfbPotdGameOk(g) {
+  if (g && g.home && g.away && !cfbBothFbs(g)) return false;
   const p = g.proj || {};
   const edge = Number(p.edge_spread);
   const te = Number(p.edge_total);
@@ -13979,19 +14030,30 @@ function potdNflCandidates(g) {
 //    so it needs about -118 or better to be a play.
 // Power-rating spreads (47.7% over 2020-25) and home underdogs (strong 2021-23, gone at
 // true home games in 2024-25) are left out.
-const CFB_HIGH_TOTAL = 58, CFB_HIGH_PRIOR = 0.545, CFB_HIGH_PRIOR_N = 1000, CFB_RULE_START = "2026-11-04";
-// The angle's chance learns from its own results (from Nov 8, 2026): the 1,000-game record
-// counts as 1,000 games at 54.5%, and every graded high-total under the site plays since Nov 4
-// (play of the day and best chance to hit) is added on top, so each week's results move it a
-// little and a long losing run moves it a lot.
+const CFB_HIGH_TOTAL = 58, CFB_RULE_START = "2026-11-04";
+// From Dec 6, 2026 the angle learns from every college game this season with a closing total of
+// 58+, not only the ones we played: 2021-25 (554-448) plus this season's, pulled toward a coin
+// flip by 400 games because 58 was picked by looking at those same seasons. This season ran
+// 25-32 through week 14, which takes it from the 54.5% it was counted at to about 53.4%. A favorite of
+// 4+ looked better over 2021-25 (56%) and then went 16-25 this season, so it isn't used.
+const CFB_HIGH_HIST = [554, 448], CFB_HIGH_PULL = 400;
+function cfbHighCount() {
+  let w = 0, l = 0;
+  Object.values((window.PAST_CARDS && window.PAST_CARDS.cfb) || {}).forEach((wk) => (wk || []).forEach((r) => {
+    if (!r || r.hs == null || r.as == null) return;
+    const line = Number(r.close_total != null ? r.close_total : r.total), t = Number(r.hs) + Number(r.as);
+    if (!(line >= CFB_HIGH_TOTAL) || !Number.isFinite(t) || t === line) return;
+    if (t < line) w++; else l++;
+  }));
+  return { w, l };
+}
 function cfbHighRate() {
-  try {
-    const rows = ["cfb", "cfbHit"].flatMap((lg) => (typeof potdPublished === "function" ? potdPublished(lg) : []) || [])
-      .filter((r) => r && String(r.kick || r.day || "") >= CFB_RULE_START && /under/i.test(String(r.line || r.kind || "")) && r.result);
-    const seen = new Set(), done = rows.filter((r) => { const k = r.id + "|" + r.line; if (seen.has(k)) return false; seen.add(k); return true; });
-    const w = done.filter((r) => /^(HIT|WIN)/i.test(String(r.result))).length, l = done.filter((r) => /^(MISS|LOSS)/i.test(String(r.result))).length;
-    return (CFB_HIGH_PRIOR * CFB_HIGH_PRIOR_N + w) / (CFB_HIGH_PRIOR_N + w + l);
-  } catch (e) { return CFB_HIGH_PRIOR; }
+  const n = cfbHighCount(), w = CFB_HIGH_HIST[0] + n.w, l = CFB_HIGH_HIST[1] + n.l;
+  return (w + CFB_HIGH_PULL / 2) / (w + l + CFB_HIGH_PULL);
+}
+function cfbHighText() {
+  const n = cfbHighCount();
+  return `${CFB_HIGH_HIST[0]}-${CFB_HIGH_HIST[1]} at the closing total from 2021 to 2025${n.w + n.l ? `, ${n.w}-${n.l} so far this season` : ""}`;
 }
 function potdCfbCandidates(g, wxTest) {
   const out = [];
@@ -14014,7 +14076,7 @@ function potdCfbCandidates(g, wxTest) {
   const ev = hit * pbDec(price) - 1;
   if (!(ev > 0.01)) return out;
   const why = [];
-  if (high) why.push(`College games with a total of ${CFB_HIGH_TOTAL} or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at ${pbTot(line)}.`);
+  if (high) why.push(`College games with a total of ${CFB_HIGH_TOTAL} or more have gone under ${cfbHighText()}; this one is at ${pbTot(line)}.`);
   if (wxBet) why.push(wxBet.why + (wx && wx.notes && wx.notes.length ? " Why: " + wx.notes.map((t) => t.replace(/ The side did not\./, "")).join(" ") : ""));
   why.push(`At ${pbAm(price)}${book ? " (" + book + ")" : ""} the price needs ${Math.round(100 / pbDec(price))}%; we count it at ${Math.round(hit * 100)}%, so it's ${(ev * 100).toFixed(1)}% better than the price.`);
   out.push({ g, kind: "Under", line: "UNDER " + pbTot(line), hit, ev, value: ev * 10, price, book, legId: id, angle: high && wxBet ? "weather + high total" : high ? "high total" : "weather", why: why.join(" ") });
@@ -14025,6 +14087,12 @@ function potdPick(league) {
   if (!window.games.length) return null;
   const locked = potdLockedBet(league, window);
   if (locked) return locked;
+  if (league === "cfb") {
+    // one college play a day: once it's locked, that's the play (it used to add another for each
+    // later kickoff, up to three on a Saturday)
+    const took = (potdStore().cfb || []).find((r) => r && r.day === window.day && (r.locked || r.result));
+    if (took) return potdLockedBet("cfb", { big: /^slate:/.test(String(took.key)), day: took.day, games: [{ id: took.id }] });
+  }
   // College (until Nov 4; now potdCfbCandidates adds unders on totals of 58+): weather unders only. Spread picks from a power rating against the line went
   // 458-503 (47.7%) on 2020-2025 games at our 1.6-point bar and got worse as the gap grew
   // (44% at 3+); stats-based totals off the line went 44% (2021-25), so college totals are
@@ -14143,7 +14211,7 @@ function crTakeLink(h) {
 // ---- Create your own: its code is in /js/create.js (about 160 KB), loaded the first time the
 // page opens, so the other pages don't download it. scripts/stamp_assets.py keeps CREATE_JS's
 // version in step with the file; the change check fails if they drift.
-const CREATE_JS = "/js/create.js?v=46897d9bd9";
+const CREATE_JS = "/js/create.js?v=b20bc931fa";
 function loadCreateJs() {
   if (!loadCreateJs.p) loadCreateJs.p = new Promise((ok, no) => {
     const s = document.createElement("script");
@@ -15213,8 +15281,8 @@ function potdRecordCard(league) {
     segs = `<div class="rb-segs"><div class="rb-seg now"><span>Current rule, from Nov 4</span><b>${N.n ? rec(N) + " · " + u(N.units) : "First play still to finish"}</b></div>${O.n ? `<div class="rb-seg"><span>Old rule, before Nov 4</span><b>${rec(O)} · ${u(O.units)}</b></div>` : ""}</div>`;
   }
   const how = league === "nfl"
-    ? "Any NFL bet can be the play: a side, a total, a moneyline or a player prop. We take the one that beats its best price by the most, weighted by how that kind of play has done. One play per game, or one best play when 4 or more games kick off together."
-    : `Since Nov 4 the college play is an under, from one of two angles that have held up over years: a total of ${CFB_HIGH_TOTAL} or more (561-458, 55.1%, at the closing total on 2021-2026 FBS games, holding in both halves of that stretch), or a forecast with rain or strong wind that takes 1.5+ points off the total. Each is priced at the best book and is only played when it beats that price; we take the best one. College spread picks off a power rating went 47.7% over five seasons of testing, so they're out. One play per game, or one best play when 4 or more games kick off together.`;
+    ? "The likeliest proven player prop under: it beats its price, costs -165 or less, hit in at least half of his recent games and isn't facing a soft defense. With none of those, the best side, total or moneyline. One play per game, or one best play when 4 or more games kick off together."
+    : `Since Nov 4 the college play is an under, from one of two angles that have held up over years: a total of ${CFB_HIGH_TOTAL} or more (${cfbHighText()}), or a forecast with rain or strong wind that takes 1.5+ points off the total. Each is priced at the best book and is only played when it beats that price; we take the best one. College spread picks off a power rating went 47.7% over five seasons of testing, so they're out. One play a day, FBS games only. It's a small edge: we count it at ${Math.round(cfbHighRate() * 100)}%, so losing runs are part of it.`;
   return `<section class="potd-recbar">
     <div class="rb-main">
       <span class="rb-lbl">${name} play of the day record</span>
@@ -17191,6 +17259,38 @@ function seasonRecord() {
   });
   return { w, l, psh, n: w + l, plays: realPlaysTally(all, "all") };
 }
+// Today's picks, at the top of Home: the next game day's play of the day, likely scorers, teaser
+// legs, 1st quarter sides and the Ladder, each with its own record. All read from what the lock
+// job has saved, so every visitor sees the same list.
+function homeBestHtml() {
+  const L = window.GG_LOCKS || {}, now = Date.now(), T = [];
+  const rec = (rows) => { const w = rows.filter((x) => x.result === "HIT").length, l = rows.filter((x) => x.result === "MISS").length; return w + l ? `${w}-${l}` : "New"; };
+  const add = (kind, recText, view, rows) => { if (rows.length) T.push({ kind, recText, view, rows }); };
+  const open = (x, k) => x && !x.result && Date.parse(x[k || "kick"]) > now;
+  const days = [];
+  ["nfl", "cfb"].forEach((lg) => ((L.potd && L.potd[lg]) || []).filter((x) => open(x)).forEach((x) => days.push(x.kick)));
+  (L.tdPicks || []).filter((x) => open(x)).forEach((x) => days.push(x.kick));
+  (L.teaserLegs || []).filter((x) => open(x)).forEach((x) => days.push(x.kick));
+  (L.q1 || []).filter((x) => !x.sideResult && Date.parse(x.kick) > now).forEach((x) => days.push(x.kick));
+  if (!days.length) return "";
+  const day = days.map((d) => potdDayKey(d)).sort()[0];
+  const on = (x) => potdDayKey(x.kick) === day;
+  const pr = (x) => x.price != null && x.price !== "" ? `${pbAm(Number(x.price))}${x.book && !/standard/.test(x.book) ? " " + x.book : ""}` : "";
+  [["nfl", "NFL play of the day", "nflpotd"], ["cfb", "College play of the day", "potd"]].forEach(([lg, name, v]) => {
+    const tally = potdTally(potdPublished(lg));
+    add(name, `${tally.hit}-${tally.miss}`, v, ((L.potd && L.potd[lg]) || []).filter((x) => open(x) && on(x)).map((x) => ({ t: x.line, g: x.game, p: pr(x), c: x.hitPct, k: x.kick })));
+  });
+  const tds = (L.tdPicks || []).filter((x) => x.rule === "likely");
+  add("Anytime touchdown", rec(tds), "tds", tds.filter((x) => open(x) && on(x)).sort((a, b) => b.win - a.win).slice(0, 3).map((x) => ({ t: x.name, g: x.game, p: pr(x), c: Math.round(x.win * 100), k: x.kick })));
+  const tz = L.teaserLegs || [];
+  add("6-point teaser leg", rec(tz), "parlay", tz.filter((x) => open(x) && on(x)).sort((a, b) => b.win - a.win).slice(0, 3).map((x) => ({ t: `${x.team} ${pbLine(x.to)}`, g: x.game, p: "", c: Math.round(x.win * 100), k: x.kick })));
+  const q = L.q1 || [];
+  add("1st quarter moneyline", rec(q.filter((x) => x.best).map((x) => ({ result: x.sideResult }))), "q1", q.filter((x) => x.best && !x.sideResult && Date.parse(x.kick) > now && on(x)).sort((a, b) => b.sideP - a.sideP).slice(0, 3).map((x) => ({ t: x.team, g: x.game, p: "", c: Math.round(x.sideP * 100), k: x.kick })));
+  if (!T.length) return "";
+  const time = (d) => new Date(d).toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
+  return `<header><h2>${day === potdDayKey(new Date().toISOString()) ? "Today's picks" : potdDayName(T[0].rows[0].k) + "'s picks"}</h2><span class="subn">Still to kick off. Times ET.</span></header>`
+    + T.map((x) => `<section><a class="hb-kind" href="#${x.view}" data-view="${x.view}"><b>${x.kind}</b><span>Record ${x.recText}</span></a><ul>${x.rows.map((r) => `<li><div><b>${pbEsc(r.t)}</b><span>${pbEsc(r.g)} · ${time(r.k)}${r.p ? " · " + pbEsc(r.p) : ""}</span></div><em>${r.c}%</em></li>`).join("")}</ul></section>`).join("");
+}
 function renderHome() {
   syncDesk();
   const tally = seasonRecord();
@@ -17219,7 +17319,12 @@ function renderHome() {
   const best = (list) => list.filter(hasPlay).sort((a, b) => chanceOf(b) - chanceOf(a))[0];
   const soon = nexts.length ? nexts.filter((g) => Date.parse(g.date) - Date.parse(nexts[0].date) < 24 * 3600 * 1000) : [];
   const liveOrNext = best(lives) || best(soon) || nexts.find(hasPlay) || lives[0] || todayGames()[0] || nexts[0];
-  if (feat && liveOrNext) {
+  let bestRows = "";
+  try { bestRows = homeBestHtml(); } catch (e) { console.warn("home picks", e); }
+  const hb = document.getElementById("homeBest");
+  if (hb) { hb.innerHTML = bestRows; hb.hidden = !bestRows; }
+  // a game with no play doesn't headline the page when there are picks to show
+  if (feat && liveOrNext && (!bestRows || hasPlay(liveOrNext))) {
     const g = liveOrNext;
     const p = g.proj || {};
     const live = typeof isLiveGame === "function" && isLiveGame(g);
@@ -17228,7 +17333,6 @@ function renderHome() {
     feat.innerHTML = scoreboardHtml(g);
     feat.onclick = () => openGame(g.id);
   } else if (feat) feat.className = "home-feature";
-  try { const qt = document.getElementById("homeQ1Tile"); if (qt) { qt.innerHTML = q1TileHtml(); qt.hidden = !qt.innerHTML; } } catch (e) {}
   try { const lt = document.getElementById("homeLadderTile"); if (lt && typeof ladderTileHtml === "function") lt.innerHTML = ladderTileHtml(); } catch (e) {}
   const teaser = document.getElementById("homeCardTeaser");
   if (teaser) {
