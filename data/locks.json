@@ -444,7 +444,7 @@
    "total_play": false,
    "spread": -16.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T18:46:54.190Z",
+   "lockedAt": "2026-12-06T19:16:33.880Z",
    "provisional": true
   },
   "401873104": {
@@ -465,7 +465,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-06T18:46:54.190Z",
+   "lockedAt": "2026-12-06T19:16:33.880Z",
    "provisional": true
   },
   "401873105": {
@@ -486,7 +486,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T18:46:54.190Z",
+   "lockedAt": "2026-12-06T19:16:33.880Z",
    "provisional": true
   },
   "401873106": {
@@ -507,7 +507,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T18:46:54.190Z",
+   "lockedAt": "2026-12-06T19:16:33.880Z",
    "provisional": true
   },
   "401873107": {
@@ -528,7 +528,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T18:46:54.190Z",
+   "lockedAt": "2026-12-06T19:16:33.880Z",
    "provisional": true
   },
   "401874049": {
@@ -1959,12 +1959,12 @@
     "ours": "BUF -8.4 · total 44.5",
     "score": "BUF 26.5 – NE 18.0",
     "market": "BUF -8.5 · total 44.5",
-    "lockedAt": "2026-12-06T18:46:54.223Z",
+    "lockedAt": "2026-12-06T19:16:33.930Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-06T21:25Z",
     "big": true,
-    "savedAt": 1796582814223
+    "savedAt": 1796584593930
    }
   ],
   "cfb": [
@@ -3121,7 +3121,7 @@
    }
   ]
  },
- "updated": "2026-12-06T18:46:54.190Z",
+ "updated": "2026-12-06T19:16:33.880Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3921,11 +3921,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T18:46:54.190Z",
+      "at": "2026-12-06T19:16:33.880Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
-      "fair": 0.494,
+      "fair": 0.4974,
       "push": 0,
       "src": "books"
      }
@@ -3955,7 +3955,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T18:46:54.190Z",
+      "at": "2026-12-06T19:16:33.880Z",
       "line": 84.5,
       "price": -114,
       "book": "DraftKings",
@@ -9289,17 +9289,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "ARI -3",
+   "label": "ARI -1.5",
    "game": "PHI @ ARI",
    "kick": "2026-12-06T21:05Z",
-   "line": -3,
+   "line": -1.5,
    "mainLine": 3.5,
-   "price": 280,
-   "book": "BetRivers",
-   "win": 0.2647,
-   "mwin": 0.2393,
-   "ev": 0.08,
-   "mev": -0.0195,
+   "price": 200,
+   "book": "FanDuel",
+   "win": 0.3546,
+   "mwin": 0.3256,
+   "ev": 0.0638,
+   "mev": -0.0233,
    "src": "proj",
    "result": null,
    "final": null,
@@ -9311,61 +9311,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "DEN -25",
+   "label": "DEN -24.5",
    "game": "MIA @ DEN",
    "kick": "2026-12-06T21:05Z",
-   "line": -25,
+   "line": -24.5,
    "mainLine": -16.5,
-   "price": 275,
-   "book": "BetRivers",
-   "win": 0.2738,
-   "mwin": 0.2621,
-   "ev": 0.0517,
-   "mev": 0.0073,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873105|sp|home",
-   "gid": "401873105",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "NE +3.5",
-   "game": "BUF @ NE",
-   "kick": "2026-12-06T21:25Z",
-   "line": 3.5,
-   "mainLine": 8.5,
-   "price": 215,
+   "price": 280,
    "book": "FanDuel",
-   "win": 0.3322,
-   "mwin": 0.332,
-   "ev": 0.0464,
-   "mev": 0.0459,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873106|sp|home",
-   "gid": "401873106",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "MIN -13.5",
-   "game": "CAR @ MIN",
-   "kick": "2026-12-06T21:25Z",
-   "line": -13.5,
-   "mainLine": -6.5,
-   "price": 210,
-   "book": "FanDuel",
-   "win": 0.3345,
-   "mwin": 0.3346,
-   "ev": 0.0371,
-   "mev": 0.0373,
+   "win": 0.277,
+   "mwin": 0.2647,
+   "ev": 0.0526,
+   "mev": 0.006,
    "src": "mkt",
    "result": null,
    "final": null,
