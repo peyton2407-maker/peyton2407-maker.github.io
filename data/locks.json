@@ -44,7 +44,12 @@
    "total_play": false,
    "spread": -4.5,
    "total": 58.5,
-   "lockedAt": "2026-12-05T23:31:37.370Z"
+   "lockedAt": "2026-12-05T23:31:37.370Z",
+   "close_spread": -4.5,
+   "close_total": 58.5,
+   "closeAt": "2026-12-06T00:01:42.809Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401869533": {
    "id": "401869533",
@@ -89,7 +94,12 @@
    "total_play": false,
    "spread": -14,
    "total": 40.5,
-   "lockedAt": "2026-12-05T23:31:37.370Z"
+   "lockedAt": "2026-12-05T23:31:37.370Z",
+   "close_spread": -14,
+   "close_total": 40.5,
+   "closeAt": "2026-12-06T00:01:42.809Z",
+   "clv_side": 28,
+   "clv_total": 0
   },
   "401869535": {
    "id": "401869535",
@@ -2565,7 +2575,11 @@
     "locked": true,
     "kick": "2026-12-06T01:00Z",
     "big": false,
-    "savedAt": 1796513497431
+    "savedAt": 1796513497431,
+    "close_line": 58.5,
+    "closeAt": "2026-12-06T00:01:42.809Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfbHit": [
@@ -2789,7 +2803,7 @@
    }
   ]
  },
- "updated": "2026-12-05T23:31:37.370Z",
+ "updated": "2026-12-06T00:01:42.809Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
