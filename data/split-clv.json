@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:01:26Z",
+ "updated": "2026-12-06T06:01:14Z",
  "about": "Every side The Split took: the line when first picked, the closing line, and how many points the line moved toward our side (clv). Only picks still standing at kickoff count (counts: true); ones The Split dropped before the game are listed but not counted. Positive average CLV over a season is the sign of a real edge; win-loss needs far more games.",
  "summary": {
   "record": {
@@ -10,16 +10,16 @@
    "even": 17,
    "lost_close": 31,
    "at_first": {
-    "w": 66,
+    "w": 67,
     "l": 76,
     "p": 4,
-    "pct": 0.465
+    "pct": 0.469
    },
    "at_close": {
-    "w": 31,
+    "w": 32,
     "l": 32,
     "p": 2,
-    "pct": 0.492
+    "pct": 0.5
    }
   },
   "by_week": {
@@ -211,16 +211,16 @@
     "even": 0,
     "lost_close": 0,
     "at_first": {
-     "w": 0,
+     "w": 1,
      "l": 0,
      "p": 0,
-     "pct": null
+     "pct": 1.0
     },
     "at_close": {
-     "w": 0,
+     "w": 1,
      "l": 0,
      "p": 0,
-     "pct": null
+     "pct": 1.0
     }
    }
   },
@@ -4105,9 +4105,9 @@
    "close": -4.5,
    "close_src": "last look",
    "clv": 3.0,
-   "final": null,
-   "ats_first": null,
-   "ats_close": null,
+   "final": "UNT 38 - UTSA 39",
+   "ats_first": "W",
+   "ats_close": "W",
    "counts": true
   }
  ]
