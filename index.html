@@ -13234,8 +13234,8 @@ function postedLean(p) {
       // how much of our lean the graded prop record backs (data/calibration.json, refit every
       // Tuesday from data/prop-record.json); a quarter until 40 picks are graded
       let keep = 0.25;
-      try { keep = pbPropKeep(side, m.key).k; } catch (e) {}
-      const ours = fair != null ? fair + keep * (raw - fair) : raw;
+      let ours = raw;
+      try { const K = pbPropKeep(side, m.key); keep = K.k; if (fair != null) ours = K.lift ? pbPropChance(K, raw, fair) : fair + keep * (raw - fair); } catch (e) { if (fair != null) ours = fair + keep * (raw - fair); }
       const price = mk.best[side] ? mk.best[side].odds : null;
       // value per dollar at the best price when there is one; otherwise our chance vs a coin flip
       const value = price != null ? ours * pbDec(price) - 1 : null;
@@ -13270,13 +13270,20 @@ const PROP_COLD_MAX = 0.25;
 // +15.8u), 72% then 63% in the two halves. Bigger edges (4+ points) went 52-48: when we
 // disagree with every book by a lot, the books are usually right. Overs went 62-69.
 // Picked this way, the play of the day would have gone 6-2 on past slates (it went 3-4).
+// From Dec 6, 2026, two more tests: no price shorter than -165 (ranking on chance alone kept
+// choosing -190 and -230 bets that don't win often enough to pay), and the side hit in at least
+// half of his last games at today's line. Replayed on weeks 8-13, the two likeliest proven
+// props a day went 21-9 with these and 17-17 without. A small sample that the rules were picked
+// on, so expect less than that going forward.
+const PROP_PRICE_MIN = -165, PROP_HIST_MIN = 0.5;
 const PROP_EDGE_MAX = 0.04, PROP_PICK_MIN = 0.52, PROP_EDGE_KEEP = 0.26;
 function propProven(L) {
   // the 0-4 point band was measured with a quarter of our lean kept (keep 0.26 at the time);
   // it's held on that scale, so the band means the same thing as the keep learns and moves
   const gap0 = L.raw != null && L.fair != null ? (L.raw - L.fair) * PROP_EDGE_KEEP : L.gap;
   return !!L && L.take === "Under" && !L.skip && !L.defAgainst && gap0 != null && gap0 >= 0 && gap0 <= PROP_EDGE_MAX
-    && L.value > 0.005 && L.chance >= PROP_PICK_MIN && L.price != null;
+    && L.value > 0.005 && L.chance >= PROP_PICK_MIN && L.price != null && Number(L.price) >= PROP_PRICE_MIN
+    && !(L.hist && L.hist.hits != null && L.hist.hits / L.hist.n < PROP_HIST_MIN);
 }
 // Defense tiers (data/def-tiers.json, scripts/def_tiers.py from nflverse): what the opponent
 // allows per game to this position in this stat, ranked 1 (fewest) to 32. Top 8 is a tough
@@ -14206,7 +14213,7 @@ function wireBankroll(root, redraw) {
 // 90 minutes before it, and graded leg by leg (final scores; box scores for props). The record
 // tracks tickets, legs, units, ticket size, league and bet type.
 const LADDER_MIN_LEG = 0.01;      // each leg at least 1% better than its price
-const LADDER_MIN_CHANCE = 0.15;   // the ticket hits at least 15% of the time (about +550 or shorter)
+const LADDER_MIN_CHANCE = 0.27;   // the ticket hits at least 27% of the time (was 15%, which made nearly every ticket 3 legs)
 const LADDER_CAT = { play: "Board play", ml: "Moneyline", dog: "Underdog", fav: "Favorite", total: "Total", prop: "Player prop" };
 function ladderLegPool(day, minLeg, light) {
   const floor = minLeg == null ? LADDER_MIN_LEG : minLeg;
@@ -14281,7 +14288,10 @@ function ladderSearch(legs, legFloor, evFloor) {
     if (!x || (x.r.sameGame && x.r.sameGame.length)) return;
     if (x.mapped.some((m) => !(m.pb.value >= legFloor - 0.005))) return;   // still good at the ticket's book
     if (!(x.r.pAll >= LADDER_MIN_CHANCE) || !(x.r.ev > evFloor)) return;
-    if (!best || x.r.ev > best.x.r.ev) best = { bag, x };
+    // the likeliest ticket that clears the value bar (until Dec 6, 2026: the most value on paper,
+    // which chased the legs where we disagree with the books most)
+    if (x.mapped.some((m) => !(Number(m.pb.price) >= PROP_PRICE_MIN))) return;
+    if (!best || x.r.pAll > best.x.r.pAll) best = { bag, x };
   };
   for (let i = 0; i < legs.length; i++) for (let j = i + 1; j < legs.length; j++) {
     tryBag([legs[i], legs[j]]);
@@ -14614,7 +14624,7 @@ function ladderRecordHtml(rows) {
   const byTier = ["value", "light"].map((t) => { const x = ladderTally(rows.filter((r) => (r.tier || "value") === t)); return x.n || x.push ? `<div><span class="lbl">${t === "value" ? "Value tickets (1u)" : "Light days (½u, retired Nov 4)"}</span><b>${x.hit}-${x.miss} · ${u(x.units)}</b></div>` : ""; }).join("");
   return `<article class="prop-card potd-rec ladder-rec">
     <div class="who"><div><h4>The Ladder</h4>
-      <div class="prop-meta">One parlay on a game day that has a good one, 2 or 3 legs from different games: NFL sides, totals, moneylines and prop unders, college totals and moneylines (never college spreads). Every leg beats its own price at the book that pays the most, and the ticket hits 15%+ of the time. A day without one is a pass: nothing posted, nothing tracked. (Before Nov 4 a pass day got a "light" ticket at ½u, the closest to fair; those are kept in the record, apart.) It locks 90 minutes before the first leg and is graded leg by leg. Each leg is also checked against its closing price, the last market price before kickoff: beating the close again and again is the surest early sign the picks are good, long before the win-loss record settles.</div></div>
+      <div class="prop-meta">One parlay on a game day that has a good one, 2 or 3 legs from different games: NFL sides, totals, moneylines and prop unders, college totals and moneylines (never college spreads). Every leg beats its own price at the book that pays the most, and the ticket should hit 27%+ of the time; the likeliest one wins. A day without one is a pass: nothing posted, nothing tracked. (Before Nov 4 a pass day got a "light" ticket at ½u, the closest to fair; those are kept in the record, apart.) It locks 90 minutes before the first leg and is graded leg by leg. Each leg is also checked against its closing price, the last market price before kickoff: beating the close again and again is the surest early sign the picks are good, long before the win-loss record settles.</div></div>
       <div class="pick-score">${T.hit}-${T.miss}</div></div>
     <div class="prop-stats">
       <div><span class="lbl">Tickets</span><b>${T.n ? Math.round((T.hit / T.n) * 100) + "% hit" : "No finished tickets yet"}</b></div>
@@ -20308,7 +20318,20 @@ function pbKeep(league, market) {
 
 // Props learn by side, and by stat once a stat has enough (data/calibration.json, refit every
 // morning from the graded prop record): the stat's own side first, then the side, then all props.
+// From Dec 6, 2026 (prop_lift in scripts/calibrate.py): the books' chance, plus what that side and
+// stat have really won over it, plus a little for how far our number leans. The old way credited
+// our projection for unders winning in general, so the biggest disagreements ranked first.
+function pbPropChance(K, ours, books) {
+  const d = ours - books;
+  const c = d >= 0 ? books + K.lift.v * Math.min(1, d / 0.02) + K.lift.slope * (d >= K.lift.lean ? d - K.lift.lean : (d - K.lift.lean) * Math.min(1, d / 0.02)) : books + K.lift.slope * d;
+  return Math.max(0.02, Math.min(0.98, c));
+}
 function pbPropKeep(side, stat) {
+  const F = ((window.PB_CAL && window.PB_CAL.prop_lift) || {})[side];
+  if (F && F.lift != null) {
+    const v = F.stats && F.stats[stat] != null ? Number(F.stats[stat]) : Number(F.lift);
+    return { k: Number(F.slope) || 0, checked: true, n: F.n, lift: { v, slope: Number(F.slope) || 0, lean: Number(F.lean) || 0 } };
+  }
   const L = (window.PB_CAL && window.PB_CAL.leagues && window.PB_CAL.leagues.nfl) || {};
   const sc = L[`props_${side}`];
   const base = sc && sc.n >= 40 && sc.keep != null ? pbKeep("nfl", `props_${side}`) : pbKeep("nfl", "props");
@@ -20548,7 +20571,7 @@ function pbLeg(stored, opts) {
 }
 function pbFinish(x) {
   const k = x.keepInfo.k;
-  const win = Math.min(0.999, Math.max(0.001, x.mkt.win + k * (x.board.win - x.mkt.win)));
+  const win = x.keepInfo.lift ? pbPropChance(x.keepInfo, x.board.win, x.mkt.win) : Math.min(0.999, Math.max(0.001, x.mkt.win + k * (x.board.win - x.mkt.win)));
   const push = Math.max(0, Math.min(1 - win, x.mkt.push + k * (x.board.push - x.mkt.push)));
   const typed = pbParseAmerican(x.st.price);
   const price = typed != null ? typed : x.bookPrice;

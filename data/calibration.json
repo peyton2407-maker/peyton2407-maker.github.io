@@ -264,5 +264,33 @@
     "buckets": []
    }
   }
+ },
+ "prop_lift": {
+  "over": {
+   "n": 336,
+   "lean": 0.1172,
+   "lift": 0.0029,
+   "slope": 0.0,
+   "stats": {
+    "rec": 0.0006,
+    "rec_yds": 0.0129,
+    "rush_yds": 0.0016,
+    "pass_yds": 0.0026,
+    "pass_td": -0.0031
+   }
+  },
+  "under": {
+   "n": 694,
+   "lean": 0.1208,
+   "lift": 0.0378,
+   "slope": 0.056,
+   "stats": {
+    "rec": 0.041,
+    "rec_yds": 0.0355,
+    "rush_yds": 0.0634,
+    "pass_yds": 0.033,
+    "pass_td": 0.0402
+   }
+  }
  }
 }

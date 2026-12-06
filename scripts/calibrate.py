@@ -243,6 +243,36 @@ def fit_keep(rows):
     return k0, se
 
 
+def prop_lift(graded):
+    """What each posted prop side has really been worth over the books' chance (Dec 6, 2026).
+    checked = books + lift + slope * (our lean - the usual lean)
+
+    fit_keep above can't tell "unders win" from "our number is right": every posted side leans
+    our way, so a side that simply wins more than priced reads as a big keep, and the picks where we
+    disagree most with the books looked best. With the lift fit on its own, the size of our
+    disagreement predicted nothing (-0.02 +/- 0.21 on 731 unders). Each lift starts at 0 +/- 3
+    points and each stat's at its side's, so a hot month moves them slowly."""
+    out, prior_n = {}, 0.25 / 0.03 ** 2
+    for side in ("over", "under"):
+        rows = [(float(x["model"]) - float(x["books"]), float(x["books"]), x["result"]["out"] == "win", x.get("stat"))
+                for x in graded if x.get("take") == side and float(x["model"]) >= float(x["books"])]
+        if len(rows) < 40:
+            continue
+        lean = sum(r[0] for r in rows) / len(rows)
+        lift = sum(h - b for _, b, h, _ in rows) / (len(rows) + prior_n)
+        sxx = sum((d - lean) ** 2 for d, _, _, _ in rows)
+        sxy = sum((d - lean) * (h - b) for d, b, h, _ in rows)
+        info, p_info = sxx / 0.25, 1 / 0.15 ** 2      # slope starts at 0.1 +/- 0.15
+        slope = ((sxy / sxx if sxx else 0) * info + 0.1 * p_info) / (info + p_info)
+        stats = {}
+        for st in ("rec", "rec_yds", "rush_yds", "pass_yds", "pass_td"):
+            rs = [r for r in rows if r[3] == st]
+            stats[st] = round((sum(h - b for _, b, h, _ in rs) + lift * prior_n) / (len(rs) + prior_n), 4)
+        out[side] = {"n": len(rows), "lean": round(lean, 4), "lift": round(lift, 4),
+                     "slope": round(max(0.0, min(0.5, slope)), 3), "stats": stats}
+    return out
+
+
 def buckets(rows):
     edges = [(0.5, 0.55), (0.55, 0.6), (0.6, 0.65), (0.65, 0.7), (0.7, 1.01)]
     out = []
@@ -342,6 +372,7 @@ def main():
                 "keep": keep, "keep_se": round(se, 2) if se else None,
                 "buckets": buckets(rows) if name != "ml" and not name.startswith("props") else [],
             }
+    out["prop_lift"] = prop_lift(graded)
     Path(args.out).write_text(json.dumps(out, indent=1) + "\n")
     for lg, mk in out["leagues"].items():
         for name, r in mk.items():
