@@ -244,7 +244,7 @@
    "total_play": false,
    "spread": 7,
    "total": 47.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873096": {
@@ -290,7 +290,7 @@
    "total_play": false,
    "spread": 7,
    "total": 39.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873098": {
@@ -311,7 +311,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 53.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873099": {
@@ -332,7 +332,7 @@
    "total_play": false,
    "spread": 6,
    "total": 43.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873100": {
@@ -345,15 +345,15 @@
    "date": "2026-12-06T18:00Z",
    "pick": "JAX",
    "pick_line": "JAX +3.0",
-   "total_pick": "OVER 42.5",
+   "total_pick": "UNDER 42.5",
    "side_play": false,
    "our_margin": 2.76,
-   "our_total": 42.6,
+   "our_total": 41.7,
    "confidence": null,
    "total_play": false,
    "spread": -3,
    "total": 42.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873101": {
@@ -374,7 +374,7 @@
    "total_play": false,
    "spread": -6,
    "total": 41.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873102": {
@@ -390,12 +390,12 @@
    "total_pick": "UNDER 42.5",
    "side_play": false,
    "our_margin": -2.96,
-   "our_total": 42.4,
+   "our_total": 41.5,
    "confidence": null,
    "total_play": false,
    "spread": 3.5,
    "total": 42.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873103": {
@@ -416,7 +416,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873104": {
@@ -437,7 +437,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873105": {
@@ -458,7 +458,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873106": {
@@ -479,7 +479,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401873107": {
@@ -500,7 +500,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T14:01:26.384Z",
+   "lockedAt": "2026-12-06T14:16:55.049Z",
    "provisional": true
   },
   "401874049": {
@@ -1931,12 +1931,12 @@
     "ours": "MIN -6.7 · total 43.6",
     "score": "CAR 18.5 – MIN 25.1",
     "market": "MIN -7.0 · total 44.5",
-    "lockedAt": "2026-12-06T14:01:26.435Z",
+    "lockedAt": "2026-12-06T14:16:55.107Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-06T21:25Z",
     "big": true,
-    "savedAt": 1796565686435
+    "savedAt": 1796566615107
    }
   ],
   "cfb": [
@@ -3093,7 +3093,7 @@
    }
   ]
  },
- "updated": "2026-12-06T14:01:26.384Z",
+ "updated": "2026-12-06T14:16:55.049Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3914,7 +3914,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-06T14:01:26.384Z"
+   "lockedAt": "2026-12-06T14:16:55.049Z"
   }
  ],
  "teasers": [
@@ -9201,6 +9201,50 @@
    "mwin": 0.26,
    "ev": 0.0485,
    "mev": 0.0399,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873102|tot|under",
+   "gid": "401873102",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 34.5",
+   "game": "WSH @ TEN",
+   "kick": "2026-12-06T18:00Z",
+   "line": 34.5,
+   "mainLine": 42.5,
+   "price": 260,
+   "book": "ESPN BET",
+   "win": 0.2878,
+   "mwin": 0.2824,
+   "ev": 0.0362,
+   "mev": 0.0165,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873100|tot|under",
+   "gid": "401873100",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 35.5",
+   "game": "JAX @ CHI",
+   "kick": "2026-12-06T18:00Z",
+   "line": 35.5,
+   "mainLine": 42.5,
+   "price": 250,
+   "book": "ESPN BET",
+   "win": 0.2955,
+   "mwin": 0.291,
+   "ev": 0.0343,
+   "mev": 0.0185,
    "src": "mkt",
    "result": null,
    "final": null,
