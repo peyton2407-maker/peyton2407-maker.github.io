@@ -2774,11 +2774,12 @@
     "score": "TBD 27.6 – TBD 30.5",
     "market": "TBD -4.5 · total 58.5",
     "lockedAt": "2026-12-05T22:01:35.687Z",
-    "locked": false,
-    "provisional": true,
+    "locked": true,
+    "provisional": false,
     "kick": "2026-12-06T01:00Z",
     "big": false,
-    "savedAt": 1796508095687
+    "savedAt": 1796508095687,
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
    }
   ]
  },
@@ -2803,7 +2804,7 @@
    }
   ]
  },
- "updated": "2026-12-06T00:46:57.250Z",
+ "updated": "2026-12-06T01:02:08.803Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14910,7 +14911,10 @@
    "ours": 7,
    "market": 7.5,
    "label": "TBD +7.5",
-   "lockedAt": "2026-12-05T19:32:04.650Z"
+   "lockedAt": "2026-12-05T19:32:04.650Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "TBD 17, UGA 34"
   },
   {
    "id": "401869532",
