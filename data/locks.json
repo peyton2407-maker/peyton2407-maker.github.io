@@ -544,7 +544,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T21:16:25.160Z",
+   "lockedAt": "2026-12-06T21:31:22.849Z",
    "provisional": true
   },
   "401874049": {
@@ -2018,7 +2018,47 @@
     "locked": true,
     "kick": "2026-12-06T21:25Z",
     "big": false,
-    "savedAt": 1796591785194
+    "savedAt": 1796591785194,
+    "close_line": 2.5,
+    "closeAt": "2026-12-06T21:31:22.849Z",
+    "close_src": "board",
+    "clv": 0
+   },
+   {
+    "key": "game:401873107",
+    "week": 13,
+    "day": "2026-12-06",
+    "league": "nfl",
+    "id": "401873107",
+    "game": "HOU @ PIT",
+    "kind": "Player prop",
+    "line": "Jaylen Warren under 60.5 rush yds",
+    "hitPct": 56,
+    "why": "We project Jaylen Warren for 56 rush yds against a line of 60.5. Our checked chance on the under is 56%; the books' own chance is 50%. At -111 (DraftKings) that is 6.7% better than the price. HOU is middle of the pack here: 13th of 32 in rush yds allowed to RBs (87 a game; league average 94). The under hit in 4 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.75,
+    "prop": {
+     "pid": "4569987",
+     "name": "Jaylen Warren",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 60.5
+    },
+    "price": -111,
+    "book": "DraftKings",
+    "ev": 0.067,
+    "ours": "HOU -1.1 · total 37.4",
+    "score": "HOU 19.3 – PIT 18.1",
+    "market": "HOU -2.5 · total 36.5",
+    "lockedAt": "2026-12-06T21:31:22.874Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-07T01:20Z",
+    "big": false,
+    "savedAt": 1796592682875
    }
   ],
   "cfb": [
@@ -3175,7 +3215,7 @@
    }
   ]
  },
- "updated": "2026-12-06T21:16:25.160Z",
+ "updated": "2026-12-06T21:31:22.849Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3975,7 +4015,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T21:16:25.160Z",
+      "at": "2026-12-06T21:31:22.849Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -9289,9 +9329,9 @@
    "ev": 0.0473,
    "mev": 0.0595,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CIN 10, CLE 27",
+   "units": -1
   },
   {
    "id": "401873098|tot|under",
@@ -15375,7 +15415,10 @@
    "ours": -8,
    "market": -7,
    "label": "CIN -7",
-   "lockedAt": "2026-12-06T16:31:43.969Z"
+   "lockedAt": "2026-12-06T16:31:43.969Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "CIN 10, CLE 27"
   },
   {
    "id": "401873102",
