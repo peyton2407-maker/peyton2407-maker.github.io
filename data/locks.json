@@ -46,10 +46,10 @@
    "total": 58.5,
    "lockedAt": "2026-12-05T23:31:37.370Z",
    "close_spread": -4,
-   "close_total": 58.5,
-   "closeAt": "2026-12-06T00:16:25.055Z",
+   "close_total": 57.5,
+   "closeAt": "2026-12-06T00:31:27.238Z",
    "clv_side": 0.5,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401869533": {
    "id": "401869533",
@@ -2576,10 +2576,10 @@
     "kick": "2026-12-06T01:00Z",
     "big": false,
     "savedAt": 1796513497431,
-    "close_line": 58.5,
-    "closeAt": "2026-12-06T00:01:42.809Z",
+    "close_line": 57.5,
+    "closeAt": "2026-12-06T00:31:27.238Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 1
    }
   ],
   "cfbHit": [
@@ -2803,7 +2803,7 @@
    }
   ]
  },
- "updated": "2026-12-06T00:16:25.055Z",
+ "updated": "2026-12-06T00:31:27.238Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4076,6 +4076,22 @@
    "total": 43.5,
    "result": "HIT",
    "final": "KC 17, LAR 10"
+  },
+  {
+   "id": "401873095|sp|away",
+   "gid": "401873095",
+   "team": "SF",
+   "side": "away",
+   "game": "SF @ NYG",
+   "kick": "2026-12-06T18:00Z",
+   "from": -7.5,
+   "to": -1.5,
+   "book": null,
+   "win": 0.7267,
+   "bookWin": 0.7428,
+   "total": 46.5,
+   "result": null,
+   "final": null
   },
   {
    "id": "401873105|sp|away",
@@ -8763,12 +8779,12 @@
    "game": "SF @ NYG",
    "kick": "2026-12-06T18:00Z",
    "line": 1.5,
-   "mainLine": 7,
+   "mainLine": 7.5,
    "price": 250,
    "book": "BetRivers",
-   "win": 0.2976,
+   "win": 0.3053,
    "mwin": 0.2892,
-   "ev": 0.0417,
+   "ev": 0.0686,
    "mev": 0.0123,
    "src": "mkt",
    "result": null,
