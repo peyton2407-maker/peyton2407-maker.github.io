@@ -244,7 +244,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 47.5,
-   "lockedAt": "2026-12-06T07:17:00.450Z",
+   "lockedAt": "2026-12-06T07:31:41.579Z",
    "provisional": true
   },
   "401873096": {
@@ -285,12 +285,12 @@
    "total_pick": "OVER 40.5",
    "side_play": false,
    "our_margin": -7.98,
-   "our_total": 40.6,
+   "our_total": 40.8,
    "confidence": null,
    "total_play": false,
    "spread": 7,
    "total": 40.5,
-   "lockedAt": "2026-12-06T07:17:00.450Z",
+   "lockedAt": "2026-12-06T07:31:41.579Z",
    "provisional": true
   },
   "401873098": {
@@ -311,7 +311,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 53.5,
-   "lockedAt": "2026-12-06T07:17:00.450Z",
+   "lockedAt": "2026-12-06T07:31:41.579Z",
    "provisional": true
   },
   "401873099": {
@@ -332,7 +332,7 @@
    "total_play": false,
    "spread": 5.5,
    "total": 43.5,
-   "lockedAt": "2026-12-06T07:17:00.450Z",
+   "lockedAt": "2026-12-06T07:31:41.579Z",
    "provisional": true
   },
   "401873100": {
@@ -353,7 +353,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-06T07:17:00.450Z",
+   "lockedAt": "2026-12-06T07:31:41.579Z",
    "provisional": true
   },
   "401873101": {
@@ -374,7 +374,7 @@
    "total_play": false,
    "spread": -6,
    "total": 41.5,
-   "lockedAt": "2026-12-06T07:17:00.450Z",
+   "lockedAt": "2026-12-06T07:31:41.579Z",
    "provisional": true
   },
   "401873102": {
@@ -390,12 +390,12 @@
    "total_pick": "UNDER 42.5",
    "side_play": false,
    "our_margin": -2.96,
-   "our_total": 41.5,
+   "our_total": 42.4,
    "confidence": null,
    "total_play": false,
    "spread": 3.5,
    "total": 42.5,
-   "lockedAt": "2026-12-06T07:17:00.450Z",
+   "lockedAt": "2026-12-06T07:31:41.579Z",
    "provisional": true
   },
   "401874049": {
@@ -2952,7 +2952,7 @@
    }
   ]
  },
- "updated": "2026-12-06T07:17:00.450Z",
+ "updated": "2026-12-06T07:31:41.579Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3686,35 +3686,35 @@
    "tier": "value",
    "stake": 1,
    "size": 0.5,
-   "american": 581,
-   "dec": 6.8115,
-   "chance": 0.1647,
-   "breakEven": 0.1468,
-   "ev": 0.1221,
+   "american": 573,
+   "dec": 6.7262,
+   "chance": 0.1676,
+   "breakEven": 0.1487,
+   "ev": 0.1273,
    "firstKick": "2026-12-06T18:00:00.000Z",
    "legs": [
     {
-     "id": "401873098|pp|4430027|rec_yds|under",
-     "label": "Sam LaPorta under 44.5 rec yds",
+     "id": "401873107|pp|4569987|rush_yds|under",
+     "label": "Jaylen Warren under 60.5 rush yds",
      "kind": "pp",
-     "game_id": "401873098",
-     "game": "DET @ ATL",
+     "game_id": "401873107",
+     "game": "HOU @ PIT",
      "league": "nfl",
-     "kick": "2026-12-06T18:00Z",
-     "price": -112,
-     "line": 44.5,
-     "win": 0.5508,
-     "bookWin": 0.5229,
-     "value": 0.0426,
+     "kick": "2026-12-07T01:20Z",
+     "price": -111,
+     "line": 60.5,
+     "win": 0.5507,
+     "bookWin": 0.494,
+     "value": 0.0468,
      "cat": "prop",
-     "why": "We project 43 rec yds against 44.5; our checked chance on the under is 55%, the books' 52%. ATL is middle of the pack here: 18th of 32 in rec yds allowed to TEs (54 a game; league average 53).",
+     "why": "We project 56 rush yds against 60.5; our checked chance on the under is 56%, the books' 49%. HOU is middle of the pack here: 13th of 32 in rush yds allowed to RBs (87 a game; league average 94).",
      "alt": null,
      "prop": {
-      "pid": "4430027",
-      "stat": "rec_yds",
+      "pid": "4569987",
+      "stat": "rush_yds",
       "side": "under",
-      "line": 44.5,
-      "name": "Sam LaPorta"
+      "line": 60.5,
+      "name": "Jaylen Warren"
      },
      "result": null
     },
@@ -3744,27 +3744,27 @@
      "result": null
     },
     {
-     "id": "401873107|pp|4429059|rush_yds|under",
-     "label": "Woody Marks under 25.5 rush yds",
+     "id": "401873098|pp|4429795|rec_yds|under",
+     "label": "Jahmyr Gibbs under 34.5 rec yds",
      "kind": "pp",
-     "game_id": "401873107",
-     "game": "HOU @ PIT",
+     "game_id": "401873098",
+     "game": "DET @ ATL",
      "league": "nfl",
-     "kick": "2026-12-07T01:20Z",
-     "price": -110,
-     "line": 25.5,
-     "win": 0.5431,
-     "bookWin": 0.499,
-     "value": 0.0369,
+     "kick": "2026-12-06T18:00Z",
+     "price": -114,
+     "line": 34.5,
+     "win": 0.5527,
+     "bookWin": 0.5263,
+     "value": 0.0375,
      "cat": "prop",
-     "why": "We project 24 rush yds against 25.5; our checked chance on the under is 57%, the books' 50%. PIT is a tough defense here: it allows the 4th-fewest rush yds to RBs (71 a game; league average 94).",
+     "why": "We project 34 rec yds against 34.5; our checked chance on the under is 55%, the books' 53%. ATL is middle of the pack here: 18th of 32 in rec yds allowed to RBs (33 a game; league average 32).",
      "alt": null,
      "prop": {
-      "pid": "4429059",
-      "stat": "rush_yds",
+      "pid": "4429795",
+      "stat": "rec_yds",
       "side": "under",
-      "line": 25.5,
-      "name": "Woody Marks"
+      "line": 34.5,
+      "name": "Jahmyr Gibbs"
      },
      "result": null
     }
@@ -3773,7 +3773,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-06T07:17:00.450Z"
+   "lockedAt": "2026-12-06T07:31:41.579Z"
   }
  ],
  "teasers": [
@@ -4362,11 +4362,11 @@
    "side": "home",
    "game": "HOU @ PIT",
    "kick": "2026-12-07T01:20Z",
-   "from": 1.5,
-   "to": 7.5,
+   "from": 2.5,
+   "to": 8.5,
    "book": null,
-   "win": 0.756,
-   "bookWin": 0.749,
+   "win": 0.7601,
+   "bookWin": 0.7528,
    "total": 36.5,
    "result": null,
    "final": null
@@ -9050,9 +9050,9 @@
    "mainLine": 42.5,
    "price": 240,
    "book": "ESPN BET",
-   "win": 0.3096,
+   "win": 0.3045,
    "mwin": 0.304,
-   "ev": 0.0527,
+   "ev": 0.0353,
    "mev": 0.0334,
    "src": "mkt",
    "result": null,
@@ -9072,9 +9072,9 @@
    "mainLine": 40.5,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2739,
+   "win": 0.2728,
    "mwin": 0.2744,
-   "ev": 0.0407,
+   "ev": 0.0366,
    "mev": 0.0427,
    "src": "mkt",
    "result": null,
@@ -10021,13 +10021,13 @@
    "opp": "NYG",
    "game": "SF @ NYG",
    "kick": "2026-12-06T18:00Z",
-   "price": -213,
-   "book": "Caesars",
+   "price": -210,
+   "book": "Fanatics",
    "books": 6,
    "ours": 0.561,
-   "mkt": 0.5927,
+   "mkt": 0.5921,
    "win": 0.7137,
-   "ev": 0.0488,
+   "ev": 0.0536,
    "rule": "likely",
    "result": null,
    "final": null,
