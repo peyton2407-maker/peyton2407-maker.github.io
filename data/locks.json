@@ -2560,9 +2560,9 @@
     "hitPct": 54,
     "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 58.5. At -110 the price needs 52%; we count it at 54%, so it's 3.5% better than the price. Under plays are 5-7 on the play of the day, so that record is in the pick.",
     "label": "Saturday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "TBD 38 – TBD 39",
+    "resultWhy": "It missed. UNDER 58.5 did not cash. Final was TBD 38 – TBD 39.",
     "units": 1,
     "price": -110,
     "book": "standard -110",
@@ -2579,7 +2579,8 @@
     "close_line": 57.5,
     "closeAt": "2026-12-06T00:31:27.238Z",
     "close_src": "board",
-    "clv": 1
+    "clv": 1,
+    "by": "Final total 77, 18.5 over 58.5"
    }
   ],
   "cfbHit": [
@@ -2762,9 +2763,9 @@
     "hitPct": 54,
     "why": "College games with a total of 58 or more have gone under 561-458 (55.1%) at the closing total since 2021, and held up in both halves of that stretch; this one is at 58.5. At -110 the price needs 52%; we count it at 54%, so it's 3.5% better than the price.",
     "label": "Best chance to hit · Saturday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "TBD 38 – TBD 39",
+    "resultWhy": "It missed. UNDER 58.5 did not cash. Final was TBD 38 – TBD 39.",
     "units": 1,
     "price": -110,
     "book": "standard -110",
@@ -2775,11 +2776,11 @@
     "market": "TBD -4.5 · total 58.5",
     "lockedAt": "2026-12-05T22:01:35.687Z",
     "locked": true,
-    "provisional": false,
     "kick": "2026-12-06T01:00Z",
     "big": false,
     "savedAt": 1796508095687,
-    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
+    "by": "Final total 77, 18.5 over 58.5"
    }
   ]
  },
@@ -2804,7 +2805,7 @@
    }
   ]
  },
- "updated": "2026-12-06T04:47:12.119Z",
+ "updated": "2026-12-06T05:16:24.588Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -8805,9 +8806,9 @@
    "mainLine": 43.5,
    "price": 240,
    "book": "ESPN BET",
-   "win": 0.3137,
+   "win": 0.3086,
    "mwin": 0.3075,
-   "ev": 0.0667,
+   "ev": 0.0493,
    "mev": 0.0455,
    "src": "mkt",
    "result": null,
@@ -14820,7 +14821,10 @@
    "ours": 2.9,
    "market": 4.5,
    "label": "TBD +4.5",
-   "lockedAt": "2026-12-05T23:31:37.370Z"
+   "lockedAt": "2026-12-05T23:31:37.370Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "TBD 38, TBD 39"
   },
   {
    "id": "401869534",
