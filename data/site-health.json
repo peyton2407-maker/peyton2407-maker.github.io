@@ -1,7 +1,11 @@
 {
- "checked_at": "2026-12-05T03:02:35Z",
+ "checked_at": "2026-12-06T02:42:00Z",
  "errors": [],
  "console": [
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()",
@@ -24,21 +28,21 @@
  "failed_requests": {},
  "bad_status": {
   "a.espncdn.com": {
-   "count": 18,
+   "count": 22,
    "statuses": {
-    "404": 18
+    "404": 22
    },
-   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png"
+   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
   }
  },
  "screens": {
   "home": {
    "visible": true,
-   "count": 21,
+   "count": 33,
    "summary": [],
    "empty": [],
-   "chars": 1699,
-   "images": 31,
+   "chars": 2173,
+   "images": 55,
    "broken_images": []
   },
   "nfl": {
@@ -46,26 +50,26 @@
    "count": 13,
    "summary": [],
    "empty": [],
-   "chars": 4956,
+   "chars": 4971,
    "images": 36,
    "broken_images": []
   },
   "cfb": {
    "visible": true,
-   "count": 9,
+   "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 4019,
-   "images": 15,
+   "chars": 2561,
+   "images": 10,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 27,
+   "count": 28,
    "summary": [],
    "empty": [],
-   "chars": 2498,
-   "images": 50,
+   "chars": 2497,
+   "images": 53,
    "broken_images": []
   },
   "season": {
@@ -73,7 +77,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3225,
+   "chars": 3215,
    "images": 42,
    "broken_images": []
   },
@@ -82,7 +86,7 @@
    "count": 603,
    "summary": [],
    "empty": [],
-   "chars": 39561,
+   "chars": 39592,
    "images": 0,
    "broken_images": []
   },
@@ -91,7 +95,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3261,
+   "chars": 3265,
    "images": 35,
    "broken_images": []
   },
@@ -100,7 +104,7 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 435,
+   "chars": 443,
    "images": 2,
    "broken_images": []
   },
@@ -109,8 +113,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 7019,
-   "images": 14,
+   "chars": 7029,
+   "images": 12,
    "broken_images": []
   },
   "tds": {
@@ -118,7 +122,7 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4052,
+   "chars": 4053,
    "images": 28,
    "broken_images": []
   },
@@ -127,19 +131,19 @@
    "count": 28,
    "summary": [],
    "empty": [],
-   "chars": 4102,
-   "images": 6,
+   "chars": 4265,
+   "images": 5,
    "broken_images": []
   },
   "value": {
    "visible": true,
    "count": 72,
    "summary": [
-    "342 value tickets in this filter 112 TD plus-money 10 spread / dog sides 90% "
+    "366 value tickets in this filter 114 TD plus-money 11 spread / dog sides 91% "
    ],
    "empty": [],
-   "chars": 3445,
-   "images": 43,
+   "chars": 3430,
+   "images": 39,
    "broken_images": []
   },
   "parlay": {
@@ -147,7 +151,7 @@
    "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 3510,
+   "chars": 3581,
    "images": 0,
    "broken_images": []
   },
@@ -156,21 +160,21 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 3090,
-   "images": 10,
+   "chars": 2592,
+   "images": 9,
    "broken_images": []
   },
   "nflinj": {
    "visible": true,
    "count": 61,
    "summary": [
-    "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 9:15 PM ET 524 listed SA",
-    "38 listed DET @ ATL 90 min before kick JAX @ CHI 90 min before kick C",
-    "524 listed 0 probable \u00b7 75% 109 questionable / GTD \u00b7 50% 1 doubtful \u00b7 "
+    "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 11:16 PM ET 524 listed S",
+    "510 listed SUN Not posted KC @ LAR 38 listed DET @ ATL 90 min before k",
+    "510 listed 0 probable \u00b7 75% 94 questionable / GTD \u00b7 50% 0 doubtful \u00b7 2"
    ],
    "empty": [],
-   "chars": 4678,
-   "images": 5,
+   "chars": 4888,
+   "images": 6,
    "broken_images": []
   },
   "nflwx": {
@@ -178,7 +182,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4786,
+   "chars": 4788,
    "images": 28,
    "broken_images": []
   },
@@ -187,17 +191,17 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4529,
+   "chars": 4606,
    "images": 2,
    "broken_images": []
   },
   "cfbpicks": {
    "visible": true,
-   "count": 9,
+   "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 6700,
-   "images": 5,
+   "chars": 2074,
+   "images": 0,
    "broken_images": []
   }
  },
