@@ -244,7 +244,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 47.5,
-   "lockedAt": "2026-12-06T09:02:12.851Z",
+   "lockedAt": "2026-12-06T09:16:53.379Z",
    "provisional": true
   },
   "401873096": {
@@ -285,12 +285,12 @@
    "total_pick": "OVER 40.5",
    "side_play": false,
    "our_margin": -7.98,
-   "our_total": 41.7,
+   "our_total": 40.6,
    "confidence": null,
    "total_play": false,
    "spread": 7,
    "total": 40.5,
-   "lockedAt": "2026-12-06T09:02:12.851Z",
+   "lockedAt": "2026-12-06T09:16:53.379Z",
    "provisional": true
   },
   "401873098": {
@@ -311,7 +311,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 53.5,
-   "lockedAt": "2026-12-06T09:02:12.851Z",
+   "lockedAt": "2026-12-06T09:16:53.379Z",
    "provisional": true
   },
   "401873099": {
@@ -332,7 +332,7 @@
    "total_play": false,
    "spread": 5.5,
    "total": 43.5,
-   "lockedAt": "2026-12-06T09:02:12.851Z",
+   "lockedAt": "2026-12-06T09:16:53.379Z",
    "provisional": true
   },
   "401873100": {
@@ -353,7 +353,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-06T09:02:12.851Z",
+   "lockedAt": "2026-12-06T09:16:53.379Z",
    "provisional": true
   },
   "401873101": {
@@ -374,7 +374,7 @@
    "total_play": false,
    "spread": -6,
    "total": 41.5,
-   "lockedAt": "2026-12-06T09:02:12.851Z",
+   "lockedAt": "2026-12-06T09:16:53.379Z",
    "provisional": true
   },
   "401873102": {
@@ -390,12 +390,54 @@
    "total_pick": "UNDER 42.5",
    "side_play": false,
    "our_margin": -2.96,
-   "our_total": 41.5,
+   "our_total": 42.4,
    "confidence": null,
    "total_play": false,
    "spread": 3.5,
    "total": 42.5,
-   "lockedAt": "2026-12-06T09:02:12.851Z",
+   "lockedAt": "2026-12-06T09:16:53.379Z",
+   "provisional": true
+  },
+  "401873103": {
+   "id": "401873103",
+   "league": "nfl",
+   "week": 13,
+   "short": "MIA @ DEN",
+   "home": "DEN",
+   "away": "MIA",
+   "date": "2026-12-06T21:05Z",
+   "pick": "MIA",
+   "pick_line": "MIA +17.5",
+   "total_pick": "UNDER 36.5",
+   "side_play": false,
+   "our_margin": 17.3,
+   "our_total": 35.9,
+   "confidence": null,
+   "total_play": false,
+   "spread": -17.5,
+   "total": 36.5,
+   "lockedAt": "2026-12-06T09:16:53.379Z",
+   "provisional": true
+  },
+  "401873104": {
+   "id": "401873104",
+   "league": "nfl",
+   "week": 13,
+   "short": "PHI @ ARI",
+   "home": "ARI",
+   "away": "PHI",
+   "date": "2026-12-06T21:05Z",
+   "pick": "ARI",
+   "pick_line": "ARI +3.5",
+   "total_pick": "OVER 37.5",
+   "side_play": false,
+   "our_margin": -2.84,
+   "our_total": 37.6,
+   "confidence": null,
+   "total_play": false,
+   "spread": 3.5,
+   "total": 37.5,
+   "lockedAt": "2026-12-06T09:16:53.379Z",
    "provisional": true
   },
   "401874049": {
@@ -1796,6 +1838,42 @@
     "close_src": "board",
     "clv": 0,
     "by": "36.5 over 70.5"
+   },
+   {
+    "key": "slate:2026-12-06",
+    "week": 13,
+    "day": "2026-12-06",
+    "league": "nfl",
+    "id": "401873104",
+    "game": "PHI @ ARI",
+    "kind": "Player prop",
+    "line": "Saquon Barkley under 1.5 receptions",
+    "hitPct": 69,
+    "why": "We project Saquon Barkley for 1.0 receptions against a line of 1.5. Our checked chance on the under is 69%; the books' own chance is 66%. At -210 (BetMGM) that is 2.6% better than the price. ARI is a tough defense here: it allows the 6th-fewest receptions to RBs (3.7 a game; league average 4.4). The under hit in 5 of his last 6 games at this line.",
+    "label": "Best of Sunday's 11 games",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.25,
+    "prop": {
+     "pid": "3929630",
+     "name": "Saquon Barkley",
+     "stat": "rec",
+     "side": "under",
+     "line": 1.5
+    },
+    "price": -210,
+    "book": "BetMGM",
+    "ev": 0.026,
+    "ours": "PHI -2.8 · total 37.6",
+    "score": "PHI 20.2 – ARI 17.4",
+    "market": "PHI -3.5 · total 37.5",
+    "lockedAt": "2026-12-06T09:16:53.430Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-06T21:05Z",
+    "big": true,
+    "savedAt": 1796548613430
    }
   ],
   "cfb": [
@@ -2952,7 +3030,7 @@
    }
   ]
  },
- "updated": "2026-12-06T09:02:12.851Z",
+ "updated": "2026-12-06T09:16:53.379Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3688,9 +3766,9 @@
    "size": 0.5,
    "american": 573,
    "dec": 6.7262,
-   "chance": 0.1683,
+   "chance": 0.1676,
    "breakEven": 0.1487,
-   "ev": 0.1319,
+   "ev": 0.1273,
    "firstKick": "2026-12-06T18:00:00.000Z",
    "legs": [
     {
@@ -3703,9 +3781,9 @@
      "kick": "2026-12-07T01:20Z",
      "price": -111,
      "line": 60.5,
-     "win": 0.5529,
+     "win": 0.5507,
      "bookWin": 0.494,
-     "value": 0.0511,
+     "value": 0.0468,
      "cat": "prop",
      "why": "We project 56 rush yds against 60.5; our checked chance on the under is 56%, the books' 49%. HOU is middle of the pack here: 13th of 32 in rush yds allowed to RBs (87 a game; league average 94).",
      "alt": null,
@@ -3773,7 +3851,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-06T09:02:12.851Z"
+   "lockedAt": "2026-12-06T09:16:53.379Z"
   }
  ],
  "teasers": [
@@ -9050,10 +9128,32 @@
    "mainLine": 42.5,
    "price": 240,
    "book": "ESPN BET",
-   "win": 0.3096,
+   "win": 0.3045,
    "mwin": 0.304,
-   "ev": 0.0527,
+   "ev": 0.0353,
    "mev": 0.0334,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873097|tot|under",
+   "gid": "401873097",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 32.5",
+   "game": "CIN @ CLE",
+   "kick": "2026-12-06T18:00Z",
+   "line": 32.5,
+   "mainLine": 40.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2739,
+   "mwin": 0.2744,
+   "ev": 0.0407,
+   "mev": 0.0427,
    "src": "mkt",
    "result": null,
    "final": null,
