@@ -544,7 +544,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T21:01:36.132Z",
+   "lockedAt": "2026-12-06T21:16:25.160Z",
    "provisional": true
   },
   "401874049": {
@@ -1984,6 +1984,41 @@
     "closeAt": "2026-12-06T20:31:38.057Z",
     "close_src": "board",
     "clv": 0
+   },
+   {
+    "key": "game:401873106",
+    "week": 13,
+    "day": "2026-12-06",
+    "league": "nfl",
+    "id": "401873106",
+    "game": "CAR @ MIN",
+    "kind": "Player prop",
+    "line": "Darren Waller under 2.5 receptions",
+    "hitPct": 62,
+    "why": "We project Darren Waller for 2.3 receptions against a line of 2.5. Our checked chance on the under is 62%; the books' own chance is 58%. At -150 (BetMGM) that is 3% better than the price. MIN is a tough defense here: it allows the 1st-fewest receptions to TEs (3.8 a game; league average 5.2). The under hit in 5 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.25,
+    "prop": {
+     "pid": "2576925",
+     "name": "Darren Waller",
+     "stat": "rec",
+     "side": "under",
+     "line": 2.5
+    },
+    "price": -150,
+    "book": "BetMGM",
+    "ev": 0.03,
+    "ours": "MIN -6.3 · total 43.6",
+    "score": "CAR 18.6 – MIN 25.0",
+    "market": "MIN -6.5 · total 44.5",
+    "lockedAt": "2026-12-06T21:16:25.194Z",
+    "locked": true,
+    "kick": "2026-12-06T21:25Z",
+    "big": false,
+    "savedAt": 1796591785194
    }
   ],
   "cfb": [
@@ -3140,7 +3175,7 @@
    }
   ]
  },
- "updated": "2026-12-06T21:01:36.132Z",
+ "updated": "2026-12-06T21:16:25.160Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3940,7 +3975,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T21:01:36.132Z",
+      "at": "2026-12-06T21:16:25.160Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -3974,8 +4009,8 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T21:01:36.132Z",
-      "line": 85.5,
+      "at": "2026-12-06T21:16:25.160Z",
+      "line": 86.5,
       "price": -114,
       "book": "DraftKings",
       "fair": null,
@@ -9210,9 +9245,9 @@
    "ev": 0.0787,
    "mev": 0.0299,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "JAX 9, CHI 27",
+   "units": -1
   },
   {
    "id": "401873102|tot|under",
@@ -9276,9 +9311,9 @@
    "ev": 0.0341,
    "mev": 0.0059,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "DET 20, ATL 12",
+   "units": 1.35
   },
   {
    "id": "401873101|sp|home",
@@ -9301,6 +9336,28 @@
    "result": "MISS",
    "final": "LAC 12, TB 20",
    "units": -1
+  },
+  {
+   "id": "401873105|sp|home",
+   "gid": "401873105",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "NE +3.5",
+   "game": "BUF @ NE",
+   "kick": "2026-12-06T21:25Z",
+   "line": 3.5,
+   "mainLine": 8.5,
+   "price": 210,
+   "book": "FanDuel",
+   "win": 0.3361,
+   "mwin": 0.336,
+   "ev": 0.042,
+   "mev": 0.0415,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401873107|sp|home",
@@ -15280,7 +15337,10 @@
    "ours": -7,
    "market": -6.5,
    "label": "DET -6.5",
-   "lockedAt": "2026-12-06T16:31:43.969Z"
+   "lockedAt": "2026-12-06T16:31:43.969Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "DET 20, ATL 12"
   },
   {
    "id": "401873100",
@@ -15296,7 +15356,10 @@
    "ours": 2.5,
    "market": 3,
    "label": "JAX +3",
-   "lockedAt": "2026-12-06T16:31:43.969Z"
+   "lockedAt": "2026-12-06T16:31:43.969Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "JAX 9, CHI 27"
   },
   {
    "id": "401873097",
@@ -15347,7 +15410,10 @@
    "ours": 6,
    "market": 6.5,
    "label": "NO +6.5",
-   "lockedAt": "2026-12-06T16:31:43.969Z"
+   "lockedAt": "2026-12-06T16:31:43.969Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "GB 33, NO 20"
   },
   {
    "id": "401873095",
@@ -15363,7 +15429,10 @@
    "ours": -7.5,
    "market": -7,
    "label": "SF -7",
-   "lockedAt": "2026-12-06T16:31:43.969Z"
+   "lockedAt": "2026-12-06T16:31:43.969Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "SF 33, NYG 23"
   },
   {
    "id": "401873101",
