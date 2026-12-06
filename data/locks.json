@@ -444,7 +444,7 @@
    "total_play": false,
    "spread": -16.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T17:46:40.757Z",
+   "lockedAt": "2026-12-06T18:01:37.457Z",
    "provisional": true
   },
   "401873104": {
@@ -465,7 +465,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-06T17:46:40.757Z",
+   "lockedAt": "2026-12-06T18:01:37.457Z",
    "provisional": true
   },
   "401873105": {
@@ -486,7 +486,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T17:46:40.757Z",
+   "lockedAt": "2026-12-06T18:01:37.457Z",
    "provisional": true
   },
   "401873106": {
@@ -507,7 +507,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-06T17:46:40.757Z",
+   "lockedAt": "2026-12-06T18:01:37.457Z",
    "provisional": true
   },
   "401873107": {
@@ -528,7 +528,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T17:46:40.757Z",
+   "lockedAt": "2026-12-06T18:01:37.457Z",
    "provisional": true
   },
   "401874049": {
@@ -1941,7 +1941,7 @@
     "line": "Bryce Young under 1.5 pass TDs",
     "hitPct": 70,
     "why": "We project Bryce Young for 1.1 pass TDs against a line of 1.5. Our checked chance on the under is 70%; the books' own chance is 69%. At -230 (BetRivers) that is 0.6% better than the price. MIN is a tough defense here: it allows the 2nd-fewest pass TDs to QBs (0.8 a game; league average 1.5). The under hit in 3 of his last 8 games at this line.",
-    "label": "Best of Sunday's 11 games",
+    "label": "Best of Sunday's 4 games",
     "result": null,
     "final": null,
     "resultWhy": "",
@@ -1959,12 +1959,12 @@
     "ours": "MIN -6.7 · total 43.6",
     "score": "CAR 18.5 – MIN 25.1",
     "market": "MIN -7.0 · total 44.5",
-    "lockedAt": "2026-12-06T17:46:40.830Z",
+    "lockedAt": "2026-12-06T18:01:37.499Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-06T21:25Z",
     "big": true,
-    "savedAt": 1796579200830
+    "savedAt": 1796580097499
    }
   ],
   "cfb": [
@@ -3121,7 +3121,7 @@
    }
   ]
  },
- "updated": "2026-12-06T17:46:40.757Z",
+ "updated": "2026-12-06T18:01:37.457Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3921,7 +3921,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T17:46:40.757Z",
+      "at": "2026-12-06T18:01:37.457Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -3955,7 +3955,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T17:46:40.757Z",
+      "at": "2026-12-06T18:01:37.457Z",
       "line": 84.5,
       "price": -114,
       "book": "DraftKings",
@@ -15424,6 +15424,113 @@
    "market": -6,
    "label": "TB -6",
    "lockedAt": "2026-12-06T16:31:43.969Z"
+  }
+ ],
+ "q1": [
+  {
+   "id": "401873103",
+   "league": "nfl",
+   "week": 13,
+   "game": "MIA @ DEN",
+   "kick": "2026-12-06T21:05Z",
+   "spread": -16.5,
+   "total": 36.5,
+   "side": "home",
+   "team": "DEN",
+   "sideP": 0.7522,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5945,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "provisional": true
+  },
+  {
+   "id": "401873104",
+   "league": "nfl",
+   "week": 13,
+   "game": "PHI @ ARI",
+   "kick": "2026-12-06T21:05Z",
+   "spread": 3.5,
+   "total": 38.5,
+   "side": "away",
+   "team": "PHI",
+   "sideP": 0.5586,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5824,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "provisional": true
+  },
+  {
+   "id": "401873106",
+   "league": "nfl",
+   "week": 13,
+   "game": "CAR @ MIN",
+   "kick": "2026-12-06T21:25Z",
+   "spread": -7,
+   "total": 44.5,
+   "side": "home",
+   "team": "MIN",
+   "sideP": 0.6156,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5455,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "provisional": true
+  },
+  {
+   "id": "401873105",
+   "league": "nfl",
+   "week": 13,
+   "game": "BUF @ NE",
+   "kick": "2026-12-06T21:25Z",
+   "spread": 8.5,
+   "total": 44.5,
+   "side": "away",
+   "team": "BUF",
+   "sideP": 0.6392,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5455,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "provisional": true
+  },
+  {
+   "id": "401873107",
+   "league": "nfl",
+   "week": 13,
+   "game": "HOU @ PIT",
+   "kick": "2026-12-07T01:20Z",
+   "spread": 2.5,
+   "total": 36.5,
+   "side": "away",
+   "team": "HOU",
+   "sideP": 0.542,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5945,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "provisional": true
   }
  ]
 }
