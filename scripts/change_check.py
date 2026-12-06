@@ -21,7 +21,7 @@ from playwright.async_api import async_playwright
 ROOT = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]).resolve()
 HOST = "https://peyton2407-maker.github.io"
 OUT = ROOT / "check-out"
-VIEWS = ["home", "card", "nflpotd", "potd", "ladder", "nfl", "prime", "props", "tds", "value", "live", "charts", "nflwx", "nflinj",
+VIEWS = ["home", "card", "nflpotd", "potd", "ladder", "q1", "nfl", "prime", "props", "tds", "value", "live", "charts", "nflwx", "nflinj",
          "cfb", "cfbpicks", "cfbwx", "cfbinj", "all", "score", "history", "season", "ratings", "bets", "builder", "parlay", "calc", "create"]
 # words in the page text that mean a number or field didn't fill in
 LEAK = re.compile(r"\bNaN\b|\bundefined\b|\[object Object\]|\bInfinity\b")

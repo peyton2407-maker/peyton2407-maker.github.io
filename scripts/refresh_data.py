@@ -33,6 +33,7 @@ from playwright.async_api import async_playwright
 ROOT = Path(__file__).resolve().parents[1]
 SNAP = ROOT / "data" / "snapshot.json"
 RESULTS = ROOT / "data" / "week-results.json"
+HIST = ROOT / "data" / "line-history.json"
 STATUS = ROOT / "data" / "refresh-status.json"
 DEPTH = ROOT / "data" / "nfl-depth.json"
 DEPTH_URL = "https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/teams/{id}/depthcharts"
@@ -218,6 +219,52 @@ def pulled_off_board(old, gid, now_iso):
     return not any(r.get("sp") is not None or r.get("tot") is not None for r in rows.values())
 
 
+def is_tbd(team):
+    t = team or {}
+    return str(t.get("id") or "").startswith("-") or str(t.get("abbr") or "").upper() in ("", "TBD", "TBA")
+
+
+def save_line_history(snap, now):
+    """data/line-history.json from ESPN's lines, for the movement charts and closing lines, while
+    books.py's feed is down (it has returned 404 since Nov 10, 2026). Stays out of the way when that
+    feed saved the game in the last 3 hours. Opening lines are left alone: the model reads those."""
+    try:
+        hist = json.loads(HIST.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        hist = {}
+    try:
+        fed = json.loads((ROOT / "data" / "books.json").read_text()).get("updated", "")
+        if now - datetime.fromisoformat(fed.replace("Z", "+00:00")) < timedelta(hours=3):
+            return
+    except (FileNotFoundError, ValueError):
+        pass
+
+    def num(v):
+        try:
+            return float(str(v).replace("+", ""))
+        except ValueError:
+            return None
+    games, t = hist.get("games") or {}, int(now.timestamp() // 60)
+    kick = {}
+    for g in snap.get("games") or []:
+        try:
+            k = datetime.fromisoformat(str(g.get("date")).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        gid, o = str(g["id"]), g.get("odds") or {}
+        kick[gid] = k
+        if g.get("completed") or not (now < k < now + timedelta(days=8)) or o.get("home_spread") is None:
+            continue
+        row = [t, o["home_spread"], o.get("total"), num(o.get("home_ml")), num(o.get("away_ml"))]
+        pts = games.setdefault(gid, [])
+        if not pts or pts[-1][1:] != row[1:] or t - pts[-1][0] >= 12 * 60:
+            pts.append(row)
+    games = {gid: p for gid, p in games.items() if gid in kick and kick[gid] > now - timedelta(days=2)}
+    HIST.write_text(json.dumps({"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                "fields": ["minute", "home_spread", "total", "home_ml", "away_ml"],
+                                "games": games}, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def merge(snap, results, parsed, nfl_w, cfb_w, now_iso):
     changes = []
     games = snap.get("games", [])
@@ -264,6 +311,14 @@ def merge(snap, results, parsed, nfl_w, cfb_w, now_iso):
             added += 1
             continue
         before = json.dumps(old, sort_keys=True)
+        if any(is_tbd(old.get(s)) and not is_tbd(g.get(s)) for s in ("home", "away")):
+            # ESPN has named a team that was "TBD" when the game was first saved
+            for s in ("home", "away"):
+                old[s] = {**(old.get(s) or {}), **g[s]}
+            for k in ("name", "short_name", "venue", "city", "state", "country", "neutral", "indoor", "notes"):
+                if g.get(k) not in (None, ""):
+                    old[k] = g[k]
+            changes.append(f"teams named: {old.get('short_name') or gid}")
         for k in LIVE_FIELDS:
             if g.get(k) not in (None, "", []):
                 old[k] = g[k]
@@ -271,6 +326,8 @@ def merge(snap, results, parsed, nfl_w, cfb_w, now_iso):
             for k in TEAM_FIELDS:
                 if k in g.get(side, {}):
                     old.setdefault(side, {})[k] = g[side][k]
+            if g.get(side, {}).get("q1") is not None:  # 1st-quarter points, for the 1st quarter record
+                old[side]["q1"] = g[side]["q1"]
         o = g.get("odds") or {}
         if o.get("home_spread") is not None or o.get("total") is not None:
             old["odds"] = {**(old.get("odds") or {}), **{k: v for k, v in o.items() if v is not None}}
@@ -361,6 +418,11 @@ def main():
             if strip(old) != strip({"teams": depth}):
                 DEPTH.write_text(json.dumps({"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "teams": depth}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
                 changes.append(f"depth charts for {len(depth)} teams")
+    if not args.dry_run:
+        try:
+            save_line_history(snap, now)
+        except Exception as e:  # never blocks the refresh
+            print(f"line history: {e}")
     if not changes:
         print("No changes.")
         return 0
