@@ -444,7 +444,7 @@
    "total_play": false,
    "spread": -16.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "lockedAt": "2026-12-06T18:16:45.407Z",
    "provisional": true
   },
   "401873104": {
@@ -465,7 +465,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "lockedAt": "2026-12-06T18:16:45.407Z",
    "provisional": true
   },
   "401873105": {
@@ -486,7 +486,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "lockedAt": "2026-12-06T18:16:45.407Z",
    "provisional": true
   },
   "401873106": {
@@ -507,7 +507,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "lockedAt": "2026-12-06T18:16:45.407Z",
    "provisional": true
   },
   "401873107": {
@@ -528,7 +528,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T18:01:37.457Z",
+   "lockedAt": "2026-12-06T18:16:45.407Z",
    "provisional": true
   },
   "401874049": {
@@ -1935,36 +1935,36 @@
     "week": 13,
     "day": "2026-12-06",
     "league": "nfl",
-    "id": "401873106",
-    "game": "CAR @ MIN",
+    "id": "401873105",
+    "game": "BUF @ NE",
     "kind": "Player prop",
-    "line": "Bryce Young under 1.5 pass TDs",
-    "hitPct": 70,
-    "why": "We project Bryce Young for 1.1 pass TDs against a line of 1.5. Our checked chance on the under is 70%; the books' own chance is 69%. At -230 (BetRivers) that is 0.6% better than the price. MIN is a tough defense here: it allows the 2nd-fewest pass TDs to QBs (0.8 a game; league average 1.5). The under hit in 3 of his last 8 games at this line.",
+    "line": "James Cook III under 1.5 receptions",
+    "hitPct": 64,
+    "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 64%; the books' own chance is 60%. At -165 (BetMGM) that is 2.5% better than the price. NE is middle of the pack here: 14th of 32 in receptions allowed to RBs (4.2 a game; league average 4.4). The under hit in 4 of his last 8 games at this line.",
     "label": "Best of Sunday's 4 games",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 0.25,
+    "units": 1,
     "prop": {
-     "pid": "4685720",
-     "name": "Bryce Young",
-     "stat": "pass_td",
+     "pid": "4379399",
+     "name": "James Cook III",
+     "stat": "rec",
      "side": "under",
      "line": 1.5
     },
-    "price": -230,
-    "book": "BetRivers",
-    "ev": 0.006,
-    "ours": "MIN -6.7 · total 43.6",
-    "score": "CAR 18.5 – MIN 25.1",
-    "market": "MIN -7.0 · total 44.5",
-    "lockedAt": "2026-12-06T18:01:37.499Z",
+    "price": -165,
+    "book": "BetMGM",
+    "ev": 0.025,
+    "ours": "BUF -8.4 · total 44.5",
+    "score": "BUF 26.5 – NE 18.0",
+    "market": "BUF -8.5 · total 44.5",
+    "lockedAt": "2026-12-06T18:16:45.458Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-06T21:25Z",
     "big": true,
-    "savedAt": 1796580097499
+    "savedAt": 1796581005458
    }
   ],
   "cfb": [
@@ -3121,7 +3121,7 @@
    }
   ]
  },
- "updated": "2026-12-06T18:01:37.457Z",
+ "updated": "2026-12-06T18:16:45.407Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3921,7 +3921,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T18:01:37.457Z",
+      "at": "2026-12-06T18:16:45.407Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -3955,7 +3955,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T18:01:37.457Z",
+      "at": "2026-12-06T18:16:45.407Z",
       "line": 84.5,
       "price": -114,
       "book": "DraftKings",
@@ -10245,13 +10245,13 @@
    "opp": "MIN",
    "game": "CAR @ MIN",
    "kick": "2026-12-06T21:25Z",
-   "price": -117,
+   "price": -115,
    "book": "BetRivers",
-   "books": 5,
+   "books": 6,
    "ours": 0.5346,
-   "mkt": 0.5064,
+   "mkt": 0.5096,
    "win": 0.5441,
-   "ev": 0.0091,
+   "ev": 0.0172,
    "rule": "likely",
    "result": null,
    "final": null,
