@@ -234,17 +234,17 @@
    "home": "NYG",
    "away": "SF",
    "date": "2026-12-06T18:00Z",
-   "pick": "NO PLAY",
-   "pick_line": null,
+   "pick": "SF",
+   "pick_line": "SF -7.0",
    "total_pick": "OVER 47.5",
    "side_play": false,
-   "our_margin": -7.51,
+   "our_margin": -7.16,
    "our_total": 48.2,
    "confidence": null,
    "total_play": false,
-   "spread": 7.5,
+   "spread": 7,
    "total": 47.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873096": {
@@ -290,7 +290,7 @@
    "total_play": false,
    "spread": 7,
    "total": 39.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873098": {
@@ -311,7 +311,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 53.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873099": {
@@ -332,7 +332,7 @@
    "total_play": false,
    "spread": 6,
    "total": 43.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873100": {
@@ -353,7 +353,7 @@
    "total_play": false,
    "spread": -3,
    "total": 42.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873101": {
@@ -365,16 +365,16 @@
    "away": "LAC",
    "date": "2026-12-06T18:00Z",
    "pick": "TB",
-   "pick_line": "TB -5.5",
+   "pick_line": "TB -6.0",
    "total_pick": "UNDER 41.5",
    "side_play": false,
-   "our_margin": 6.08,
+   "our_margin": 6.43,
    "our_total": 40.8,
    "confidence": null,
    "total_play": false,
-   "spread": -5.5,
+   "spread": -6,
    "total": 41.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873102": {
@@ -395,7 +395,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 42.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873103": {
@@ -406,17 +406,17 @@
    "home": "DEN",
    "away": "MIA",
    "date": "2026-12-06T21:05Z",
-   "pick": "DEN",
-   "pick_line": "DEN -16.5",
+   "pick": "MIA",
+   "pick_line": "MIA +17.5",
    "total_pick": "UNDER 36.5",
    "side_play": false,
-   "our_margin": 16.6,
+   "our_margin": 17.3,
    "our_total": 35.9,
    "confidence": null,
    "total_play": false,
-   "spread": -16.5,
+   "spread": -17.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873104": {
@@ -437,7 +437,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873105": {
@@ -458,7 +458,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 44.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401873106": {
@@ -479,7 +479,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-06T12:46:52.931Z",
+   "lockedAt": "2026-12-06T13:02:09.370Z",
    "provisional": true
   },
   "401874049": {
@@ -1910,12 +1910,12 @@
     "ours": "PHI -2.8 · total 38.4",
     "score": "PHI 20.6 – ARI 17.8",
     "market": "PHI -3.5 · total 38.5",
-    "lockedAt": "2026-12-06T12:46:52.985Z",
+    "lockedAt": "2026-12-06T13:02:09.422Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-06T21:05Z",
     "big": true,
-    "savedAt": 1796561212985
+    "savedAt": 1796562129422
    }
   ],
   "cfb": [
@@ -3072,7 +3072,7 @@
    }
   ]
  },
- "updated": "2026-12-06T12:46:52.931Z",
+ "updated": "2026-12-06T13:02:09.370Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3808,9 +3808,9 @@
    "size": 0.5,
    "american": 573,
    "dec": 6.7262,
-   "chance": 0.1676,
+   "chance": 0.1673,
    "breakEven": 0.1487,
-   "ev": 0.1273,
+   "ev": 0.125,
    "firstKick": "2026-12-06T18:00:00.000Z",
    "legs": [
     {
@@ -3823,9 +3823,9 @@
      "kick": "2026-12-07T01:20Z",
      "price": -111,
      "line": 60.5,
-     "win": 0.5507,
+     "win": 0.5496,
      "bookWin": 0.494,
-     "value": 0.0468,
+     "value": 0.0446,
      "cat": "prop",
      "why": "We project 56 rush yds against 60.5; our checked chance on the under is 56%, the books' 49%. HOU is middle of the pack here: 13th of 32 in rush yds allowed to RBs (87 a game; league average 94).",
      "alt": null,
@@ -3893,7 +3893,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-06T12:46:52.931Z"
+   "lockedAt": "2026-12-06T13:02:09.370Z"
   }
  ],
  "teasers": [
@@ -4442,22 +4442,6 @@
    "total": 43.5,
    "result": "HIT",
    "final": "KC 17, LAR 10"
-  },
-  {
-   "id": "401873095|sp|away",
-   "gid": "401873095",
-   "team": "SF",
-   "side": "away",
-   "game": "SF @ NYG",
-   "kick": "2026-12-06T18:00Z",
-   "from": -7.5,
-   "to": -1.5,
-   "book": null,
-   "win": 0.7428,
-   "bookWin": 0.7428,
-   "total": 47.5,
-   "result": null,
-   "final": null
   },
   {
    "id": "401873105|sp|away",
@@ -9136,28 +9120,6 @@
    "units": null
   },
   {
-   "id": "401873095|sp|home",
-   "gid": "401873095",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "NYG +1.5",
-   "game": "SF @ NYG",
-   "kick": "2026-12-06T18:00Z",
-   "line": 1.5,
-   "mainLine": 7.5,
-   "price": 275,
-   "book": "BetRivers",
-   "win": 0.2771,
-   "mwin": 0.2771,
-   "ev": 0.039,
-   "mev": 0.039,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873097|tot|under",
    "gid": "401873097",
    "league": "nfl",
@@ -9262,28 +9224,6 @@
    "mwin": 0.2576,
    "ev": 0.0307,
    "mev": -0.0184,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873101|sp|home",
-   "gid": "401873101",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "TB -14",
-   "game": "LAC @ TB",
-   "kick": "2026-12-06T18:00Z",
-   "line": -14,
-   "mainLine": -5.5,
-   "price": 300,
-   "book": "BetRivers",
-   "win": 0.2525,
-   "mwin": 0.2394,
-   "ev": 0.0502,
-   "mev": -0.0029,
    "src": "proj",
    "result": null,
    "final": null,
