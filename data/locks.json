@@ -244,7 +244,7 @@
    "total_play": false,
    "spread": 7.5,
    "total": 47.5,
-   "lockedAt": "2026-12-06T06:17:06.407Z",
+   "lockedAt": "2026-12-06T07:17:00.450Z",
    "provisional": true
   },
   "401873096": {
@@ -285,12 +285,12 @@
    "total_pick": "OVER 40.5",
    "side_play": false,
    "our_margin": -7.98,
-   "our_total": 41.7,
+   "our_total": 40.6,
    "confidence": null,
    "total_play": false,
    "spread": 7,
    "total": 40.5,
-   "lockedAt": "2026-12-06T06:17:06.407Z",
+   "lockedAt": "2026-12-06T07:17:00.450Z",
    "provisional": true
   },
   "401873098": {
@@ -311,7 +311,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 53.5,
-   "lockedAt": "2026-12-06T06:17:06.407Z",
+   "lockedAt": "2026-12-06T07:17:00.450Z",
    "provisional": true
   },
   "401873099": {
@@ -332,7 +332,7 @@
    "total_play": false,
    "spread": 5.5,
    "total": 43.5,
-   "lockedAt": "2026-12-06T06:17:06.407Z",
+   "lockedAt": "2026-12-06T07:17:00.450Z",
    "provisional": true
   },
   "401873100": {
@@ -353,7 +353,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-06T06:17:06.407Z",
+   "lockedAt": "2026-12-06T07:17:00.450Z",
    "provisional": true
   },
   "401873101": {
@@ -374,7 +374,7 @@
    "total_play": false,
    "spread": -6,
    "total": 41.5,
-   "lockedAt": "2026-12-06T06:17:06.407Z",
+   "lockedAt": "2026-12-06T07:17:00.450Z",
    "provisional": true
   },
   "401873102": {
@@ -395,7 +395,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 42.5,
-   "lockedAt": "2026-12-06T06:17:06.407Z",
+   "lockedAt": "2026-12-06T07:17:00.450Z",
    "provisional": true
   },
   "401874049": {
@@ -2952,7 +2952,7 @@
    }
   ]
  },
- "updated": "2026-12-06T06:17:06.407Z",
+ "updated": "2026-12-06T07:17:00.450Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3773,7 +3773,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-06T06:17:06.407Z"
+   "lockedAt": "2026-12-06T07:17:00.450Z"
   }
  ],
  "teasers": [
@@ -9004,13 +9004,13 @@
    "kick": "2026-12-06T18:00Z",
    "line": -4,
    "mainLine": 3,
-   "price": 275,
+   "price": 280,
    "book": "ESPN BET",
-   "win": 0.2709,
-   "mwin": 0.2583,
-   "ev": 0.0396,
-   "mev": -0.0081,
-   "src": "proj",
+   "win": 0.2724,
+   "mwin": 0.2598,
+   "ev": 0.0585,
+   "mev": 0.0102,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -9028,32 +9028,76 @@
    "mainLine": 7.5,
    "price": 275,
    "book": "BetRivers",
-   "win": 0.2967,
-   "mwin": 0.2807,
-   "ev": 0.1128,
-   "mev": 0.0526,
+   "win": 0.295,
+   "mwin": 0.2789,
+   "ev": 0.1062,
+   "mev": 0.046,
    "src": "mkt",
    "result": null,
    "final": null,
    "units": null
   },
   {
-   "id": "401873100|tot|under",
-   "gid": "401873100",
+   "id": "401873102|tot|under",
+   "gid": "401873102",
    "league": "nfl",
    "kind": "tot",
    "side": "under",
-   "label": "Under 36.5",
-   "game": "JAX @ CHI",
+   "label": "Under 35.5",
+   "game": "WSH @ TEN",
    "kick": "2026-12-06T18:00Z",
-   "line": 36.5,
-   "mainLine": 43.5,
+   "line": 35.5,
+   "mainLine": 42.5,
    "price": 240,
    "book": "ESPN BET",
-   "win": 0.3086,
-   "mwin": 0.3075,
-   "ev": 0.0493,
-   "mev": 0.0455,
+   "win": 0.3096,
+   "mwin": 0.304,
+   "ev": 0.0527,
+   "mev": 0.0334,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873097|tot|under",
+   "gid": "401873097",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 32.5",
+   "game": "CIN @ CLE",
+   "kick": "2026-12-06T18:00Z",
+   "line": 32.5,
+   "mainLine": 40.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2739,
+   "mwin": 0.2744,
+   "ev": 0.0407,
+   "mev": 0.0427,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873101|tot|under",
+   "gid": "401873101",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 35.5",
+   "game": "LAC @ TB",
+   "kick": "2026-12-06T18:00Z",
+   "line": 35.5,
+   "mainLine": 41.5,
+   "price": 225,
+   "book": "ESPN BET",
+   "win": 0.3174,
+   "mwin": 0.3109,
+   "ev": 0.0314,
+   "mev": 0.0104,
    "src": "mkt",
    "result": null,
    "final": null,
