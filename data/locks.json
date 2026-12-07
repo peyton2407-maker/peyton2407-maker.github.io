@@ -3213,7 +3213,7 @@
    }
   ]
  },
- "updated": "2026-12-07T00:01:48.469Z",
+ "updated": "2026-12-07T00:16:23.913Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4015,7 +4015,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-07T00:01:48.469Z",
+      "at": "2026-12-07T00:16:23.913Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -9394,28 +9394,6 @@
    "mwin": 0.336,
    "ev": 0.042,
    "mev": 0.0415,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873107|sp|home",
-   "gid": "401873107",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "PIT -6.5",
-   "game": "HOU @ PIT",
-   "kick": "2026-12-07T01:20Z",
-   "line": -6.5,
-   "mainLine": 2.5,
-   "price": 280,
-   "book": "Fanatics",
-   "win": 0.2731,
-   "mwin": 0.2659,
-   "ev": 0.0378,
-   "mev": 0.0103,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -15510,7 +15488,10 @@
    "ours": -17.2,
    "market": -16.5,
    "label": "DEN -17",
-   "lockedAt": "2026-12-06T19:46:48.471Z"
+   "lockedAt": "2026-12-06T19:46:48.471Z",
+   "result": "HIT",
+   "units": 0.9804,
+   "final": "MIA 10, DEN 41"
   },
   {
    "id": "401873104",
@@ -15526,7 +15507,10 @@
    "ours": 2.6,
    "market": 3.5,
    "label": "ARI +4",
-   "lockedAt": "2026-12-06T19:46:48.471Z"
+   "lockedAt": "2026-12-06T19:46:48.471Z",
+   "result": "HIT",
+   "units": 0.9524,
+   "final": "PHI 38, ARI 39"
   },
   {
    "id": "401873106",
