@@ -178,6 +178,29 @@ def main():
                         chances[str(t)] = round(top, 4)
                     out.append({"gid": str(g["id"]), "pid": w["espn"], "name": w["name"], "pos": w["pos"], "team": team, "opp": opp, "stat": st, "n": n, "avg": round(qm, 1),
                                 "last": [round(e["q1"][st]) for _, e in L], "p": chances, "hits": hits, "def": rank, "defq": rank_q, "defn": len(n_def)})
+    # the season form behind prop overs (formOver in index.html): each player's full-game numbers this
+    # season and what his next opponent allows. Coefficients fit on 2020-2025
+    # (prop_form_model.json). Against 1,147 graded 2026 props it added nothing to unders; overs it
+    # agreed with by 5+ points went 78-60 and the rest 107-131.
+    form = {}
+    for g in nfl:
+        try:
+            k = datetime.fromisoformat(str(g["date"]).replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if not (now < k < now + timedelta(days=8)):
+            continue
+        for side, other in (("home", "away"), ("away", "home")):
+            team, opp = g[side]["abbr"], g[other]["abbr"]
+            for pid, L in hist.items():
+                w = who.get(pid)
+                if not w or w["team"] != team or not w["espn"] or len(L) < 4:
+                    continue
+                for st in ("rec", "rec_yds", "rush_yds"):
+                    if w["pos"] not in POS_OF[st]:
+                        continue
+                    f = defense(opp, w["pos"], st)[1]
+                    form[f"{g['id']}|{w['espn']}|{st}"] = {"x": [round(e["full"][st]) for _, e in L], "v": [round(e["full"][VOL[st]]) for _, e in L], "d": round(min(2.0, max(0.5, f)), 3), "h": side == "home"}
     # what happened, for grading: every listed stat in the last three weeks' games. A player with no
     # target, carry or pass all game isn't in here, and his pick is void.
     newest = max((games[k]["week"] for k in done), default=0)
@@ -192,7 +215,7 @@ def main():
         w = who.get(pid)
         if gid in done and eid in graded_games and w and w["espn"]:
             results[f"{eid}|{w['espn']}"] = [round(e["q1"][s]) for s in ("rec", "rec_yds", "rush_yds", "pass_yds")]
-    OUT.write_text(json.dumps({"at": now.strftime("%Y-%m-%dT%H:%MZ"), "through_week": newest, "players": out, "done": sorted(graded_games), "results": results}, separators=(",", ":")), encoding="utf-8")
+    OUT.write_text(json.dumps({"at": now.strftime("%Y-%m-%dT%H:%MZ"), "through_week": newest, "players": out, "form": form, "coef": json.loads((ROOT / "scripts" / "prop_form_model.json").read_text())["coef"], "done": sorted(graded_games), "results": results}, separators=(",", ":")), encoding="utf-8")
     print(f"1st quarter props: {len(out)} player lines in {len({x['gid'] for x in out})} games, {len(results)} results")
     return 0
 

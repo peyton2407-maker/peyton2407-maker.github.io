@@ -284,6 +284,17 @@ def system_lanes(graded, locks):
 
     def u(hit, price):
         return dec(price) - 1 if hit else -1.0
+    seed = set(json.loads((ROOT / "scripts" / "prop_form_seed.json").read_text()))
+
+    def agreed(x):
+        # an over counts in its lane only when the season form agreed by 5+ points ("form" is saved with
+        # the pick from Dec 7, 2026; the seed is the same test run on every week before that)
+        if x.get("form") is not None:
+            return float(x["form"]) - float(x["books"]) > 0.05
+        return f"{x.get('gid')}|{x.get('pid')}|{x.get('stat')}" in seed
+
+    def lane(side, stat):
+        return [u(x["result"]["out"] == "win", x["price"]) for x in graded if x.get("take") == side and x.get("stat") == stat and x.get("price") and (side == "under" or agreed(x))]
     props = lambda side: [u(x["result"]["out"] == "win", x["price"]) for x in graded if x.get("take") == side and x.get("price")]
     res = lambda rows: [u(x["result"] == "HIT", x.get("price") or -110) for x in rows if x.get("result") in ("HIT", "MISS")]
     cfb_u = {}
@@ -293,8 +304,14 @@ def system_lanes(graded, locks):
                 cfb_u[(x.get("id"), x.get("line"))] = x
     sides = locks.get("sides") or []
     lanes = [
-        ("under", "NFL prop unders", props("under")),
-        ("over", "NFL prop overs", props("over")),
+        ("under|rec", "Reception unders", lane("under", "rec")),
+        ("under|rush_yds", "Rushing yard unders", lane("under", "rush_yds")),
+        ("under|rec_yds", "Receiving yard unders", lane("under", "rec_yds")),
+        ("under|pass_td", "Passing TD unders", lane("under", "pass_td")),
+        ("under|pass_yds", "Passing yard unders", lane("under", "pass_yds")),
+        ("over|rec_yds", "Receiving yard overs", lane("over", "rec_yds")),
+        ("over|rec", "Reception overs", lane("over", "rec")),
+        ("over|rush_yds", "Rushing yard overs", lane("over", "rush_yds")),
         ("td", "Anytime touchdowns", res([x for x in locks.get("tdPicks") or [] if x.get("rule") == "likely"])),
         ("teaser", "6-point teasers", res(locks.get("teasers") or [])),
         ("side_nfl", "NFL spreads", res([x for x in sides if x.get("league") == "nfl"])),

@@ -9083,7 +9083,7 @@ const Q1P_MIN = 0.7, Q1P_MAX = 0.9, Q1P_PER = 3, Q1P_NG = 5;
 const Q1P_STATS = ["rec", "rec_yds", "rush_yds", "pass_yds"];
 const Q1P_LBL = { rec: "catches", rec_yds: "receiving yards", rush_yds: "rushing yards", pass_yds: "passing yards" };
 function loadQ1P() {
-  return pbFetchOnce("q1props", "/data/q1-props.json?t=" + Math.floor(Date.now() / 900000), (d) => { window.Q1P = d; if (view === "q1") renderQ1(); if (view === "q1parlay") renderQ1Parlay(); if (view === "home") renderHome(); });
+  return pbFetchOnce("q1props", "/data/q1-props.json?t=" + Math.floor(Date.now() / 900000), (d) => { window.Q1P = d; if (view === "props") renderProps(); if (view === "q1") renderQ1(); if (view === "q1parlay") renderQ1Parlay(); if (view === "home") renderHome(); });
 }
 function q1pLabel(stat, t) { return `${t}+ ${stat === "rec" && Number(t) === 1 ? "catch" : Q1P_LBL[stat]}`; }
 function q1pTag(g, name) {
@@ -9385,32 +9385,96 @@ function renderQ1Parlay() {
 // One card a day that takes every pick the same way (from Dec 7, 2026):
 //  1. Each kind of bet plays or sits on its own graded results (system_lanes in
 //     scripts/calibrate.py, refit daily). Nobody switches one by hand.
-//  2. Props: the checked chance has to beat the best price by 1%+, our number on the same side as
-//     the pick by no more than 15 points, no price shorter than -165, hit in half of his last
-//     games, not into the wrong defense.
+//  2. Props (propGoodSides): only kinds that are winning, the checked chance 1%+ over the best price
+//     at any book, no price shorter than -165, no player who is cold or facing the wrong defense. Unders
+//     hit in half of his last games; overs need the season form on their side.
 //  3. The five that beat their price by the most, one a game, a unit each. Up to three from each
 //     other kind that's playing.
 // Replayed on weeks 8-13, learning only from earlier weeks, rule 3 went 29-15 (+12.6u) at 5 a day
 // and +5% to +10% at other sizes. "Half of his last games" was chosen on those same weeks and the
 // defense rule wasn't in the replay, so the honest expectation is the low end.
-const SYS_START = "2026-12-07", SYS_PROPS = 5, SYS_OTHER = 3, SYS_MIN_EV = 0.01, SYS_MAX_LEAN = 0.154;
+const SYS_START = "2026-12-07", SYS_PROPS = 5, SYS_OTHER = 3, SYS_MIN_EV = 0.01;
 function sysLanes() { return (window.PB_CAL && window.PB_CAL.lanes) || []; }
 function sysOn(key) { return sysLanes().some((l) => l.key === key && l.on); }
 function sysRows() { return ((window.GG_LOCKS && window.GG_LOCKS.system) || []).filter(Boolean); }
-function sysPropPicks() {
+// The season form's chance a player goes over a line (scripts/q1_props.py): every game this season,
+// recent workload, the defense all season, the spread and total. Null without enough games.
+function formOver(p, stat, line) {
+  const Q = window.Q1P, f = Q && Q.form && Q.form[`${p.game_id}|${p.id}|${stat}`], c = Q && Q.coef && Q.coef[stat], g = pbGame(p.game_id);
+  if (!f || !c || !g || !g.odds || g.odds.home_spread == null || g.odds.total == null) return null;
+  const x = f.x, n = x.length, avg = (a) => a.reduce((t, v) => t + v, 0) / a.length, L = Number(line), pad = stat === "rec" ? 0.5 : 5;
+  if (n < 4) return null;
+  const m = avg(x), vm = avg(f.v), v4 = avg(f.v.slice(-4)), v2 = avg(f.v.slice(-2)), med = x.slice().sort((a, b) => a - b)[Math.floor(n / 2)];
+  const sd = Math.sqrt(avg(x.map((v) => (v - m) * (v - m)))), lg = (v) => Math.log(Math.max(0.1, v + pad) / (L + pad)), l5 = x.slice(-5);
+  const fav = Number(g.odds.home_spread) * (f.h ? -1 : 1);
+  const F = [lg(m), lg(avg(x.slice(-4))), lg(med), Math.log((v4 + 0.5) / (vm + 0.5)), Math.log((v2 + 0.5) / (v4 + 0.5)), Math.log(f.d), fav / 7, (Number(g.odds.total) - 45) / 5, f.h ? 1 : 0,
+    (x.filter((v) => v > L).length + 2) / (n + 4) - 0.5, (l5.filter((v) => v > L).length + 1) / (l5.length + 2) - 0.5, sd / (m + pad)];
+  return 1 / (1 + Math.exp(-(c[0] + F.reduce((t, v, k) => t + v * c[k + 1], 0))));
+}
+// Every prop worth a pick for a player (from Dec 7, 2026). Only kinds of prop that have won this
+// season (lanes: reception and rushing yard unders, receiving yard overs the season form backs), at
+// the best line and price any book has.
+const FORM_AGREE = 0.05;
+function propGoodSides(p) {
   const out = [];
-  if (!window.GAMELOGS || !window.PB_PROPS) return out;
-  nextPropRows().forEach((p) => {
-    const L = postedLean(p);
-    if (!L || L.fair == null || L.price == null || L.value == null) return;
-    const side = L.take.toLowerCase(), d = L.raw - L.fair;
-    if (!sysOn(side) || L.skip || L.defAgainst || d < 0 || d > SYS_MAX_LEAN || Number(L.price) < PROP_PRICE_MIN || !(L.value > SYS_MIN_EV)) return;
-    if (!L.hist || L.hist.hits == null || L.hist.hits / L.hist.n < PROP_HIST_MIN) return;
-    out.push({ key: `pp|${p.game_id}|${p.id}|${L.m.key}`, lane: side, gid: String(p.game_id), pid: String(p.id), stat: L.m.key, side, line: Number(L.line),
-      label: `${p.name} ${side} ${L.line} ${PICK_STAT_LBL[L.m.key] || L.m.key}`, game: p.game, opp: p.opp, kick: p.date, price: Number(L.price), book: L.book || null,
-      chance: +L.chance.toFixed(4), books: +L.fair.toFixed(4), ev: +L.value.toFixed(4), last: `${L.hist.hits} of ${L.hist.n}`, result: null, final: null, units: null });
+  if (!window.GAMELOGS) return out;
+  marketsFor(p).forEach((m) => {
+    if (!["under", "over"].some((s) => sysOn(s + "|" + m.key))) return;
+    const mk = propMarket(p, m.key);
+    if (!mk) return;
+    const over = ourChance(m.mean, mk.line, m.key, false), fairOver = Number.isFinite(over) ? propFairOver(m, mk, over) : null;
+    if (fairOver == null) return;
+    const offers = pbPropOffers(p.game_id, p.name, m.key);
+    ["under", "over"].forEach((side) => {
+      if (!sysOn(side + "|" + m.key)) return;
+      const under = side === "under", K = pbPropKeep(side, m.key);
+      if (!K.lift) return;
+      let best = null;
+      // the same bet at every book: the books' chance at each one's line, moved by our curve. Only
+      // lines close to the main one, where that move is small.
+      offers.filter((o) => o.side === side && Math.abs(o.line - mk.line) <= (m.key === "rec" ? 1 : Math.max(2, mk.line * 0.08))).forEach((o) => {
+        const ov = ourChance(m.mean, o.line, m.key, false), fo = Math.max(0.02, Math.min(0.98, fairOver + (ov - over)));
+        const fair = under ? 1 - fo : fo, raw = under ? 1 - ov : ov, d = raw - fair;
+        if (d < 0 || Number(o.odds) < PROP_PRICE_MIN) return;
+        const chance = pbPropChance(K, raw, fair), value = chance * pbDec(o.odds) - 1;
+        if (!best || value > best.value) best = { line: Number(o.line), price: Number(o.odds), book: o.book, fair, raw, chance, value };
+      });
+      if (!best || !(best.value > SYS_MIN_EV)) return;
+      const h = propColdHist(p, m.key, best.line, side), def = propDefense(p, m.key, side);
+      if (!h || h.hits == null || h.cold || h.n < PROP_MIN_PLAYED || (def && def.against)) return;
+      if (under && h.hits / h.n < PROP_HIST_MIN) return;
+      let form = null;
+      if (!under) {
+        const f = formOver(p, m.key, best.line);
+        if (f == null || f - best.fair <= FORM_AGREE) return;
+        form = f;
+      }
+      out.push({ key: `pp|${p.game_id}|${p.id}|${m.key}`, lane: side + "|" + m.key, gid: String(p.game_id), pid: String(p.id), stat: m.key, side, line: best.line,
+        label: `${p.name} ${side} ${best.line} ${PICK_STAT_LBL[m.key] || m.key}`, game: p.game, opp: p.opp, kick: p.date, price: best.price, book: best.book || null,
+        chance: +best.chance.toFixed(4), books: +best.fair.toFixed(4), ev: +best.value.toFixed(4), last: `${h.hits} of ${h.n}`, form: form != null ? +form.toFixed(4) : null,
+        mainLine: mk.line, def: def && def.helps ? def.text : "", result: null, final: null, units: null });
+    });
   });
-  return out;
+  return out.sort((a, b) => b.ev - a.ev);
+}
+function sysPropPicks() {
+  if (!window.GAMELOGS || !window.PB_PROPS) return [];
+  const out = [];
+  nextPropRows().forEach((p) => { const b = propGoodSides(p)[0]; if (b) out.push(b); });
+  return out.sort((a, b) => b.ev - a.ev);
+}
+// the top of the props page
+function propBestHtml() {
+  if (!sysLanes().length) pbFetchOnce("cal", "/data/calibration.json", (d) => { window.PB_CAL = d; if (view === "props") renderProps(); });
+  if (!window.Q1P) loadQ1P();
+  const all = sysPropPicks();
+  const first = all.map((x) => x.kick).sort()[0], rows = all.filter((x) => potdDayKey(x.kick) === potdDayKey(first)).slice(0, 8);
+  const rec = (k) => { const l = sysLanes().find((x) => x.key === k); return l ? `${l.name} are ${l.w}-${l.l} this season${/^over/.test(k) ? " when season form agrees" : ""}.` : ""; };
+  const on = sysLanes().filter((l) => l.on && l.key.includes("|")).map((l) => `${l.name.toLowerCase()} (${l.w}-${l.l})`);
+  return `<section class="q1-board pb-best"><h2>Best props</h2><p class="subn">Only the kinds of props that are winning: ${on.join(", ") || "none right now"}.</p>
+    ${rows.length ? `<div class="q1-grid">${rows.map((x) => `<article class="q1-card best"><div class="q1-top"><span>${pbEsc(x.game)} · ${q1Kick(x.kick)}</span><span>${Math.round(x.chance * 100)}%</span></div>
+      <div class="q1-pick"><b>${pbEsc(x.label)}</b><b class="pc">${pbAm(x.price)}</b><span class="subn">${pbEsc(x.book || "")}${x.line !== x.mainLine ? ` (most books have ${x.mainLine})` : ""}. The price needs ${Math.round(100 / pbDec(x.price))}%. Hit in ${x.last} lately. ${x.form != null ? `Season form gives it ${Math.round(x.form * 100)}%. ` : ""}${x.def ? pbEsc(x.def) + " " : ""}${rec(x.lane)}</span></div></article>`).join("")}</div>` : `<div class="empty">No prop clears the bar right now. Lines post about a day before each game.</div>`}
+    <h2>Every player</h2></section>`;
 }
 // picks other parts of the site already save; the System copies the pick and later its result
 function sysSources(out) {
@@ -9513,7 +9577,7 @@ function renderSystem() {
     ${lanes.length ? `<h3>What it's playing</h3><div class="sys-scroll"><table class="sys-lanes"><thead><tr><th>Bet</th><th>Status</th><th>Record</th><th>Units</th><th>Chance it's a winner</th></tr></thead><tbody>${lanes.map((l) => `<tr><td>${pbEsc(l.name)}</td><td class="${l.on ? "hit" : ""}">${l.on ? "Playing" : "Benched"}</td><td>${l.w}-${l.l}</td><td>${sysU(l.units)}</td><td>${Math.round(l.p * 100)}%</td></tr>`).join("")}</tbody></table></div>
       <p class="subn">A bet plays at 60% or better with 20 graded. These are the records the site has kept on each kind all along, updated every morning.</p>` : ""}
     ${done.length ? `<h3>Finished</h3>${grid(done.slice(0, 40))}` : ""}
-    <details><summary>How it picks</summary><p class="subn">For props it starts with the books' own odds and adds what that kind of bet has really won over them. It takes the five that beat their price by the most, one a game, nothing pricier than −165, and only if he's hit that side in at least half of his recent games. Up to three picks come from each other kind that's playing. Replayed on NFL weeks 8 to 13, learning only from the weeks before, the prop rules went 29-15. Part of that was tuned on those weeks, so expect less: winning 54% to 56% would be a good result, and losing weeks will happen.</p></details>`;
+    <details><summary>How it picks</summary><p class="subn">For props it starts with the books' own odds and adds what that kind of bet has really won over them. It only plays kinds that are winning, checks every book for the best line, and takes the five that beat their price by the most, one a game. Unders must have hit in at least half of his recent games. Overs need his full-season form and the defense on their side. Reception and rushing yard unders went 286-216 on weeks 6 to 13. They were chosen because they'd been winning, so expect less: 54% to 56% would be a good result, and losing weeks will happen.</p></details>`;
 }
 // ---- 1st quarter picks (NFL) ---------------------------------------------------------------
 // Two picks a game: the team ahead after one quarter (a tie refunds) and over/under 9.5 points.
@@ -13806,6 +13870,7 @@ function propProven(L) {
   // it's held on that scale, so the band means the same thing as the keep learns and moves
   const gap0 = L.raw != null && L.fair != null ? (L.raw - L.fair) * PROP_EDGE_KEEP : L.gap;
   return !!L && L.take === "Under" && !L.skip && !L.defAgainst && gap0 != null && gap0 >= 0 && gap0 <= PROP_EDGE_MAX
+    && (!sysLanes().some((l) => l.key.includes("|")) || !L.m || sysOn("under|" + L.m.key))   // a kind of under that's winning (Dec 7, 2026)
     && L.value > 0.005 && L.chance >= PROP_PICK_MIN && L.price != null && Number(L.price) >= PROP_PRICE_MIN
     && !(L.hist && L.hist.hits != null && L.hist.hits / L.hist.n < PROP_HIST_MIN);
 }
@@ -13954,6 +14019,7 @@ async function propRecordPicks() {
   try { if (typeof ensureWeekProps === "function") await ensureWeekProps(); } catch (e) {}
   try { if (typeof loadGamelogs === "function") await loadGamelogs(); } catch (e) {}
   try { pullDkLines.at = 0; await pullDkLines(); } catch (e) {}
+  try { await loadQ1P(); } catch (e) {}
   const now = Date.now();
   const lined = Object.keys(((window.PB_PROPS || {}).games) || {}).filter((gid) => {
     const g = (DATA.games || []).find((x) => String(x.id) === gid);
@@ -13962,7 +14028,9 @@ async function propRecordPicks() {
   const picks = nextPropRows().map((p) => {
     const L = postedLean(p);
     if (!L || L.price == null || L.fair == null || L.value == null) return null;
+    const form = L.take === "Over" ? formOver(p, L.m.key, L.line) : null;   // for the over lanes (calibrate.py)
     return {
+      ...(form != null ? { form: +form.toFixed(4) } : {}),
       gid: String(p.game_id), pid: String(p.id), name: p.name, pos: p.pos, team: p.team, opp: p.opp, kick: p.date, week: p.week,
       stat: L.m.key, take: L.take.toLowerCase(), line: L.line, price: L.price, book: L.book, mean: +Number(L.m.mean).toFixed(2),
       chance: +L.chance.toFixed(4), model: +L.raw.toFixed(4), books: +L.fair.toFixed(4), value: +L.value.toFixed(4),
@@ -14078,7 +14146,7 @@ function renderProps() {
       .sort((a, b) => String(a.date).localeCompare(String(b.date)))[0];
     return g ? `${g.short_name} lines post about a day before its ${fmt.when(g.date)} kickoff.` : "";
   })();
-  $("#propStats").innerHTML = `<p class="board-sum"><b>${rows.length}</b> players with a game coming · <b>${withLines}</b> with sportsbook lines · <b>${plus}</b> where our side beats the price. ${nextLines}</p>${propRecordHtml()}`;
+  $("#propStats").innerHTML = `${propBestHtml()}<p class="board-sum"><b>${rows.length}</b> players with a game coming · <b>${withLines}</b> with sportsbook lines · <b>${plus}</b> where our side beats the price. ${nextLines}</p>${propRecordHtml()}`;
   if (!shown.length) {
     const anyProps = (DATA.games || []).some((g) => g.league === "nfl" && !g.completed && (g.props || []).length);
     $("#propBoard").innerHTML = anyProps

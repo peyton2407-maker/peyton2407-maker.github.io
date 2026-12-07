@@ -295,21 +295,75 @@
  },
  "lanes": [
   {
-   "key": "under",
-   "name": "NFL prop unders",
-   "w": 458,
-   "l": 373,
-   "units": 38.81,
-   "p": 0.886,
+   "key": "under|rec",
+   "name": "Reception unders",
+   "w": 189,
+   "l": 146,
+   "units": 22.49,
+   "p": 0.827,
    "on": true
   },
   {
-   "key": "over",
-   "name": "NFL prop overs",
-   "w": 211,
-   "l": 209,
-   "units": -12.16,
-   "p": 0.258,
+   "key": "under|rush_yds",
+   "name": "Rushing yard unders",
+   "w": 97,
+   "l": 70,
+   "units": 16.93,
+   "p": 0.808,
+   "on": true
+  },
+  {
+   "key": "under|rec_yds",
+   "name": "Receiving yard unders",
+   "w": 135,
+   "l": 119,
+   "units": 2.06,
+   "p": 0.484,
+   "on": false
+  },
+  {
+   "key": "under|pass_td",
+   "name": "Passing TD unders",
+   "w": 34,
+   "l": 33,
+   "units": -0.35,
+   "p": 0.408,
+   "on": false
+  },
+  {
+   "key": "under|pass_yds",
+   "name": "Passing yard unders",
+   "w": 3,
+   "l": 5,
+   "units": -2.33,
+   "p": 0.323,
+   "on": false
+  },
+  {
+   "key": "over|rec_yds",
+   "name": "Receiving yard overs",
+   "w": 33,
+   "l": 13,
+   "units": 17.0,
+   "p": 0.892,
+   "on": true
+  },
+  {
+   "key": "over|rec",
+   "name": "Reception overs",
+   "w": 30,
+   "l": 31,
+   "units": -2.17,
+   "p": 0.36,
+   "on": false
+  },
+  {
+   "key": "over|rush_yds",
+   "name": "Rushing yard overs",
+   "w": 12,
+   "l": 9,
+   "units": 1.93,
+   "p": 0.471,
    "on": false
   },
   {
