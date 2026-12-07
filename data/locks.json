@@ -344,7 +344,7 @@
    "total_play": false,
    "spread": -6,
    "total": 51.5,
-   "lockedAt": "2026-12-07T15:18:12.709Z",
+   "lockedAt": "2026-12-07T16:16:58.177Z",
    "provisional": true
   }
  },
@@ -1870,12 +1870,12 @@
     "ours": "SEA -5.3 · total 50.3",
     "score": "DAL 22.5 – SEA 27.8",
     "market": "SEA -6.0 · total 51.5",
-    "lockedAt": "2026-12-07T15:18:12.736Z",
+    "lockedAt": "2026-12-07T16:16:58.212Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-08T01:15Z",
     "big": false,
-    "savedAt": 1796656692736
+    "savedAt": 1796660218212
    }
   ],
   "cfb": [
@@ -3032,7 +3032,7 @@
    }
   ]
  },
- "updated": "2026-12-07T15:18:12.709Z",
+ "updated": "2026-12-07T16:16:58.177Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9231,12 +9231,34 @@
    "kick": "2026-12-08T01:15Z",
    "line": 2.5,
    "mainLine": 6,
-   "price": 200,
-   "book": "FanDuel",
-   "win": 0.3484,
-   "mwin": 0.3414,
-   "ev": 0.0451,
-   "mev": 0.0242,
+   "price": 195,
+   "book": "ESPN BET",
+   "win": 0.3555,
+   "mwin": 0.3485,
+   "ev": 0.0487,
+   "mev": 0.0282,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873108|tot|under",
+   "gid": "401873108",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 43.5",
+   "game": "DAL @ SEA",
+   "kick": "2026-12-08T01:15Z",
+   "line": 43.5,
+   "mainLine": 51.5,
+   "price": 260,
+   "book": "ESPN BET",
+   "win": 0.2866,
+   "mwin": 0.2801,
+   "ev": 0.0319,
+   "mev": 0.0083,
    "src": "mkt",
    "result": null,
    "final": null,
