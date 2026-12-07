@@ -1273,11 +1273,13 @@ function crPickLadder(q) {
   const say = [];
   const dayName = potdDayName(row.firstKick || row.day);
   if (row.tier === "light") say.push(`No ticket on ${pbEsc(dayName)} cleared the Ladder's bar, so this is the light-day ticket: the closest to a fair price with no leg more than 5% under its price, tracked at half a unit for the record rather than a bet we'd push.`);
+  else if (row.teaser) say.push("Two small NFL underdogs on one 6-point teaser. Underdogs of +1.5 to +2.5 with a total of 49 or less have covered the teased line 79% of the time since 2015.");
   else say.push(`Of every 2- and 3-leg ticket from different games on ${pbEsc(dayName)}, this one had the most value at a single book${row.book ? " (" + pbEsc(row.book) + ")" : ""}. Each leg had to beat its own price by at least ${Math.round(LADDER_MIN_LEG * 100)}%, and the ticket had to hit at least ${Math.round(LADDER_MIN_CHANCE * 100)}% of the time.`);
   say.push(`The legs are in different games, so their chances multiply: ${legs.map((l) => pct(l.win)).join(" × ")} = <b>${pbPct(row.chance)}</b>. At ${pbAm(row.american)} the ticket needs ${pbPct(row.breakEven)}, so it was ${(row.ev >= 0 ? "+" : "−") + Math.abs(row.ev * 100).toFixed(1)}% value when it was ${row.locked ? "locked" : "picked"}.`);
   const legCards = legs.map((l) => {
     const started = Date.parse(l.kick) <= Date.now();
     const now = started ? null : crPickNow(l.id, l.line, row.book);
+    if (l.teaser) return `<li data-id="${pbEsc(String(l.game_id))}"><b>${pbEsc(l.label)}</b> · teased from ${pbLine(l.from)} · ${pbEsc(l.game || "")}<br><span>${l.result ? `<b>${l.result === "HIT" ? "Hit" : l.result === "MISS" ? "Missed" : "Pushed"}</b>${l.final ? " · " + pbEsc(l.final) : ""}` : "Underdogs like this have covered the teased line 79% of the time since 2015."}</span></li>`;
     const lines = [`<b>${pbEsc(l.label)}</b> ${pbAm(l.price)} · ${pbEsc(l.game || "")} · ${LADDER_CAT[l.cat] || ""}`,
       `<span>What the model saw: our checked chance ${pct(l.win)}, the books' ${pct(l.bookWin)}, so ${pbAm(l.price)} was ${(l.value >= 0 ? "+" : "−") + Math.abs(l.value * 100).toFixed(1)}% value.${l.why && !/checked chance/.test(l.why) ? " " + l.why : ""}</span>`];
     if (l.alt) lines.push(`<span class="alt-note">Taken at an alternate line: ${pbEsc(l.alt.label)} ${pbAm(l.alt.price)} was the pick, and this book's ${pbEsc(l.label)} was the same bet worth more.</span>`);
@@ -1298,7 +1300,7 @@ function crPickLadder(q) {
     ${res}
     <div class="lbl">Leg by leg</div>
     <ul class="parlay-legs cr-pick-legs">${legCards}</ul>
-    ${!row.result ? `<button type="button" class="ready-open" data-openpb="${pbEsc(legs.map((l) => l.alt ? l.id + "@" + l.line + "@" + (row.book || "") : l.id).join("~"))}">Open in parlay builder</button>` : ""}
+    ${!row.result && !row.teaser ? `<button type="button" class="ready-open" data-openpb="${pbEsc(legs.map((l) => l.alt ? l.id + "@" + l.line + "@" + (row.book || "") : l.id).join("~"))}">Open in parlay builder</button>` : ""}
     <button type="button" class="cr-link" data-crgo="ladder">See the Ladder page</button>
   </article>`;
 }

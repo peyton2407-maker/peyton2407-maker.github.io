@@ -104,9 +104,9 @@ def run(old, new):
         if not r:
             continue
         was = b.get(r.get("key")) or {}
-        legs = "\n".join(f"• {l.get('label')} {am(l.get('price'))} ({l.get('game')}, {when(l.get('kick'))})" for l in r.get("legs") or [])
+        legs = "\n".join(f"• {l.get('label')} {'(teaser)' if l.get('teaser') else am(l.get('price'))} ({l.get('game')}, {when(l.get('kick'))})" for l in r.get("legs") or [])
         tier = " · light day, ½u" if r.get("tier") == "light" else ""
-        head = f"{r.get('n')}-leg {am(r.get('american'))}" + (f" at {r.get('book')}" if r.get("book") else "") + tier
+        head = (f"2-team, 6-point teaser {am(r.get('american'))}" if r.get("teaser") else f"{r.get('n')}-leg {am(r.get('american'))}") + (f" at {r.get('book')}" if r.get("book") else "") + tier
         if r.get("locked") and not was.get("locked") and not r.get("result"):
             send(f"The Ladder locked: {head}", f"{legs}\n{units(r.get('size'))}", SITE + "/#ladder", "lock")
         if r.get("result") and not was.get("result"):
