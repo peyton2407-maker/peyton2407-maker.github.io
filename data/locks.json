@@ -544,7 +544,12 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-07T00:01:48.469Z"
+   "lockedAt": "2026-12-07T00:01:48.469Z",
+   "close_spread": 2.5,
+   "close_total": 36.5,
+   "closeAt": "2026-12-07T00:31:52.659Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401874049": {
    "id": "401874049",
@@ -2056,7 +2061,11 @@
     "locked": true,
     "kick": "2026-12-07T01:20Z",
     "big": false,
-    "savedAt": 1796601708499
+    "savedAt": 1796601708499,
+    "close_line": 60.5,
+    "closeAt": "2026-12-07T00:31:52.659Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3213,7 +3222,7 @@
    }
   ]
  },
- "updated": "2026-12-07T00:16:23.913Z",
+ "updated": "2026-12-07T00:31:52.659Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4015,7 +4024,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-07T00:16:23.913Z",
+      "at": "2026-12-07T00:31:52.659Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -4626,8 +4635,8 @@
    "win": 0.7433,
    "bookWin": 0.7434,
    "total": 44.5,
-   "result": null,
-   "final": null
+   "result": "MISS",
+   "final": "BUF 24, NE 26"
   },
   {
    "id": "401873107|sp|home",
@@ -9395,9 +9404,9 @@
    "ev": 0.042,
    "mev": 0.0415,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "BUF 24, NE 26",
+   "units": 2.1
   },
   {
    "id": "401873108|sp|away",
@@ -15542,7 +15551,10 @@
    "ours": 8.4,
    "market": 8.5,
    "label": "NE +8.5",
-   "lockedAt": "2026-12-06T20:01:23.862Z"
+   "lockedAt": "2026-12-06T20:01:23.862Z",
+   "result": "HIT",
+   "units": 0.9524,
+   "final": "BUF 24, NE 26"
   },
   {
    "id": "401873107",
