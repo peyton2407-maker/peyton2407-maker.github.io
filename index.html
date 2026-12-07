@@ -2403,6 +2403,7 @@ div.tz-alt.better b { color: var(--sun); }
   gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
 }
 #homeBoard .game-row { background: var(--card); border-top: 0 !important; }
+#homeBoard .rows > .game-row:last-child:nth-child(odd) { grid-column: 1 / -1; }
 #homeBoard .game-row:hover { background: #18243e; }
 .game-row { grid-template-columns: 64px minmax(0,1fr) auto; padding: 12px 14px; }
 .game-row.is-live { box-shadow: inset 3px 0 0 var(--flame); }
@@ -3364,7 +3365,7 @@ table.props b.down { color: var(--muted); font-weight: 600; }
     </section>
 
     <section id="primeSection" style="display:none">
-      <p class="subn" id="primeStamp" style="margin:0 0 12px">Thursday night, Sunday night, and Monday night. The best pick is the one furthest from the market. If we are too close, it says no play.</p>
+      <p class="subn" id="primeStamp" style="margin:0 0 12px">Thursday night, Sunday night, and Monday night. Each game's picks, including the System's. With no edge on the side or total, it says no play.</p>
       <div class="prime-grid" id="primeBoard"></div>
     </section>
 
@@ -15047,7 +15048,7 @@ function potdLockedBet(league, window) {
   if (!g || g.completed) return null;
   const kick = new Date(g.date).getTime();
   if (!Number.isFinite(kick) || kick <= Date.now()) return null;
-  return { g: g, kind: row.kind, line: row.line, hit: Number(row.hitPct || 0) / 100, value: 0, ev: row.value != null ? row.value : null, why: row.why, label: row.label, window: window,
+  return { g: g, kind: row.kind, line: row.line, hit: Number(row.hitPct || 0) / 100, value: 0, ev: row.ev != null ? row.ev : row.value != null ? row.value : null, units: row.units || null, why: row.why, label: row.label, window: window,
     locked: !!row.locked && !row.provisional, provisional: !!row.provisional, price: row.price, book: row.book, prop: row.prop || null };
 }
 function lastPotd(league) {
@@ -15376,7 +15377,7 @@ function potdCard(bet, title) {
   const need = 1 / pbDec(price), ours = Number(bet.hit);
   const ev = bet.ev != null ? Number(bet.ev) : ours * pbDec(price) - 1;
   const best = !bet.prop && typeof bestPriceInfo === "function" ? bestPriceInfo(g, bet.line) : null;
-  const size = unitsText(kellyUnits(ours, price));
+  const size = unitsText(bet.units != null ? Number(bet.units) : kellyUnits(ours, price));   // the saved size, so the page and the phone alert agree
   const k = Date.parse(g.date);
   const kick = Number.isFinite(k) ? new Date(k).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
   const facts = [];
@@ -17477,6 +17478,10 @@ function renderHome() {
   try { const lt = document.getElementById("homeLadderTile"); if (lt && typeof ladderTileHtml === "function") lt.innerHTML = ladderTileHtml(); } catch (e) {}
   const teaser = document.getElementById("homeCardTeaser");
   if (teaser) {
+    // no "0 plays" box: the card shows up once it has something on it
+    const none = !(card.legs || []).length, head = teaser.previousElementSibling;
+    teaser.hidden = none; teaser.style.display = none ? "none" : "";
+    if (head && head.classList.contains("sec-h")) head.style.display = none ? "none" : "";
     teaser.innerHTML = `
       <div class="lbl">${card.frozen ? "Locked" : "Locks Thursday at noon"}</div>
       <h3 style="margin:4px 0 8px">${(card.legs || []).length} ${(card.legs || []).length === 1 ? "play" : "plays"}</h3>
@@ -18743,7 +18748,11 @@ async function installElevenReport() {
   if ((isNew || wx) && typeof paintDesk === "function") { try { paintDesk(); } catch (e) {} }
   // the server's report is late (GitHub's scheduler can run late or stall for an hour or more):
   // this browser pulls the injuries and forecasts itself so nothing on screen goes stale
-  if (Date.now() - (file.saved || 0) > 75 * 60 * 1000) liveReportFallback().catch(() => {});
+  if (Date.now() - (file.saved || 0) > 75 * 60 * 1000) {
+    const job = liveReportFallback().catch(() => {});
+    // the lock job waits for it, so it never locks a pick on an old injury report
+    if (navigator.webdriver) await Promise.race([job, new Promise((r) => setTimeout(r, 30000))]);
+  }
 }
 async function liveReportFallback() {
   const f = liveReportFallback;
@@ -20028,6 +20037,7 @@ function renderPrimetime() {
         <p class="prime-why">${best ? best.why : "We are too close to the market to take either number."}</p>
         ${rest.map((r) => `<p class="prime-why">Also ${r.kind.toLowerCase()}: <b>${r.label}</b>. ${r.why}</p>`).join("")}
         <p class="prime-why">${prop ? (prop.potd ? "NFL play of the day: " : "Best player prop at its price: ") + escHtml(prop.name) + " " + prop.side + " " + prop.line + " " + escHtml(prop.market) + " at " + pbAm(prop.price) + " (" + escHtml(prop.book || "") + "). " + (prop.key === "td" || !Number.isFinite(prop.proj) ? "" : "We project " + (prop.proj >= 10 ? Math.round(prop.proj) : prop.proj.toFixed(1)) + ". ") + "Our chance " + Math.round(prop.hit * 100) + "%, " + (Math.round(prop.value * 1000) / 10) + "% better than the price." : "No player prop beats its price in this game yet."}</p>
+        ${sysRows().filter((x) => x.gid === String(g.id) && !x.result).map((x) => `<p class="prime-why">The System: <b>${pbEsc(x.label)}</b> at ${pbAm(x.price)}${x.book ? " (" + pbEsc(x.book) + ")" : ""}.</p>`).join("")}
         ${outs.length ? `<p class="prime-why">Out: ${outs.map((r) => r.name).join(", ")}.</p>` : ""}
       </button>`;
     }).join("");
