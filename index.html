@@ -2067,6 +2067,22 @@ body[data-section="record"] .mainnav a[data-section="record"] { color: var(--sun
 .sys-lanes { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .sys-lanes th, .sys-lanes td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .sys-lanes th { color: var(--muted); font-weight: 600; } .sys-lanes .hit { color: #6fd08c; font-weight: 700; }
+.q1x-link { justify-self: start; display: inline-block; padding: 10px 16px; border: 1px solid var(--turf); border-radius: 10px; color: var(--turf); font-weight: 700; text-decoration: none; }
+.q1x-legs { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.q1x-legs li { display: flex; gap: 10px; align-items: center; justify-content: space-between; } .q1x-legs li b { flex: 1; min-width: 0; font-weight: 600; }
+.q1x-legs li span { color: var(--muted); } .q1x-legs .hit, .q1x-verdict.hit b, .q1-top .hit { color: #6fd08c; } .q1x-legs .miss, .q1x-verdict.miss b, .q1-top .miss { color: var(--rose); }
+.q1x-room { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.q1x-list { display: grid; gap: 12px; min-width: 0; } .q1x-list .q1p-alts { padding-top: 10px; border-top: 1px solid var(--line); }
+.q1x-game, .q1x-in label { display: grid; gap: 4px; color: var(--muted); font-size: 14px; }
+.q1x-game select, .q1x-in input { width: 100%; min-height: 44px; padding: 8px 12px; font-size: 16px; color: var(--ink); background: var(--card); border: 1px solid var(--line-2); border-radius: 10px; }
+.q1x-chip { min-height: 42px; padding: 6px 12px; font-size: 15px; color: var(--ink); background: var(--card); border: 1px solid var(--line-2); border-radius: 10px; cursor: pointer; }
+.q1x-chip.on { background: var(--turf); border-color: var(--turf); color: #10182c; }
+.q1x-slip { display: grid; gap: 12px; padding: 16px; background: var(--card); border: 1px solid var(--turf); border-radius: 14px; order: -1; } .q1x-slip h3, .q1x-slip p { margin: 0; }
+.q1x-slip li button { min-width: 40px; min-height: 40px; background: none; border: 0; color: var(--muted); font-size: 22px; cursor: pointer; }
+.q1x-total { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; } .q1x-total b { font: 800 24px var(--display); color: var(--sun); }
+.q1x-in { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.q1x-btns { display: flex; gap: 10px; } .q1x-btns button { flex: 1; min-height: 44px; border-radius: 10px; border: 1px solid var(--line-2); background: none; color: var(--ink); font-weight: 600; cursor: pointer; }
+@media (min-width: 980px) { .q1x-room { grid-template-columns: minmax(0, 1fr) 340px; } .q1x-slip { order: 0; position: sticky; top: 80px; } }
 .q1p-alts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .q1p-alts > span { flex: 1 0 100%; color: var(--muted); font-size: 14px; } .q1p-alts > span b { color: var(--ink); }
 .q1p-alts i { font-style: normal; font-size: 14px; padding: 4px 9px; border: 1px solid var(--line); border-radius: 8px; white-space: nowrap; }
@@ -2835,7 +2851,7 @@ table.props b.down { color: var(--muted); font-weight: 600; }
         <a class="tab star" href="#cfb" data-view="cfb">CFB Week</a><a class="tab star" href="#cfbpicks" data-view="cfbpicks">College picks</a><a class="tab star" href="#potd" data-view="potd">Play of the day</a><a class="tab" href="#cfbwx" data-view="cfbwx">Weather</a><a class="tab" href="#cfbinj" data-view="cfbinj">Injuries</a><a class="chip-link" href="/split/">The Split</a>
       </div>
       <div class="subnav-group" data-section="boom">
-        <a class="tab star" href="#builder" data-view="builder">Parlay builder</a><a class="tab" href="#parlay" data-view="parlay">Ready-made tickets</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#bets" data-view="bets">My bets</a><a class="tab" href="#calc" data-view="calc">Calculators</a><a class="tab" href="#card" data-view="card">This week's card</a>
+        <a class="tab star" href="#builder" data-view="builder">Parlay builder</a><a class="tab star" href="#q1parlay" data-view="q1parlay">1st quarter parlays</a><a class="tab" href="#parlay" data-view="parlay">Ready-made tickets</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#bets" data-view="bets">My bets</a><a class="tab" href="#calc" data-view="calc">Calculators</a><a class="tab" href="#card" data-view="card">This week's card</a>
       </div>
       <div class="subnav-group" data-section="record">
         <a class="tab star" href="#score" data-view="score">Scorecard</a><a class="tab" href="#history" data-view="history">Past weeks</a><a class="tab" href="#ratings" data-view="ratings">Team rankings</a><a class="tab" href="#season" data-view="season">Playoff odds</a><a class="tab" href="#all" data-view="all">All games</a>
@@ -3232,6 +3248,10 @@ table.props b.down { color: var(--muted); font-weight: 600; }
 
     <section id="systemSection" style="display:none">
       <div id="sysBoard" class="q1-board"></div>
+    </section>
+
+    <section id="q1xSection" style="display:none">
+      <div id="q1xBoard" class="q1-board"></div>
     </section>
 
     <section id="q1Section" style="display:none">
@@ -9063,7 +9083,7 @@ const Q1P_MIN = 0.7, Q1P_MAX = 0.9, Q1P_PER = 3, Q1P_NG = 5;
 const Q1P_STATS = ["rec", "rec_yds", "rush_yds", "pass_yds"];
 const Q1P_LBL = { rec: "catches", rec_yds: "receiving yards", rush_yds: "rushing yards", pass_yds: "passing yards" };
 function loadQ1P() {
-  return pbFetchOnce("q1props", "/data/q1-props.json?t=" + Math.floor(Date.now() / 900000), (d) => { window.Q1P = d; if (view === "q1") renderQ1(); if (view === "home") renderHome(); });
+  return pbFetchOnce("q1props", "/data/q1-props.json?t=" + Math.floor(Date.now() / 900000), (d) => { window.Q1P = d; if (view === "q1") renderQ1(); if (view === "q1parlay") renderQ1Parlay(); if (view === "home") renderHome(); });
 }
 function q1pLabel(stat, t) { return `${t}+ ${stat === "rec" && Number(t) === 1 ? "catch" : Q1P_LBL[stat]}`; }
 function q1pTag(g, name) {
@@ -9159,6 +9179,207 @@ function q1pHtml() {
     ${wait.length ? `<h3>Waiting on results</h3><div class="q1-grid">${wait.map(q1pCardHtml).join("")}</div>` : ""}
     ${done.length ? `<h3>Finished props</h3><div class="q1-grid">${done.slice(0, 30).map(q1pCardHtml).join("")}</div>` : ""}
     <details><summary>How the props are made</summary><p class="subn">Each chance uses every 1st quarter the player has had this season, his recent workload, what the defense has allowed to his position all season, and the game's spread and total. Built on 2020 to 2025 and tested on this season, the three likeliest a game went 288-67 (81%). No book's 1st quarter prices are read here, and a likely bet can still be a bad price: only take one that pays better than the number shown.</p></details>`;
+}
+// ---- 1st quarter parlay room ---------------------------------------------------------------
+// Legs from one game aren't independent in the 1st quarter: one long drive eats the other team's
+// clock. Measured on 2020-2026 pairs of props from the same game (correlation of the hits):
+const Q1X_SAME = { "pass_yds+rec": 0.21, "pass_yds+rec_yds": 0.25, "pass_yds+rush_yds": 0.07, "rec+rush_yds": 0.02, "rec_yds+rush_yds": 0.02 };
+const Q1X_OPP = { "pass_yds+pass_yds": -0.18, "pass_yds+rec": -0.1, "pass_yds+rec_yds": -0.08, "pass_yds+rush_yds": -0.11, "rec+rec": -0.05, "rec+rec_yds": -0.04, "rec+rush_yds": -0.07, "rec_yds+rec_yds": -0.04, "rec_yds+rush_yds": -0.05, "rush_yds+rush_yds": -0.05 };
+function q1xCorr(a, b) {
+  if (a.gid !== b.gid) return 0;
+  return (a.team === b.team ? Q1X_SAME : Q1X_OPP)[[a.stat, b.stat].sort().join("+")] || 0;
+}
+// the chance every leg hits: the product, adjusted for each same-game pair
+function q1xChance(legs) {
+  const prod = legs.reduce((a, l) => a * l.p, 1), z = legs.map((l) => Math.sqrt((1 - l.p) / l.p));
+  let adj = 1;
+  for (let i = 0; i < legs.length; i++) for (let j = 0; j < i; j++) adj += q1xCorr(legs[i], legs[j]) * z[i] * z[j];
+  return Math.max(prod * 0.5, Math.min(prod * Math.max(0.5, adj), ...legs.map((l) => l.p)));
+}
+function q1xLeg(x, t) {
+  const g = pbGame(x.gid);
+  return { gid: x.gid, pid: x.pid, name: x.name, team: x.team, stat: x.stat, line: Number(t), p: x.p[t], game: g ? g.short_name : "", kick: g ? g.date : "" };
+}
+const Q1X_KINDS = [
+  { key: "safe", name: "The safe two", n: 2, lo: 0.7, hi: 0.9, note: "The two likeliest props together." },
+  { key: "three", name: "The three-leg", n: 3, lo: 0.6, hi: 0.8, note: "Higher lines for a better payout." },
+  { key: "big", name: "The big one", n: 4, lo: 0.42, hi: 0.63, note: "Four alt lines. Expect it to lose most nights.", max: 0.17 },
+];
+// the likeliest ticket of each kind from a day's games that haven't started
+function q1xBuild(day, kind, now) {
+  const pool = [];
+  ((window.Q1P && window.Q1P.players) || []).forEach((x) => {
+    const g = pbGame(x.gid);
+    if (!g || g.completed || x.n < Q1P_NG || !(Date.parse(g.date) > now) || potdDayKey(g.date) !== day || q1pOut(g, x.name)) return;
+    Object.keys(x.p).forEach((t) => { if (x.p[t] >= kind.lo && x.p[t] < kind.hi) pool.push(q1xLeg(x, t)); });
+  });
+  pool.sort((a, b) => b.p - a.p);
+  // a few lines a player, so the search can trade a line up or down
+  const per = {}, cut = pool.filter((l) => (per[l.pid] = (per[l.pid] || 0) + 1) <= 3).slice(0, 18);
+  let best = null;
+  const walk = (i, legs) => {
+    if (legs.length === kind.n) {
+      const p = q1xChance(legs);
+      if (kind.max && p > kind.max) return;
+      if (!best || p > best.p) best = { p, legs: legs.slice() };
+      return;
+    }
+    for (let j = i; j < cut.length; j++) if (!legs.some((l) => l.pid === cut[j].pid)) { legs.push(cut[j]); walk(j + 1, legs); legs.pop(); }
+  };
+  walk(0, []);
+  return best;
+}
+function q1xRows() { return ((window.GG_LOCKS && window.GG_LOCKS.q1x) || []).filter(Boolean); }
+function q1xGrade(row) {
+  const D = window.Q1P;
+  row.legs.forEach((l) => {
+    if (l.result) return;
+    const r = (D.results || {})[l.gid + "|" + l.pid];
+    if (r) { const v = r[Q1P_STATS.indexOf(l.stat)]; l.result = v >= l.line ? "HIT" : "MISS"; l.final = `${v} ${Q1P_LBL[l.stat]}`; }
+    else if ((D.done || []).includes(l.gid)) { l.result = "VOID"; l.final = "Didn't play"; }
+  });
+  if (row.legs.some((l) => l.result === "MISS")) row.result = "MISS";
+  else if (row.legs.every((l) => l.result)) row.result = row.legs.every((l) => l.result === "VOID") ? "VOID" : "HIT";
+  return !!row.result;
+}
+function q1xLockRun(out, changes, now) {
+  let L = (out.q1x || []).slice();
+  if (window.Q1P) {
+    const days = new Set((DATA.games || []).filter((g) => g && g.league === "nfl" && !g.completed && Date.parse(g.date) > now && Date.parse(g.date) - now <= LOCK_EARLY_MS).map((g) => potdDayKey(g.date)));
+    days.forEach((day) => Q1X_KINDS.forEach((kind) => {
+      const key = day + "|" + kind.key, was = L.find((x) => x.key === key);
+      if (was && (!was.provisional || Date.parse(was.kick) <= now)) return;
+      const b = q1xBuild(day, kind, now);
+      L = L.filter((x) => x.key !== key);
+      if (!b) { if (was) changes.push("1st quarter parlay dropped " + key); return; }
+      const kick = b.legs.map((l) => l.kick).sort()[0], lock = Date.parse(kick) - now <= LOCK_WINDOW_MS;
+      const row = { key, day, kind: kind.key, p: +b.p.toFixed(4), legs: b.legs, kick, lockedAt: new Date(now).toISOString(), result: null };
+      if (!lock) row.provisional = true;
+      const sig = (x) => x ? x.legs.map((l) => [l.pid, l.stat, l.line, l.p].join("~")).join("|") + !!x.provisional : "";
+      if (sig(was) === sig(row)) { L.push(was); return; }
+      L.push(row);
+      changes.push(`1st quarter parlay ${lock ? "locked" : "saved"} ${key}: ${b.legs.map((l) => l.name + " " + q1pLabel(l.stat, l.line)).join(" + ")}`);
+    }));
+    L.forEach((x) => {
+      if (Date.parse(x.kick) > now) return;
+      if (x.provisional) { delete x.provisional; changes.push("1st quarter parlay kept " + x.key); }
+      if (!x.result && q1xGrade(x)) changes.push(`1st quarter parlay ${x.key} ${x.result}`);
+    });
+  }
+  out.q1x = L.sort((a, b) => String(a.kick).localeCompare(String(b.kick))).slice(-300);
+}
+// the slip you build: kept in this browser only
+function q1xSlip() {
+  if (!window.__q1x) { let v = null; try { v = JSON.parse(localStorage.getItem("gg-q1x") || "null"); } catch (e) {} window.__q1x = Object.assign({ legs: [], price: "", stake: "10", game: "" }, v || {}); }
+  return window.__q1x;
+}
+function q1xSave() { try { localStorage.setItem("gg-q1x", JSON.stringify(q1xSlip())); } catch (e) {} }
+// the saved legs at today's chances, dropping any that started or were ruled out
+function q1xSlipLegs() {
+  const S = q1xSlip(), now = Date.now();
+  return S.legs.map((l) => {
+    const x = ((window.Q1P && window.Q1P.players) || []).find((q) => q.gid === l.gid && q.pid === l.pid && q.stat === l.stat), g = pbGame(l.gid);
+    return x && g && x.p[l.line] != null && Date.parse(g.date) > now && !q1pOut(g, x.name) ? q1xLeg(x, l.line) : null;
+  }).filter(Boolean);
+}
+function q1xTicketHtml(x, live) {
+  const k = Q1X_KINDS.find((q) => q.key === x.kind) || Q1X_KINDS[0];
+  const st = x.result ? { HIT: "Hit", MISS: "Miss", VOID: "Void" }[x.result] : Date.parse(x.kick) <= Date.now() ? "Waiting on the result" : x.provisional ? "Can still change" : x.lockedAt ? "Locked" : "Can still change";
+  return `<article class="q1-card${x.result ? "" : " best"}"><div class="q1-top"><span>${q1Kick(x.kick)}</span><span class="${x.result ? x.result.toLowerCase() : ""}">${st}</span></div>
+    <div class="q1-pick"><b>${k.name}</b><b class="pc">${Math.round(x.p * 100)}%</b><span class="subn">${k.note}</span></div>
+    <ul class="q1x-legs">${x.legs.map((l) => `<li><b>${pbEsc(l.name)} ${q1pLabel(l.stat, l.line)}</b><span class="${l.result ? l.result.toLowerCase() : ""}">${l.result ? (l.final || l.result) : Math.round(l.p * 100) + "%"}</span></li>`).join("")}</ul>
+    ${x.result ? "" : `<p class="subn">Worth it only if it pays better than <b>${q1Fair(x.p)}</b>.</p>`}
+    ${live ? `<button type="button" data-q1xload="${x.kind}">Open in the builder</button>` : ""}</article>`;
+}
+function q1xSlipHtml() {
+  const S = q1xSlip(), legs = q1xSlipLegs();
+  if (!legs.length) return `<h3>Your slip</h3><p class="subn">Tap a line to add it.</p>`;
+  const p = q1xChance(legs), prod = legs.reduce((a, l) => a * l.p, 1);
+  const m = /^([+-]?)(\d{3,6})$/.exec(String(S.price).trim().replace("−", "-"));
+  const am = m && Number(m[2]) >= 100 ? (m[1] === "-" ? -1 : 1) * Number(m[2]) : null;
+  const stake = Math.max(0, Number(S.stake) || 0);
+  let verdict = `<p class="subn">Type what your book pays to see if it's worth it.</p>`;
+  if (am != null && legs.length > 1) {
+    const dec = pbDec(am), ev = p * dec - 1;
+    verdict = `<p class="q1x-verdict ${ev > 0 ? "hit" : "miss"}"><b>${ev > 0 ? "Good price" : "Skip it"}</b> ${ev > 0 ? "It pays more" : "It pays less"} than the chance is worth (${ev > 0 ? "+" : "−"}${Math.abs(ev * 100).toFixed(0)}% on your money).${stake ? ` $${stake.toFixed(2)} returns $${(stake * dec).toFixed(2)}.` : ""}</p>`;
+  } else if (S.price && am == null) verdict = `<p class="subn">Use odds like +250 or -120.</p>`;
+  return `<h3>Your slip</h3>
+    <ul class="q1x-legs">${legs.map((l) => `<li><b>${pbEsc(l.name)} ${q1pLabel(l.stat, l.line)}</b><span>${Math.round(l.p * 100)}%</span><button type="button" data-q1xdrop="${l.gid}|${l.pid}" aria-label="Remove ${pbEsc(l.name)}">×</button></li>`).join("")}</ul>
+    <div class="q1x-total"><span>Chance it hits</span><b>${(p * 100).toFixed(p < 0.1 ? 1 : 0)}%</b></div>
+    <div class="q1x-total"><span>${legs.length > 1 ? "Needs to pay better than" : "Add a leg to make a parlay"}</span><b>${legs.length > 1 ? q1Fair(p) : ""}</b></div>
+    ${Math.abs(p / prod - 1) > 0.015 ? `<p class="subn">${p > prod ? "These legs help each other" : "These legs work against each other"}, so it's ${p > prod ? "likelier" : "less likely"} than the legs alone suggest (${(prod * 100).toFixed(0)}%).</p>` : ""}
+    <div class="q1x-in"><label>Your book pays<input type="text" id="q1xPrice" placeholder="+250" autocomplete="off" value="${pbEsc(S.price)}"></label><label>Stake $<input type="text" inputmode="decimal" id="q1xStake" autocomplete="off" value="${pbEsc(S.stake)}"></label></div>
+    <div id="q1xVerdict">${verdict}</div>
+    <div class="q1x-btns"><button type="button" data-q1xcopy="1">Copy slip</button><button type="button" data-q1xclear="1">Clear</button></div>`;
+}
+function renderQ1Parlay() {
+  const box = document.getElementById("q1xBoard");
+  if (!box) return;
+  if (!window.Q1P) { loadQ1P(); box.innerHTML = `<h2>1st quarter parlay room</h2><div class="empty">Loading the 1st quarter props.</div>`; return; }
+  // a score refresh never takes the price box away from someone typing in it
+  if (document.activeElement && /^q1x(Price|Stake)$/.test(document.activeElement.id)) return;
+  const now = Date.now(), S = q1xSlip();
+  const games = (DATA.games || []).filter((g) => g.league === "nfl" && !g.completed && Date.parse(g.date) > now && Date.parse(g.date) < now + 7 * 864e5 && q1pPlayers(g.id).length).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+  const g = games.find((x) => String(x.id) === S.game) || games[0];
+  const day = games.length ? potdDayKey(games[0].date) : null;
+  const saved = q1xRows().filter((x) => x.day === day && Date.parse(x.kick) > now);
+  const picks = day ? (saved.length ? saved : Q1X_KINDS.map((k) => { const b = q1xBuild(day, k, now); return b ? { kind: k.key, p: b.p, legs: b.legs, kick: b.legs.map((l) => l.kick).sort()[0] } : null; }).filter(Boolean)) : [];
+  window.__q1xPicks = picks;
+  const done = q1xRows().filter((x) => x.result).reverse(), wait = q1xRows().filter((x) => !x.result && Date.parse(x.kick) <= now);
+  const tally = (k) => { const r = done.filter((x) => x.kind === k); return `${r.filter((x) => x.result === "HIT").length}-${r.filter((x) => x.result === "MISS").length}`; };
+  const on = new Set(q1xSlipLegs().map((l) => [l.gid, l.pid, l.stat, l.line].join("|")));
+  const rows = g ? q1pPlayers(g.id).map((x) => ({ x, ts: Object.keys(x.p).map(Number).sort((a, b) => a - b).filter((t) => x.p[t] >= 0.15 && x.p[t] < 0.95) })).filter((r) => r.ts.length).sort((a, b) => a.x.team.localeCompare(b.x.team) || b.x.p[b.ts[0]] - a.x.p[a.ts[0]]) : [];
+  box.innerHTML = `<h2>1st quarter parlay room</h2>
+    <p class="subn">Player prop parlays that settle after one quarter. Use one of ours or build your own.</p>
+    ${picks.length ? `<h3>${day === potdDayKey(now) ? "Tonight's parlays" : potdDayName(games[0].date) + "'s parlays"}</h3><div class="q1-grid">${picks.map((x) => q1xTicketHtml(x, true)).join("")}</div>` : `<div class="empty">No 1st quarter parlays right now.</div>`}
+    ${g ? `<h3 id="q1xBuild">Build your own</h3><div class="q1x-room"><div class="q1x-list">
+      <label class="q1x-game">Game<select id="q1xGame">${games.map((x) => `<option value="${x.id}"${x === g ? " selected" : ""}>${pbEsc(x.short_name)} · ${q1Kick(x.date)}</option>`).join("")}</select></label>
+      ${rows.map(({ x, ts }) => `<div class="q1p-alts"><span><b>${pbEsc(x.name)}</b> ${x.team} · ${Q1P_LBL[x.stat]} · averages ${x.avg} in the 1st</span>${ts.map((t) => { const k = [x.gid, x.pid, x.stat, t].join("|"); return `<button type="button" class="q1x-chip${on.has(k) ? " on" : ""}" aria-pressed="${on.has(k)}" data-q1xleg="${k}"><b>${t}+</b> ${Math.round(x.p[t] * 100)}%</button>`; }).join("")}</div>`).join("")}
+    </div><aside class="q1x-slip" id="q1xSlip">${q1xSlipHtml()}</aside></div>` : ""}
+    <article class="proof-card"><h3>Record</h3><div class="alt-rec-stats">${Q1X_KINDS.map((k) => `<div><b>${tally(k.key)}</b><span>${k.name}</span></div>`).join("")}</div><p class="subn">Started Dec 7, 2026. Our parlays lock 90 minutes before the first leg kicks off and are graded the next morning.</p></article>
+    ${wait.length ? `<h3>Waiting on results</h3><div class="q1-grid">${wait.map((x) => q1xTicketHtml(x)).join("")}</div>` : ""}
+    ${done.length ? `<h3>Finished parlays</h3><div class="q1-grid">${done.slice(0, 18).map((x) => q1xTicketHtml(x)).join("")}</div>` : ""}
+    <p class="subn">No book's 1st quarter prices are read here, and some books don't offer every line. Books charge extra on same-game parlays, so check the payout before you bet.</p>`;
+  if (box.__wired) return;
+  box.__wired = true;
+  const paint = () => { q1xSave(); const y = window.scrollY; renderQ1Parlay(); window.scrollTo(0, y); };
+  box.addEventListener("click", (e) => {
+    const t = e.target.closest("button");
+    if (!t) return;
+    const S = q1xSlip(), d = t.dataset;
+    S.legs = q1xSlipLegs().map((l) => ({ gid: l.gid, pid: l.pid, stat: l.stat, line: l.line }));
+    if (d.q1xleg) {
+      const [gid, pid, stat, line] = d.q1xleg.split("|"), same = S.legs.some((l) => l.gid === gid && l.pid === pid && l.stat === stat && l.line === Number(line));
+      // one line a player: a second tap on him swaps it
+      S.legs = S.legs.filter((l) => l.pid !== pid);
+      if (!same) { if (S.legs.length >= 8) S.legs.shift(); S.legs.push({ gid, pid, stat, line: Number(line) }); }
+      S.price = "";
+      paint();
+      const back = box.querySelector(`[data-q1xleg="${d.q1xleg}"]`);
+      if (back) back.focus({ preventScroll: true });
+    } else if (d.q1xdrop) { const [, pid] = d.q1xdrop.split("|"); S.legs = S.legs.filter((l) => l.pid !== pid); S.price = ""; paint(); }
+    else if (d.q1xclear) { S.legs = []; S.price = ""; paint(); }
+    else if (d.q1xload) {
+      const x = (window.__q1xPicks || []).find((q) => q.kind === d.q1xload);
+      if (x) { S.legs = x.legs.map((l) => ({ gid: l.gid, pid: l.pid, stat: l.stat, line: l.line })); S.game = x.legs[0].gid; S.price = ""; paint(); const el = document.getElementById("q1xSlip"); if (el) el.scrollIntoView({ block: "center" }); }
+    } else if (d.q1xcopy) {
+      const legs = q1xSlipLegs(), txt = "1st quarter parlay\n" + legs.map((l) => `${l.name} ${q1pLabel(l.stat, l.line)} (${l.game})`).join("\n") + `\nChance ${Math.round(q1xChance(legs) * 100)}%`;
+      const say = (w) => { t.textContent = w; setTimeout(() => { t.textContent = "Copy slip"; }, 1800); };
+      (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => say("Copied"), () => say("Couldn't copy"));
+    }
+  });
+  box.addEventListener("change", (e) => { if (e.target.id === "q1xGame") { q1xSlip().game = e.target.value; paint(); } });
+  box.addEventListener("input", (e) => {
+    if (e.target.id === "q1xPrice") q1xSlip().price = e.target.value;
+    else if (e.target.id === "q1xStake") q1xSlip().stake = e.target.value;
+    else return;
+    q1xSave();
+    // only the verdict repaints, so the cursor stays put
+    const tmp = document.createElement("div");
+    tmp.innerHTML = q1xSlipHtml();
+    const a = document.getElementById("q1xVerdict"), b = tmp.querySelector("#q1xVerdict");
+    if (a && b) a.innerHTML = b.innerHTML;
+  });
 }
 // ---- The System ----------------------------------------------------------------------------
 // One card a day that takes every pick the same way (from Dec 7, 2026):
@@ -9403,6 +9624,7 @@ function renderQ1() {
   const opened = [...box.querySelectorAll("details")].map((d) => d.open);
   box.innerHTML = `<h2>1st quarter player props</h2>
     <p class="subn">The likeliest props in each game, with alt lines. They lock 90 minutes before kickoff.</p>
+    <a class="q1x-link" href="#q1parlay" data-view="q1parlay">Open the 1st quarter parlay room</a>
     ${q1pHtml()}
     <h2>1st quarter team picks</h2>
     <p class="subn">Every NFL game: who's ahead after the 1st quarter, and over or under 9.5 points. Picks lock 90 minutes before kickoff.</p>
@@ -16325,6 +16547,7 @@ async function pullLiveScores(light) {
     if (typeof fillNflYardProfiles === "function") fillNflYardProfiles();
     if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks();
     if (view === "system") renderSystem();
+    if (view === "q1parlay") renderQ1Parlay();
     if (view === "q1") renderQ1();
     const liveN = (DATA.games || []).filter((g) => typeof isLiveGame === "function" && isLiveGame(g)).length;
     if (liveN) setStamp(liveN + " live now", true);
@@ -17152,6 +17375,7 @@ function ggLockRun(prev) {
   try { altLockRun(out, changes, now); } catch (e) { console.warn("alt lines", e); }
   try { everySideLockRun(out, changes, now); } catch (e) { console.warn("every-game sides", e); }
   try { q1pLockRun(out, changes, now); } catch (e) { console.warn("1st quarter props", e); }
+  try { q1xLockRun(out, changes, now); } catch (e) { console.warn("1st quarter parlays", e); }
   try { q1LockRun(out, changes, now); } catch (e) { console.warn("1st quarter", e); }
   try { tdLockRun(out, changes, now); } catch (e) { console.warn("td picks", e); }
   try { sysLockRun(out, changes, now); } catch (e) { console.warn("the System", e); }
@@ -20241,7 +20465,7 @@ function renderBoom() {
 const VIEW_TITLE = {
   home: "Today", card: "This week's card", nfl: "NFL Week {nw} projections", prime: "Prime-time NFL games", props: "NFL player props",
   charts: "NFL game charts", live: "Live scores", tds: "Anytime TD odds", value: "Underdog value", nflwx: "NFL weather", nflinj: "NFL injuries",
-  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks",
+  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", q1parlay: "1st quarter parlay room", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks",
   cfbwx: "College weather", cfbinj: "College injuries", parlay: "Ready-made tickets", builder: "Parlay builder", score: "Scorecard",
   history: "Past weeks", season: "Playoff odds", bets: "My bets", calc: "Betting calculators", ratings: "Team rankings", all: "All games", alerts: "Alerts", model: "How the model works", boom: "Boom Room"
 };
@@ -20252,7 +20476,7 @@ function viewTitle(v) {
   } catch (e) { t = t.replace(/ Week \{[nc]w\}/, ""); }
   return v === "home" ? "Double Gs — NFL & College Football Projections, Picks and Props" : t.replace(/\s+/g, " ").trim() + " | Double Gs";
 }
-const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
 function quickMark(v) {
   try {
     document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.view === v));
@@ -20273,14 +20497,14 @@ function goView(v, opts) {
 function setView(next, opts) {
   if (/^create\?/.test(String(next || ""))) { crTakeLink(next); next = "create"; }
   if (next === "heisman" || next === "recruit" || next === "awards" || next === "model") next = next === "awards" ? "nflpotd" : "home";
-  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
+  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,q1parlay:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
   if (!allowed[next]) next = "home";
   const wantProps = next === "propp";
   if (wantProps) { window.__parlayLg = "props"; next = "parlay"; }
   view = next;
   try {
     document.body.dataset.view = next;
-    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
     // Play of the day is reachable from Home too; stay in Home when coming from there.
     const keepHome = document.body.dataset.section === "home" && (next === "nflpotd" || next === "potd" || next === "q1");
     // The Ladder and the weekly card are in the Boom Room too; stay there when coming from it.
@@ -20329,6 +20553,8 @@ function setView(next, opts) {
   const q1S = document.getElementById("q1Section");
   const sysS = document.getElementById("systemSection");
   if (sysS) sysS.style.display = next === "system" ? "" : "none";
+  const q1xS = document.getElementById("q1xSection");
+  if (q1xS) q1xS.style.display = next === "q1parlay" ? "" : "none";
   if (q1S) q1S.style.display = next === "q1" ? "" : "none";
   const createS = document.getElementById("createSection");
   if (createS) createS.style.display = next === "create" ? "" : "none";
@@ -20420,6 +20646,7 @@ function setView(next, opts) {
   if (next === "nflpotd" && typeof renderNflPotd === "function") renderNflPotd();
   if (next === "ladder" && typeof renderLadder === "function") renderLadder();
   if (next === "system") renderSystem();
+  if (next === "q1parlay") renderQ1Parlay();
   if (next === "q1") renderQ1();
   if (next === "create" && typeof renderCreate === "function") renderCreate();
   if (next === "nflwx") renderNflWeather();
