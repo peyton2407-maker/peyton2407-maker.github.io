@@ -544,8 +544,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 36.5,
-   "lockedAt": "2026-12-06T23:16:56.682Z",
-   "provisional": true
+   "lockedAt": "2026-12-07T00:01:48.469Z"
   },
   "401874049": {
    "id": "401874049",
@@ -2053,12 +2052,11 @@
     "ours": "HOU -1.1 · total 37.4",
     "score": "HOU 19.3 – PIT 18.1",
     "market": "HOU -2.5 · total 36.5",
-    "lockedAt": "2026-12-06T23:16:56.707Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-07T00:01:48.499Z",
+    "locked": true,
     "kick": "2026-12-07T01:20Z",
     "big": false,
-    "savedAt": 1796599016707
+    "savedAt": 1796601708499
    }
   ],
   "cfb": [
@@ -3215,7 +3213,7 @@
    }
   ]
  },
- "updated": "2026-12-06T23:16:56.682Z",
+ "updated": "2026-12-07T00:01:48.469Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4017,7 +4015,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-06T23:16:56.682Z",
+      "at": "2026-12-07T00:01:48.469Z",
       "line": 60.5,
       "price": -111,
       "book": "DraftKings",
@@ -15561,6 +15559,22 @@
    "market": 8.5,
    "label": "NE +8.5",
    "lockedAt": "2026-12-06T20:01:23.862Z"
+  },
+  {
+   "id": "401873107",
+   "league": "nfl",
+   "gid": "401873107",
+   "side": "home",
+   "team": "PIT",
+   "game": "HOU @ PIT",
+   "kick": "2026-12-07T01:20Z",
+   "line": 2.5,
+   "price": -112,
+   "book": "BetRivers",
+   "ours": 1.1,
+   "market": 2.5,
+   "label": "PIT +2.5",
+   "lockedAt": "2026-12-07T00:01:48.469Z"
   }
  ],
  "q1": [
@@ -15662,8 +15676,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-06T18:01:37.457Z",
-   "provisional": true
+   "lockedAt": "2026-12-07T00:01:48.469Z"
   }
  ]
 }
