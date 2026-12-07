@@ -344,7 +344,7 @@
    "total_play": false,
    "spread": -6,
    "total": 51.5,
-   "lockedAt": "2026-12-07T21:47:06.520Z",
+   "lockedAt": "2026-12-07T22:02:10.687Z",
    "provisional": true
   }
  },
@@ -1870,12 +1870,12 @@
     "ours": "SEA -5.3 · total 50.3",
     "score": "DAL 22.5 – SEA 27.8",
     "market": "SEA -6.0 · total 51.5",
-    "lockedAt": "2026-12-07T21:47:06.545Z",
+    "lockedAt": "2026-12-07T22:02:10.713Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-08T01:15Z",
     "big": false,
-    "savedAt": 1796680026545
+    "savedAt": 1796680930713
    }
   ],
   "cfb": [
@@ -3032,7 +3032,7 @@
    }
   ]
  },
- "updated": "2026-12-07T21:47:06.520Z",
+ "updated": "2026-12-07T22:02:10.687Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -15625,7 +15625,7 @@
    "ev": 0.0671,
    "last": "6 of 8",
    "day": "2026-12-07",
-   "lockedAt": "2026-12-07T21:47:06.520Z",
+   "lockedAt": "2026-12-07T22:02:10.687Z",
    "provisional": true
   }
  ],
@@ -15694,6 +15694,143 @@
    "result": null,
    "final": null,
    "lockedAt": "2026-12-07T21:47:06.520Z",
+   "provisional": true
+  }
+ ],
+ "q1x": [
+  {
+   "key": "2026-12-07|safe",
+   "day": "2026-12-07",
+   "kind": "safe",
+   "p": 0.7491,
+   "legs": [
+    {
+     "gid": "401873108",
+     "pid": "4361579",
+     "name": "Javonte Williams",
+     "team": "DAL",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.879,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    },
+    {
+     "gid": "401873108",
+     "pid": "2577417",
+     "name": "Dak Prescott",
+     "team": "DAL",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8428,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    }
+   ],
+   "kick": "2026-12-08T01:15Z",
+   "lockedAt": "2026-12-07T22:02:10.687Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-07|three",
+   "day": "2026-12-07",
+   "kind": "three",
+   "p": 0.4895,
+   "legs": [
+    {
+     "gid": "401873108",
+     "pid": "3912547",
+     "name": "Sam Darnold",
+     "team": "SEA",
+     "stat": "pass_yds",
+     "line": 30,
+     "p": 0.7924,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    },
+    {
+     "gid": "401873108",
+     "pid": "4430878",
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.7898,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    },
+    {
+     "gid": "401873108",
+     "pid": "4241389",
+     "name": "CeeDee Lamb",
+     "team": "DAL",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.7717,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    }
+   ],
+   "kick": "2026-12-08T01:15Z",
+   "lockedAt": "2026-12-07T22:02:10.687Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-07|big",
+   "day": "2026-12-07",
+   "kind": "big",
+   "p": 0.1178,
+   "legs": [
+    {
+     "gid": "401873108",
+     "pid": "4241389",
+     "name": "CeeDee Lamb",
+     "team": "DAL",
+     "stat": "rec_yds",
+     "line": 10,
+     "p": 0.5779,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    },
+    {
+     "gid": "401873108",
+     "pid": "4361579",
+     "name": "Javonte Williams",
+     "team": "DAL",
+     "stat": "rush_yds",
+     "line": 15,
+     "p": 0.5194,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    },
+    {
+     "gid": "401873108",
+     "pid": "4426354",
+     "name": "George Pickens",
+     "team": "DAL",
+     "stat": "rec_yds",
+     "line": 10,
+     "p": 0.5081,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    },
+    {
+     "gid": "401873108",
+     "pid": "2577417",
+     "name": "Dak Prescott",
+     "team": "DAL",
+     "stat": "pass_yds",
+     "line": 50,
+     "p": 0.4917,
+     "game": "DAL @ SEA",
+     "kick": "2026-12-08T01:15Z"
+    }
+   ],
+   "kick": "2026-12-08T01:15Z",
+   "lockedAt": "2026-12-07T22:02:10.687Z",
+   "result": null,
    "provisional": true
   }
  ]
