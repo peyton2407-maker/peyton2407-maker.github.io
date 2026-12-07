@@ -3224,7 +3224,7 @@
    }
   ]
  },
- "updated": "2026-12-07T03:47:07.003Z",
+ "updated": "2026-12-07T04:16:57.506Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4294,8 +4294,8 @@
      "win": 0.7603,
      "bookWin": 0.7528,
      "total": 37.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "HOU 10, PIT 13"
     },
     {
      "id": "401873096|sp|home",
@@ -4314,8 +4314,8 @@
      "final": "KC 17, LAR 10"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.8333,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-03T23:46:20.347Z"
@@ -4655,8 +4655,8 @@
    "win": 0.7601,
    "bookWin": 0.7528,
    "total": 36.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "HOU 10, PIT 13"
   }
  ],
  "altLines": [
@@ -15577,7 +15577,10 @@
    "ours": 1.1,
    "market": 2.5,
    "label": "PIT +2.5",
-   "lockedAt": "2026-12-07T00:01:48.469Z"
+   "lockedAt": "2026-12-07T00:01:48.469Z",
+   "result": "HIT",
+   "units": 0.8929,
+   "final": "HOU 10, PIT 13"
   }
  ],
  "q1": [
