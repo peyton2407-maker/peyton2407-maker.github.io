@@ -1962,9 +1962,9 @@
     "hitPct": 64,
     "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 64%; the books' own chance is 60%. At -165 (BetMGM) that is 2.5% better than the price. NE is middle of the pack here: 14th of 32 in receptions allowed to RBs (4.2 a game; league average 4.4). The under hit in 4 of his last 8 games at this line.",
     "label": "Best of Sunday's 4 games",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "James Cook III: 2 receptions",
+    "resultWhy": "It missed. James Cook III under 1.5 receptions did not cash.",
     "units": 1,
     "prop": {
      "pid": "4379399",
@@ -1987,7 +1987,8 @@
     "close_line": 1.5,
     "closeAt": "2026-12-06T20:31:38.057Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "0.5 over 1.5"
    },
    {
     "key": "game:401873106",
@@ -2001,9 +2002,9 @@
     "hitPct": 62,
     "why": "We project Darren Waller for 2.3 receptions against a line of 2.5. Our checked chance on the under is 62%; the books' own chance is 58%. At -150 (BetMGM) that is 3% better than the price. MIN is a tough defense here: it allows the 1st-fewest receptions to TEs (3.8 a game; league average 5.2). The under hit in 5 of his last 8 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Darren Waller: 3 receptions",
+    "resultWhy": "It missed. Darren Waller under 2.5 receptions did not cash.",
     "units": 1.25,
     "prop": {
      "pid": "2576925",
@@ -2026,7 +2027,8 @@
     "close_line": 2.5,
     "closeAt": "2026-12-06T21:31:22.849Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "0.5 over 2.5"
    },
    {
     "key": "game:401873107",
@@ -2062,10 +2064,10 @@
     "kick": "2026-12-07T01:20Z",
     "big": false,
     "savedAt": 1796601708499,
-    "close_line": 60.5,
-    "closeAt": "2026-12-07T00:31:52.659Z",
+    "close_line": 62.5,
+    "closeAt": "2026-12-07T01:16:42.247Z",
     "close_src": "board",
-    "clv": 0
+    "clv": -2
    }
   ],
   "cfb": [
@@ -3222,7 +3224,7 @@
    }
   ]
  },
- "updated": "2026-12-07T00:46:48.109Z",
+ "updated": "2026-12-07T01:16:42.247Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4024,11 +4026,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-07T00:46:48.109Z",
-      "line": 60.5,
-      "price": -111,
+      "at": "2026-12-07T01:16:42.247Z",
+      "line": 62.5,
+      "price": -114,
       "book": "DraftKings",
-      "fair": 0.4996,
+      "fair": null,
       "push": 0,
       "src": "books"
      }
@@ -4056,7 +4058,7 @@
       "line": 84.5,
       "name": "Justin Jefferson"
      },
-     "result": null,
+     "result": "MISS",
      "close": {
       "at": "2026-12-06T21:16:25.160Z",
       "line": 86.5,
@@ -4065,11 +4067,13 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 219,
+     "final": "Justin Jefferson: 219 rec yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-06T16:31:43.969Z"
