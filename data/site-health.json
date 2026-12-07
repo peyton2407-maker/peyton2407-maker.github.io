@@ -1,75 +1,54 @@
 {
- "checked_at": "2026-12-06T02:42:00Z",
+ "checked_at": "2026-12-07T02:51:56Z",
  "errors": [],
  "console": [
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()"
+  "Failed to load resource: the server responded with a status of 503 ()"
  ],
  "failed_requests": {},
  "bad_status": {
-  "a.espncdn.com": {
-   "count": 22,
+  "peyton2407-maker.github.io": {
+   "count": 1,
    "statuses": {
-    "404": 22
+    "503": 1
    },
-   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
+   "example": "https://peyton2407-maker.github.io/assets/logos/nfl/28.webp?v=34"
   }
  },
  "screens": {
   "home": {
    "visible": true,
-   "count": 33,
+   "count": 21,
    "summary": [],
    "empty": [],
-   "chars": 2173,
-   "images": 55,
+   "chars": 1381,
+   "images": 46,
    "broken_images": []
   },
   "nfl": {
    "visible": true,
-   "count": 13,
+   "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 4971,
-   "images": 36,
+   "chars": 1553,
+   "images": 4,
    "broken_images": []
   },
   "cfb": {
    "visible": true,
-   "count": 2,
+   "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 2561,
-   "images": 10,
+   "chars": 574,
+   "images": 2,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 28,
+   "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 2497,
-   "images": 53,
+   "chars": 2546,
+   "images": 26,
    "broken_images": []
   },
   "season": {
@@ -77,7 +56,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3215,
+   "chars": 3229,
    "images": 42,
    "broken_images": []
   },
@@ -86,7 +65,7 @@
    "count": 603,
    "summary": [],
    "empty": [],
-   "chars": 39592,
+   "chars": 39596,
    "images": 0,
    "broken_images": []
   },
@@ -95,7 +74,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3265,
+   "chars": 3490,
    "images": 35,
    "broken_images": []
   },
@@ -104,7 +83,7 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 443,
+   "chars": 442,
    "images": 2,
    "broken_images": []
   },
@@ -113,7 +92,7 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 7029,
+   "chars": 6556,
    "images": 12,
    "broken_images": []
   },
@@ -122,36 +101,36 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4053,
-   "images": 28,
+   "chars": 2057,
+   "images": 11,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 28,
+   "count": 17,
    "summary": [],
    "empty": [],
-   "chars": 4265,
-   "images": 5,
+   "chars": 4281,
+   "images": 4,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 72,
-   "summary": [
-    "366 value tickets in this filter 114 TD plus-money 11 spread / dog sides 91% "
-   ],
+   "count": 9,
+   "summary": [],
    "empty": [],
-   "chars": 3430,
-   "images": 39,
+   "chars": 1903,
+   "images": 6,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 5,
+   "count": 0,
    "summary": [],
-   "empty": [],
-   "chars": 3581,
+   "empty": [
+    "No NFL parlay this week. No two plays are far enough off the number to make a ticket priced fair or better."
+   ],
+   "chars": 489,
    "images": 0,
    "broken_images": []
   },
@@ -160,8 +139,8 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 2592,
-   "images": 9,
+   "chars": 1267,
+   "images": 2,
    "broken_images": []
   },
   "nflinj": {
@@ -169,12 +148,13 @@
    "count": 61,
    "summary": [
     "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 11:16 PM ET 524 listed S",
-    "510 listed SUN Not posted KC @ LAR 38 listed DET @ ATL 90 min before k",
-    "510 listed 0 probable \u00b7 75% 94 questionable / GTD \u00b7 50% 0 doubtful \u00b7 2"
+    "511 listed SUN \u00b7 9:45 PM ET 571 listed KC @ LAR 38 listed DET @ ATL 39",
+    "35 listed CIN @ CLE 27 listed WSH @ TEN 34 listed GB @ NO 34 listed S",
+    "39 listed LAC @ TB 28 listed MIA @ DEN 31 listed PHI @ ARI 37 listed "
    ],
    "empty": [],
-   "chars": 4888,
-   "images": 6,
+   "chars": 4915,
+   "images": 8,
    "broken_images": []
   },
   "nflwx": {
@@ -182,7 +162,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4788,
+   "chars": 4494,
    "images": 28,
    "broken_images": []
   },
@@ -191,17 +171,17 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4606,
+   "chars": 4666,
    "images": 2,
    "broken_images": []
   },
   "cfbpicks": {
    "visible": true,
-   "count": 2,
+   "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 2074,
-   "images": 0,
+   "chars": 1065,
+   "images": 2,
    "broken_images": []
   }
  },
@@ -209,7 +189,7 @@
   "open": true,
   "hero": true,
   "shown_twice": false,
-  "logos_ok": 14
+  "logos_ok": 15
  },
  "split": {
   "games": 4,
@@ -218,6 +198,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 28,
- "nfl_games_upcoming": 28
+ "games_with_props": 17,
+ "nfl_games_upcoming": 17
 }
