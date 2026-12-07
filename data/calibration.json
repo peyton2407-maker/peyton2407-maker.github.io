@@ -267,30 +267,95 @@
  },
  "prop_lift": {
   "over": {
-   "n": 336,
-   "lean": 0.1172,
-   "lift": 0.0029,
-   "slope": 0.0,
+   "n": 379,
+   "lean": 0.1181,
+   "lift": 0.0052,
+   "slope": 0.049,
    "stats": {
-    "rec": 0.0006,
-    "rec_yds": 0.0129,
-    "rush_yds": 0.0016,
-    "pass_yds": 0.0026,
-    "pass_td": -0.0031
+    "rec": 0.0084,
+    "rec_yds": 0.0171,
+    "rush_yds": -0.0022,
+    "pass_yds": 0.0064,
+    "pass_td": -0.0027
    }
   },
   "under": {
-   "n": 694,
-   "lean": 0.1208,
-   "lift": 0.0378,
-   "slope": 0.056,
+   "n": 785,
+   "lean": 0.1188,
+   "lift": 0.0323,
+   "slope": 0.025,
    "stats": {
-    "rec": 0.041,
-    "rec_yds": 0.0355,
-    "rush_yds": 0.0634,
-    "pass_yds": 0.033,
-    "pass_td": 0.0402
+    "rec": 0.0371,
+    "rec_yds": 0.0301,
+    "rush_yds": 0.0536,
+    "pass_yds": 0.0276,
+    "pass_td": 0.0301
    }
   }
- }
+ },
+ "lanes": [
+  {
+   "key": "under",
+   "name": "NFL prop unders",
+   "w": 458,
+   "l": 373,
+   "units": 38.81,
+   "p": 0.886,
+   "on": true
+  },
+  {
+   "key": "over",
+   "name": "NFL prop overs",
+   "w": 211,
+   "l": 209,
+   "units": -12.16,
+   "p": 0.258,
+   "on": false
+  },
+  {
+   "key": "td",
+   "name": "Anytime touchdowns",
+   "w": 16,
+   "l": 5,
+   "units": 6.51,
+   "p": 0.645,
+   "on": true
+  },
+  {
+   "key": "teaser",
+   "name": "6-point teasers",
+   "w": 3,
+   "l": 2,
+   "units": 0.5,
+   "p": 0.422,
+   "on": false
+  },
+  {
+   "key": "side_nfl",
+   "name": "NFL spreads",
+   "w": 31,
+   "l": 30,
+   "units": -1.33,
+   "p": 0.38,
+   "on": false
+  },
+  {
+   "key": "side_cfb",
+   "name": "College spreads",
+   "w": 109,
+   "l": 102,
+   "units": -2.63,
+   "p": 0.38,
+   "on": false
+  },
+  {
+   "key": "cfbu",
+   "name": "College unders",
+   "w": 7,
+   "l": 12,
+   "units": -5.53,
+   "p": 0.237,
+   "on": false
+  }
+ ]
 }

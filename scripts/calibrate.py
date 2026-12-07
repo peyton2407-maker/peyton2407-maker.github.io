@@ -273,6 +273,48 @@ def prop_lift(graded):
     return out
 
 
+def system_lanes(graded, locks):
+    """Which kinds of bet the System (#system) plays. Each is judged only on its graded results at
+    the prices it was saved at, never on what our model thinks of it. It starts out assumed to lose
+    2% +/- 8% a bet (what betting into the books' cut does) and its results move that; it plays
+    while the chance it's really a winner is 60%+, with 20 or more graded. Refit daily."""
+    def dec(p):
+        p = float(p)
+        return 1 + p / 100 if p > 0 else 1 + 100 / -p
+
+    def u(hit, price):
+        return dec(price) - 1 if hit else -1.0
+    props = lambda side: [u(x["result"]["out"] == "win", x["price"]) for x in graded if x.get("take") == side and x.get("price")]
+    res = lambda rows: [u(x["result"] == "HIT", x.get("price") or -110) for x in rows if x.get("result") in ("HIT", "MISS")]
+    cfb_u = {}
+    for k in ("cfb", "cfbHit"):
+        for x in (locks.get("potd") or {}).get(k) or []:
+            if str(x.get("kick") or "") >= "2026-11-04" and str(x.get("line") or "").upper().startswith("UNDER"):
+                cfb_u[(x.get("id"), x.get("line"))] = x
+    sides = locks.get("sides") or []
+    lanes = [
+        ("under", "NFL prop unders", props("under")),
+        ("over", "NFL prop overs", props("over")),
+        ("td", "Anytime touchdowns", res([x for x in locks.get("tdPicks") or [] if x.get("rule") == "likely"])),
+        ("teaser", "6-point teasers", res(locks.get("teasers") or [])),
+        ("side_nfl", "NFL spreads", res([x for x in sides if x.get("league") == "nfl"])),
+        ("side_cfb", "College spreads", res([x for x in sides if x.get("league") == "cfb"])),
+        ("cfbu", "College unders", res(cfb_u.values())),
+    ]
+    out = []
+    for key, name, r in lanes:
+        n, units = len(r), sum(r)
+        mean0 = units / n if n else 0
+        var = max(0.8, sum((x - mean0) ** 2 for x in r) / n if n else 0.8)
+        n0 = var / 0.08 ** 2
+        mean = (units - 0.02 * n0) / (n + n0)
+        z = mean / math.sqrt(var / (n + n0))
+        p = 0.5 * (1 + math.erf(z / math.sqrt(2)))
+        out.append({"key": key, "name": name, "w": sum(1 for x in r if x > 0), "l": sum(1 for x in r if x < 0),
+                    "units": round(units, 2), "p": round(p, 3), "on": bool(n >= 20 and p >= 0.6)})
+    return out
+
+
 def buckets(rows):
     edges = [(0.5, 0.55), (0.55, 0.6), (0.6, 0.65), (0.65, 0.7), (0.7, 1.01)]
     out = []
@@ -373,6 +415,11 @@ def main():
                 "buckets": buckets(rows) if name != "ml" and not name.startswith("props") else [],
             }
     out["prop_lift"] = prop_lift(graded)
+    try:
+        locks = json.loads((ROOT / "data" / "locks.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        locks = {}
+    out["lanes"] = system_lanes(graded, locks)
     Path(args.out).write_text(json.dumps(out, indent=1) + "\n")
     for lg, mk in out["leagues"].items():
         for name, r in mk.items():

@@ -2063,6 +2063,10 @@ body[data-section="record"] .mainnav a[data-section="record"] { color: var(--sun
 .potd-sub { margin: 22px 0 8px; font-size: 15px; }
 .pp-def { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; line-height: 1.4; }
 .pp-proven { display: block; margin-top: 4px; color: var(--good, #3ccf7a); font-size: 12px; font-weight: 600; line-height: 1.4; }
+.sys-scroll { overflow-x: auto; }
+.sys-lanes { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.sys-lanes th, .sys-lanes td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.sys-lanes th { color: var(--muted); font-weight: 600; } .sys-lanes .hit { color: #6fd08c; font-weight: 700; }
 .q1-board { display: grid; gap: 14px; }
 .q1-board h2, .q1-board h3 { margin: 0; font-family: var(--display); }
 .q1-board h2 { font-size: 28px; } .q1-board h3 { font-size: 21px; margin-top: 8px; }
@@ -2816,7 +2820,7 @@ table.props b.down { color: var(--muted); font-weight: 600; }
 
     <nav class="subnav tabs" id="tabBar" aria-label="Pages in this section">
       <div class="subnav-group" data-section="home">
-        <a class="tab" href="#home" data-view="home">Today</a><a class="tab star" href="#card" data-view="card">This week's card</a><a class="tab" href="#nflpotd" data-view="nflpotd">NFL play of the day</a><a class="tab" href="#potd" data-view="potd">College play of the day</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#q1" data-view="q1">1st quarter</a>
+        <a class="tab" href="#home" data-view="home">Today</a><a class="tab star" href="#system" data-view="system">The System</a><a class="tab star" href="#card" data-view="card">This week's card</a><a class="tab" href="#nflpotd" data-view="nflpotd">NFL play of the day</a><a class="tab" href="#potd" data-view="potd">College play of the day</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#q1" data-view="q1">1st quarter</a>
       </div>
       <div class="subnav-group" data-section="nfl">
         <a class="tab star" href="#nfl" data-view="nfl">NFL Week</a><a class="tab" href="#q1" data-view="q1">1st quarter</a><a class="tab" href="#prime" data-view="prime">TNF · SNF · MNF</a><a class="tab star" href="#props" data-view="props">Player props</a><a class="tab" href="#tds" data-view="tds">Who scores TDs</a><a class="tab" href="#value" data-view="value">Underdogs</a><a class="tab star" href="#nflpotd" data-view="nflpotd">Play of the day</a><a class="tab" href="#live" data-view="live">Live scores</a><a class="tab" href="#charts" data-view="charts">Game charts</a><a class="tab" href="#nflwx" data-view="nflwx">Weather</a><a class="tab" href="#nflinj" data-view="nflinj">Injuries</a>
@@ -3218,6 +3222,10 @@ table.props b.down { color: var(--muted); font-weight: 600; }
 
     <section id="ladderSection" style="display:none">
       <div id="ladderBoard" class="ladder-board"></div>
+    </section>
+
+    <section id="systemSection" style="display:none">
+      <div id="sysBoard" class="q1-board"></div>
     </section>
 
     <section id="q1Section" style="display:none">
@@ -9040,6 +9048,140 @@ function everySideLockRun(out, changes, now) {
     changes.push(`every-game side ${x.game} ${x.label} ${x.result}`);
   });
   out.sides = [...have.values()].sort((a, b) => String(a.kick).localeCompare(String(b.kick))).slice(-3000);
+}
+// ---- The System ----------------------------------------------------------------------------
+// One card a day that takes every pick the same way (from Dec 7, 2026):
+//  1. Each kind of bet plays or sits on its own graded results (system_lanes in
+//     scripts/calibrate.py, refit daily). Nobody switches one by hand.
+//  2. Props: the checked chance has to beat the best price by 1%+, our number on the same side as
+//     the pick by no more than 15 points, no price shorter than -165, hit in half of his last
+//     games, not into the wrong defense.
+//  3. The five that beat their price by the most, one a game, a unit each. Up to three from each
+//     other kind that's playing.
+// Replayed on weeks 8-13, learning only from earlier weeks, rule 3 went 29-15 (+12.6u) at 5 a day
+// and +5% to +10% at other sizes. "Half of his last games" was chosen on those same weeks and the
+// defense rule wasn't in the replay, so the honest expectation is the low end.
+const SYS_START = "2026-12-07", SYS_PROPS = 5, SYS_OTHER = 3, SYS_MIN_EV = 0.01, SYS_MAX_LEAN = 0.154;
+function sysLanes() { return (window.PB_CAL && window.PB_CAL.lanes) || []; }
+function sysOn(key) { return sysLanes().some((l) => l.key === key && l.on); }
+function sysRows() { return ((window.GG_LOCKS && window.GG_LOCKS.system) || []).filter(Boolean); }
+function sysPropPicks() {
+  const out = [];
+  if (!window.GAMELOGS || !window.PB_PROPS) return out;
+  nextPropRows().forEach((p) => {
+    const L = postedLean(p);
+    if (!L || L.fair == null || L.price == null || L.value == null) return;
+    const side = L.take.toLowerCase(), d = L.raw - L.fair;
+    if (!sysOn(side) || L.skip || L.defAgainst || d < 0 || d > SYS_MAX_LEAN || Number(L.price) < PROP_PRICE_MIN || !(L.value > SYS_MIN_EV)) return;
+    if (!L.hist || L.hist.hits == null || L.hist.hits / L.hist.n < PROP_HIST_MIN) return;
+    out.push({ key: `pp|${p.game_id}|${p.id}|${L.m.key}`, lane: side, gid: String(p.game_id), pid: String(p.id), stat: L.m.key, side, line: Number(L.line),
+      label: `${p.name} ${side} ${L.line} ${PICK_STAT_LBL[L.m.key] || L.m.key}`, game: p.game, opp: p.opp, kick: p.date, price: Number(L.price), book: L.book || null,
+      chance: +L.chance.toFixed(4), books: +L.fair.toFixed(4), ev: +L.value.toFixed(4), last: `${L.hist.hits} of ${L.hist.n}`, result: null, final: null, units: null });
+  });
+  return out;
+}
+// picks other parts of the site already save; the System copies the pick and later its result
+function sysSources(out) {
+  const S = [];
+  (out.tdPicks || []).filter((x) => x.rule === "likely").forEach((x) => S.push({ src: x, row: { key: "td|" + x.key, lane: "td", gid: String(x.gid), tp: String(x.pid), opp: x.opp, label: x.name + " anytime touchdown", game: x.game, kick: x.kick, price: x.price, book: x.book, chance: x.win, ev: x.ev } }));
+  (out.teasers || []).forEach((x) => S.push({ src: x, row: { key: x.key, lane: "teaser", gid: String((x.legs[0] || {}).gid), label: "Teaser: " + x.legs.map((l) => `${l.team} ${pbLine(l.to)}`).join(" + "), game: x.legs.map((l) => l.game).join(", "), kick: new Date(x.firstKick).toISOString(), price: x.price, book: null, chance: x.chance, ev: x.ev } }));
+  (out.sides || []).forEach((x) => S.push({ src: x, row: { key: "side|" + x.id, lane: "side_" + x.league, gid: String(x.id), label: x.label, game: x.game, kick: x.kick, price: x.price || -110, book: null, chance: null, ev: Math.abs(x.ours - x.market) / 100 } }));
+  ((out.potd && out.potd.cfb) || []).filter((x) => /^under/i.test(x.line)).forEach((x) => S.push({ src: x, row: { key: "cfbu|" + x.key, lane: "cfbu", gid: String(x.id), label: x.line, game: x.game, kick: x.kick, price: Number(x.price) || -110, book: x.book || null, chance: x.hitPct / 100, ev: 0 } }));
+  return S;
+}
+function sysUnits(x) { return x.result === "HIT" ? +(pbDec(x.price) - 1).toFixed(4) : x.result === "MISS" ? -1 : 0; }
+function sysGradeProp(x, now) {
+  const kick = Date.parse(x.kick);
+  if (!(now - kick > 4 * 36e5)) return false;
+  const pack = (window.GAMELOGS || {})[x.pid], rows = (pack && pack.rows) || [];
+  const r = rows.find((q) => Math.abs(Date.parse(q.d + "T12:00:00Z") - kick) < 1.6 * 864e5 && sameOpp(q.o, x.opp));
+  // the prop record grades off the box score within the hour; the game logs can be a day behind
+  const pr = (((window.PROP_RECORD || {}).picks) || []).find((q) => String(q.gid) === x.gid && String(q.pid) === x.pid && q.stat === x.stat && q.result);
+  const v = pr && pr.result.out !== "void" && Number.isFinite(pr.result.actual) ? Number(pr.result.actual)
+    : r && !pickRowEmpty(r) && Number.isFinite(Number(r[x.stat])) ? Number(r[x.stat]) : null;
+  if (v != null) {
+    x.result = v === x.line ? "PUSH" : (x.side === "under") === (v < x.line) ? "HIT" : "MISS";
+    x.final = `${v} ${PICK_STAT_LBL[x.stat] || x.stat}`;
+  } else if ((pack && Date.parse(pack.at) > kick + 30 * 36e5) || now - kick > 6 * 864e5) { x.result = "VOID"; x.final = "Didn't play"; }
+  else return false;
+  x.units = sysUnits(x);
+  return true;
+}
+function sysLockRun(out, changes, now) {
+  const all = (out.system || []).slice(), iso = new Date(now).toISOString();
+  all.forEach((x) => { if (x.provisional && Date.parse(x.kick) <= now) { delete x.provisional; changes.push("System kept " + x.label); } });
+  const src = sysSources(out);
+  // grade
+  all.forEach((x) => {
+    if (x.result || Date.parse(x.kick) > now) return;
+    let done = false;
+    if (x.pid) done = sysGradeProp(x, now);
+    else {
+      const s = src.find((q) => q.row.key === x.key);
+      if (s && /^(HIT|MISS|PUSH|VOID)$/.test(s.src.result || "")) { x.result = s.src.result; x.final = s.src.final || null; x.units = sysUnits(x); done = true; }
+      else if (!s && x.tp) {
+        // it left the touchdown list after it locked here: grade it from the box score ourselves
+        const q = { pid: x.tp, opp: x.opp, kick: x.kick, price: x.price };
+        if (tdGradeRow(q, now)) { x.result = q.result; x.final = q.final; x.units = sysUnits(x); done = true; }
+      } else if (!s && now - Date.parse(x.kick) > 6 * 864e5) { x.result = "VOID"; x.units = 0; done = true; }
+    }
+    if (done) changes.push(`System ${x.label} ${x.result}`);
+  });
+  // pick: every day with a game in the next 12 hours
+  const soon = (x) => { const k = Date.parse(x.kick); return k > now && k - now <= LOCK_EARLY_MS; };
+  const held = all.filter((x) => !x.provisional), was = new Map(all.filter((x) => x.provisional).map((x) => [x.key, x]));
+  // the feeds the props need didn't load: leave what's saved alone
+  const propsOk = !!(window.GAMELOGS && window.PB_PROPS && sysLanes().length && nextPropRows().length);
+  const next = propsOk ? [] : [...was.values()];
+  const days = new Map();
+  const cand = (propsOk ? sysPropPicks() : []).concat(src.filter((s) => !s.src.result && sysOn(s.row.lane) && Number(s.row.price) >= PROP_PRICE_MIN).map((s) => s.row)).filter(soon).sort((a, b) => b.ev - a.ev);
+  if (propsOk) cand.forEach((x) => {
+    const day = potdDayKey(x.kick), prop = !!x.pid;
+    if (!days.has(day)) days.set(day, held.filter((h) => h.day === day));
+    const took = days.get(day);
+    if (took.some((h) => h.key === x.key)) return;
+    // one prop a game, and never two bets on one player
+    if (prop && took.some((h) => h.pid && h.gid === x.gid)) return;
+    const name = x.label.split(/ (?:under|over|anytime) /)[0];
+    if (took.some((h) => h.label.split(/ (?:under|over|anytime) /)[0] === name)) return;
+    if (prop ? took.filter((h) => h.pid).length >= SYS_PROPS : took.filter((h) => h.lane === x.lane).length >= SYS_OTHER) return;
+    const row = Object.assign({ result: null, final: null, units: null }, x, { day, lockedAt: iso });
+    if (Date.parse(x.kick) - now > LOCK_WINDOW_MS) row.provisional = true;
+    took.push(row);
+    next.push(row);
+    const o = was.get(x.key);
+    if (!o || o.price !== row.price || o.line !== row.line || !row.provisional) changes.push(`System ${row.provisional ? "saved" : "locked"} ${row.label} ${pbAm(row.price)}`);
+  });
+  was.forEach((x, k) => { if (!next.some((r) => r.key === k)) changes.push("System dropped " + x.label); });
+  out.system = held.concat(next).sort((a, b) => String(a.kick).localeCompare(String(b.kick))).slice(-800);
+}
+function sysTally(rows) {
+  const d = rows.filter((x) => x.result === "HIT" || x.result === "MISS"), w = d.filter((x) => x.result === "HIT").length;
+  return { n: d.length, w, l: d.length - w, units: d.reduce((a, x) => a + Number(x.units || 0), 0) };
+}
+function sysU(u) { return (u > 0 ? "+" : u < 0 ? "−" : "") + Math.abs(u).toFixed(2) + "u"; }
+function sysCardHtml(x) {
+  const st = x.result ? { HIT: "Hit", MISS: "Miss", PUSH: "Push", VOID: "Void" }[x.result] + (x.final ? " · " + x.final : "") : Date.parse(x.kick) <= Date.now() ? "Waiting on the result" : x.provisional ? "Can still change" : "Locked";
+  const why = [x.chance ? `${(x.chance * 100).toFixed(0)}% chance; the price needs ${(100 / pbDec(x.price)).toFixed(0)}%` : "", x.last ? `hit in ${x.last} lately` : ""].filter(Boolean).join(" · ");
+  return `<article class="q1-card${x.result ? "" : " best"}"><div class="q1-top"><span>${pbEsc(x.game)} · ${q1Kick(x.kick)}</span><span>${pbEsc(st)}</span></div>
+    <div class="q1-pick"><b>${pbEsc(x.label)}</b>${x.result ? `<b class="${x.result.toLowerCase()}">${sysU(x.units || 0)}</b>` : `<b class="pc">${pbAm(x.price)}</b>`}<span class="subn">${x.book ? pbEsc(x.book) + " · " : ""}${why}</span></div></article>`;
+}
+function renderSystem() {
+  const box = document.getElementById("sysBoard");
+  if (!box) return;
+  if (!sysLanes().length) pbFetchOnce("cal", "/data/calibration.json", (d) => { window.PB_CAL = d; if (view === "system") renderSystem(); });
+  const R = sysRows(), open = R.filter((x) => !x.result), done = R.filter((x) => x.result).reverse(), T = sysTally(R);
+  const lanes = sysLanes().slice().sort((a, b) => b.p - a.p);
+  const grid = (rows) => `<div class="q1-grid">${rows.map(sysCardHtml).join("")}</div>`;
+  box.innerHTML = `<h2>The System</h2>
+    <p class="subn">One card a day. Every kind of bet has to prove it wins before the System plays it, and gets benched when it stops.</p>
+    <article class="proof-card"><h3>Record</h3><div class="alt-rec-stats"><div><b>${T.w}-${T.l}</b><span>Picks</span></div><div><b>${sysU(T.units)}</b><span>1 unit each</span></div><div><b>${T.n ? Math.round(100 * T.w / T.n) + "%" : "New"}</b><span>Hit rate</span></div></div>
+      <p class="subn">Started Dec 7, 2026. Every pick that locks counts, at the price it locked at.</p></article>
+    <h3>The card</h3>${open.length ? grid(open) : `<div class="empty">No picks right now. The card fills in from 12 hours before kickoff, and some days nothing is worth a bet.</div>`}
+    ${lanes.length ? `<h3>What it's playing</h3><div class="sys-scroll"><table class="sys-lanes"><thead><tr><th>Bet</th><th>Status</th><th>Record</th><th>Units</th><th>Chance it's a winner</th></tr></thead><tbody>${lanes.map((l) => `<tr><td>${pbEsc(l.name)}</td><td class="${l.on ? "hit" : ""}">${l.on ? "Playing" : "Benched"}</td><td>${l.w}-${l.l}</td><td>${sysU(l.units)}</td><td>${Math.round(l.p * 100)}%</td></tr>`).join("")}</tbody></table></div>
+      <p class="subn">A bet plays at 60% or better with 20 graded. These are the records the site has kept on each kind all along, updated every morning.</p>` : ""}
+    ${done.length ? `<h3>Finished</h3>${grid(done.slice(0, 40))}` : ""}
+    <details><summary>How it picks</summary><p class="subn">For props it starts with the books' own odds and adds what that kind of bet has really won over them. It takes the five that beat their price by the most, one a game, nothing pricier than −165, and only if he's hit that side in at least half of his recent games. Up to three picks come from each other kind that's playing. Replayed on NFL weeks 8 to 13, learning only from the weeks before, the prop rules went 29-15. Part of that was tuned on those weeks, so expect less: winning 54% to 56% would be a good result, and losing weeks will happen.</p></details>`;
 }
 // ---- 1st quarter picks (NFL) ---------------------------------------------------------------
 // Two picks a game: the team ahead after one quarter (a tie refunds) and over/under 9.5 points.
@@ -16062,6 +16204,7 @@ async function pullLiveScores(light) {
     if (typeof fillOpenNflWeather === "function") fillOpenNflWeather();
     if (typeof fillNflYardProfiles === "function") fillNflYardProfiles();
     if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks();
+    if (view === "system") renderSystem();
     if (view === "q1") renderQ1();
     const liveN = (DATA.games || []).filter((g) => typeof isLiveGame === "function" && isLiveGame(g)).length;
     if (liveN) setStamp(liveN + " live now", true);
@@ -16890,6 +17033,7 @@ function ggLockRun(prev) {
   try { everySideLockRun(out, changes, now); } catch (e) { console.warn("every-game sides", e); }
   try { q1LockRun(out, changes, now); } catch (e) { console.warn("1st quarter", e); }
   try { tdLockRun(out, changes, now); } catch (e) { console.warn("td picks", e); }
+  try { sysLockRun(out, changes, now); } catch (e) { console.warn("the System", e); }
   if (changes.length) out.updated = iso;
   return { locks: out, changes };
 }
@@ -17259,8 +17403,8 @@ function seasonRecord() {
   });
   return { w, l, psh, n: w + l, plays: realPlaysTally(all, "all") };
 }
-// Today's picks, at the top of Home: the next game day's play of the day, likely scorers, teaser
-// legs, 1st quarter sides and the Ladder, each with its own record. All read from what the lock
+// Today's picks, at the top of Home: the next game day's System card, play of the day and 1st
+// quarter sides, each with its own record. All read from what the lock
 // job has saved, so every visitor sees the same list.
 function homeBestHtml() {
   const L = window.GG_LOCKS || {}, now = Date.now(), T = [];
@@ -17269,27 +17413,24 @@ function homeBestHtml() {
   const open = (x, k) => x && !x.result && Date.parse(x[k || "kick"]) > now;
   const days = [];
   ["nfl", "cfb"].forEach((lg) => ((L.potd && L.potd[lg]) || []).filter((x) => open(x)).forEach((x) => days.push(x.kick)));
-  (L.tdPicks || []).filter((x) => open(x)).forEach((x) => days.push(x.kick));
-  (L.teaserLegs || []).filter((x) => open(x)).forEach((x) => days.push(x.kick));
+  sysRows().filter((x) => open(x)).forEach((x) => days.push(x.kick));
   (L.q1 || []).filter((x) => !x.sideResult && Date.parse(x.kick) > now).forEach((x) => days.push(x.kick));
   if (!days.length) return "";
   const day = days.map((d) => potdDayKey(d)).sort()[0];
   const on = (x) => potdDayKey(x.kick) === day;
   const pr = (x) => x.price != null && x.price !== "" ? `${pbAm(Number(x.price))}${x.book && !/standard/.test(x.book) ? " " + x.book : ""}` : "";
+  const sT = sysTally(sysRows());
+  add("The System", sT.n ? `${sT.w}-${sT.l}, ${sysU(sT.units)}` : "New", "system", sysRows().filter((x) => open(x) && on(x)).sort((a, b) => b.ev - a.ev).map((x) => ({ t: x.label, g: x.game, p: pr(x), c: x.chance ? Math.round(x.chance * 100) : null, k: x.kick })));
   [["nfl", "NFL play of the day", "nflpotd"], ["cfb", "College play of the day", "potd"]].forEach(([lg, name, v]) => {
     const tally = potdTally(potdPublished(lg));
     add(name, `${tally.hit}-${tally.miss}`, v, ((L.potd && L.potd[lg]) || []).filter((x) => open(x) && on(x)).map((x) => ({ t: x.line, g: x.game, p: pr(x), c: x.hitPct, k: x.kick })));
   });
-  const tds = (L.tdPicks || []).filter((x) => x.rule === "likely");
-  add("Anytime touchdown", rec(tds), "tds", tds.filter((x) => open(x) && on(x)).sort((a, b) => b.win - a.win).slice(0, 3).map((x) => ({ t: x.name, g: x.game, p: pr(x), c: Math.round(x.win * 100), k: x.kick })));
-  const tz = L.teaserLegs || [];
-  add("6-point teaser leg", rec(tz), "parlay", tz.filter((x) => open(x) && on(x)).sort((a, b) => b.win - a.win).slice(0, 3).map((x) => ({ t: `${x.team} ${pbLine(x.to)}`, g: x.game, p: "", c: Math.round(x.win * 100), k: x.kick })));
   const q = L.q1 || [];
   add("1st quarter moneyline", rec(q.filter((x) => x.best).map((x) => ({ result: x.sideResult }))), "q1", q.filter((x) => x.best && !x.sideResult && Date.parse(x.kick) > now && on(x)).sort((a, b) => b.sideP - a.sideP).slice(0, 3).map((x) => ({ t: x.team, g: x.game, p: "", c: Math.round(x.sideP * 100), k: x.kick })));
   if (!T.length) return "";
   const time = (d) => new Date(d).toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
   return `<header><h2>${day === potdDayKey(new Date().toISOString()) ? "Today's picks" : potdDayName(T[0].rows[0].k) + "'s picks"}</h2><span class="subn">Still to kick off. Times ET.</span></header>`
-    + T.map((x) => `<section><a class="hb-kind" href="#${x.view}" data-view="${x.view}"><b>${x.kind}</b><span>Record ${x.recText}</span></a><ul>${x.rows.map((r) => `<li><div><b>${pbEsc(r.t)}</b><span>${pbEsc(r.g)} · ${time(r.k)}${r.p ? " · " + pbEsc(r.p) : ""}</span></div><em>${r.c}%</em></li>`).join("")}</ul></section>`).join("");
+    + T.map((x) => `<section><a class="hb-kind" href="#${x.view}" data-view="${x.view}"><b>${x.kind}</b><span>Record ${x.recText}</span></a><ul>${x.rows.map((r) => `<li><div><b>${pbEsc(r.t)}</b><span>${pbEsc(r.g)} · ${time(r.k)}${r.p ? " · " + pbEsc(r.p) : ""}</span></div>${r.c != null ? `<em>${r.c}%</em>` : ""}</li>`).join("")}</ul></section>`).join("");
 }
 function renderHome() {
   syncDesk();
@@ -19970,7 +20111,7 @@ function renderBoom() {
 const VIEW_TITLE = {
   home: "Today", card: "This week's card", nfl: "NFL Week {nw} projections", prime: "Prime-time NFL games", props: "NFL player props",
   charts: "NFL game charts", live: "Live scores", tds: "Anytime TD odds", value: "Underdog value", nflwx: "NFL weather", nflinj: "NFL injuries",
-  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter picks", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks",
+  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter picks", system: "The System", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks",
   cfbwx: "College weather", cfbinj: "College injuries", parlay: "Ready-made tickets", builder: "Parlay builder", score: "Scorecard",
   history: "Past weeks", season: "Playoff odds", bets: "My bets", calc: "Betting calculators", ratings: "Team rankings", all: "All games", alerts: "Alerts", model: "How the model works", boom: "Boom Room"
 };
@@ -19981,7 +20122,7 @@ function viewTitle(v) {
   } catch (e) { t = t.replace(/ Week \{[nc]w\}/, ""); }
   return v === "home" ? "Double Gs — NFL & College Football Projections, Picks and Props" : t.replace(/\s+/g, " ").trim() + " | Double Gs";
 }
-const VIEW_SECTION = { home: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
 function quickMark(v) {
   try {
     document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.view === v));
@@ -20002,14 +20143,14 @@ function goView(v, opts) {
 function setView(next, opts) {
   if (/^create\?/.test(String(next || ""))) { crTakeLink(next); next = "create"; }
   if (next === "heisman" || next === "recruit" || next === "awards" || next === "model") next = next === "awards" ? "nflpotd" : "home";
-  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,potd:1,nflpotd:1,ladder:1,q1:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
+  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
   if (!allowed[next]) next = "home";
   const wantProps = next === "propp";
   if (wantProps) { window.__parlayLg = "props"; next = "parlay"; }
   view = next;
   try {
     document.body.dataset.view = next;
-    const SECTION_OF = { home: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
     // Play of the day is reachable from Home too; stay in Home when coming from there.
     const keepHome = document.body.dataset.section === "home" && (next === "nflpotd" || next === "potd" || next === "q1");
     // The Ladder and the weekly card are in the Boom Room too; stay there when coming from it.
@@ -20056,6 +20197,8 @@ function setView(next, opts) {
   const ladderS = document.getElementById("ladderSection");
   if (ladderS) ladderS.style.display = next === "ladder" ? "" : "none";
   const q1S = document.getElementById("q1Section");
+  const sysS = document.getElementById("systemSection");
+  if (sysS) sysS.style.display = next === "system" ? "" : "none";
   if (q1S) q1S.style.display = next === "q1" ? "" : "none";
   const createS = document.getElementById("createSection");
   if (createS) createS.style.display = next === "create" ? "" : "none";
@@ -20146,6 +20289,7 @@ function setView(next, opts) {
   if (next === "potd" && typeof renderPotd === "function") renderPotd();
   if (next === "nflpotd" && typeof renderNflPotd === "function") renderNflPotd();
   if (next === "ladder" && typeof renderLadder === "function") renderLadder();
+  if (next === "system") renderSystem();
   if (next === "q1") renderQ1();
   if (next === "create" && typeof renderCreate === "function") renderCreate();
   if (next === "nflwx") renderNflWeather();

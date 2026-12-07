@@ -4,7 +4,7 @@
 Opens this checkout's index.html in headless Chromium (internet allowed), finds every player
 with a projection in an NFL game from now to nine days out, and reads each one's ESPN game
 log for this season and last (the page's own parseGamelog), keeping the 17 most recent
-games. A player fetched in the last 20 hours is skipped, so the job is cheap to run often.
+games. A player fetched in the last 7 hours is skipped, so the job is cheap to run often.
 Writes data/gamelogs.json: {"updated", "players": {id: {"at", "pos", "rows": [...]}}}; each row has
 date, opp and the stats (pass_yds, pass_td, pass_att, cmp, rush_yds, rush_att, rec, rec_yds,
 targets, td). Players no longer on the board drop off after two weeks.
@@ -106,7 +106,7 @@ def main():
     except Exception:
         old = {}
     players = old.get("players") or {}
-    fresh = [pid for pid, v in players.items() if v.get("v") == VERSION and v.get("at") and now - datetime.fromisoformat(v["at"].replace("Z", "+00:00")) < timedelta(hours=20)]
+    fresh = [pid for pid, v in players.items() if v.get("v") == VERSION and v.get("at") and now - datetime.fromisoformat(v["at"].replace("Z", "+00:00")) < timedelta(hours=7)]
     res = asyncio.run(run(fresh))
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     got = 0
