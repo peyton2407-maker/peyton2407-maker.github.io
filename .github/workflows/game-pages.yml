@@ -32,6 +32,9 @@ jobs:
       - name: Defense tiers by stat for prop matchups (nflverse weekly stats)
         continue-on-error: true
         run: python3 scripts/def_tiers.py
+      - name: 1st quarter player props (nflverse play-by-play)
+        continue-on-error: true
+        run: python3 scripts/q1_props.py
       - name: Anytime TD chances for this week (nflverse weekly stats)
         continue-on-error: true
         run: python3 scripts/td_model.py
@@ -49,6 +52,7 @@ jobs:
           if [ -f data/team-pace.json ]; then git add data/team-pace.json; fi
           if [ -f data/red-zone.json ]; then git add data/red-zone.json; fi
           if [ -f data/def-tiers.json ]; then git add data/def-tiers.json; fi
+          if [ -f data/q1-props.json ]; then git add data/q1-props.json; fi
           if [ -f data/td-model.json ]; then git add data/td-model.json; fi
           if git diff --cached --quiet; then
             echo "Nothing new."

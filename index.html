@@ -2067,6 +2067,11 @@ body[data-section="record"] .mainnav a[data-section="record"] { color: var(--sun
 .sys-lanes { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .sys-lanes th, .sys-lanes td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .sys-lanes th { color: var(--muted); font-weight: 600; } .sys-lanes .hit { color: #6fd08c; font-weight: 700; }
+.q1p-alts { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.q1p-alts > span { flex: 1 0 100%; color: var(--muted); font-size: 14px; } .q1p-alts > span b { color: var(--ink); }
+.q1p-alts i { font-style: normal; font-size: 14px; padding: 4px 9px; border: 1px solid var(--line); border-radius: 8px; white-space: nowrap; }
+.q1p-alts i em { font-style: normal; color: var(--muted); }
+.q1p-more summary { cursor: pointer; padding: 8px 0; color: var(--turf); font-weight: 600; } .q1p-more .q1p-alts { padding: 8px 0; border-top: 1px solid var(--line); }
 .q1-board { display: grid; gap: 14px; }
 .q1-board h2, .q1-board h3 { margin: 0; font-family: var(--display); }
 .q1-board h2 { font-size: 28px; } .q1-board h3 { font-size: 21px; margin-top: 8px; }
@@ -9050,6 +9055,111 @@ function everySideLockRun(out, changes, now) {
   });
   out.sides = [...have.values()].sort((a, b) => String(a.kick).localeCompare(String(b.kick))).slice(-3000);
 }
+// ---- 1st quarter player props ---------------------------------------------------------------
+// Chances come from scripts/q1_props.py (every 1st quarter this season, the defense all season).
+// The picks are each game's three likeliest, one a player, at 70% to 90%. Fit on 2020-2025 and
+// tried on 2026 weeks 5-13, three a game at 70-88% went 288-67 (81%, said 80%).
+const Q1P_MIN = 0.7, Q1P_MAX = 0.9, Q1P_PER = 3, Q1P_NG = 5;
+const Q1P_STATS = ["rec", "rec_yds", "rush_yds", "pass_yds"];
+const Q1P_LBL = { rec: "catches", rec_yds: "receiving yards", rush_yds: "rushing yards", pass_yds: "passing yards" };
+function loadQ1P() {
+  return pbFetchOnce("q1props", "/data/q1-props.json?t=" + Math.floor(Date.now() / 900000), (d) => { window.Q1P = d; if (view === "q1") renderQ1(); if (view === "home") renderHome(); });
+}
+function q1pLabel(stat, t) { return `${t}+ ${stat === "rec" && Number(t) === 1 ? "catch" : Q1P_LBL[stat]}`; }
+function q1pTag(g, name) {
+  const nm = (x) => String(x || "").toLowerCase().replace(/[^a-z ]/g, "").replace(/ (jr|sr|ii|iii|iv)$/, "").trim();
+  const r = ((g && g.injuries) || []).find((x) => nm(x.name) === nm(name));
+  return r ? String(r.tag || r.status || "").toUpperCase() : "";
+}
+function q1pOut(g, name) { return /OUT|IR|DOUBT|SUSP|INACT|PUP|NFI/.test(q1pTag(g, name)); }
+function q1pPlayers(gid) {
+  const g = pbGame(gid);
+  return ((window.Q1P && window.Q1P.players) || []).filter((x) => x.gid === String(gid) && !q1pOut(g, x.name));
+}
+function q1pPicks(gid) {
+  const g = pbGame(gid), all = [];
+  if (!g) return [];
+  q1pPlayers(gid).forEach((x) => {
+    if (x.n < Q1P_NG) return;
+    Object.keys(x.p).forEach((t) => { if (x.p[t] >= Q1P_MIN && x.p[t] < Q1P_MAX) all.push({ x, t: Number(t), p: x.p[t] }); });
+  });
+  const seen = new Set();
+  return all.sort((a, b) => b.p - a.p).filter((a) => { if (seen.has(a.x.pid) || seen.size >= Q1P_PER) return false; seen.add(a.x.pid); return true; })
+    .map(({ x, t, p }) => ({ key: `${gid}|${x.pid}`, gid: String(gid), pid: x.pid, name: x.name, team: x.team, opp: x.opp, stat: x.stat, line: t, p, hits: x.hits[t], n: x.n, def: x.def, defn: x.defn, pos: x.pos, game: g.short_name, kick: g.date, result: null, final: null }));
+}
+function q1pRows() { return ((window.GG_LOCKS && window.GG_LOCKS.q1p) || []).filter(Boolean); }
+function q1pLockRun(out, changes, now) {
+  let L = (out.q1p || []).slice();
+  const D = window.Q1P;
+  L.forEach((x) => { if (x.provisional && Date.parse(x.kick) <= now) { delete x.provisional; changes.push("1st quarter prop kept " + x.name); } });
+  if (D) {
+    (DATA.games || []).forEach((g) => {
+      const kick = g && Date.parse(g.date), gid = g && String(g.id);
+      if (!g || g.league !== "nfl" || g.completed || !(kick > now && kick - now <= LOCK_EARLY_MS)) return;
+      const mine = L.filter((x) => x.gid === gid);
+      if (mine.length && mine.every((x) => !x.provisional)) return;
+      if (!D.players.some((x) => x.gid === gid)) return;
+      const locked = kick - now <= LOCK_WINDOW_MS;
+      const next = q1pPicks(gid).map((x) => Object.assign(x, { lockedAt: new Date(now).toISOString() }, locked ? {} : { provisional: true }));
+      const sig = (r) => r.map((x) => [x.key, x.stat, x.line, x.p, !!x.provisional].join("~")).sort().join("|");
+      if (sig(mine) === sig(next)) return;
+      L = L.filter((x) => x.gid !== gid).concat(next);
+      changes.push(`1st quarter props ${locked ? "locked" : "saved"} ${g.short_name}: ${next.map((x) => x.name + " " + q1pLabel(x.stat, x.line)).join(", ")}`);
+    });
+    L.forEach((x) => {
+      if (x.result || Date.parse(x.kick) > now) return;
+      const r = (D.results || {})[x.gid + "|" + x.pid];
+      if (r) { const v = r[Q1P_STATS.indexOf(x.stat)]; x.result = v >= x.line ? "HIT" : "MISS"; x.final = `${v} ${Q1P_LBL[x.stat]}`; }
+      else if ((D.done || []).includes(x.gid) || now - Date.parse(x.kick) > 10 * 864e5) { x.result = "VOID"; x.final = "Didn't play"; }
+      else return;
+      changes.push(`1st quarter prop ${x.name} ${x.result}`);
+    });
+  }
+  out.q1p = L.sort((a, b) => String(a.kick).localeCompare(String(b.kick))).slice(-800);
+}
+// the saved picks for a game once there are any, so every visitor sees the same ones
+function q1pFor(g) {
+  const saved = q1pRows().filter((x) => x.gid === String(g.id));
+  return saved.length ? saved : q1pPicks(g.id);
+}
+function q1pDef(x) {
+  if (!x.def) return "";
+  const n = x.defn || 32, soft = x.def > n - 8, tough = x.def <= 8;
+  return `${x.opp} allows the ${soft ? (x.def === n ? "most" : propOrd(n - x.def + 1) + "-most") : (x.def === 1 ? "fewest" : propOrd(x.def) + "-fewest")} ${Q1P_LBL[x.stat]} to ${x.pos}s this season${soft ? " (good matchup)" : tough ? " (tough matchup)" : ""}.`;
+}
+function q1pCardHtml(x) {
+  const st = x.result ? { HIT: "Hit", MISS: "Miss", VOID: "Void" }[x.result] + (x.final ? " · " + x.final : "") : Date.parse(x.kick) <= Date.now() ? "Waiting on the result" : x.lockedAt && !x.provisional ? "Locked" : "Can still change";
+  const src = ((window.Q1P && window.Q1P.players) || []).filter((q) => q.gid === x.gid && q.pid === x.pid);
+  const alts = x.result || Date.parse(x.kick) <= Date.now() ? [] : src.map((q) => ({ stat: q.stat, l: Object.keys(q.p).map(Number).sort((a, b) => a - b).filter((t) => q.p[t] >= 0.2 && !(q.stat === x.stat && t === x.line)) })).filter((q) => q.l.length);
+  const tag = q1pTag(pbGame(x.gid), x.name);
+  return `<article class="q1-card${x.result ? "" : " best"}"><div class="q1-top"><span>${pbEsc(x.game)} · ${q1Kick(x.kick)}</span><span>${pbEsc(st)}</span></div>
+    <div class="q1-pick"><b>${pbEsc(x.name)} ${q1pLabel(x.stat, x.line)}</b>${x.result ? `<b class="${x.result.toLowerCase()}">${Math.round(x.p * 100)}%</b>` : `<b class="pc">${Math.round(x.p * 100)}%</b>`}
+    <span class="subn">Hit in ${x.hits} of his ${x.n} 1st quarters this season. ${q1pDef(x)}${/QUEST/.test(tag) ? " He's questionable." : ""}${x.result ? "" : ` Only bet it at better than ${q1Fair(x.p)}.`}</span></div>
+    ${alts.map((q) => `<div class="q1p-alts"><span>${Q1P_LBL[q.stat].replace(/^./, (c) => c.toUpperCase())}</span>${q.l.map((t) => { const p = src.find((y) => y.stat === q.stat).p[t]; return `<i><b>${t}+</b> ${Math.round(p * 100)}% <em>${q1Fair(p)}</em></i>`; }).join("")}</div>`).join("")}</article>`;
+}
+function q1pOthersHtml(g, picks) {
+  const took = new Set(picks.map((x) => x.pid));
+  const rows = q1pPlayers(g.id).filter((x) => !took.has(x.pid)).map((x) => {
+    const ts = Object.keys(x.p).map(Number).sort((a, b) => a - b).filter((t) => x.p[t] >= 0.2);
+    return ts.length ? { x, ts, top: x.p[ts[0]] } : null;
+  }).filter(Boolean).sort((a, b) => b.top - a.top);
+  if (!rows.length) return "";
+  return `<details class="q1p-more"><summary>Every other player and alt line</summary>${rows.map(({ x, ts }) => `<div class="q1p-alts"><span><b>${pbEsc(x.name)}</b> ${x.team} · ${Q1P_LBL[x.stat]} · averages ${x.avg} in the 1st</span>${ts.map((t) => `<i><b>${t}+</b> ${Math.round(x.p[t] * 100)}% <em>${q1Fair(x.p[t])}</em></i>`).join("")}</div>`).join("")}</details>`;
+}
+function q1pHtml() {
+  if (!window.Q1P) { loadQ1P(); return `<div class="empty">Loading the 1st quarter props.</div>`; }
+  const now = Date.now(), done = q1pRows().filter((x) => x.result).reverse();
+  const w = done.filter((x) => x.result === "HIT"), l = done.filter((x) => x.result === "MISS"), all = w.concat(l);
+  const games = (DATA.games || []).filter((g) => g.league === "nfl" && !g.completed && Date.parse(g.date) > now && Date.parse(g.date) < now + 7 * 864e5).sort((a, b) => String(a.date).localeCompare(String(b.date)))
+    .map((g) => ({ g, picks: q1pFor(g) })).filter((x) => x.picks.length);
+  const wait = q1pRows().filter((x) => !x.result && Date.parse(x.kick) <= now);
+  return `<article class="proof-card"><h3>Record</h3><div class="alt-rec-stats"><div><b>${w.length}-${l.length}</b><span>Player props</span></div><div><b>${all.length ? Math.round(100 * w.length / all.length) + "%" : "New"}</b><span>Hit rate</span></div><div><b>${all.length ? Math.round(100 * all.reduce((a, x) => a + x.p, 0) / all.length) + "%" : "81%"}</b><span>${all.length ? "What we said" : "In testing this season"}</span></div></div>
+    <p class="subn">Started Dec 7, 2026. Graded the morning after from the play-by-play.</p></article>
+    ${games.map(({ g, picks }) => `<h3>${pbEsc(g.short_name)} · ${q1Kick(g.date)}</h3><div class="q1-grid">${picks.map(q1pCardHtml).join("")}</div>${q1pOthersHtml(g, picks)}`).join("") || `<div class="empty">No 1st quarter props right now. They come in once a game has a line.</div>`}
+    ${wait.length ? `<h3>Waiting on results</h3><div class="q1-grid">${wait.map(q1pCardHtml).join("")}</div>` : ""}
+    ${done.length ? `<h3>Finished props</h3><div class="q1-grid">${done.slice(0, 30).map(q1pCardHtml).join("")}</div>` : ""}
+    <details><summary>How the props are made</summary><p class="subn">Each chance uses every 1st quarter the player has had this season, his recent workload, what the defense has allowed to his position all season, and the game's spread and total. Built on 2020 to 2025 and tested on this season, the three likeliest a game went 288-67 (81%). No book's 1st quarter prices are read here, and a likely bet can still be a bad price: only take one that pays better than the number shown.</p></details>`;
+}
 // ---- The System ----------------------------------------------------------------------------
 // One card a day that takes every pick the same way (from Dec 7, 2026):
 //  1. Each kind of bet plays or sits on its own graded results (system_lanes in
@@ -9290,7 +9400,11 @@ function renderQ1() {
   const best = open.filter((x) => x.best).sort((a, b) => potdDayKey(a.kick).localeCompare(potdDayKey(b.kick)) || b.sideP - a.sideP), rest = open.filter((x) => !x.best);
   const grid = (rows) => `<div class="q1-grid">${rows.map(q1CardHtml).join("")}</div>`;
   const bestDone = done.filter((x) => x.best);
-  box.innerHTML = `<h2>1st quarter picks</h2>
+  const opened = [...box.querySelectorAll("details")].map((d) => d.open);
+  box.innerHTML = `<h2>1st quarter player props</h2>
+    <p class="subn">The likeliest props in each game, with alt lines. They lock 90 minutes before kickoff.</p>
+    ${q1pHtml()}
+    <h2>1st quarter team picks</h2>
     <p class="subn">Every NFL game: who's ahead after the 1st quarter, and over or under 9.5 points. Picks lock 90 minutes before kickoff.</p>
     <article class="proof-card"><h3>Record</h3><div class="alt-rec-stats">
       <div><b>${q1Tally(bestDone, "sideResult")}</b><span>Best sides (60%+)</span></div>
@@ -9303,6 +9417,9 @@ function renderQ1() {
     ${!open.length && !live.length ? `<div class="empty">No NFL games with a line in the next week.</div>` : ""}
     ${done.length ? `<h3>Finished</h3>${grid(done.slice(0, 32))}` : ""}
     <details><summary>How these are made</summary><p class="subn">The chances come from the game's spread and total and 2,407 NFL games since 2018. Tested on games it hadn't seen (2023 on), the side was right 61% of the time when the quarter wasn't tied, and 70% on the 60%+ sides. The over/under is close to a coin flip. Books know favorites start fast too, so a high chance isn't automatically a good bet: compare your book's price with the one shown.</p></details>`;
+  // a refresh keeps open what the reader had open
+  const ds = box.querySelectorAll("details");
+  if (opened.length === ds.length) ds.forEach((d, i) => { d.open = opened[i]; });
   if (!box.__wired) {
     box.__wired = true;
     box.addEventListener("click", (e) => { const b = e.target.closest("[data-q1game]"); if (b) openGame(b.dataset.q1game); });
@@ -16087,6 +16204,8 @@ function ensurePotdProps() {
     .then(() => (typeof installElevenReport === "function" ? installElevenReport() : null))
     .then(() => (typeof loadGamelogs === "function" ? loadGamelogs() : null))
     .catch(() => {})
+    .then(() => loadQ1P())
+    .catch(() => {})
     .then(() => {
       try { refreshWeekProps(); } catch (e) {}
       try {
@@ -17032,6 +17151,7 @@ function ggLockRun(prev) {
   try { teaserLockRun(out, changes, now, iso, due, early); } catch (e) { console.warn("teaser", e); }
   try { altLockRun(out, changes, now); } catch (e) { console.warn("alt lines", e); }
   try { everySideLockRun(out, changes, now); } catch (e) { console.warn("every-game sides", e); }
+  try { q1pLockRun(out, changes, now); } catch (e) { console.warn("1st quarter props", e); }
   try { q1LockRun(out, changes, now); } catch (e) { console.warn("1st quarter", e); }
   try { tdLockRun(out, changes, now); } catch (e) { console.warn("td picks", e); }
   try { sysLockRun(out, changes, now); } catch (e) { console.warn("the System", e); }
@@ -17415,7 +17535,7 @@ function homeBestHtml() {
   const days = [];
   ["nfl", "cfb"].forEach((lg) => ((L.potd && L.potd[lg]) || []).filter((x) => open(x)).forEach((x) => days.push(x.kick)));
   sysRows().filter((x) => open(x)).forEach((x) => days.push(x.kick));
-  (L.q1 || []).filter((x) => !x.sideResult && Date.parse(x.kick) > now).forEach((x) => days.push(x.kick));
+  q1pRows().filter((x) => open(x)).forEach((x) => days.push(x.kick));
   if (!days.length) return "";
   const day = days.map((d) => potdDayKey(d)).sort()[0];
   const on = (x) => potdDayKey(x.kick) === day;
@@ -17426,8 +17546,8 @@ function homeBestHtml() {
     const tally = potdTally(potdPublished(lg));
     add(name, `${tally.hit}-${tally.miss}`, v, ((L.potd && L.potd[lg]) || []).filter((x) => open(x) && on(x)).map((x) => ({ t: x.line, g: x.game, p: pr(x), c: x.hitPct, k: x.kick })));
   });
-  const q = L.q1 || [];
-  add("1st quarter moneyline", rec(q.filter((x) => x.best).map((x) => ({ result: x.sideResult }))), "q1", q.filter((x) => x.best && !x.sideResult && Date.parse(x.kick) > now && on(x)).sort((a, b) => b.sideP - a.sideP).slice(0, 3).map((x) => ({ t: x.team, g: x.game, p: "", c: Math.round(x.sideP * 100), k: x.kick })));
+  const qp = q1pRows(), qd = qp.filter((x) => x.result === "HIT" || x.result === "MISS");
+  add("1st quarter props", qd.length ? rec(qd) : "New", "q1", qp.filter((x) => open(x) && on(x)).sort((a, b) => b.p - a.p).slice(0, 3).map((x) => ({ t: `${x.name} ${q1pLabel(x.stat, x.line)} in the 1st`, g: x.game, p: "", c: Math.round(x.p * 100), k: x.kick })));
   if (!T.length) return "";
   const time = (d) => new Date(d).toLocaleTimeString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
   return `<header><h2>${day === potdDayKey(new Date().toISOString()) ? "Today's picks" : potdDayName(T[0].rows[0].k) + "'s picks"}</h2><span class="subn">Still to kick off. Times ET.</span></header>`
@@ -20121,7 +20241,7 @@ function renderBoom() {
 const VIEW_TITLE = {
   home: "Today", card: "This week's card", nfl: "NFL Week {nw} projections", prime: "Prime-time NFL games", props: "NFL player props",
   charts: "NFL game charts", live: "Live scores", tds: "Anytime TD odds", value: "Underdog value", nflwx: "NFL weather", nflinj: "NFL injuries",
-  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter picks", system: "The System", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks",
+  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks",
   cfbwx: "College weather", cfbinj: "College injuries", parlay: "Ready-made tickets", builder: "Parlay builder", score: "Scorecard",
   history: "Past weeks", season: "Playoff odds", bets: "My bets", calc: "Betting calculators", ratings: "Team rankings", all: "All games", alerts: "Alerts", model: "How the model works", boom: "Boom Room"
 };
