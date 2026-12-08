@@ -24,7 +24,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import books  # noqa: E402
 import odds_budget  # noqa: E402
-from props import odds_get, stored_key  # noqa: E402
+from props import odds_get  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / "data" / "backtests"
@@ -66,7 +66,7 @@ def main():
     ap.add_argument("--season", type=int, required=True)
     ap.add_argument("--max-credits", type=int, default=2000)
     args = ap.parse_args()
-    key = os.environ.get("ODDS_API_KEY", "").strip() or stored_key()
+    key = os.environ.get("ODDS_API_KEY", "").strip()
     budget = odds_budget.load()
     if not key or odds_budget.tier(budget) == "free":
         print("Past-season odds need a paid Odds API plan (historical odds cost 10x).")

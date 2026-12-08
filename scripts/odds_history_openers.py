@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import odds_budget  # noqa: E402
-from props import odds_get, stored_key  # noqa: E402
+from props import odds_get  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "backtests" / "cfb-open-totals.json"
@@ -45,7 +45,7 @@ def main():
     args = ap.parse_args()
     a, _, b = args.seasons.partition("-")
     seasons = list(range(int(a), int(b or a) + 1))
-    key = os.environ.get("ODDS_API_KEY", "").strip() or stored_key()
+    key = os.environ.get("ODDS_API_KEY", "").strip()
     budget = odds_budget.load()
     if not key or odds_budget.tier(budget) == "free":
         print("Needs a paid Odds API plan (historical odds cost 10x).")

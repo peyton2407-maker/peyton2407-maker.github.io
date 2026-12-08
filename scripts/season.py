@@ -150,8 +150,7 @@ def main():
         try:
             sys.path.insert(0, str(Path(__file__).parent))
             import os
-            from props import stored_key
-            key = os.environ.get("ODDS_API_KEY", "").strip() or stored_key()
+            key = os.environ.get("ODDS_API_KEY", "").strip()
         except Exception:
             key = ""
         if key:

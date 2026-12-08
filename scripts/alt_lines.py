@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import books  # noqa: E402
 import odds_budget  # noqa: E402
-from props import ODDS_BOOKS, odds_get, stored_key  # noqa: E402
+from props import ODDS_BOOKS, odds_get  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAP = ROOT / "data" / "snapshot.json"
@@ -71,7 +71,7 @@ def parse(payload, ev):
 
 
 def main():
-    key = os.environ.get("ODDS_API_KEY", "").strip() or stored_key()
+    key = os.environ.get("ODDS_API_KEY", "").strip()
     budget = odds_budget.load()
     tier = odds_budget.tier(budget)
     if key and tier == "free" and budget.get("monthly") is None:
