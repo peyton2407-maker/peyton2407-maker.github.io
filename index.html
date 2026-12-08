@@ -2823,7 +2823,7 @@ body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { po
 @media (max-width: 640px) { body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { padding: 18px; } .cfp-entry-l { grid-template-columns: repeat(12, 1fr); width: 100%; gap: 4px; } .cfp-entry-l img { width: 100%; height: auto; aspect-ratio: 1; } .cfp-entry-b { width: 100%; justify-content: center; } }
 #tabBar a.tab[data-view="cfp"] { color: var(--sun); }
 .cw-head h2 { margin: 0; font: 900 40px/1 var(--display); } .cw-head p { margin: 8px 0 22px; color: var(--ink-soft); line-height: 1.55; max-width: 76ch; }
-.cw-sub { margin: 0 0 4px; font: 800 26px var(--display); } .cw-plays { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin: 8px 0 26px; }
+.cw-under { margin-top: 34px !important; } .cw-sub { margin: 0 0 4px; font: 800 26px var(--display); } .cw-plays { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin: 8px 0 26px; }
 .cw-play { display: grid; gap: 4px; padding: 14px 16px; border-radius: 12px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line-2); cursor: pointer; } .cw-play > b { font: 800 26px/1.05 var(--display); color: var(--sun); } .cw-play em { font: 600 15px var(--body); color: var(--ink-soft); } .cw-play small { color: var(--muted); font-size: 13px; }
 .cw-list { display: grid; background: var(--card); border-radius: 14px; overflow: hidden; }
 .cw-row { display: grid; grid-template-columns: 96px minmax(200px, 1.25fr) minmax(150px, 1fr) minmax(120px, .7fr); align-items: center; gap: 18px; padding: 13px 18px 13px 0; cursor: pointer; } .cw-row + .cw-row { border-top: 1px solid var(--line); } .cw-row:hover { background: rgba(237,241,247,.04); } .cw-row:focus-visible, .cw-play:focus-visible { outline: 2px solid var(--sun); outline-offset: -2px; }
@@ -3226,7 +3226,6 @@ body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { po
     <section id="cfbPicksSection" style="display:none">
       <a class="cfp-entry" href="#cfp" data-jump="cfp"><span class="cfp-entry-t"><b>The Playoff is here</b><span>Make your bracket, see our picks and follow the title odds.</span></span><span class="cfp-entry-l" aria-hidden="true"><img src="/assets/logos/cfb/61.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/254.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/87.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/154.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/251.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2633.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2390.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/252.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/84.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2641.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2294.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/68.webp" alt="" loading="lazy"></span><span class="cfp-entry-b">Enter Playoff mode</span></a>
       <div class="cw-head"><h2>Who wins</h2><p id="cfbPickStats"></p></div>
-      <div id="cfbPickPlays"></div>
       <div class="controls props-controls cw-controls">
         <select id="cfbDay" class="lg-select" aria-label="Which games">
           <option value="all">Every game</option>
@@ -3242,6 +3241,7 @@ body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { po
         <input id="cfbQ" placeholder="Search a team or bowl…" aria-label="Search a team or bowl" />
       </div>
       <div class="cw-list" id="cfbPickBoard"></div>
+      <div id="cfbPickPlays"></div>
     </section>
 
     <section id="cfpSection" style="display:none"></section>
@@ -14305,10 +14305,15 @@ function cfbAngleFor(g) {
   if (b && b.line != null && Number(b.line) >= CFB_HIGH_TOTAL) return { near: `The total is ${pbTot(Number(b.line))}, but the best under price (${pbAm(b.price)}${b.book ? " at " + b.book : ""}) needs more than the ${(cfbHighRate() * 100).toFixed(1)}% the angle has hit.` };
   return null;
 }
-// Who wins a college game: the average of the big books' moneylines with their cut taken out and
-// of their spread (finals land 15.25 points from it). Our own college lean isn't in it: 0% of it
-// has held up this season (data/calibration.json). Same math as scripts/cfp.py.
+// Who wins a college game: the Double Gs college model (scripts/cfb_model.py, hourly), final at
+// kickoff. Only if that file didn't load: the books' moneylines and spread.
+function loadCfbModel() {
+  return pbFetchOnce("cfbmodel", "/data/cfb-model.json?t=" + Math.floor(Date.now() / 600000), (d) => { window.CFB_MODEL = d; })
+    .then(() => { if (view === "cfbpicks" && window.CFB_MODEL) renderCfbPicks(); });
+}
 function cfbWinner(g) {
+  const mp = ((window.CFB_MODEL || {}).picks || {})[String(g.id)];
+  if (mp) return { side: mp.side, p: mp.p, spread: mp.spread, total: mp.total, hs: mp.hs, as: mp.as, books: mp.books, ours: mp.margin };
   const o = g.odds || {}, bk = Object.values((((window.PB_BOOKS || {}).games) || {})[String(g.id)] || {});
   const mid = (a) => { a = a.filter(Number.isFinite).sort((x, y) => x - y); return a.length ? (a[(a.length - 1) >> 1] + a[a.length >> 1]) / 2 : null; };
   const num = (v) => v == null || v === "" ? NaN : Number(v), imp = (m) => m > 0 ? 100 / (m + 100) : -m / (-m + 100);
@@ -14333,6 +14338,7 @@ function cfbWinner(g) {
 function renderCfbPicks() {
   const board = $("#cfbPickBoard");
   if (!board) return;
+  if (!window.CFB_MODEL && !renderCfbPicks.asked) { renderCfbPicks.asked = true; loadCfbModel(); }
   const val = (id, d) => { const el = document.getElementById(id); return (el && el.value) || d; };
   const show = val("cfbDay", "all"), sort = val("cfbSort", "sure"), q = val("cfbQ", "").trim().toLowerCase();
   const all = (DATA.games || []).filter((g) => g.league === "cfb" && !g.completed && !isTbdGame(g) && cfbOnPage(g) && cfbBothFbs(g));
@@ -14344,8 +14350,10 @@ function renderCfbPicks() {
   if (show === "close") rows = rows.filter((r) => r.w.p < 0.6);
   if (q) rows = rows.filter((r) => `${r.g.name} ${r.g.home.abbr} ${r.g.away.abbr} ${r.g.venue || ""} ${bowl(r.g)}`.toLowerCase().includes(q));
   rows.sort((a, b) => sort === "kick" ? Date.parse(a.g.date) - Date.parse(b.g.date) : sort === "close" ? a.w.p - b.w.p : b.w.p - a.w.p);
-  $("#cfbPickStats").textContent = "Every game left, with the team most likely to win it. The chance is the average of the big sportsbooks, which has beaten every college rating we've tested, ours included. Over 3,857 games from 2021 to 2025, teams given 80 to 90% this way won 86.4%, and teams given 60 to 70% won 66.8%.";
-  $("#cfbPickPlays").innerHTML = plays.length ? `<h3 class="cw-sub">The bets</h3><p class="cfb-rule">Unders that beat their price: a total of ${CFB_HIGH_TOTAL} or more (${cfbHighText()}) or a forecast that slows the game. The edge is small, so expect close to a coin flip.</p><div class="cw-plays">${plays.map(({ g, a }) => `<article class="cw-play" data-id="${g.id}" tabindex="0" role="button"><span class="mu">${matchupHtml(g)}</span><b>${pbEsc(a.play.line)} <em>${pbAm(a.play.price)}${a.play.book ? " at " + pbEsc(a.play.book) : ""}</em></b><small>${fmt.when(g.date)}. Counted at ${Math.round(a.play.hit * 100)}%, needs ${Math.round(100 / pbDec(a.play.price))}%.</small></article>`).join("")}</div>` : "";
+  const M = window.CFB_MODEL, T = M && M.test && M.test[2026], rec = M && M.record;
+  $("#cfbPickStats").textContent = "Our model's winner of every game left. It rates all 138 teams from every result since 2021, learns from each final, and uses that to move the betting line to our own number. Picks are final at kickoff."
+    + (rec && rec.w + rec.l ? ` Record since Dec 8: ${rec.w}-${rec.l}.` : "") + (T ? ` Tested on ${T.n} games this season before seeing each result, it got ${T.ours} right (${(T.ours / T.n * 100).toFixed(1)}%); the sportsbooks' favorites got ${T.books}.` : "");
+  $("#cfbPickPlays").innerHTML = plays.length ? `<h3 class="cw-sub cw-under">Under bets</h3><p class="cfb-rule">Unders that beat their price: a total of ${CFB_HIGH_TOTAL} or more (${cfbHighText()}) or a forecast that slows the game. The edge is small, so expect close to a coin flip.</p><div class="cw-plays">${plays.map(({ g, a }) => `<article class="cw-play" data-id="${g.id}" tabindex="0" role="button"><span class="mu">${matchupHtml(g)}</span><b>${pbEsc(a.play.line)} <em>${pbAm(a.play.price)}${a.play.book ? " at " + pbEsc(a.play.book) : ""}</em></b><small>${fmt.when(g.date)}. Counted at ${Math.round(a.play.hit * 100)}%, needs ${Math.round(100 / pbDec(a.play.price))}%.</small></article>`).join("")}</div>` : "";
   board.innerHTML = rows.length ? rows.map(({ g, w }) => {
     const t = (s) => `<div class="cw-team${w.side === s ? " win" : ""}">${teamLogo(g[s])}<b>${g[s].rank && g[s].rank <= 25 ? `<i>${g[s].rank}</i>` : ""}${pbEsc(g[s].short || g[s].abbr)}</b><span>${pbEsc(g[s].record || "")}</span>${w[s === "home" ? "hs" : "as"] != null ? `<em>${w[s === "home" ? "hs" : "as"]}</em>` : ""}</div>`;
     const c = Math.round(w.p * 100);
@@ -14353,7 +14361,7 @@ function renderCfbPicks() {
       <div class="cw-p" style="--p:${c}"><b>${c}%</b><span>${pbEsc(g[w.side].abbr)}</span></div>
       <div class="cw-teams">${t("away")}${t("home")}</div>
       <div class="cw-info"><b>${pbEsc(bowl(g) || g.venue || "")}</b><span>${fmt.when(g.date)}${(g.broadcasts || [])[0] ? ", " + pbEsc(g.broadcasts[0]) : ""}</span></div>
-      <div class="cw-line"><b>${w.spread === 0 ? "Pick'em" : pbEsc((w.spread < 0 ? g.home : g.away).abbr) + " -" + pbTot(Math.abs(w.spread))}</b><span>${w.total != null ? "Total " + pbTot(w.total) : ""}</span>${everySideChip(g)}</div>
+      <div class="cw-line"><b>${w.spread === 0 ? "Pick'em" : pbEsc((w.spread < 0 ? g.home : g.away).abbr) + " -" + pbTot(Math.abs(w.spread))}</b><span>${w.ours != null ? `Ours ${Math.abs(w.ours) < 0.05 ? "even" : pbEsc((w.ours > 0 ? g.home : g.away).abbr) + " -" + Math.abs(w.ours).toFixed(1)}` : w.total != null ? "Total " + pbTot(w.total) : ""}</span></div>
     </article>`;
   }).join("") : `<div class="empty">No college games match. Try "Every game".</div>`;
   if (!renderCfbPicks.bound) {
@@ -14762,7 +14770,7 @@ function loadCreateJs() {
   return loadCreateJs.p;
 }
 // ---- Playoff mode (#cfp): its code is in /js/cfp.js, loaded the first time it opens ----
-const CFP_JS = "/js/cfp.js?v=3a4f82bbcb";
+const CFP_JS = "/js/cfp.js?v=bb4c30a9bb";
 // a shared bracket: #cfp?b=<11 seeds>
 function cfpTakeLink(h) { const m = String(h).match(/[?&]b=([0-9a-c]{11})\b/); if (m) window.__cfpLink = m[1]; return "cfp"; }
 // replaced by the real one when js/cfp.js loads

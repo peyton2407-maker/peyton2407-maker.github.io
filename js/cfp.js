@@ -38,7 +38,7 @@
     }
     return C.done[n] || null;
   }
-  // chance x beats y in game n: the books' consensus when the game has a line, our ratings when not
+  // chance x beats y in game n: our college model when the game has a line, our playoff ratings when not
   function prob(n, x, y) {
     const m = n && C.nodes[n].market;
     if (m) {
@@ -258,11 +258,11 @@
             <div><dt>${m && m.n > 1 ? m.n + " books' line" : "Line"}</dt><dd>${m ? esc(BY[fav].abbr) + " " + line(-Math.abs(m.spread)) + (m.total != null ? ", total " + m.total : "") : "Not posted yet"}</dd></div>
             ${side ? `<div><dt>Side we lean</dt><dd>${esc(side.label)}${side.result ? ` <em class="${side.result === "HIT" ? "hit" : side.result === "MISS" ? "miss" : ""}">${side.result === "HIT" ? "Hit" : side.result === "MISS" ? "Miss" : "Push"}</em>` : ""}</dd></div>` : ""}</dl>
           ${play && !r ? `<div class="cf-play"><span>The bet</span><b>${esc(play.line)} ${pbAm(play.price)}${play.book ? " at " + esc(play.book) : ""}</b></div>` : ""}
-          <ul>${edges(a, h).map((t) => `<li>${esc(t)}</li>`).join("")}${proof ? `<li>Teams given ${Math.round(proof[0] * 100)} to ${Math.min(100, Math.round(proof[1] * 100))}% this way won ${(proof[3] * 100).toFixed(1)}% of ${proof[2].toLocaleString("en-US")} games from 2021 to 2025.</li>` : ""}</ul>
+          <ul>${edges(a, h).map((t) => `<li>${esc(t)}</li>`).join("")}${proof ? `<li>Teams the betting line gave ${Math.round(proof[0] * 100)} to ${Math.min(100, Math.round(proof[1] * 100))}% won ${(proof[3] * 100).toFixed(1)}% of ${proof[2].toLocaleString("en-US")} games from 2021 to 2025.</li>` : ""}</ul>
           <button type="button" class="cf-text" data-cfgame="${g.id}">Everything on this game</button>
         </div></article>`;
     }).join("");
-    return `<div class="cf-h"><h2>Our picks</h2><p>${fin.length ? `Playoff winners <b>${w}-${fin.length - w}</b>${sw + sl ? `, sides <b>${sw}-${sl}</b>` : ""}. ` : ""}Win chances are the average of the big sportsbooks with their cut taken out. That has been more accurate than any college rating, ours included. A winner is final at kickoff.</p></div><div class="cf-cards">${cards}</div>`;
+    return `<div class="cf-h"><h2>Our picks</h2><p>${fin.length ? `Playoff winners <b>${w}-${fin.length - w}</b>${sw + sl ? `, sides <b>${sw}-${sl}</b>` : ""}. ` : ""}Winners come from our college model, which rates every team and learns from each final. A winner is final at kickoff.</p></div><div class="cf-cards">${cards}</div>`;
   }
 
   function spark(t) {

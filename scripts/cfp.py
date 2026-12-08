@@ -3,9 +3,8 @@
 
 Runs in the hourly Refresh data job after season.py and reads only files saved in this repo
 (no Odds API credits, no internet):
-  - A game with a line: the chance is the average of every book's moneyline (the book's cut
-    taken out) and the spread (finals land 15.25 points from the line, as on the rest of the
-    site). Our own college lean isn't mixed in: calibration.json has it holding up 0% this season.
+  - A game with a line: the Double Gs college model's chance (scripts/cfb_model.py, run just
+    before this), the same one College picks shows.
   - A game with no line yet: team ratings. They start at 0.8 x ESPN's FPI (the shrink that came
     closest to the posted bowl lines), then move to fit the posted Playoff lines and the
     title futures. Once the first game is final the futures are stale, so ratings start from
@@ -155,6 +154,7 @@ def main():
     now = datetime.fromisoformat(args.now.replace("Z", "+00:00")) if args.now else datetime.now(timezone.utc)
     iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     snap, season, books = load("snapshot.json", {}), load("season.json", {}), load("books.json", {}).get("games") or {}
+    model = load("cfb-model.json", {}).get("picks") or {}
     adv = (json.loads((ROOT / "split" / "advanced.json").read_text()) if (ROOT / "split" / "advanced.json").exists() else {}).get("teams") or {}
     old = load("cfp.json", {})
     if now > datetime(2027, 2, 5, tzinfo=timezone.utc):
@@ -209,6 +209,8 @@ def main():
                     row["score"] = {h: hs, w: as_}
                 kicked = datetime.fromisoformat(g["date"].replace("Z", "+00:00")) <= now
                 m = market(g, books) if not kicked else (old.get("nodes") or {}).get(n, {}).get("market")
+                if m and gid[n] in model:
+                    m = {**m, "p": model[gid[n]]["home"]}
                 if m:
                     row["market"] = {**m, "home": h}
                     lines[n] = {h: m["p"], w: 1 - m["p"]}

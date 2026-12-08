@@ -72,6 +72,9 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python3 scripts/season.py
+      - name: The Double Gs college model (ratings, winners, record)
+        continue-on-error: true
+        run: python3 scripts/cfb_model.py
       - name: Playoff bracket, win chances and title odds (Playoff mode)
         continue-on-error: true
         run: python3 scripts/cfp.py
@@ -88,6 +91,7 @@ jobs:
           if [ -f data/venues.json ]; then git add data/venues.json; fi
           if [ -f data/props.json ]; then git add data/props.json; fi
           if [ -f data/season.json ]; then git add data/season.json; fi
+          if [ -f data/cfb-model.json ]; then git add data/cfb-model.json; fi
           if [ -f data/cfp.json ]; then git add data/cfp.json; fi
           if [ -f data/props-status.json ]; then git add data/props-status.json; fi
           if [ -f data/odds-budget.json ]; then git add data/odds-budget.json; fi
