@@ -344,7 +344,12 @@
    "total_play": false,
    "spread": -6,
    "total": 51.5,
-   "lockedAt": "2026-12-07T23:46:40.170Z"
+   "lockedAt": "2026-12-07T23:46:40.170Z",
+   "close_spread": -6,
+   "close_total": 51.5,
+   "closeAt": "2026-12-08T00:17:07.972Z",
+   "clv_side": 0,
+   "clv_total": 0
   }
  },
  "potd": {
@@ -1873,7 +1878,11 @@
     "locked": true,
     "kick": "2026-12-08T01:15Z",
     "big": false,
-    "savedAt": 1796687200200
+    "savedAt": 1796687200200,
+    "close_line": 7.5,
+    "closeAt": "2026-12-08T00:17:07.972Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3030,7 +3039,7 @@
    }
   ]
  },
- "updated": "2026-12-08T00:02:44.130Z",
+ "updated": "2026-12-08T00:17:07.972Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
