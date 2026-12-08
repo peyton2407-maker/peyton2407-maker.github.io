@@ -156,6 +156,26 @@ def lines_of(a):
         row = {k: v for k, v in row.items() if v is not None}
         if len(row) > 1:
             books[name] = row
+    return drop_bad_spreads(books)
+
+
+def drop_bad_spreads(books):
+    """Takes out a spread the feed got wrong: 4+ points from the other books, or on the wrong side
+    of that book's own moneyline. On Dec 8, 2026 Caesars' Miami -6.5 came through as +6.5, and
+    the best-price code took it for a 13-point gift."""
+    sps = sorted(b["sp"] for b in books.values() if b.get("sp") is not None)
+    mid = (sps[(len(sps) - 1) // 2] + sps[len(sps) // 2]) / 2 if len(sps) >= 3 else None
+    for name, b in books.items():
+        sp, h, a = b.get("sp"), b.get("mlh"), b.get("mla")
+        if sp is None:
+            continue
+        far = mid is not None and abs(sp - mid) >= 4
+        # the favorite is the side with the lower moneyline; half a dozen cents is noise
+        flipped = h is not None and a is not None and abs(sp) >= 1 and abs(h - a) > 30 and (h < a) != (sp < 0)
+        if far or flipped:
+            for k in ("sp", "sph", "spa"):
+                b.pop(k, None)
+            print(f"dropped {name}'s spread {sp} (others {mid})")
     return books
 
 

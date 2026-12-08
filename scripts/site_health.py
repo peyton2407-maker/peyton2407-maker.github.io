@@ -45,6 +45,7 @@ SCREENS = {  # view -> (section id, what to count, setup before reading)
     "nflinj": ("injSection", "#injBoard > *", None),
     "nflwx": ("nflWxSection", "#nflWxBoard > *", None),
     "nflpotd": ("nflPotdSection", "#nflPotdBoard > *", None),
+    "cfp": ("cfpSection", ".cf-node", None),
     "cfbpicks": ("cfbPicksSection", ".prop-card, article", None),
 }
 

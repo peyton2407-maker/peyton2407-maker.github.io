@@ -2812,6 +2812,25 @@ table.props b.down { color: var(--muted); font-weight: 600; }
 .pp-recent li.win b { color: var(--win); }
 .pp-recent li.loss b { color: #ff9b8f; }
 .prop-card .inj { margin-left: 6px; font-size: 11px; font-weight: 700; color: #ff8a8f; background: rgba(242,84,91,.13); padding: 2px 6px; border-radius: 999px; vertical-align: middle; }
+/* college: the way into Playoff mode, and the winners page */
+.cfp-entry { display: none; }
+body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin: 0 0 22px; padding: 20px 24px; border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--ink);
+  background: radial-gradient(70% 160% at 0% 0%, rgba(242,184,64,.34), transparent 65%), linear-gradient(100deg, #1a1a1c, #070a12 70%); box-shadow: inset 0 0 0 1px rgba(242,184,64,.5); }
+.cfp-entry-t { flex: 1 1 290px; } .cfp-entry-t b { display: block; font: 900 clamp(34px, 4vw, 46px)/.95 var(--display); color: #fff3d6; text-transform: uppercase; } .cfp-entry-t span { display: block; margin-top: 6px; color: var(--ink-soft); font-size: 16px; }
+.cfp-entry-l { display: grid; grid-template-columns: repeat(6, 34px); gap: 8px 10px; } .cfp-entry-l img { width: 34px; height: 34px; object-fit: contain; }
+.cfp-entry-b { min-height: 52px; display: inline-flex; align-items: center; padding: 0 24px; border-radius: 12px; background: linear-gradient(180deg, #ffd56f, #eaa92d); color: #241602; font: 800 18px var(--body); box-shadow: 0 8px 30px -6px rgba(242,184,64,.55); transition: transform .15s; }
+.cfp-entry:hover .cfp-entry-b { transform: translateY(-2px); } .cfp-entry:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+@media (max-width: 640px) { body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { padding: 18px; } .cfp-entry-l { grid-template-columns: repeat(12, 1fr); width: 100%; gap: 4px; } .cfp-entry-l img { width: 100%; height: auto; aspect-ratio: 1; } .cfp-entry-b { width: 100%; justify-content: center; } }
+#tabBar a.tab[data-view="cfp"] { color: var(--sun); }
+.cw-head h2 { margin: 0; font: 900 40px/1 var(--display); } .cw-head p { margin: 8px 0 22px; color: var(--ink-soft); line-height: 1.55; max-width: 76ch; }
+.cw-sub { margin: 0 0 4px; font: 800 26px var(--display); } .cw-plays { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin: 8px 0 26px; }
+.cw-play { display: grid; gap: 4px; padding: 14px 16px; border-radius: 12px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line-2); cursor: pointer; } .cw-play > b { font: 800 26px/1.05 var(--display); color: var(--sun); } .cw-play em { font: 600 15px var(--body); color: var(--ink-soft); } .cw-play small { color: var(--muted); font-size: 13px; }
+.cw-list { display: grid; background: var(--card); border-radius: 14px; overflow: hidden; }
+.cw-row { display: grid; grid-template-columns: 96px minmax(200px, 1.25fr) minmax(150px, 1fr) minmax(120px, .7fr); align-items: center; gap: 18px; padding: 13px 18px 13px 0; cursor: pointer; } .cw-row + .cw-row { border-top: 1px solid var(--line); } .cw-row:hover { background: rgba(237,241,247,.04); } .cw-row:focus-visible, .cw-play:focus-visible { outline: 2px solid var(--sun); outline-offset: -2px; }
+.cw-p { align-self: stretch; margin: -13px 0; display: grid; align-content: center; justify-items: center; background: rgba(237,241,247,.04); } .cw-p b { font: 900 34px/1 var(--display); font-variant-numeric: tabular-nums; } .cw-p span { font-size: 13px; font-weight: 700; color: var(--ink-soft); } .cw-row.sure .cw-p { background: linear-gradient(180deg, #f6c862, #e3a43a); } .cw-row.sure .cw-p b, .cw-row.sure .cw-p span { color: var(--brass-ink); } .cw-row.toss .cw-p b { color: var(--muted); }
+.cw-team { display: grid; grid-template-columns: 26px auto 1fr auto; align-items: center; gap: 8px; color: var(--muted); } .cw-team + .cw-team { margin-top: 5px; } .cw-team b { font-size: 16px; font-weight: 600; } .cw-team b i { font-style: normal; font-size: 12px; margin-right: 5px; color: var(--muted); } .cw-team span { font-size: 13px; } .cw-team em { font: 800 22px/1 var(--display); font-variant-numeric: tabular-nums; } .cw-team.win { color: var(--ink); } .cw-team.win b { font-weight: 800; } .cw-team .tlogo { width: 26px; height: 26px; }
+.cw-info b, .cw-line b { display: block; font-size: 14.5px; } .cw-info span, .cw-line > span:not(.es-chip) { display: block; color: var(--muted); font-size: 13px; } .cw-line .es-chip { margin-top: 4px; }
+@media (max-width: 760px) { .cw-row { grid-template-columns: 78px minmax(0, 1fr); gap: 4px 12px; padding-right: 12px; } .cw-p { grid-row: 1 / span 3; } .cw-info, .cw-line { grid-column: 2; } .cw-line { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: center; } }
 </style>
 </head>
 <body>
@@ -2849,7 +2868,7 @@ table.props b.down { color: var(--muted); font-weight: 600; }
         <a class="tab star" href="#nfl" data-view="nfl">NFL Week</a><a class="tab" href="#q1" data-view="q1">1st quarter</a><a class="tab" href="#prime" data-view="prime">TNF · SNF · MNF</a><a class="tab star" href="#props" data-view="props">Player props</a><a class="tab" href="#tds" data-view="tds">Who scores TDs</a><a class="tab" href="#value" data-view="value">Underdogs</a><a class="tab star" href="#nflpotd" data-view="nflpotd">Play of the day</a><a class="tab" href="#live" data-view="live">Live scores</a><a class="tab" href="#charts" data-view="charts">Game charts</a><a class="tab" href="#nflwx" data-view="nflwx">Weather</a><a class="tab" href="#nflinj" data-view="nflinj">Injuries</a>
       </div>
       <div class="subnav-group" data-section="cfb">
-        <a class="tab star" href="#cfb" data-view="cfb">CFB Week</a><a class="tab star" href="#cfbpicks" data-view="cfbpicks">College picks</a><a class="tab star" href="#potd" data-view="potd">Play of the day</a><a class="tab" href="#cfbwx" data-view="cfbwx">Weather</a><a class="tab" href="#cfbinj" data-view="cfbinj">Injuries</a><a class="chip-link" href="/split/">The Split</a>
+        <a class="tab star" href="#cfb" data-view="cfb">CFB Week</a><a class="tab star" href="#cfp" data-view="cfp">Playoff mode</a><a class="tab star" href="#cfbpicks" data-view="cfbpicks">College picks</a><a class="tab star" href="#potd" data-view="potd">Play of the day</a><a class="tab" href="#cfbwx" data-view="cfbwx">Weather</a><a class="tab" href="#cfbinj" data-view="cfbinj">Injuries</a><a class="chip-link" href="/split/">The Split</a>
       </div>
       <div class="subnav-group" data-section="boom">
         <a class="tab star" href="#builder" data-view="builder">Parlay builder</a><a class="tab star" href="#q1parlay" data-view="q1parlay">1st quarter parlays</a><a class="tab" href="#parlay" data-view="parlay">Ready-made tickets</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#bets" data-view="bets">My bets</a><a class="tab" href="#calc" data-view="calc">Calculators</a><a class="tab" href="#card" data-view="card">This week's card</a>
@@ -3135,6 +3154,7 @@ table.props b.down { color: var(--muted); font-weight: 600; }
     </section>
 
     <section id="boardSection" style="display:none">
+      <a class="cfp-entry" href="#cfp" data-jump="cfp"><span class="cfp-entry-t"><b>The Playoff is here</b><span>Make your bracket, see our picks and follow the title odds.</span></span><span class="cfp-entry-l" aria-hidden="true"><img src="/assets/logos/cfb/61.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/254.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/87.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/154.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/251.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2633.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2390.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/252.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/84.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2641.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2294.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/68.webp" alt="" loading="lazy"></span><span class="cfp-entry-b">Enter Playoff mode</span></a>
       <div class="controls">
         <div class="league-tabs" id="boardLeague" role="tablist" aria-label="League" style="display:none">
           <button type="button" class="active" data-league="nfl" role="tab" aria-selected="true">NFL</button>
@@ -3204,34 +3224,27 @@ table.props b.down { color: var(--muted); font-weight: 600; }
     </section>
 
     <section id="cfbPicksSection" style="display:none">
-      <div class="controls props-controls">
-        <select id="cfbDay" class="lg-select">
-          <option value="best">Best picks</option>
-          <option value="week">Whole college week</option>
-          <option value="thu">Thu / Friday</option>
-          <option value="sat">Saturday slate</option>
-          <option value="night">Primetime</option>
-          <option value="edges">Only edges ≥ 1</option>
+      <a class="cfp-entry" href="#cfp" data-jump="cfp"><span class="cfp-entry-t"><b>The Playoff is here</b><span>Make your bracket, see our picks and follow the title odds.</span></span><span class="cfp-entry-l" aria-hidden="true"><img src="/assets/logos/cfb/61.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/254.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/87.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/154.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/251.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2633.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2390.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/252.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/84.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2641.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2294.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/68.webp" alt="" loading="lazy"></span><span class="cfp-entry-b">Enter Playoff mode</span></a>
+      <div class="cw-head"><h2>Who wins</h2><p id="cfbPickStats"></p></div>
+      <div id="cfbPickPlays"></div>
+      <div class="controls props-controls cw-controls">
+        <select id="cfbDay" class="lg-select" aria-label="Which games">
+          <option value="all">Every game</option>
+          <option value="week">Next 7 days</option>
+          <option value="playoff">Playoff games</option>
+          <option value="close">Toss-ups (under 60%)</option>
         </select>
-        <select id="cfbMarket" class="lg-select">
-          <option value="mix">Spreads + totals mix</option>
-          <option value="spread">Spreads only</option>
-          <option value="total">Over / under only</option>
-          <option value="team">Team totals</option>
-          <option value="td">Team touchdowns</option>
+        <select id="cfbSort" class="lg-select" aria-label="Sort">
+          <option value="sure">Surest winners first</option>
+          <option value="kick">By kickoff</option>
+          <option value="close">Closest games first</option>
         </select>
-        <select id="cfbSort" class="lg-select">
-          <option value="best">Sort: the plays first</option>
-          <option value="spread">Sort: spread edge</option>
-          <option value="total">Sort: total edge</option>
-          <option value="conf">Sort: confidence</option>
-          <option value="kick">Sort: kickoff</option>
-        </select>
-        <input id="cfbQ" placeholder="Search team, venue, abbr…" />
+        <input id="cfbQ" placeholder="Search a team or bowl…" aria-label="Search a team or bowl" />
       </div>
-      <div class="stat-row" id="cfbPickStats"></div>
-      <div class="prop-board" id="cfbPickBoard"></div>
+      <div class="cw-list" id="cfbPickBoard"></div>
     </section>
+
+    <section id="cfpSection" style="display:none"></section>
 
     <section id="potdSection" style="display:none">
       <div id="potdBoard"></div>
@@ -5330,7 +5343,7 @@ async function pullEpaAndMarkets() {
     });
     if (typeof finishProjections === "function") finishProjections();
     if (typeof renderBoard === "function") renderBoard();
-    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks();
+    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
     if (view === "parlay" && typeof renderParlays === "function") renderParlays();
     if (view === "builder" && typeof renderBuilder === "function") renderBuilder();
     if (view === "props" && typeof renderProps === "function") renderProps();
@@ -10051,6 +10064,14 @@ function cfbNextWeek(cur, now) {
   if (!up.length || up.some((g) => Number(g.week) === cur)) return cur;
   return Math.min(...up.map((g) => Number(g.week)));
 }
+// What the college board and College picks list: this week's games, and from Army-Navy on every
+// bowl and Playoff game still to come with both teams known. Locks, the weekly card and the
+// plays of the day stay on the normal week.
+function cfbOnPage(g) {
+  if (!g || g.league !== "cfb") return true;
+  if (isThisCfbWeek(g)) return true;
+  return cfbShownWeek() >= 15 && Number(g.week) > 15 && !g.completed && !isTbdGame(g);
+}
 function isThisCfbWeek(g) {
   if (!g || g.league !== "cfb") return true;
   if (g.completed) return false;
@@ -11873,7 +11894,7 @@ function gamesForView() {
     if (view === "all") return g.league === activeLeague("boardLeague", "nfl");
     return g.league === activeLeague("boardLeague", "nfl");
   });
-  if (view === "cfb" || (view === "all" && activeLeague("boardLeague", "nfl") === "cfb")) games = games.filter((g) => isThisCfbWeek(g));
+  if (view === "cfb" || (view === "all" && activeLeague("boardLeague", "nfl") === "cfb")) games = games.filter((g) => cfbOnPage(g));
   if (view === "nfl") games = games.filter((g) => isThisNflWeek(g));
   if (view === "live") {
     const now = Date.now();
@@ -12443,12 +12464,11 @@ function renderBoard() {
     $("#board").innerHTML = `<div class="empty">${view === "cfb" ? "No college games left this week. The next ones show up here about nine days out." : "No games match this filter."}</div>`;
     return;
   }
-  const kickList = view === "cfb" ? `<div class="card board-card" style="margin-bottom:14px"><h3 style="margin:0 0 10px">College Week ${currentCfbWeekNumber()} by start time</h3><table class="ratings"><tbody>${games.map((g) => `<tr data-id="${g.id}"><td><b>${fmt.when(g.date)}</b></td><td>${g.away.abbr} @ ${g.home.abbr}</td><td>${(g.odds && g.odds.details) || ""}</td></tr>`).join("")}</tbody></table></div>` : "";
   const table = projectionTable(games);
   const desk = (view === "nfl" || view === "cfb" || view === "live") ? deskStripHtml(games) : "";
   const cards = mode === "slate" ? boardSlateHtml(games) : games.map(card).join("");
   const dogs = (view === "nfl" || view === "live" || view === "cfb") ? valueStripHtml() : "";
-  $("#board").innerHTML = mode === "slate" ? cards + desk + dogs : kickList + cards + table + desk + dogs;
+  $("#board").innerHTML = mode === "slate" ? cards + desk + dogs : cards + table + desk + dogs;
   $("#board").classList.toggle("is-slate", mode === "slate");
   if (!window.__boardClickBound) {
     window.__boardClickBound = true;
@@ -14285,94 +14305,62 @@ function cfbAngleFor(g) {
   if (b && b.line != null && Number(b.line) >= CFB_HIGH_TOTAL) return { near: `The total is ${pbTot(Number(b.line))}, but the best under price (${pbAm(b.price)}${b.book ? " at " + b.book : ""}) needs more than the ${(cfbHighRate() * 100).toFixed(1)}% the angle has hit.` };
   return null;
 }
+// Who wins a college game: the average of the big books' moneylines with their cut taken out and
+// of their spread (finals land 15.25 points from it). Our own college lean isn't in it: 0% of it
+// has held up this season (data/calibration.json). Same math as scripts/cfp.py.
+function cfbWinner(g) {
+  const o = g.odds || {}, bk = Object.values((((window.PB_BOOKS || {}).games) || {})[String(g.id)] || {});
+  const mid = (a) => { a = a.filter(Number.isFinite).sort((x, y) => x - y); return a.length ? (a[(a.length - 1) >> 1] + a[a.length >> 1]) / 2 : null; };
+  const num = (v) => v == null || v === "" ? NaN : Number(v), imp = (m) => m > 0 ? 100 / (m + 100) : -m / (-m + 100);
+  let sp = mid(bk.map((b) => num(b.sp)));
+  if (sp == null && Number.isFinite(num(o.home_spread))) sp = num(o.home_spread);
+  if (sp == null) return null;
+  let tot = mid(bk.map((b) => num(b.tot)));
+  if (tot == null && Number.isFinite(num(o.total))) tot = num(o.total);
+  const ml = mid(bk.map((b) => b.mlh && b.mla ? imp(num(b.mlh)) / (imp(num(b.mlh)) + imp(num(b.mla))) : NaN));
+  const x = -sp / LIVE.CFB_SIGMA_FIT / Math.SQRT2, t = 1 / (1 + 0.3275911 * Math.abs(x));
+  const e = 1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x);
+  let ph = 0.5 * (1 + (x >= 0 ? e : -e));
+  if (ml != null) ph = (ph + ml) / 2;
+  const side = ph >= 0.5 ? "home" : "away";
+  let hs = null, as = null;
+  if (tot != null) {
+    hs = Math.round((tot - sp) / 2); as = Math.round((tot + sp) / 2);
+    if (hs === as) { if (side === "home") hs++; else as++; }
+  }
+  return { side, p: Math.max(ph, 1 - ph), spread: sp, total: tot, hs, as, books: bk.length };
+}
 function renderCfbPicks() {
-  if (!$("#cfbPickBoard")) return;
-  const day = ($("#cfbDay") && $("#cfbDay").value) || "best";
-  const market = ($("#cfbMarket") && $("#cfbMarket").value) || "mix";
-  const sort = ($("#cfbSort") && $("#cfbSort").value) || "best";
-  const q = (($("#cfbQ") && $("#cfbQ").value) || "").trim().toLowerCase();
-  let games = (DATA.games || []).filter((g) => g.league === "cfb" && !g.completed && isThisCfbWeek(g) && (g.proj || {}).hashmark_total != null);
-  if (day === "thu") games = games.filter((g) => sameLocalDay(g.date, new Set([4, 5])));
-  else if (day === "sat") games = games.filter((g) => sameLocalDay(g.date, new Set([6])));
-  else if (day === "night") {
-    games = games.filter((g) => {
-      const d = new Date(g.date);
-      return d.getHours() >= 19 || d.getHours() <= 1;
-    });
-  } else if (day === "edges") {
-    games = games.filter((g) => Math.abs((g.proj || {}).edge_spread || 0) >= 1 || Math.abs((g.proj || {}).edge_total || 0) >= 1);
-  }
-  if (q) {
-    games = games.filter((g) => `${g.name} ${g.home.abbr} ${g.away.abbr} ${g.venue || ""}`.toLowerCase().includes(q));
-  }
-  games.forEach((g) => { g._cfbScore = cfbPickScore(g); g._angle = cfbAngleFor(g); });
-  games.sort((a, b) => {
-    const pa = a.proj || {}, pb = b.proj || {};
-    if (sort === "best") {
-      // the plays (the angles that held up over years), best value first; then every other game
-      // by kickoff. A lean off our rating isn't a reason to put a game on top.
-      const ea = a._angle && a._angle.play ? a._angle.play.ev : null, eb = b._angle && b._angle.play ? b._angle.play.ev : null;
-      if (ea != null || eb != null) return (eb == null ? -1 : 0) - (ea == null ? -1 : 0) || (eb || 0) - (ea || 0);
-      return String(a.date || "").localeCompare(String(b.date || ""));
-    }
-    if (sort === "spread") return Math.abs(pb.edge_spread || 0) - Math.abs(pa.edge_spread || 0);
-    if (sort === "total") return Math.abs(pb.edge_total || 0) - Math.abs(pa.edge_total || 0);
-    if (sort === "conf") return (pb.confidence || 0) - (pa.confidence || 0);
-    if (sort === "kick") return String(a.date || "").localeCompare(String(b.date || ""));
-    return (b._cfbScore || 0) - (a._cfbScore || 0);
-  });
-  games.forEach((g) => attachCfbPeriods(g));
-  const nPlays = games.filter((g) => g._angle && g._angle.play).length;
-  const list = day === "best" ? games.slice(0, Math.max(18, nPlays)) : games;
-  const topPlay = list.find((g) => g._angle && g._angle.play);
-  $("#cfbPickStats").innerHTML = `
-    <div class="stat"><b>${nPlays}</b><span>${nPlays === 1 ? "play" : "plays"} this week (unders)</span></div>
-    <div class="stat"><b>${list.length}</b><span>${day === "best" ? "games shown" : "games in this filter"}</span></div>
-    <div class="stat"><b>${topPlay ? pbEsc(topPlay._angle.play.line) : "—"}</b><span>${topPlay ? pbEsc(topPlay.short_name) + ", the best price" : "no play yet"}</span></div>
-    <div class="stat"><b>Info only</b><span>spread and total leans off our rating</span></div>`;
-  const note = `<p class="cfb-rule">The college plays are unders from the two angles that have held up over years: a total of ${CFB_HIGH_TOTAL} or more (${cfbHighText()}), or a forecast that takes 1.5+ points off the total. Each is priced at the best book and is a play only when it beats that price. Our spread and total leans are on every card for information: picks off our rating went 47.7% on spreads over five seasons and 44% on totals, so they aren't plays.</p>`;
-  if (!list.length) {
-    $("#cfbPickBoard").innerHTML = note + `<div class="empty">No college games in this filter.</div>`;
-    return;
-  }
-  $("#cfbPickBoard").innerHTML = note + list.map((g) => {
-    const p = g.proj || {}, o = g.odds || {};
-    const awayTd = estTds(p.away_points), homeTd = estTds(p.home_points);
-    const totTd = (awayTd || 0) + (homeTd || 0);
-    let headline = "";
-    if (market === "spread") headline = p.pick_line || p.pick || "market aligned";
-    else if (market === "total") headline = p.total_pick || `Total ${p.hashmark_total ?? "—"}`;
-    else if (market === "team") headline = `${g.away.abbr} ${p.away_points ?? "—"} / ${g.home.abbr} ${p.home_points ?? "—"}`;
-    else if (market === "td") headline = `${g.away.abbr} ${awayTd ?? "—"} TD · ${g.home.abbr} ${homeTd ?? "—"} TD`;
-    else headline = [p.pick_line || p.pick, p.total_pick].filter((x) => x && x !== "NO PLAY").join(" · ") || "market aligned";
-    const wx = g.indoor ? "Dome" : ((g.weather && g.weather.condition) || "Outdoor");
-    const A = g._angle, play = A && A.play;
-    const playHtml = play
-      ? `<div class="cfb-play"><span class="lbl">The play</span><b>${pbEsc(play.line)} ${pbAm(play.price)}${play.book ? " at " + pbEsc(play.book) : ""}</b><span>${pbEsc(play.angle === "weather" ? "Forecast under" : play.angle === "weather + high total" ? "Both angles" : "Total of " + CFB_HIGH_TOTAL + "+")} · counted at ${Math.round(play.hit * 100)}%, needs ${Math.round(100 / pbDec(play.price))}% · +${(play.ev * 100).toFixed(1)}% value</span></div>`
-      : A && A.near ? `<div class="cfb-play near"><span class="lbl">No play</span><span>${pbEsc(A.near)}</span></div>` : "";
-    return `<article class="prop-card${play ? " cfb-has-play" : ""}" data-id="${g.id}">
-      <div class="who">
-        <div>
-          <h4 class="mu">${matchupHtml(g)}</h4>
-          <div class="prop-meta">${fmt.when(g.date)} · ${g.venue || ""} · ${wx}</div>
-        </div>
-        ${play ? `<div class="pick-score">+${(play.ev * 100).toFixed(1)}%</div>` : ""}
-      </div>
-      ${playHtml}
-      <div class="prop-stats">
-        <div><span class="lbl">Our lean (info only)</span><b>${headline}</b></div>
-        <div><span class="lbl">Score range</span><b>${p.score_low_away != null ? `${g.away.abbr} ${p.score_low_away}–${p.score_high_away} · ${g.home.abbr} ${p.score_low_home}–${p.score_high_home}` : `${p.away_points ?? "—"}–${p.home_points ?? "—"}`}</b></div>
-        <div><span class="lbl">Market</span><b>${o.details || "No line"} · tot ${o.total ?? "—"}</b></div>
-        <div><span class="lbl">Spread edge</span><b>${fmt.signed(p.edge_spread)}</b></div>
-        <div><span class="lbl">Total edge</span><b>${fmt.signed(p.edge_total)}</b></div>
-        <div><span class="lbl">Team TDs</span><b>${awayTd ?? "—"} / ${homeTd ?? "—"}</b></div>
-        <div><span class="lbl">1st quarter</span><b>${p.q1_away ?? "—"}–${p.q1_home ?? "—"} · ${p.q1_total ?? "—"}</b></div>
-        <div><span class="lbl">1st half</span><b>${p.h1_away ?? "—"}–${p.h1_home ?? "—"} · ${p.h1_total ?? "—"}</b></div>
-      </div>
-      ${cfbReadHtml(g)}
+  const board = $("#cfbPickBoard");
+  if (!board) return;
+  const val = (id, d) => { const el = document.getElementById(id); return (el && el.value) || d; };
+  const show = val("cfbDay", "all"), sort = val("cfbSort", "sure"), q = val("cfbQ", "").trim().toLowerCase();
+  const all = (DATA.games || []).filter((g) => g.league === "cfb" && !g.completed && !isTbdGame(g) && cfbOnPage(g) && cfbBothFbs(g));
+  const bowl = (g) => ((g.notes || [])[0] || "");
+  let rows = all.map((g) => ({ g, w: cfbWinner(g) })).filter((r) => r.w);
+  const plays = all.map((g) => ({ g, a: cfbAngleFor(g) })).filter((r) => r.a && r.a.play).sort((x, y) => y.a.play.ev - x.a.play.ev);
+  if (show === "week") rows = rows.filter((r) => Date.parse(r.g.date) < Date.now() + 7 * 864e5);
+  if (show === "playoff") rows = rows.filter((r) => /playoff/i.test(bowl(r.g)));
+  if (show === "close") rows = rows.filter((r) => r.w.p < 0.6);
+  if (q) rows = rows.filter((r) => `${r.g.name} ${r.g.home.abbr} ${r.g.away.abbr} ${r.g.venue || ""} ${bowl(r.g)}`.toLowerCase().includes(q));
+  rows.sort((a, b) => sort === "kick" ? Date.parse(a.g.date) - Date.parse(b.g.date) : sort === "close" ? a.w.p - b.w.p : b.w.p - a.w.p);
+  $("#cfbPickStats").textContent = "Every game left, with the team most likely to win it. The chance is the average of the big sportsbooks, which has beaten every college rating we've tested, ours included. Over 3,857 games from 2021 to 2025, teams given 80 to 90% this way won 86.4%, and teams given 60 to 70% won 66.8%.";
+  $("#cfbPickPlays").innerHTML = plays.length ? `<h3 class="cw-sub">The bets</h3><p class="cfb-rule">Unders that beat their price: a total of ${CFB_HIGH_TOTAL} or more (${cfbHighText()}) or a forecast that slows the game. The edge is small, so expect close to a coin flip.</p><div class="cw-plays">${plays.map(({ g, a }) => `<article class="cw-play" data-id="${g.id}" tabindex="0" role="button"><span class="mu">${matchupHtml(g)}</span><b>${pbEsc(a.play.line)} <em>${pbAm(a.play.price)}${a.play.book ? " at " + pbEsc(a.play.book) : ""}</em></b><small>${fmt.when(g.date)}. Counted at ${Math.round(a.play.hit * 100)}%, needs ${Math.round(100 / pbDec(a.play.price))}%.</small></article>`).join("")}</div>` : "";
+  board.innerHTML = rows.length ? rows.map(({ g, w }) => {
+    const t = (s) => `<div class="cw-team${w.side === s ? " win" : ""}">${teamLogo(g[s])}<b>${g[s].rank && g[s].rank <= 25 ? `<i>${g[s].rank}</i>` : ""}${pbEsc(g[s].short || g[s].abbr)}</b><span>${pbEsc(g[s].record || "")}</span>${w[s === "home" ? "hs" : "as"] != null ? `<em>${w[s === "home" ? "hs" : "as"]}</em>` : ""}</div>`;
+    const c = Math.round(w.p * 100);
+    return `<article class="cw-row${c >= 75 ? " sure" : c < 60 ? " toss" : ""}" data-id="${g.id}" tabindex="0" role="button" aria-label="${pbEsc(g[w.side].short || g[w.side].abbr)}, ${c}% to win">
+      <div class="cw-p" style="--p:${c}"><b>${c}%</b><span>${pbEsc(g[w.side].abbr)}</span></div>
+      <div class="cw-teams">${t("away")}${t("home")}</div>
+      <div class="cw-info"><b>${pbEsc(bowl(g) || g.venue || "")}</b><span>${fmt.when(g.date)}${(g.broadcasts || [])[0] ? ", " + pbEsc(g.broadcasts[0]) : ""}</span></div>
+      <div class="cw-line"><b>${w.spread === 0 ? "Pick'em" : pbEsc((w.spread < 0 ? g.home : g.away).abbr) + " -" + pbTot(Math.abs(w.spread))}</b><span>${w.total != null ? "Total " + pbTot(w.total) : ""}</span>${everySideChip(g)}</div>
     </article>`;
-  }).join("");
-  $$("#cfbPickBoard .prop-card").forEach((el) => el.addEventListener("click", () => openGame(el.dataset.id)));
+  }).join("") : `<div class="empty">No college games match. Try "Every game".</div>`;
+  if (!renderCfbPicks.bound) {
+    renderCfbPicks.bound = true;
+    const open = (e) => { const el = e.target.closest("[data-id]"); if (el && (e.type === "click" || e.key === "Enter" || e.key === " ")) { e.preventDefault(); openGame(el.dataset.id); } };
+    ["cfbPickBoard", "cfbPickPlays"].forEach((id) => ["click", "keydown"].forEach((ev) => document.getElementById(id).addEventListener(ev, open)));
+  }
 }
 
 // Both teams in ESPN's FBS ratings. The name list below missed some (Wofford at Ole Miss was a
@@ -14772,6 +14760,22 @@ function loadCreateJs() {
     document.head.appendChild(s);
   });
   return loadCreateJs.p;
+}
+// ---- Playoff mode (#cfp): its code is in /js/cfp.js, loaded the first time it opens ----
+const CFP_JS = "/js/cfp.js?v=3a4f82bbcb";
+// a shared bracket: #cfp?b=<11 seeds>
+function cfpTakeLink(h) { const m = String(h).match(/[?&]b=([0-9a-c]{11})\b/); if (m) window.__cfpLink = m[1]; return "cfp"; }
+// replaced by the real one when js/cfp.js loads
+function renderCfp() {
+  const root = document.getElementById("cfpSection");
+  if (!root || renderCfp.busy) return;
+  renderCfp.busy = true;
+  root.innerHTML = `<div class="empty">Opening Playoff mode…</div>`;
+  const s = document.createElement("script");
+  s.src = CFP_JS;
+  s.onload = () => { if (view === "cfp") renderCfp(); };
+  s.onerror = () => { renderCfp.busy = false; s.remove(); root.innerHTML = `<div class="empty">Playoff mode didn't load. Check your connection and tap Playoff mode again.</div>`; };
+  document.head.appendChild(s);
 }
 // replaced by the real one when js/create.js loads
 function renderCreate() {
@@ -16584,7 +16588,7 @@ function refreshWeekLabels() {
   const nfl = typeof currentNflWeekNumber === "function" ? currentNflWeekNumber() : "";
   const cfb = typeof currentCfbWeekNumber === "function" ? currentCfbWeekNumber() : "";
   document.querySelectorAll('a.tab[data-view="nfl"]').forEach((a) => { a.textContent = weekLabel("nfl", nfl); });
-  document.querySelectorAll('a.tab[data-view="cfb"]').forEach((a) => { a.textContent = Number(cfb) >= 16 ? "Bowls" : "CFB Week " + cfb; });
+  document.querySelectorAll('a.tab[data-view="cfb"]').forEach((a) => { a.textContent = Number(cfb) >= 15 ? "Bowls" : "CFB Week " + cfb; });
   const jump = document.querySelector('a.home-jump[href="#nfl"] span');
   if (jump) jump.textContent = (Number(nfl) >= 19 ? weekLabel("nfl", nfl) : "Week " + nfl) + " sides, totals, weather";
 }
@@ -16670,7 +16674,7 @@ async function pullLiveScores(light) {
     if (typeof renderBoard === "function" && (view === "nfl" || view === "cfb" || view === "all" || view === "live")) renderBoard();
     if (typeof fillOpenNflWeather === "function") fillOpenNflWeather();
     if (typeof fillNflYardProfiles === "function") fillNflYardProfiles();
-    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks();
+    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
     if (view === "system") renderSystem();
     if (view === "q1parlay") renderQ1Parlay();
     if (view === "q1") renderQ1();
@@ -19107,7 +19111,7 @@ function paintDesk() {
     if (view === "builder" && typeof renderBuilder === "function") renderBuilder();
     if (view === "tds" && typeof renderTdDesk === "function") renderTdDesk();
     if (view === "props" && typeof renderProps === "function") renderProps();
-    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks();
+    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
     if (view === "nflwx" && typeof renderNflWeather === "function") renderNflWeather();
     if (view === "cfbwx" && typeof renderCfbWeather === "function") renderCfbWeather();
     if (view === "ratings" && typeof renderRatings === "function") renderRatings();
@@ -20590,7 +20594,7 @@ function renderBoom() {
 const VIEW_TITLE = {
   home: "Today", card: "This week's card", nfl: "NFL Week {nw} projections", prime: "Prime-time NFL games", props: "NFL player props",
   charts: "NFL game charts", live: "Live scores", tds: "Anytime TD odds", value: "Underdog value", nflwx: "NFL weather", nflinj: "NFL injuries",
-  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", q1parlay: "1st quarter parlay room", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks",
+  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", q1parlay: "1st quarter parlay room", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks", cfp: "College Football Playoff bracket, picks and title odds",
   cfbwx: "College weather", cfbinj: "College injuries", parlay: "Ready-made tickets", builder: "Parlay builder", score: "Scorecard",
   history: "Past weeks", season: "Playoff odds", bets: "My bets", calc: "Betting calculators", ratings: "Team rankings", all: "All games", alerts: "Alerts", model: "How the model works", boom: "Boom Room"
 };
@@ -20601,7 +20605,7 @@ function viewTitle(v) {
   } catch (e) { t = t.replace(/ Week \{[nc]w\}/, ""); }
   return v === "home" ? "Double Gs — NFL & College Football Projections, Picks and Props" : t.replace(/\s+/g, " ").trim() + " | Double Gs";
 }
-const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
 function quickMark(v) {
   try {
     document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.view === v));
@@ -20615,21 +20619,23 @@ function quickMark(v) {
 function afterPaint(fn) { requestAnimationFrame(() => setTimeout(fn, 0)); }
 function goView(v, opts) {
   if (/^create\?/.test(String(v || ""))) { crTakeLink(v); v = "create"; }
+  if (/^cfp\?/.test(String(v || ""))) v = cfpTakeLink(v);
   quickMark(v);
   const token = (goView.n = (goView.n || 0) + 1);
   requestAnimationFrame(() => setTimeout(() => { if (token === goView.n) setView(v, opts); }, 0));
 }
 function setView(next, opts) {
   if (/^create\?/.test(String(next || ""))) { crTakeLink(next); next = "create"; }
+  if (/^cfp\?/.test(String(next || ""))) next = cfpTakeLink(next);
   if (next === "heisman" || next === "recruit" || next === "awards" || next === "model") next = next === "awards" ? "nflpotd" : "home";
-  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,q1parlay:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
+  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,cfp:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,q1parlay:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
   if (!allowed[next]) next = "home";
   const wantProps = next === "propp";
   if (wantProps) { window.__parlayLg = "props"; next = "parlay"; }
   view = next;
   try {
     document.body.dataset.view = next;
-    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
     // Play of the day is reachable from Home too; stay in Home when coming from there.
     const keepHome = document.body.dataset.section === "home" && (next === "nflpotd" || next === "potd" || next === "q1");
     // The Ladder and the weekly card are in the Boom Room too; stay there when coming from it.
@@ -20669,6 +20675,7 @@ function setView(next, opts) {
   $("#propsSection").style.display = next === "props" ? "" : "none";
   if (next === "props" || next === "builder") { try { loadGamelogs(); } catch (e) {} }
   $("#cfbPicksSection").style.display = next === "cfbpicks" ? "" : "none";
+  $("#cfpSection").style.display = next === "cfp" ? "" : "none";
   const potdS = document.getElementById("potdSection");
   if (potdS) potdS.style.display = next === "potd" ? "" : "none";
   const nflPotdS = document.getElementById("nflPotdSection");
@@ -20767,6 +20774,7 @@ function setView(next, opts) {
     }
   }
   if (next === "cfbpicks") renderCfbPicks();
+  if (next === "cfp") renderCfp();
   if (next === "potd" && typeof renderPotd === "function") renderPotd();
   if (next === "nflpotd" && typeof renderNflPotd === "function") renderNflPotd();
   if (next === "ladder" && typeof renderLadder === "function") renderLadder();
@@ -20848,7 +20856,7 @@ async function loadDeskData() {
       if (view === "home" && typeof renderHome === "function") renderHome();
       if (view === "score" && typeof renderScorecard === "function") renderScorecard();
       if (view === "history" && typeof renderHistory === "function") renderHistory();
-      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks();
+      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
       if ((view === "cfb" || view === "all") && typeof renderBoard === "function") renderBoard();
     } catch (e) {}
   }).catch(() => {});
@@ -23317,7 +23325,7 @@ async function boot() {
     const currentCfb = typeof currentCfbWeekNumber === "function" ? currentCfbWeekNumber() : 6;
     if (typeof refreshWeekLabels === "function") refreshWeekLabels();
     else {
-      document.querySelectorAll('a.tab[data-view="cfb"]').forEach((a) => { a.textContent = "CFB Week " + currentCfb; });
+      document.querySelectorAll('a.tab[data-view="cfb"]').forEach((a) => { a.textContent = Number(currentCfb) >= 15 ? "Bowls" : "CFB Week " + currentCfb; });
       document.querySelectorAll('a.tab[data-view="nfl"]').forEach((a) => { a.textContent = "NFL Week " + currentNflWeekNumber(); });
     }
   } catch (e) {}
@@ -23389,7 +23397,7 @@ async function boot() {
   });
   const pq = document.getElementById("propQ");
   if (pq) pq.addEventListener("input", renderProps);
-  ["cfbDay","cfbMarket","cfbSort"].forEach((id) => {
+  ["cfbDay","cfbSort"].forEach((id) => {
     const el = document.getElementById(id);
     if (el) el.addEventListener("change", renderCfbPicks);
   });
@@ -23503,7 +23511,7 @@ async function boot() {
     pbFetchOnce("books", "/data/books.json?t=" + Math.floor(Date.now() / 600000), (d) => { window.PB_BOOKS = d; }).then(() => {
       if (!window.PB_BOOKS) return;
       if (view === "nfl" || view === "cfb" || view === "all" || view === "live") renderBoard();
-      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks();
+      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
       if (window.__openGameId) openGame(window.__openGameId, { fromHash: true });
     });
   } catch (e) {}
