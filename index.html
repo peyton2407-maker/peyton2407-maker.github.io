@@ -14290,7 +14290,7 @@ function cfbPickScore(g) {
   return +s.toFixed(2);
 }
 
-// a college game's play, the same test as the college play of the day: an under on a total of 58+
+// a college game's under bet (the play of the day until Dec 8, 2026): an under on a total of 58+
 // or a forecast that takes 1.5+ off, at the best book, when it beats the price; or why a 58+
 // total isn't one
 function cfbAngleFor(g) {
@@ -14309,7 +14309,7 @@ function cfbAngleFor(g) {
 // kickoff. Only if that file didn't load: the books' moneylines and spread.
 function loadCfbModel() {
   return pbFetchOnce("cfbmodel", "/data/cfb-model.json?t=" + Math.floor(Date.now() / 600000), (d) => { window.CFB_MODEL = d; })
-    .then(() => { if (view === "cfbpicks" && window.CFB_MODEL) renderCfbPicks(); });
+    .then(() => { if (view === "cfbpicks" && window.CFB_MODEL) renderCfbPicks(); if (view === "potd" && window.CFB_MODEL) renderPotd(); });
 }
 function cfbWinner(g) {
   const mp = ((window.CFB_MODEL || {}).picks || {})[String(g.id)];
@@ -14402,28 +14402,49 @@ function cfbPotdGameIdsToday(day) {
   (potdStore().cfb || []).forEach((r) => { if (r && r.day === day && (r.locked || r.provisional)) ids.add(String(r.id)); });
   return ids;
 }
-function potdHitPick() {
-  const w = potdWindow("cfb");
-  if (!w.games.length) return null;
-  const locked = potdLockedBet("cfbHit", w);
-  if (locked) { locked.label = "Best chance to hit · " + potdDayName(locked.g.date); return locked; }
-  const skip = cfbPotdGameIdsToday(w.day);
-  // no play of the day saved for this day yet: leave out the game it would pick now
-  if (!skip.size) {
-    let main = null;
-    try { main = potdPick("cfb"); } catch (e) { main = null; }
-    if (main && main.g) skip.add(String(main.g.id));
-  }
-  const wx = (g, b) => b.kind === "Under" && Number((g.proj || {}).weather_adj_total) <= -1.5;
-  let bets = [];
-  w.games.forEach((g) => { if (!skip.has(String(g.id))) bets = bets.concat(potdCfbCandidates(g, wx)); });
-  if (!bets.length) return null;
-  bets.sort((a, b) => (Number(b.hit) || 0) - (Number(a.hit) || 0) || b.ev - a.ev);
-  const best = bets[0];
-  best.window = w;
-  best.label = "Best chance to hit · " + potdDayName(best.g.date);
-  return best;
+// From Dec 8, 2026 both college picks of the day are winners: the surest team of the day by our
+// college model (scripts/cfb_model.py), then the next surest in another game, each to win the
+// game at the best moneyline. Only chances of 65 to 85%: below that isn't sure, above it the
+// price pays almost nothing; and never a price 5%+ worse than our chance. Walking forward (before
+// the price check), the first pick went 149-36 and the second 87-21 from 2022 to Dec 5, 2026
+// (58-10 and 32-8 in 2025-26); the unders this replaces were 5-10.
+const CFB_WIN_START = "2026-12-08", CFB_WIN_MIN = 0.65, CFB_WIN_MAX = 0.85;
+function cfbWinCandidate(g) {
+  const mp = ((window.CFB_MODEL || {}).picks || {})[String(g.id)];
+  if (!mp || !(mp.p >= CFB_WIN_MIN && mp.p <= CFB_WIN_MAX)) return null;
+  const t = g[mp.side], bp = bestPriceFor(`${g.id}|ml|${mp.side}`), best = bp && bp.best;
+  const price = best ? Number(best.price) : pbParseAmerican((g.odds || {})[mp.side + "_ml"]);
+  if (price == null || !Number.isFinite(price) || price === 0) return null;
+  if (mp.p * pbDec(price) - 1 < -0.05) return null;
+  const m = mp.side === "home" ? mp.margin : -mp.margin, rt = mp.side === "home" ? mp.rating : -mp.rating;
+  return { g, kind: "Moneyline", line: `${t.abbr} ML ${pbAm(price)}`, hit: mp.p, ev: mp.p * pbDec(price) - 1, value: 0, price, book: best ? best.book : "DraftKings", legId: `${g.id}|ml|${mp.side}`,
+    why: `${t.short || t.abbr} just has to win. Our model gives them ${Math.round(mp.p * 100)}% and has them winning by ${Math.abs(m).toFixed(1)}; on our team ratings alone they're ${Math.abs(rt).toFixed(1)} points ${rt >= 0 ? "better" : "worse"}. In testing since 2022, picks like this won about 80%.` };
 }
+// slot 0 is the play of the day, slot 1 the second pick
+function cfbWinPick(slot) {
+  const lg = slot ? "cfbHit" : "cfb", other = slot ? "cfb" : "cfbHit", games = potdUpcoming("cfb"), tried = new Set();
+  for (const g0 of games) {
+    const day = potdDayKey(g0.date);
+    if (tried.has(day)) continue;
+    tried.add(day);
+    const win = { games: games.filter((g) => potdDayKey(g.date) === day), big: true, day };
+    win.count = win.games.length;
+    const rows = (potdStore()[lg] || []).filter((r) => r && r.day === day);
+    const held = potdLockedBet(lg, win);
+    if (held) return held;
+    if (rows.some((r) => r.locked || r.result)) return null;   // one a day
+    const taken = new Set((potdStore()[other] || []).filter((r) => r && r.day === day && (r.locked || r.result || (slot && r.provisional))).map((r) => String(r.id)));
+    let bets = win.games.filter((g) => !taken.has(String(g.id))).map(cfbWinCandidate).filter(Boolean).sort((x, y) => y.hit - x.hit || y.ev - x.ev);
+    if (!bets.length && !slot) continue;
+    const bet = slot && !taken.size ? bets[1] : bets[0];
+    if (!bet) { if (taken.size || bets.length) return null; continue; }
+    bet.window = win;
+    bet.label = (slot ? "Second pick · " : "Surest winner · ") + potdDayName(bet.g.date);
+    return bet;
+  }
+  return null;
+}
+function potdHitPick() { return cfbWinPick(1); }
 function nflPotd() {
   return potdPick("nfl");
 }
@@ -14442,7 +14463,7 @@ function potdUpcoming(league) {
   return (DATA.games || []).filter((g) => {
     if (!g || g.league !== league || g.completed || !g.odds || !g.proj || !g.home || !g.away || isTbdGame(g)) return false;
     if (league === "nfl" && typeof isThisNflWeek === "function" && !isThisNflWeek(g)) return false;
-    if (league === "cfb" && typeof isThisCfbWeek === "function" && !isThisCfbWeek(g)) return false;
+    if (league === "cfb" && !cfbOnPage(g)) return false;
     if (league === "cfb" && typeof cfbPotdGameOk === "function" && !cfbPotdGameOk(g)) return false;
     const kick = new Date(g.date).getTime();
     return Number.isFinite(kick) && kick > now;
@@ -14630,24 +14651,12 @@ function potdCfbCandidates(g, wxTest) {
   return out;
 }
 function potdPick(league) {
+  if (league === "cfb") return cfbWinPick(0);
   let window = potdWindow(league);
   if (!window.games.length) return null;
   const locked = potdLockedBet(league, window);
   if (locked) return locked;
-  if (league === "cfb") {
-    // one college play a day: once it's locked, that's the play (it used to add another for each
-    // later kickoff, up to three on a Saturday)
-    const took = (potdStore().cfb || []).find((r) => r && r.day === window.day && (r.locked || r.result));
-    if (took) return potdLockedBet("cfb", { big: /^slate:/.test(String(took.key)), day: took.day, games: [{ id: took.id }] });
-  }
-  // College (until Nov 4; now potdCfbCandidates adds unders on totals of 58+): weather unders only. Spread picks from a power rating against the line went
-  // 458-503 (47.7%) on 2020-2025 games at our 1.6-point bar and got worse as the gap grew
-  // (44% at 3+); stats-based totals off the line went 44% (2021-25), so college totals are
-  // pinned to the market and only the weather moves them. Rain is the angle that held up
-  // over ten years (games finished 3.9 under the closing total), so the play is an under
-  // whose gap comes from the forecast.
-  const cfbWeatherUnder = (g, b) => b.kind === "Under" && Number((g.proj || {}).weather_adj_total) <= -1.5;
-  const cands = (g) => league === "nfl" ? potdNflCandidates(g) : potdCfbCandidates(g, cfbWeatherUnder);
+  const cands = (g) => potdNflCandidates(g);
   let bets = [];
   window.games.forEach((g) => { bets = bets.concat(cands(g)); });
   if (!bets.length && !window.big) {
@@ -14660,15 +14669,11 @@ function potdPick(league) {
     if (held) return held;
     bets = cands(next);
   }
-  // NFL ranks on value at the best price. College ranks on the chance to hit (from Nov 7,
-  // 2026): the play with the best hit rate wins, and value at the best price only breaks a tie.
-  // Every college candidate already beats its price (potdCfbCandidates needs 1%+ value).
-  bets.forEach((b) => { b.score = (league === "nfl" ? b.ev * potdKindWeight(league, b.kind) : b.ev); });
-  if (league === "cfb") bets.sort((a, b) => (Number(b.hit) || 0) - (Number(a.hit) || 0) || b.score - a.score);
+  bets.forEach((b) => { b.score = b.ev * potdKindWeight(league, b.kind); });
   // NFL (from Nov 8, 2026): a proven prop (propProven) always comes first, the one most likely
   // to hit; a side, total or moneyline only when no proven prop is left, and then it needs a
   // 52%+ chance too
-  else {
+  {
     bets = bets.filter((b) => b.proven || (Number(b.hit) || 0) >= PROP_PICK_MIN);
     bets.sort((a, b) => (b.proven ? 1 : 0) - (a.proven ? 1 : 0) || (a.proven && b.proven ? (b.hit - a.hit) || (b.ev - a.ev) : (b.score - a.score || b.hit - a.hit)));
   }
@@ -15544,7 +15549,7 @@ function potdLockDetail(bet) {
   const out = {};
   try {
     const g = bet.g, p = g.proj || {}, o = g.odds || {};
-    try { out.units = kellyUnits(Number(bet.hit), bet.price != null ? Number(bet.price) : -110); } catch (e) {}
+    try { out.units = g.league === "cfb" && bet.kind === "Moneyline" ? 1 : kellyUnits(Number(bet.hit), bet.price != null ? Number(bet.price) : -110); } catch (e) {}
     if (bet.prop) {
       Object.assign(out, { prop: bet.prop, price: bet.price, book: bet.book });
     } else {
@@ -15853,7 +15858,7 @@ function potdCard(bet, title) {
   const need = 1 / pbDec(price), ours = Number(bet.hit);
   const ev = bet.ev != null ? Number(bet.ev) : ours * pbDec(price) - 1;
   const best = !bet.prop && typeof bestPriceInfo === "function" ? bestPriceInfo(g, bet.line) : null;
-  const size = unitsText(bet.units != null ? Number(bet.units) : kellyUnits(ours, price));   // the saved size, so the page and the phone alert agree
+  const size = bet.kind === "Moneyline" && g.league === "cfb" ? "1 unit in our record" : unitsText(bet.units != null ? Number(bet.units) : kellyUnits(ours, price));   // the saved size, so the page and the phone alert agree
   const k = Date.parse(g.date);
   const kick = Number.isFinite(k) ? new Date(k).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
   const facts = [];
@@ -15896,12 +15901,13 @@ function potdRecordCard(league) {
   let segs = "";
   if (league !== "nfl") {
     const since = (r) => String(r.kick || r.day || "") >= CFB_RULE_START;
-    const N = potdTally(all.filter(since)), O = potdTally(all.filter((r) => !since(r)));
-    segs = `<div class="rb-segs"><div class="rb-seg now"><span>Current rule, from Nov 4</span><b>${N.n ? rec(N) + " · " + u(N.units) : "First play still to finish"}</b></div>${O.n ? `<div class="rb-seg"><span>Old rule, before Nov 4</span><b>${rec(O)} · ${u(O.units)}</b></div>` : ""}</div>`;
+    const won = (r) => String(r.kick || r.day || "") >= CFB_WIN_START;
+    const W = potdTally(all.filter(won)), N = potdTally(all.filter((r) => since(r) && !won(r))), O = potdTally(all.filter((r) => !since(r)));
+    segs = `<div class="rb-segs"><div class="rb-seg now"><span>Surest winners, from Dec 8</span><b>${W.n ? rec(W) + " · " + u(W.units) : "First pick still to finish"}</b></div>${N.n ? `<div class="rb-seg"><span>Unders, Nov 4 to Dec 7</span><b>${rec(N)} · ${u(N.units)}</b></div>` : ""}${O.n ? `<div class="rb-seg"><span>Old rule, before Nov 4</span><b>${rec(O)} · ${u(O.units)}</b></div>` : ""}</div>`;
   }
   const how = league === "nfl"
     ? "The likeliest proven player prop under: it beats its price, costs -165 or less, hit in at least half of his recent games and isn't facing a soft defense. With none of those, the best side, total or moneyline. One play per game, or one best play when 4 or more games kick off together."
-    : `Since Nov 4 the college play is an under, from one of two angles that have held up over years: a total of ${CFB_HIGH_TOTAL} or more (${cfbHighText()}), or a forecast with rain or strong wind that takes 1.5+ points off the total. Each is priced at the best book and is only played when it beats that price; we take the best one. College spread picks off a power rating went 47.7% over five seasons of testing, so they're out. One play a day, FBS games only. It's a small edge: we count it at ${Math.round(cfbHighRate() * 100)}%, so losing runs are part of it.`;
+    : "Since Dec 8 the college play is the day's surest winner: the team our college model gives the best chance, from 65 to 85%, to win the game at the best moneyline. In testing since 2022 it went 149-36 (81%). Favorites pay less than they cost when they lose, so a high hit rate isn't the same as a profit. One a day, none on a day with no team that sure, and never at a price far worse than our chance.";
   return `<section class="potd-recbar">
     <div class="rb-main">
       <span class="rb-lbl">${name} play of the day record</span>
@@ -16010,6 +16016,7 @@ function renderPotd() {
   const board = document.getElementById("potdBoard");
   if (!board) return;
   pickLogsFor(() => { if (view === "potd") renderPotd(); });
+  if (!window.CFB_MODEL && !renderPotd.asked) { renderPotd.asked = true; loadCfbModel(); }
   gradeSavedPotd("cfb");
   gradeSavedPotd("cfbHit");
   let bet = cfbPotd();
@@ -16025,11 +16032,11 @@ function renderPotd() {
   }
   const hitBet = potdHitPick();
   rememberPotd("cfbHit", hitBet);
-  const current = bet ? potdCard(bet, "College play of the day") : `<div class="potd-none"><b>No college play right now.</b> No game coming up qualifies: the play is an under on a total of ${CFB_HIGH_TOTAL} or more, or where the forecast takes 1.5+ points off the total, and only when the best price beats the rate. Passing is part of the rule.</div>`;
-  const second = hitBet ? potdCard(hitBet, "Best chance to hit") : `<div class="potd-none"><b>No second play right now.</b> None of the other games coming up today has an under that beats its price.</div>`;
+  const current = bet ? potdCard(bet, "College play of the day") : `<div class="potd-none"><b>No college play right now.</b> No team coming up is sure enough: our model has to give it 65 to 85% to win.</div>`;
+  const second = hitBet ? potdCard(hitBet, "Second surest winner") : `<div class="potd-none"><b>No second pick right now.</b> No other team that day is 65% or better to win.</div>`;
   const hitRows = potdPublished("cfbHit");
-  const hitRec = (() => { const T = potdTally(hitRows); return `<section class="potd-recbar potd-recbar-hit"><div class="rb-main"><span class="rb-lbl">Best chance to hit record</span><b class="rb-rec">${T.n ? `${T.hit}-${T.miss}${T.push ? "-" + T.push : ""}` : "—"}</b><span class="rb-sub">${T.n ? `<b class="${T.units >= 0 ? "up" : "down"}">${T.units >= 0 ? "+" : "−"}${Math.abs(T.units).toFixed(2)}u</b> · ${Math.round(T.pct * 100)}% hit` : "Started Nov 7. The first one is still to finish."}</span></div><details class="rb-how"><summary>How it's picked</summary><p>The second college play each day: of the same day's games, leaving out the play of the day's game, the under with the best chance to hit. Value at the best price only breaks a tie, and it still has to beat its price. It locks 90 minutes before kickoff and is graded on its own, so the play of the day record above isn't changed.</p></details></section>`; })();
-  board.innerHTML = `<div class="potd-pair">${current}${second}</div>` + potdRecordCard("cfb") + hitRec + potdHistoryHtml("cfb") + (hitRows.length ? `<h3 class="potd-sub">Best chance to hit, every play</h3>` + potdHistoryHtml("cfbHit") : "") + (typeof alertsHtml === "function" ? alertsHtml() : "");
+  const hitRec = (() => { const T = potdTally(hitRows); return `<section class="potd-recbar potd-recbar-hit"><div class="rb-main"><span class="rb-lbl">Second pick record</span><b class="rb-rec">${T.n ? `${T.hit}-${T.miss}${T.push ? "-" + T.push : ""}` : "—"}</b><span class="rb-sub">${T.n ? `<b class="${T.units >= 0 ? "up" : "down"}">${T.units >= 0 ? "+" : "−"}${Math.abs(T.units).toFixed(2)}u</b> · ${Math.round(T.pct * 100)}% hit` : "Started Nov 7. The first one is still to finish."}</span></div><details class="rb-how"><summary>How it's picked</summary><p>The day's second-surest winner, from a different game than the play of the day, by the same rule. In testing since 2022 it went 87-21 (81%). Before Dec 8 this was an under, and those results stay in the record.</p></details></section>`; })();
+  board.innerHTML = `<div class="potd-pair">${current}${second}</div>` + potdRecordCard("cfb") + hitRec + potdHistoryHtml("cfb") + (hitRows.length ? `<h3 class="potd-sub">Second pick, every play</h3>` + potdHistoryHtml("cfbHit") : "") + (typeof alertsHtml === "function" ? alertsHtml() : "");
   potdWire(board, renderPotd);
 }
 
@@ -18399,8 +18406,9 @@ function workRows() {
     add({ key: "nflpotd", name: "NFL play of the day", view: "nflpotd", w: N.hit, l: N.miss, p: N.push, units: N.units, staked: N.n, clv: nflClv.length ? { b: nflClv.filter((r) => r.clv > 0.01).length, n: nflClv.length } : null });
     const C = potdPublished("cfb");
     const since = (r) => String(r.kick || r.day || "") >= CFB_RULE_START;
-    const cn = potdTally(C.filter(since)), co = potdTally(C.filter((r) => !since(r)));
-    add({ key: "cfbpotd", name: "College play of the day (rule from Nov 4)", view: "potd", w: cn.hit, l: cn.miss, p: cn.push, units: cn.units, staked: cn.n });
+    const cw = potdTally(C.filter((r) => String(r.kick || r.day || "") >= CFB_WIN_START)); add({ key: "cfbpotd-win", name: "College play of the day (winners, from Dec 8)", view: "potd", w: cw.hit, l: cw.miss, p: cw.push, units: cw.units, staked: cw.n });
+    const cn = potdTally(C.filter((r) => since(r) && String(r.kick || r.day || "") < CFB_WIN_START)), co = potdTally(C.filter((r) => !since(r)));
+    add({ key: "cfbpotd", name: "College play of the day (unders, Nov 4 to Dec 7)", view: "potd", w: cn.hit, l: cn.miss, p: cn.push, units: cn.units, staked: cn.n, tag: "retired" });
     if (co.n) add({ key: "cfbpotd-old", name: "College play of the day (old rule)", view: "potd", w: co.hit, l: co.miss, p: co.push, units: co.units, staked: co.n, tag: "retired" });
   } catch (e) {}
   // the Ladder
