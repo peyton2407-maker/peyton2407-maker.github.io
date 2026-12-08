@@ -1506,9 +1506,9 @@
     "hitPct": 59,
     "why": "We project CeeDee Lamb for 6.4 receptions against a line of 7.5. Our checked chance on the under is 59%; the books' own chance is 55%. At -135 (ESPN BET) that is 2.6% better than the price. SEA is a tough defense here: it allows the 2nd-fewest receptions to WRs (9.1 a game; league average 11). The under hit in 5 of his last 8 games at this line.",
     "label": "Monday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "CeeDee Lamb: 5 receptions",
+    "resultWhy": "It hit. CeeDee Lamb under 7.5 receptions cashed.",
     "units": 0.75,
     "prop": {
      "pid": "4241389",
@@ -1531,7 +1531,8 @@
     "close_line": 7.5,
     "closeAt": "2026-12-08T00:17:07.972Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "2.5 under 7.5"
    }
   ],
   "cfb": [
@@ -2688,7 +2689,7 @@
    }
   ]
  },
- "updated": "2026-12-08T05:01:08.448Z",
+ "updated": "2026-12-08T05:16:42.573Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -15380,9 +15381,9 @@
  ],
  "system": [
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "MISS",
+   "final": "21 rush yds",
+   "units": -1,
    "key": "pp|401873108|2577417|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873108",
