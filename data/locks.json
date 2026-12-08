@@ -2689,7 +2689,7 @@
    }
   ]
  },
- "updated": "2026-12-08T10:46:56.274Z",
+ "updated": "2026-12-08T11:16:39.108Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4184,22 +4184,6 @@
    "win": 0.7299,
    "bookWin": 0.7163,
    "total": 47.5,
-   "result": null,
-   "final": null
-  },
-  {
-   "id": "401873121|sp|home",
-   "gid": "401873121",
-   "team": "SEA",
-   "side": "home",
-   "game": "NYG @ SEA",
-   "kick": "2026-12-13T21:25Z",
-   "from": -7.5,
-   "to": -1.5,
-   "book": "bet365",
-   "win": 0.6977,
-   "bookWin": 0.6978,
-   "total": 40.5,
    "result": null,
    "final": null
   },
@@ -9079,6 +9063,28 @@
    "ev": 0.0458,
    "mev": 0.0089,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873121|sp|home",
+   "gid": "401873121",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "SEA -16.5",
+   "game": "NYG @ SEA",
+   "kick": "2026-12-13T21:25Z",
+   "line": -16.5,
+   "mainLine": -6.5,
+   "price": 300,
+   "book": "BetMGM",
+   "win": 0.2623,
+   "mwin": 0.2445,
+   "ev": 0.049,
+   "mev": -0.0219,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
