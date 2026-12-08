@@ -1,36 +1,37 @@
 {
- "checked_at": "2026-12-07T02:51:56Z",
+ "checked_at": "2026-12-08T07:16:57Z",
  "errors": [],
  "console": [
-  "Failed to load resource: the server responded with a status of 503 ()"
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()"
  ],
  "failed_requests": {},
  "bad_status": {
-  "peyton2407-maker.github.io": {
-   "count": 1,
+  "a.espncdn.com": {
+   "count": 2,
    "statuses": {
-    "503": 1
+    "404": 2
    },
-   "example": "https://peyton2407-maker.github.io/assets/logos/nfl/28.webp?v=34"
+   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
   }
  },
  "screens": {
   "home": {
    "visible": true,
-   "count": 21,
+   "count": 12,
    "summary": [],
    "empty": [],
-   "chars": 1381,
-   "images": 46,
+   "chars": 1078,
+   "images": 26,
    "broken_images": []
   },
   "nfl": {
    "visible": true,
-   "count": 2,
+   "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 1553,
-   "images": 4,
+   "chars": 4129,
+   "images": 30,
    "broken_images": []
   },
   "cfb": {
@@ -38,17 +39,17 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 574,
+   "chars": 580,
    "images": 2,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 16,
+   "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 2546,
-   "images": 26,
+   "chars": 2533,
+   "images": 30,
    "broken_images": []
   },
   "season": {
@@ -56,16 +57,16 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3229,
+   "chars": 3205,
    "images": 42,
    "broken_images": []
   },
   "score": {
    "visible": true,
-   "count": 603,
+   "count": 605,
    "summary": [],
    "empty": [],
-   "chars": 39596,
+   "chars": 39644,
    "images": 0,
    "broken_images": []
   },
@@ -74,17 +75,17 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3490,
+   "chars": 3353,
    "images": 35,
    "broken_images": []
   },
   "card": {
    "visible": true,
-   "count": 1,
+   "count": 0,
    "summary": [],
    "empty": [],
-   "chars": 442,
-   "images": 2,
+   "chars": 415,
+   "images": 0,
    "broken_images": []
   },
   "props": {
@@ -92,8 +93,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 6556,
-   "images": 12,
+   "chars": 7595,
+   "images": 9,
    "broken_images": []
   },
   "tds": {
@@ -101,36 +102,34 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 2057,
-   "images": 11,
+   "chars": 3927,
+   "images": 25,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 17,
+   "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 4281,
-   "images": 4,
+   "chars": 3593,
+   "images": 5,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 9,
+   "count": 6,
    "summary": [],
    "empty": [],
-   "chars": 1903,
-   "images": 6,
+   "chars": 1374,
+   "images": 4,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 0,
+   "count": 4,
    "summary": [],
-   "empty": [
-    "No NFL parlay this week. No two plays are far enough off the number to make a ticket priced fair or better."
-   ],
-   "chars": 489,
+   "empty": [],
+   "chars": 2404,
    "images": 0,
    "broken_images": []
   },
@@ -139,8 +138,8 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 1267,
-   "images": 2,
+   "chars": 1158,
+   "images": 0,
    "broken_images": []
   },
   "nflinj": {
@@ -148,22 +147,22 @@
    "count": 61,
    "summary": [
     "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 11:16 PM ET 524 listed S",
-    "511 listed SUN \u00b7 9:45 PM ET 571 listed KC @ LAR 38 listed DET @ ATL 39",
-    "35 listed CIN @ CLE 27 listed WSH @ TEN 34 listed GB @ NO 34 listed S",
-    "39 listed LAC @ TB 28 listed MIA @ DEN 31 listed PHI @ ARI 37 listed "
+    "511 listed SUN \u00b7 11:45 PM ET 572 listed TUE Not posted KC @ LAR 38 lis",
+    "39 listed JAX @ CHI 35 listed CIN @ CLE 27 listed WSH @ TEN 34 listed",
+    "34 listed SF @ NYG 39 listed LAC @ TB 28 listed MIA @ DEN 31 listed P"
    ],
    "empty": [],
-   "chars": 4915,
-   "images": 8,
+   "chars": 4925,
+   "images": 9,
    "broken_images": []
   },
   "nflwx": {
    "visible": true,
-   "count": 14,
+   "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 4494,
-   "images": 28,
+   "chars": 4844,
+   "images": 32,
    "broken_images": []
   },
   "nflpotd": {
@@ -171,7 +170,7 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4666,
+   "chars": 4775,
    "images": 2,
    "broken_images": []
   },
@@ -180,7 +179,7 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 1065,
+   "chars": 1068,
    "images": 2,
    "broken_images": []
   }
@@ -189,7 +188,7 @@
   "open": true,
   "hero": true,
   "shown_twice": false,
-  "logos_ok": 15
+  "logos_ok": 16
  },
  "split": {
   "games": 4,
@@ -198,6 +197,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 17,
- "nfl_games_upcoming": 17
+ "games_with_props": 15,
+ "nfl_games_upcoming": 15
 }
