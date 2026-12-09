@@ -2689,7 +2689,7 @@
    }
   ]
  },
- "updated": "2026-12-09T10:46:34.368Z",
+ "updated": "2026-12-09T11:05:20.078Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4180,7 +4180,7 @@
    "kick": "2026-12-13T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "DraftKings",
+   "book": "bet365",
    "win": 0.7296,
    "bookWin": 0.7163,
    "total": 47.5,
@@ -9020,6 +9020,28 @@
    "result": "HIT",
    "final": "BUF 24, NE 26",
    "units": 2.1
+  },
+  {
+   "id": "401873109|tot|under",
+   "gid": "401873109",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 33.5",
+   "game": "MIN @ NE",
+   "kick": "2026-12-11T01:15Z",
+   "line": 33.5,
+   "mainLine": 39.5,
+   "price": 210,
+   "book": "ESPN BET",
+   "win": 0.334,
+   "mwin": 0.328,
+   "ev": 0.0353,
+   "mev": 0.0169,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401873116|sp|away",
