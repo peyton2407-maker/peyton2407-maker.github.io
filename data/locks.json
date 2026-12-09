@@ -2689,7 +2689,7 @@
    }
   ]
  },
- "updated": "2026-12-09T15:31:31.353Z",
+ "updated": "2026-12-09T15:47:12.710Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4164,9 +4164,9 @@
    "kick": "2026-12-13T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": null,
-   "win": 0.7526,
-   "bookWin": 0.7527,
+   "book": "BetRivers",
+   "win": 0.7297,
+   "bookWin": 0.7163,
    "total": 44.5,
    "result": null,
    "final": null
@@ -4181,8 +4181,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7526,
-   "bookWin": 0.7527,
+   "win": 0.7527,
+   "bookWin": 0.7528,
    "total": 46.5,
    "result": null,
    "final": null
@@ -4261,8 +4261,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7527,
-   "bookWin": 0.7527,
+   "win": 0.7528,
+   "bookWin": 0.7528,
    "total": 49.5,
    "result": null,
    "final": null
@@ -9236,6 +9236,28 @@
    "mwin": 0.2687,
    "ev": 0.0341,
    "mev": 0.0343,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873113|sp|home",
+   "gid": "401873113",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "WSH -2.5",
+   "game": "HOU @ WSH",
+   "kick": "2026-12-13T18:00Z",
+   "line": -2.5,
+   "mainLine": 3,
+   "price": 170,
+   "book": "ESPN BET",
+   "win": 0.3949,
+   "mwin": 0.38,
+   "ev": 0.0663,
+   "mev": 0.0259,
    "src": "mkt",
    "result": null,
    "final": null,
