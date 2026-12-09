@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T07:16:57Z",
+ "checked_at": "2026-12-09T06:06:01Z",
  "errors": [],
  "console": [
   "Failed to load resource: the server responded with a status of 404 ()",
@@ -12,7 +12,7 @@
    "statuses": {
     "404": 2
    },
-   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
+   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png"
   }
  },
  "screens": {
@@ -21,7 +21,7 @@
    "count": 12,
    "summary": [],
    "empty": [],
-   "chars": 1078,
+   "chars": 1116,
    "images": 26,
    "broken_images": []
   },
@@ -30,26 +30,26 @@
    "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 4129,
+   "chars": 3949,
    "images": 30,
    "broken_images": []
   },
   "cfb": {
    "visible": true,
-   "count": 1,
+   "count": 41,
    "summary": [],
    "empty": [],
-   "chars": 580,
-   "images": 2,
+   "chars": 6955,
+   "images": 65,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 15,
+   "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 2533,
-   "images": 30,
+   "chars": 2484,
+   "images": 23,
    "broken_images": []
   },
   "season": {
@@ -57,16 +57,16 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3205,
+   "chars": 3244,
    "images": 42,
    "broken_images": []
   },
   "score": {
    "visible": true,
-   "count": 605,
+   "count": 622,
    "summary": [],
    "empty": [],
-   "chars": 39644,
+   "chars": 40583,
    "images": 0,
    "broken_images": []
   },
@@ -75,7 +75,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3353,
+   "chars": 3452,
    "images": 35,
    "broken_images": []
   },
@@ -93,8 +93,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 7595,
-   "images": 9,
+   "chars": 7224,
+   "images": 12,
    "broken_images": []
   },
   "tds": {
@@ -102,34 +102,34 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 3927,
+   "chars": 3933,
    "images": 25,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 15,
+   "count": 31,
    "summary": [],
    "empty": [],
-   "chars": 3593,
-   "images": 5,
+   "chars": 3746,
+   "images": 6,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 6,
+   "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 1374,
+   "chars": 1040,
    "images": 4,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 4,
+   "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 2404,
+   "chars": 2909,
    "images": 0,
    "broken_images": []
   },
@@ -138,7 +138,7 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 1158,
+   "chars": 995,
    "images": 0,
    "broken_images": []
   },
@@ -146,23 +146,21 @@
    "visible": true,
    "count": 61,
    "summary": [
-    "558 listed THU \u00b7 11:26 PM ET 573 listed FRI \u00b7 11:16 PM ET 524 listed S",
-    "511 listed SUN \u00b7 11:45 PM ET 572 listed TUE Not posted KC @ LAR 38 lis",
-    "39 listed JAX @ CHI 35 listed CIN @ CLE 27 listed WSH @ TEN 34 listed",
-    "34 listed SF @ NYG 39 listed LAC @ TB 28 listed MIA @ DEN 31 listed P"
+    "591 listed THU Not posted FRI Not posted SAT Not posted SUN Not posted",
+    "591 listed 0 probable \u00b7 75% 58 questionable / GTD \u00b7 50% 1 doubtful \u00b7 2"
    ],
    "empty": [],
-   "chars": 4925,
-   "images": 9,
+   "chars": 5599,
+   "images": 8,
    "broken_images": []
   },
   "nflwx": {
    "visible": true,
-   "count": 16,
+   "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 4844,
-   "images": 32,
+   "chars": 4690,
+   "images": 30,
    "broken_images": []
   },
   "nflpotd": {
@@ -170,17 +168,37 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4775,
+   "chars": 4776,
    "images": 2,
+   "broken_images": []
+  },
+  "cfp": {
+   "visible": true,
+   "count": 11,
+   "summary": [],
+   "empty": [
+    "Winner, BYU/IU",
+    "Winner, TEX/BOIS",
+    "Winner, Peach Bowl",
+    "Winner, Rose Bowl",
+    "Winner, Semifinal",
+    "Winner, Semifinal",
+    "Winner, Fiesta Bowl",
+    "Winner, Cotton Bowl",
+    "Winner, MIA/TTU",
+    "Winner, TENN/IOWA"
+   ],
+   "chars": 5346,
+   "images": 54,
    "broken_images": []
   },
   "cfbpicks": {
    "visible": true,
-   "count": 1,
+   "count": 46,
    "summary": [],
    "empty": [],
-   "chars": 1068,
-   "images": 2,
+   "chars": 6002,
+   "images": 104,
    "broken_images": []
   }
  },
@@ -197,6 +215,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 15,
- "nfl_games_upcoming": 15
+ "games_with_props": 31,
+ "nfl_games_upcoming": 31
 }
