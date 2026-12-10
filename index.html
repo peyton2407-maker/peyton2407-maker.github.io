@@ -2871,7 +2871,7 @@ body[data-view="nfl"] #boardSection .nflp-entry { position: relative; display: f
 
     <nav class="subnav tabs" id="tabBar" aria-label="Pages in this section">
       <div class="subnav-group" data-section="home">
-        <a class="tab" href="#home" data-view="home">Today</a><a class="tab star" href="#system" data-view="system">The System</a><a class="tab star" href="#card" data-view="card">This week's card</a><a class="tab" href="#nflpotd" data-view="nflpotd">NFL play of the day</a><a class="tab" href="#potd" data-view="potd">College play of the day</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#q1" data-view="q1">1st quarter</a>
+        <a class="tab" href="#home" data-view="home">Today</a><a class="tab star" href="#system" data-view="system">The System</a><a class="tab star" href="#card" data-view="card">This week's card</a><a class="tab" href="#nflpotd" data-view="nflpotd">NFL play of the day</a><a class="tab" href="#potd" data-view="potd">College play of the day</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab star" href="#altladder" data-view="altladder">Alt Ladder</a><a class="tab" href="#q1" data-view="q1">1st quarter</a>
       </div>
       <div class="subnav-group" data-section="nfl">
         <a class="tab star" href="#nfl" data-view="nfl">NFL Week</a><a class="tab star" href="#nflp" data-view="nflp">Playoff mode</a><a class="tab" href="#q1" data-view="q1">1st quarter</a><a class="tab" href="#prime" data-view="prime">TNF · SNF · MNF</a><a class="tab star" href="#props" data-view="props">Player props</a><a class="tab" href="#tds" data-view="tds">Who scores TDs</a><a class="tab" href="#value" data-view="value">Underdogs</a><a class="tab star" href="#nflpotd" data-view="nflpotd">Play of the day</a><a class="tab" href="#live" data-view="live">Live scores</a><a class="tab" href="#charts" data-view="charts">Game charts</a><a class="tab" href="#nflwx" data-view="nflwx">Weather</a><a class="tab" href="#nflinj" data-view="nflinj">Injuries</a>
@@ -2880,7 +2880,7 @@ body[data-view="nfl"] #boardSection .nflp-entry { position: relative; display: f
         <a class="tab star" href="#cfb" data-view="cfb">CFB Week</a><a class="tab star" href="#cfp" data-view="cfp">Playoff mode</a><a class="tab star" href="#cfbpicks" data-view="cfbpicks">College picks</a><a class="tab star" href="#potd" data-view="potd">Play of the day</a><a class="tab" href="#cfbwx" data-view="cfbwx">Weather</a><a class="tab" href="#cfbinj" data-view="cfbinj">Injuries</a><a class="chip-link" href="/split/">The Split</a>
       </div>
       <div class="subnav-group" data-section="boom">
-        <a class="tab star" href="#builder" data-view="builder">Parlay builder</a><a class="tab star" href="#q1parlay" data-view="q1parlay">1st quarter parlays</a><a class="tab" href="#parlay" data-view="parlay">Ready-made tickets</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#bets" data-view="bets">My bets</a><a class="tab" href="#calc" data-view="calc">Calculators</a><a class="tab" href="#card" data-view="card">This week's card</a>
+        <a class="tab star" href="#builder" data-view="builder">Parlay builder</a><a class="tab star" href="#q1parlay" data-view="q1parlay">1st quarter parlays</a><a class="tab" href="#parlay" data-view="parlay">Ready-made tickets</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab star" href="#altladder" data-view="altladder">Alt Ladder</a><a class="tab" href="#bets" data-view="bets">My bets</a><a class="tab" href="#calc" data-view="calc">Calculators</a><a class="tab" href="#card" data-view="card">This week's card</a>
       </div>
       <div class="subnav-group" data-section="record">
         <a class="tab star" href="#score" data-view="score">Scorecard</a><a class="tab" href="#history" data-view="history">Past weeks</a><a class="tab" href="#ratings" data-view="ratings">Team rankings</a><a class="tab" href="#season" data-view="season">Playoff odds</a><a class="tab" href="#all" data-view="all">All games</a>
@@ -3270,6 +3270,10 @@ body[data-view="nfl"] #boardSection .nflp-entry { position: relative; display: f
 
     <section id="ladderSection" style="display:none">
       <div id="ladderBoard" class="ladder-board"></div>
+    </section>
+
+    <section id="altLadderSection" style="display:none">
+      <div id="altLadderBoard" class="ladder-board"></div>
     </section>
 
     <section id="systemSection" style="display:none">
@@ -9806,11 +9810,12 @@ function altRecordHtml() {
 // (altSwap), so cached prices are dropped and the page is drawn again when they land.
 function ensureAlt() {
   if (window.PB_ALT || typeof pbFetchOnce !== "function") return Promise.resolve();
-  return pbFetchOnce("alt", "/data/alt-lines.json?t=" + Math.floor(Date.now() / 600000), (d) => { window.PB_ALT = d; window.__readyPriceCache = new Map(); window.__ladderLive = null; }).then(() => {
+  return pbFetchOnce("alt", "/data/alt-lines.json?t=" + Math.floor(Date.now() / 600000), (d) => { window.PB_ALT = d; window.__readyPriceCache = new Map(); window.__ladderLive = null; window.__altLadderLive = null; }).then(() => {
     if (!window.PB_ALT) return;
     try {
       if (view === "parlay" && typeof renderParlays === "function") renderParlays();
       if (view === "ladder" && typeof renderLadder === "function") renderLadder();
+      if (view === "altladder" && typeof renderAltLadder === "function") renderAltLadder();
     } catch (e) {}
   });
 }
@@ -15557,6 +15562,248 @@ function ladderTileHtml() {
     <div class="subn">${r.locked ? "Locked" : "Locks 90 minutes before the first leg"} · ${pbEsc(potdDayName(r.firstKick || r.day))}${passToday ? " · today is a pass: no ticket beat its price" : ""}</div>
     <a href="#ladder" data-view="ladder" class="ladder-link">The Ladder and its record</a>`;
 }
+// ==== THE ALT LADDER ======================================================================
+// From Dec 10, 2026: one ticket a game day, 2 to 4 alternate spreads and totals, built to hit
+// as often as possible at a payout of about even money or better. Every leg is a half-point
+// alternate line (no pushes) that the books themselves put at 78% or better, with no college
+// spread moved by our rating (it lost five seasons of testing). The chance on each leg is the
+// market's: every book's two-sided price at that exact line with the cut taken out (altFair),
+// nudged only by what our graded spread and total picks have earned (pbKeep). Safe alt lines
+// carry the book's cut, so a leg can be up to 1.5% short of a fair price; the ticket is the
+// likeliest one that still pays -125 or better at one book. Saved 12 hours before the first
+// leg, locked 90 minutes before it, graded on final scores, and tracked on its own.
+const ALTL = { legMin: 0.78, legVal: -0.015, ticketMin: 0.5, decMin: 1.8, maxLegs: 4, priceLo: -700, from: "2026-12-10" };
+function altLadderLegs(day) {
+  const A = window.PB_ALT && window.PB_ALT.games;
+  if (!A) return [];
+  const pool = [];
+  (DATA.games || []).forEach((g) => {
+    if (!g || g.completed || !g.home || !g.away || !(Date.parse(g.date) > Date.now()) || isTbdGame(g)) return;
+    if (typeof pbStarted === "function" && pbStarted(g)) return;
+    if (day && potdDayKey(g.date) !== day) return;
+    const alt = A[String(g.id)];
+    if (!alt || !alt.books) return;
+    const o = g.odds || {};
+    let views = null;
+    try { views = pbViews(g); } catch (e) { views = null; }
+    if (!views) return;
+    const cand = [];
+    [["sp", ["home", "away"]], ["tot", ["over", "under"]]].forEach(([kind, sides]) => {
+      const main = kind === "sp" ? (o.home_spread != null ? Number(o.home_spread) : null) : (o.total != null ? Number(o.total) : null);
+      if (main == null || !Number.isFinite(main)) return;
+      const k = g.league === "cfb" && kind === "sp" ? 0 : pbKeep(g.league, kind === "sp" ? "spread" : "total").k;
+      sides.forEach((side) => {
+        const mainLine = kind === "sp" ? (side === "home" ? main : -main) : main;
+        const lines = new Set();
+        Object.values(alt.books).forEach((b) => Object.keys(((b || {})[kind] || {})[side] || {}).forEach((x) => lines.add(Number(x))));
+        lines.forEach((line) => {
+          if (!Number.isFinite(line) || Math.abs(Math.abs(line % 1) - 0.5) > 1e-9) return;
+          const fair = altFair(alt, kind, side, line);
+          if (!fair || fair.n < 2) return;
+          const b = pbSideAt(kind, side, line, views.bM, views.bT), m = pbSideAt(kind, side, line, views.mM, views.mT);
+          if (!b || !m) return;
+          const win = Math.max(0.01, Math.min(0.99, fair.p + k * (b.win - m.win)));
+          if (win < ALTL.legMin) return;
+          const prices = {};
+          let best = null;
+          Object.keys(alt.books).forEach((bk) => {
+            const pr = ((((alt.books[bk] || {})[kind] || {})[side]) || {})[line.toFixed(1)];
+            if (pr == null || !(Number(pr) >= ALTL.priceLo)) return;
+            prices[bk] = Number(pr);
+            if (!best || pbDec(Number(pr)) > pbDec(best.price)) best = { book: bk, price: Number(pr) };
+          });
+          if (!best) return;
+          const val = win * pbDec(best.price) - 1;
+          if (val < ALTL.legVal) return;
+          const r = { g, kind, side, line, mainLine, win, mwin: fair.p, nBooks: fair.n, prices, best, val };
+          r.label = altLabel(r);
+          cand.push(r);
+        });
+      });
+    });
+    // up to three lines a game: the best price first, then the likelier
+    cand.sort((a, b) => (b.val - a.val) || (b.win - a.win)).slice(0, 3).forEach((r) => pool.push(r));
+  });
+  return pool.sort((a, b) => (b.val - a.val) || (b.win - a.win)).slice(0, 18);
+}
+function altLadderSearch(legs) {
+  let best = null;
+  const tryBag = (bag) => {
+    if (new Set(bag.map((l) => String(l.g.id))).size !== bag.length) return;
+    // the parlay is placed at one book: every leg priced there
+    let pick = null;
+    Object.keys(bag[0].prices).forEach((bk) => {
+      if (bag.some((l) => l.prices[bk] == null || l.win * pbDec(l.prices[bk]) - 1 < ALTL.legVal - 0.005)) return;
+      const dec = bag.reduce((a, l) => a * pbDec(l.prices[bk]), 1);
+      if (!pick || dec > pick.dec) pick = { book: bk, dec };
+    });
+    if (!pick || !(pick.dec >= ALTL.decMin)) return;
+    const chance = bag.reduce((a, l) => a * l.win, 1);
+    if (!(chance >= ALTL.ticketMin)) return;
+    const ev = chance * pick.dec - 1;
+    if (!best || chance > best.chance + 1e-9 || (Math.abs(chance - best.chance) <= 1e-9 && ev > best.ev)) best = { bag, book: pick.book, dec: pick.dec, chance, ev };
+  };
+  const n = legs.length;
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+    tryBag([legs[i], legs[j]]);
+    for (let k = j + 1; k < n; k++) {
+      tryBag([legs[i], legs[j], legs[k]]);
+      if (ALTL.maxLegs >= 4) for (let m = k + 1; m < n; m++) tryBag([legs[i], legs[j], legs[k], legs[m]]);
+    }
+  }
+  return best;
+}
+function altLadderBuild(skip) {
+  if (!window.PB_ALT) return null;
+  for (const day of ladderGameDays(skip).slice(0, 7)) {
+    let legs = [];
+    try { legs = altLadderLegs(day); } catch (e) { legs = []; }
+    if (legs.length < 2) continue;
+    const best = altLadderSearch(legs);
+    if (best) return Object.assign({ day }, best);
+  }
+  return null;
+}
+function altLadderRow(pick) {
+  const legs = pick.bag.map((r) => {
+    const price = r.prices[pick.book];
+    return {
+      id: `${r.g.id}|${r.kind}|${r.side}`, label: r.label, kind: r.kind, game_id: String(r.g.id), game: r.g.short_name, league: r.g.league,
+      kick: r.g.date, price, line: r.line, main: r.mainLine, win: +r.win.toFixed(4), bookWin: +r.mwin.toFixed(4), books: r.nBooks,
+      value: +(r.win * pbDec(price) - 1).toFixed(4), cat: r.kind === "sp" ? "altsp" : "alttot", result: null
+    };
+  }).sort((a, b) => String(a.kick).localeCompare(String(b.kick)));
+  return {
+    key: "altl:" + pick.day, day: pick.day, n: legs.length, book: pick.book, tier: "value", stake: 1, size: 1,
+    american: Math.round(pbAmerican(pick.dec)), dec: +pick.dec.toFixed(4), chance: +pick.chance.toFixed(4), breakEven: +(1 / pick.dec).toFixed(4), ev: +pick.ev.toFixed(4),
+    firstKick: new Date(Date.parse(legs[0].kick)).toISOString(), legs, result: null, units: null
+  };
+}
+function altLadderLockRun(out, changes, now, iso, due, early) {
+  out.altLadder = out.altLadder || [];
+  const mine = new Map(out.altLadder.filter((r) => r && r.key).map((r) => [r.key, r]));
+  mine.forEach((r) => {
+    if (r.provisional && !r.locked && Date.parse(r.firstKick) <= now) {
+      r.provisional = false; r.locked = true;
+      r.note = "No lock run landed in the 90 minutes before the first leg; this is the last ticket saved before kickoff.";
+      changes.push("kept provisional alt ladder " + r.day);
+    }
+  });
+  const lockedDays = new Set([...mine.values()].filter((r) => r.locked).map((r) => r.day));
+  const pick = altLadderBuild(lockedDays);
+  const pickKey = pick ? "altl:" + pick.day : null;
+  [...mine.entries()].forEach(([k, r]) => {
+    if (r.provisional && !r.locked && !r.result && k !== pickKey && Date.parse(r.firstKick) > now) { mine.delete(k); changes.push("dropped provisional alt ladder " + r.day); }
+  });
+  if (pick) {
+    const row = altLadderRow(pick);
+    const was = mine.get(row.key);
+    const first = Date.parse(row.firstKick);
+    if (!(was && (was.locked || was.result)) && early(first)) {
+      const sig = (r) => r ? r.legs.map((l) => l.id + "@" + l.line + "@" + l.price).join("~") + "|" + r.book : "";
+      if (due(first)) {
+        Object.assign(row, { locked: true, provisional: false, lockedAt: iso });
+        changes.push("locked alt ladder " + row.day + ": " + row.legs.map((l) => l.label).join(" + "));
+      } else {
+        Object.assign(row, { locked: false, provisional: true, lockedAt: iso });
+        if (sig(was) !== sig(row)) changes.push("provisional alt ladder " + row.day + ": " + row.legs.map((l) => l.label).join(" + "));
+      }
+      mine.set(row.key, row);
+    }
+  }
+  mine.forEach((r) => {
+    if (!r.locked || r.result) return;
+    if (gradeLadderRow(r)) changes.push("alt ladder " + r.day + (r.result ? " " + r.result : " leg graded"));
+  });
+  out.altLadder = [...mine.values()].sort((a, b) => String(a.day).localeCompare(String(b.day)));
+}
+function altLadderRows() { return ((window.GG_LOCKS && window.GG_LOCKS.altLadder) || []).filter(Boolean); }
+function altLadderCurrent() {
+  const open = altLadderRows().filter((r) => !r.result).sort((a, b) => String(a.day).localeCompare(String(b.day)));
+  const pending = open.find((r) => !(Date.parse(r.firstKick) <= Date.now()) || r.locked);
+  if (pending) return { row: pending, live: false };
+  const c = window.__altLadderLive;
+  if (c && Date.now() - c.at < 60000) return c.v;
+  let v = null;
+  try { const pick = altLadderBuild(new Set(altLadderRows().filter((r) => r.locked).map((r) => r.day))); v = pick ? { row: altLadderRow(pick), live: true } : null; } catch (e) { v = null; }
+  window.__altLadderLive = { at: Date.now(), v };
+  return v;
+}
+function altLadderLegHtml(l, showResult) {
+  const res = l.result ? `<span class="potd-res ${l.result === "HIT" ? "hit" : l.result === "MISS" ? "miss" : ""}">${{ HIT: "Hit", MISS: "Miss", PUSH: "Push", VOID: "Void" }[l.result]}</span>` : "";
+  const pts = Math.abs(Number(l.line) - Number(l.main));
+  const main = l.kind === "sp" ? `${String(l.label).split(" ")[0]} ${pbLine(Number(l.main))}` : `${/^Over/.test(l.label) ? "Over" : "Under"} ${pbTot(Number(l.main))}`;
+  return `<li data-id="${pbEsc(String(l.game_id))}"><b>${pbEsc(l.label)}</b> ${showResult ? res : ""}
+    <div class="subn">${pbEsc(l.game || "")} · ${l.kick ? fmt.when(l.kick) : ""} · ${pbAm(l.price)} · ${l.kind === "sp" ? "Alt spread" : "Alt total"} · ${l.league === "nfl" ? "NFL" : "College"}</div>
+    <div class="prop-why">${pts ? `${pts} point${pts === 1 ? "" : "s"} of cushion off the main line (${pbEsc(main)}). ` : ""}Hits ${Math.round(Number(l.win) * 100)}% of the time by our checked chance; the ${l.books || "posting"} books that price both sides of this line say ${Math.round(Number(l.bookWin) * 100)}%.</div>
+    ${l.final ? `<div class="prop-why"><b>${pbEsc(l.final)}</b></div>` : ""}</li>`;
+}
+function altLadderTicketHtml(row, opts) {
+  const o = opts || {};
+  const status = row.result ? `<span class="potd-res ${row.result === "HIT" ? "hit" : row.result === "MISS" ? "miss" : ""}">${row.result === "HIT" ? "Hit" : row.result === "MISS" ? "Miss" : "Push"}</span>`
+    : row.locked ? `<span class="potd-res">Locked</span>` : `<span class="potd-res">Not locked yet</span>`;
+  const units = row.result ? `<span class="potd-u"><span class="${row.units >= 0 ? "up" : "down"}">${row.units >= 0 ? "+" : "−"}${Math.abs(row.units).toFixed(2)}u</span></span>` : "";
+  const lockLine = row.result ? "" : row.locked
+    ? `Locked ${row.lockedAt ? new Date(row.lockedAt).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) : ""}.`
+    : o.live ? "Our pick right now. The server saves it from 12 hours before the first leg and locks it 90 minutes before."
+    : `Locks 90 minutes before the first leg${row.firstKick ? " (" + new Date(Date.parse(row.firstKick) - LOCK_WINDOW_MS).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) + ")" : ""}; it can still change until then.`;
+  const edge = Number(row.ev) >= 0 ? `+${(Number(row.ev) * 100).toFixed(1)}% value` : `the book keeps about ${Math.abs(Number(row.ev) * 100).toFixed(1)}%`;
+  return `<article class="prop-card ladder-ticket">
+    <div class="potd-head">${status}<div><b>${row.n}-leg alt ladder · ${pbAm(row.american)}${row.book ? " at " + pbEsc(row.book) : ""}</b>
+      <div class="subn">${pbEsc(potdDayName(row.firstKick || row.day))} · $10 pays ${pbMoney(10 * Number(row.dec))} · hits ${pbPct(row.chance)} by our checked chance, needs ${pbPct(row.breakEven)} · ${edge}</div></div>${units}</div>
+    <ul class="parlay-legs">${(row.legs || []).map((l) => altLadderLegHtml(l, !!row.locked)).join("")}</ul>
+    <div class="subn">${lockLine}${row.note ? " " + pbEsc(row.note) : ""}</div>
+    ${o.builder && !row.result ? `<button type="button" class="ready-open" data-openpb="${row.legs.map((l) => l.id + "@" + l.line + "@" + row.book).join("~")}">Open in parlay builder</button>` : ""}
+  </article>`;
+}
+function altLadderRecordHtml(rows) {
+  const T = ladderTally(rows);
+  const u = (x) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(2)}u`;
+  const pending = rows.filter((r) => r.locked && !r.result).length;
+  const bySize = [2, 3, 4].map((n) => { const t = ladderTally(rows.filter((r) => r.n === n)); return t.n || t.push ? `<div><span class="lbl">${n}-leg tickets</span><b>${t.hit}-${t.miss} · ${u(t.units)}</b></div>` : ""; }).join("");
+  const byKind = (kind, name) => { const ls = rows.flatMap((r) => r.legs || []).filter((l) => l.kind === kind && (l.result === "HIT" || l.result === "MISS")); const w = ls.filter((l) => l.result === "HIT").length; return ls.length ? `<div><span class="lbl">${name}</span><b>${w}-${ls.length - w}</b></div>` : ""; };
+  const exp = rows.filter((r) => r.result === "HIT" || r.result === "MISS");
+  const expected = exp.length ? exp.reduce((a, r) => a + Number(r.chance || 0), 0) / exp.length : null;
+  return `<article class="prop-card potd-rec ladder-rec">
+    <div class="who"><div><h4>The Alt Ladder</h4>
+      <div class="prop-meta">One ticket a game day of 2 to 4 alternate spreads and totals, built to hit. Each leg is an alternate line the books themselves put at 78% or better, on a half point so it can't push. The ticket is the likeliest one that still pays −125 or better at one book, usually about even money. Safe alternate lines carry the book's cut, so this trades a little value for hitting often; no leg is more than 1.5% short of a fair price. It locks 90 minutes before the first leg.</div></div>
+      <div class="pick-score">${T.hit}-${T.miss}</div></div>
+    <div class="prop-stats">
+      <div><span class="lbl">Tickets</span><b>${T.n ? Math.round((T.hit / T.n) * 100) + "% hit" + (expected != null ? " · expected " + Math.round(expected * 100) + "%" : "") : "First ticket to come"}</b></div>
+      <div><span class="lbl">Units</span><b class="${T.units >= 0 ? "up" : "down"}">${T.n ? u(T.units) + " · " + (T.roi >= 0 ? "+" : "−") + Math.abs(T.roi * 100).toFixed(1) + "% a ticket" : "—"}</b></div>
+      <div><span class="lbl">Legs</span><b>${T.legsW + T.legsL ? T.legsW + "-" + T.legsL + " · " + Math.round((T.legsW / (T.legsW + T.legsL)) * 100) + "%" : "—"}</b></div>
+      ${T.streak ? `<div><span class="lbl">Streak</span><b>${T.streak}</b></div>` : ""}
+      ${T.avgDec ? `<div><span class="lbl">Average price</span><b>${pbAm(pbAmerican(T.avgDec))}</b></div>` : ""}
+      ${pending ? `<div><span class="lbl">Locked, not finished</span><b>${pending}</b></div>` : ""}
+      ${bySize}${byKind("sp", "Alt spread legs")}${byKind("tot", "Alt total legs")}
+    </div>
+  </article>`;
+}
+function renderAltLadder() {
+  const box = document.getElementById("altLadderBoard");
+  if (!box) return;
+  if (!window.PB_ALT) {
+    box.innerHTML = `<div class="empty">Pulling the alternate lines…</div>`;
+    try { ensureAlt().then(() => { if (view === "altladder") renderAltLadder(); }); } catch (e) {}
+    return;
+  }
+  const rows = altLadderRows();
+  const cur = altLadderCurrent();
+  const done = rows.filter((r) => r.result || (r.locked && cur && cur.row.key !== r.key)).sort((a, b) => String(b.day).localeCompare(String(a.day)));
+  box.innerHTML = (cur ? `<h3 class="ladder-h">${cur.row.locked ? "The ticket" : "Next ticket"}</h3>` + altLadderTicketHtml(cur.row, { live: cur.live, builder: true })
+      : `<div class="empty">No Alt Ladder yet. Alternate lines come in during the week for NFL games and two days out for college; it posts once two or more lines pass at a fair enough price.</div>`)
+    + altLadderRecordHtml(rows)
+    + (done.length ? `<h3 class="ladder-h">Every alt ladder</h3>` + done.map((r) => altLadderTicketHtml(r)).join("") : "");
+  if (!box.__wired) {
+    box.__wired = true;
+    box.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-openpb]");
+      if (b) { e.stopPropagation(); openInBuilder(b.dataset.openpb); return; }
+      const li = e.target.closest("li[data-id]");
+      if (li) openGame(li.dataset.id);
+    });
+  }
+}
 function potdWindowKey(window, bet) {
   if (!window || !bet || !bet.g) return "";
   return window.big ? ("slate:" + window.day) : ("game:" + bet.g.id);
@@ -17584,6 +17831,7 @@ function ggLockRun(prev) {
     out.potd[lg] = Array.from(mine.values());
   });
   try { ladderLockRun(out, changes, now, iso, due, early); } catch (e) { console.warn("ladder", e); }
+  try { altLadderLockRun(out, changes, now, iso, due, early); } catch (e) { console.warn("alt ladder", e); }
   try { teaserLockRun(out, changes, now, iso, due, early); } catch (e) { console.warn("teaser", e); }
   try { altLockRun(out, changes, now); } catch (e) { console.warn("alt lines", e); }
   try { everySideLockRun(out, changes, now); } catch (e) { console.warn("every-game sides", e); }
@@ -20679,7 +20927,7 @@ function renderBoom() {
 const VIEW_TITLE = {
   home: "Today", card: "This week's card", nfl: "NFL Week {nw} projections", prime: "Prime-time NFL games", props: "NFL player props",
   charts: "NFL game charts", live: "Live scores", tds: "Anytime TD odds", value: "Underdog value", nflwx: "NFL weather", nflinj: "NFL injuries",
-  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", q1parlay: "1st quarter parlay room", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks", cfp: "College Football Playoff bracket, picks and title odds", nflp: "NFL playoff race, bracket and Super Bowl odds",
+  nflpotd: "NFL play of the day", ladder: "The Ladder", altladder: "The Alt Ladder", q1: "1st quarter player props", system: "The System", q1parlay: "1st quarter parlay room", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks", cfp: "College Football Playoff bracket, picks and title odds", nflp: "NFL playoff race, bracket and Super Bowl odds",
   cfbwx: "College weather", cfbinj: "College injuries", parlay: "Ready-made tickets", builder: "Parlay builder", score: "Scorecard",
   history: "Past weeks", season: "Playoff odds", bets: "My bets", calc: "Betting calculators", ratings: "Team rankings", all: "All games", alerts: "Alerts", model: "How the model works", boom: "Boom Room"
 };
@@ -20690,12 +20938,12 @@ function viewTitle(v) {
   } catch (e) { t = t.replace(/ Week \{[nc]w\}/, ""); }
   return v === "home" ? "Double Gs — NFL & College Football Projections, Picks and Props" : t.replace(/\s+/g, " ").trim() + " | Double Gs";
 }
-const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", nflp: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", altladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", nflp: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
 function quickMark(v) {
   try {
     document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.view === v));
     const keepHome = document.body.dataset.section === "home" && (v === "nflpotd" || v === "potd" || v === "q1");
-    const keepBoom = document.body.dataset.section === "boom" && (v === "ladder" || v === "card");
+    const keepBoom = document.body.dataset.section === "boom" && (v === "ladder" || v === "altladder" || v === "card");
     if (VIEW_SECTION[v] && !keepHome && !keepBoom) document.body.dataset.section = VIEW_SECTION[v];
   } catch (e) {}
 }
@@ -20715,18 +20963,18 @@ function setView(next, opts) {
   if (/^cfp\?/.test(String(next || ""))) next = cfpTakeLink(next);
   if (/^nflp\?/.test(String(next || ""))) next = nflpTakeLink(next);
   if (next === "heisman" || next === "recruit" || next === "awards" || next === "model") next = next === "awards" ? "nflpotd" : "home";
-  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,cfp:1,nflp:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,q1parlay:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
+  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,cfp:1,nflp:1,potd:1,nflpotd:1,ladder:1,altladder:1,system:1,q1:1,q1parlay:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
   if (!allowed[next]) next = "home";
   const wantProps = next === "propp";
   if (wantProps) { window.__parlayLg = "props"; next = "parlay"; }
   view = next;
   try {
     document.body.dataset.view = next;
-    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", nflp: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", altladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", nflp: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
     // Play of the day is reachable from Home too; stay in Home when coming from there.
     const keepHome = document.body.dataset.section === "home" && (next === "nflpotd" || next === "potd" || next === "q1");
     // The Ladder and the weekly card are in the Boom Room too; stay there when coming from it.
-    const keepBoom = document.body.dataset.section === "boom" && (next === "ladder" || next === "card");
+    const keepBoom = document.body.dataset.section === "boom" && (next === "ladder" || next === "altladder" || next === "card");
     document.body.dataset.section = keepHome ? "home" : keepBoom ? "boom" : (SECTION_OF[next] || "home");
   } catch (e) {}
   try { if (typeof subnavFollow === "function") requestAnimationFrame(subnavFollow); } catch (e) {}
@@ -20770,6 +21018,8 @@ function setView(next, opts) {
   if (nflPotdS) nflPotdS.style.display = next === "nflpotd" ? "" : "none";
   const ladderS = document.getElementById("ladderSection");
   if (ladderS) ladderS.style.display = next === "ladder" ? "" : "none";
+  const altLadderS = document.getElementById("altLadderSection");
+  if (altLadderS) altLadderS.style.display = next === "altladder" ? "" : "none";
   const q1S = document.getElementById("q1Section");
   const sysS = document.getElementById("systemSection");
   if (sysS) sysS.style.display = next === "system" ? "" : "none";
@@ -20868,6 +21118,7 @@ function setView(next, opts) {
   if (next === "potd" && typeof renderPotd === "function") renderPotd();
   if (next === "nflpotd" && typeof renderNflPotd === "function") renderNflPotd();
   if (next === "ladder" && typeof renderLadder === "function") renderLadder();
+  if (next === "altladder" && typeof renderAltLadder === "function") renderAltLadder();
   if (next === "system") renderSystem();
   if (next === "q1parlay") renderQ1Parlay();
   if (next === "q1") renderQ1();
