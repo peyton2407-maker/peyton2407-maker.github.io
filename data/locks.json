@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 39.5,
-   "lockedAt": "2026-12-10T21:37:49.336Z",
+   "lockedAt": "2026-12-10T21:46:26.644Z",
    "provisional": true
   }
  },
@@ -1585,12 +1585,12 @@
     "ours": "MIN -4.4 · total 38.5",
     "score": "MIN 21.5 – NE 17.0",
     "market": "MIN -4.5 · total 39.5",
-    "lockedAt": "2026-12-10T21:37:49.361Z",
+    "lockedAt": "2026-12-10T21:46:26.679Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-11T01:15Z",
     "big": false,
-    "savedAt": 1796938669361
+    "savedAt": 1796939186679
    }
   ],
   "cfb": [
@@ -2747,7 +2747,7 @@
    }
   ]
  },
- "updated": "2026-12-10T21:37:49.336Z",
+ "updated": "2026-12-10T21:46:26.644Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3646,7 +3646,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-10T21:37:49.336Z"
+   "lockedAt": "2026-12-10T21:46:26.644Z"
   }
  ],
  "teasers": [
@@ -9100,17 +9100,17 @@
    "league": "nfl",
    "kind": "tot",
    "side": "under",
-   "label": "Under 31.5",
+   "label": "Under 33.5",
    "game": "MIN @ NE",
    "kick": "2026-12-11T01:15Z",
-   "line": 31.5,
+   "line": 33.5,
    "mainLine": 39.5,
-   "price": 290,
+   "price": 225,
    "book": "ESPN BET",
-   "win": 0.2645,
-   "mwin": 0.259,
-   "ev": 0.0316,
-   "mev": 0.0102,
+   "win": 0.3169,
+   "mwin": 0.311,
+   "ev": 0.03,
+   "mev": 0.0108,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -9133,28 +9133,6 @@
    "mwin": 0.2659,
    "ev": 0.0598,
    "mev": 0.0369,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401862844|tot|under",
-   "gid": "401862844",
-   "league": "cfb",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 27.5",
-   "game": "NAVY VS ARMY",
-   "kick": "2026-12-12T20:00Z",
-   "line": 27.5,
-   "mainLine": 37.5,
-   "price": 285,
-   "book": "FanDuel",
-   "win": 0.2685,
-   "mwin": 0.2632,
-   "ev": 0.0337,
-   "mev": 0.0132,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -10305,6 +10283,28 @@
    "mkt": 0.5735,
    "win": 0.6981,
    "ev": 0.0755,
+   "rule": "likely",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "key": "401873120|3117251",
+   "gid": "401873120",
+   "pid": "3117251",
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "team": "SF",
+   "opp": "LAR",
+   "game": "LAR @ SF",
+   "kick": "2026-12-13T21:25Z",
+   "price": -175,
+   "book": "BetMGM",
+   "books": 6,
+   "ours": 0.5336,
+   "mkt": 0.5185,
+   "win": 0.6716,
+   "ev": 0.0554,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -15810,7 +15810,7 @@
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-10",
-   "lockedAt": "2026-12-10T21:37:49.336Z",
+   "lockedAt": "2026-12-10T21:46:26.644Z",
    "provisional": true
   }
  ],
