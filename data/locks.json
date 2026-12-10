@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 40.5,
-   "lockedAt": "2026-12-10T18:16:19.721Z",
+   "lockedAt": "2026-12-10T19:01:49.713Z",
    "provisional": true
   }
  },
@@ -1585,12 +1585,12 @@
     "ours": "MIN -4.4 · total 39.2",
     "score": "MIN 21.8 – NE 17.4",
     "market": "MIN -4.5 · total 40.5",
-    "lockedAt": "2026-12-10T18:16:19.748Z",
+    "lockedAt": "2026-12-10T19:01:49.753Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-11T01:15Z",
     "big": false,
-    "savedAt": 1796926579748
+    "savedAt": 1796929309753
    }
   ],
   "cfb": [
@@ -2747,7 +2747,7 @@
    }
   ]
  },
- "updated": "2026-12-10T18:16:19.721Z",
+ "updated": "2026-12-10T19:01:49.713Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4286,9 +4286,9 @@
    "kick": "2026-12-13T21:05Z",
    "from": 2.5,
    "to": 8.5,
-   "book": null,
-   "win": 0.7603,
-   "bookWin": 0.7528,
+   "book": "Caesars",
+   "win": 0.7371,
+   "bookWin": 0.7163,
    "total": 43.5,
    "result": null,
    "final": null
@@ -9294,6 +9294,28 @@
    "mwin": 0.2505,
    "ev": 0.0452,
    "mev": 0.0022,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873118|sp|away",
+   "gid": "401873118",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "LAC -5.5",
+   "game": "LAC @ LV",
+   "kick": "2026-12-13T21:05Z",
+   "line": -5.5,
+   "mainLine": 3,
+   "price": 284,
+   "book": "DraftKings",
+   "win": 0.278,
+   "mwin": 0.2576,
+   "ev": 0.0676,
+   "mev": -0.0107,
    "src": "proj",
    "result": null,
    "final": null,
@@ -15773,7 +15795,7 @@
    "mainLine": 57.5,
    "def": "",
    "day": "2026-12-10",
-   "lockedAt": "2026-12-10T18:16:19.721Z",
+   "lockedAt": "2026-12-10T19:01:49.713Z",
    "provisional": true
   }
  ],
