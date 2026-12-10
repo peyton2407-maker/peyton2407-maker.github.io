@@ -19,8 +19,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 39.5,
-   "lockedAt": "2026-12-10T23:32:07.664Z",
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   }
  },
  "potd": {
@@ -1585,12 +1584,11 @@
     "ours": "MIN -4.4 · total 38.5",
     "score": "MIN 21.5 – NE 17.0",
     "market": "MIN -4.5 · total 39.5",
-    "lockedAt": "2026-12-10T23:32:07.691Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-10T23:46:39.273Z",
+    "locked": true,
     "kick": "2026-12-11T01:15Z",
     "big": false,
-    "savedAt": 1796945527691
+    "savedAt": 1796946399273
    }
   ],
   "cfb": [
@@ -2747,7 +2745,7 @@
    }
   ]
  },
- "updated": "2026-12-10T23:32:07.664Z",
+ "updated": "2026-12-10T23:46:39.242Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3639,14 +3637,23 @@
       "line": 56.5,
       "name": "Rhamondre Stevenson"
      },
-     "result": null
+     "result": null,
+     "close": {
+      "at": "2026-12-10T23:46:39.242Z",
+      "line": 56.5,
+      "price": -115,
+      "book": "BetMGM",
+      "fair": 0.4928,
+      "push": 0,
+      "src": "books"
+     }
     }
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-10T23:32:07.664Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   }
  ],
  "teasers": [
@@ -15612,6 +15619,22 @@
    "result": "MISS",
    "units": -1,
    "final": "DAL 10, SEA 36"
+  },
+  {
+   "id": "401873109",
+   "league": "nfl",
+   "gid": "401873109",
+   "side": "home",
+   "team": "NE",
+   "game": "MIN @ NE",
+   "kick": "2026-12-11T01:15Z",
+   "line": 4.5,
+   "price": 100,
+   "book": "BetMGM",
+   "ours": 4.4,
+   "market": 4.5,
+   "label": "NE +4.5",
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   }
  ],
  "q1": [
@@ -15753,8 +15776,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-10T23:32:07.664Z",
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   }
  ],
  "system": [
@@ -15810,8 +15832,7 @@
    "mainLine": 53.5,
    "def": "",
    "day": "2026-12-10",
-   "lockedAt": "2026-12-10T23:32:07.664Z",
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   }
  ],
  "q1p": [
@@ -15897,8 +15918,7 @@
    "kick": "2026-12-11T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-10T13:16:34.964Z",
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   },
   {
    "key": "401873109|4262921",
@@ -15919,8 +15939,7 @@
    "kick": "2026-12-11T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-10T13:16:34.964Z",
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   },
   {
    "key": "401873109|4569173",
@@ -15941,8 +15960,7 @@
    "kick": "2026-12-11T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-10T13:16:34.964Z",
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z"
   }
  ],
  "q1x": [
@@ -16126,9 +16144,8 @@
     }
    ],
    "kick": "2026-12-11T01:15Z",
-   "lockedAt": "2026-12-10T13:16:34.964Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z",
+   "result": null
   },
   {
    "key": "2026-12-10|three",
@@ -16171,9 +16188,8 @@
     }
    ],
    "kick": "2026-12-11T01:15Z",
-   "lockedAt": "2026-12-10T13:16:34.964Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z",
+   "result": null
   },
   {
    "key": "2026-12-10|big",
@@ -16227,9 +16243,8 @@
     }
    ],
    "kick": "2026-12-11T01:15Z",
-   "lockedAt": "2026-12-10T13:16:34.964Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-10T23:46:39.242Z",
+   "result": null
   }
  ],
  "altLadder": []
