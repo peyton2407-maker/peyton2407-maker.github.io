@@ -501,6 +501,8 @@ def main():
         seedc = [[0] * 8 for _ in range(32)]
         cond = [[[0] * 32, [0] * 32, 0] for _ in hot]  # per game: playoff counts if home won, if away won, home wins
         kept = []
+        byw = [{} for _ in range(32)]  # final wins -> [runs, made it, won the division]
+        sbpair, wcpair = {}, {}  # (AFC, NFC) -> [runs, AFC won]; (home, away) -> runs
         for s in range(N):
             shake = [rng.gauss(0, SHAKE) for _ in range(32)]
             res = [list(r) for r in res0]
@@ -528,12 +530,20 @@ def main():
                 tally["wins"][t] += T.W[t]
                 if t not in made:
                     seedc[t][0] += 1
+                b = byw[t].setdefault(T.W[t], [0, 0, 0])
+                b[0] += 1
+                if t in made:
+                    b[1] += 1
+                    if T.divrank[t] == 0:
+                        b[2] += 1
 
             def pg(x, y, home=True):
                 return rng.random() < cdf(rating[x] + shake[x] - rating[y] - shake[y] + (HFA if home else 0))
             sb = []
             for c in CONFS:
                 sd = field[c]
+                for x, y in ((sd[1], sd[6]), (sd[2], sd[5]), (sd[3], sd[4])):
+                    wcpair[(x, y)] = wcpair.get((x, y), 0) + 1
                 alive = [sd[0]] + [x if pg(x, y) else y for x, y in ((sd[1], sd[6]), (sd[2], sd[5]), (sd[3], sd[4]))]
                 for t in alive[1:]:
                     tally["divr"][t] += 1
@@ -548,6 +558,9 @@ def main():
             for t in sb:
                 tally["sb"][t] += 1
             tally["champ"][champ] += 1
+            sp = sbpair.setdefault((sb[0], sb[1]), [0, 0])
+            sp[0] += 1
+            sp[1] += champ == sb[0]
             for k in range(len(hot)):
                 hw = mask >> k & 1
                 row = cond[k][0] if hw else cond[k][1]
@@ -563,7 +576,24 @@ def main():
             row.update({"playoff": round(tally["playoff"][t] / N, 4), "divWin": round(tally["div"][t] / N, 4), "bye": round(tally["bye"][t] / N, 4),
                         "divRound": round(tally["divr"][t] / N, 4), "confGame": round(tally["conf"][t] / N, 4), "sbGame": round(tally["sb"][t] / N, 4),
                         "champ": round(tally["champ"][t] / N, 4), "projW": round(tally["wins"][t] / N, 1),
-                        "seeds": [round(x / N, 4) for x in seedc[t]]})
+                        "seeds": [round(x / N, 4) for x in seedc[t]],
+                        "byWins": [[w, round(v[0] / N, 4), round(v[1] / v[0], 3), round(v[2] / v[0], 3)] for w, v in sorted(byw[t].items()) if v[0] / N >= 0.005]})
+        # each team's games left: our chance to win each, and how hard the run-in is
+        for t, row in enumerate(team_rows):
+            sched = []
+            for h, a, m, g in left:
+                if t in (h, a):
+                    p = cdf(m)
+                    o = a if t == h else h
+                    sched.append({"gid": g["id"], "week": g["week"], "date": g["date"], "opp": IDS[ABBR[o]], "home": t == h, "neutral": g["neutral"],
+                                  "p": round(p if t == h else 1 - p, 3), "board": board_margin(g) is not None, "orat": round(rating[o], 1)})
+            sched.sort(key=lambda x: (x["week"], x["date"] or ""))
+            row["left"] = sched
+            row["sosLeft"] = round(sum(x["orat"] for x in sched) / len(sched), 2) if sched else None
+            row["xWinsLeft"] = round(sum(x["p"] for x in sched), 2)
+        ranked = sorted([r for r in team_rows if r["sosLeft"] is not None], key=lambda r: -r["sosLeft"])
+        for i, r in enumerate(ranked):
+            r["sosRank"] = i + 1
         matters = []
         for k, (h, a, m, g) in enumerate(hot):
             nh = cond[k][2]
@@ -579,6 +609,10 @@ def main():
                             "p": round(cdf(m), 4), "board": board_margin(g) is not None, "tv": g.get("tv"),
                             "stake": round(sum(abs(x["h"] - x["a"]) for x in sw), 3), "swing": sw[:6]})
         idx = {ABBR[t]: t for t in range(32)}
+        out["sbPairs"] = [{"afc": IDS[ABBR[a]], "nfc": IDS[ABBR[n]], "p": round(v[0] / N, 4), "afcWins": round(v[1] / v[0], 3)}
+                          for (a, n), v in sorted(sbpair.items(), key=lambda z: -z[1][0])[:10]]
+        out["wcPairs"] = {c: [{"home": IDS[ABBR[h]], "away": IDS[ABBR[a]], "p": round(v / N, 4)}
+                              for (h, a), v in sorted(((k, v) for k, v in wcpair.items() if CONF[k[0]] == c), key=lambda z: -z[1])[:8]] for c in CONFS}
         out.update({"sims": N, "teams": team_rows, "games": matters, "keep": {"order": [IDS[ABBR[t]] for t in range(32)], "runs": "".join(kept)},
                     "field": {c: [IDS[a] for a, v in sorted(((a, v) for a, v in espn.items() if CONF[idx[a]] == c and v.get("seed") and v["seed"] <= 7), key=lambda z: z[1]["seed"])] for c in CONFS}})
         for c in CONFS:  # ESPN's field today; our own tiebreakers when ESPN isn't there

@@ -19,7 +19,7 @@
     20: ["#1f9c5e", "#0b3a23"], 21: ["#1a8c86", "#033b3d"], 23: ["#ffb612", "#141414"], 25: ["#d9262f", "#3c0b0b"], 26: ["#69be28", "#002244"], 27: ["#d50a0a", "#2a2421"],
     10: ["#4b92db", "#0c2340"], 28: ["#b72e33", "#3d0d10"] };
   const KEY = "gg-nflp-2026";
-  let C = null, BY = {}, RUNS = null, BASE = null, shared = null, whatIf = {}, lab = null, labAt = "n", entered = false, tick = 0, note = "";
+  let allGames = false, C = null, BY = {}, RUNS = null, BASE = null, pickTeam = null, shared = null, whatIf = {}, lab = null, labAt = "n", entered = false, tick = 0, note = "";
 
   const col = (t) => (COL[t] || ["#8aa0c8", "#16223a"]);
   const logo = (t, cls) => `<img class="${cls || ""}" src="/assets/logos/nfl/${t}.webp" alt="" loading="lazy">`;
@@ -236,7 +236,7 @@
       lead = `${esc(top.short)} is the team to beat at <b>${whole(top.champ)}</b>. ${left} game${left === 1 ? "" : "s"} left. Fill out a bracket and try to beat ours.`;
     }
     const nav = race()
-      ? `<button type="button" data-nfjump="race">The race</button><button type="button" data-nfjump="matter">Games that matter</button><button type="button" data-nfjump="bracket">Projected bracket</button><button type="button" data-nfjump="odds">Super Bowl odds</button><button type="button" data-nfjump="lab">Matchup lab</button>`
+      ? `<button type="button" data-nfjump="race">The race</button><button type="button" data-nfjump="picture">Playoff picture</button><button type="button" data-nfjump="divs">Division races</button><button type="button" data-nfjump="team">Team breakdown</button><button type="button" data-nfjump="matter">Games that matter</button><button type="button" data-nfjump="matchups">Likeliest matchups</button><button type="button" data-nfjump="bracket">Projected bracket</button><button type="button" data-nfjump="odds">Super Bowl odds</button><button type="button" data-nfjump="lab">Matchup lab</button>`
       : `<button type="button" data-nfjump="bracket">Make your bracket</button><button type="button" data-nfjump="picks">Our picks</button><button type="button" data-nfjump="odds">Super Bowl odds</button><button type="button" data-nfjump="lab">Matchup lab</button>`;
     return `<header class="nf-hero">
       <div class="nf-hero-top">
@@ -279,7 +279,7 @@
       const rows = C.teams.filter((t) => t.conf === c).sort((a, b) => (a.seedNow || 99) - (b.seedNow || 99) || b.playoff - a.playoff);
       return `<div class="nf-tw"><table class="nf-t nf-race"><caption>${c}</caption><thead><tr><th scope="col">Today</th><th scope="col">Team</th><th scope="col">Playoffs</th><th scope="col">Division</th><th scope="col" title="No. 1 seed, the only bye">Bye</th><th scope="col">Super Bowl</th></tr></thead><tbody>${rows.map((t, i) => {
         const o = R.odds[t.id], cl = t.clinch && CLINCH[t.clinch] ? `<em class="nf-cl c-${t.clinch === "*" ? "s" : t.clinch}" title="${CLINCH[t.clinch]}">${t.clinch === "e" ? "Out" : t.clinch === "y" || t.clinch === "z" || t.clinch === "*" ? "Div" : "In"}</em>` : "";
-        return `<tr class="${i === 6 ? "cut " : ""}${t.clinch === "e" ? "out" : ""}" style="--c:${col(t.id)[0]}"><td class="sd">${t.seedNow && t.seedNow <= 7 ? t.seedNow : "–"}</td><th scope="row">${logo(t.id)}<span><b>${esc(t.short)}${cl}</b><em>${rec(t)} · ${esc(t.div.replace(/^(AFC|NFC) /, ""))}</em></span></th>
+        return `<tr class="${i === 6 ? "cut " : ""}${t.clinch === "e" ? "out" : ""}" style="--c:${col(t.id)[0]}"><td class="sd">${t.seedNow && t.seedNow <= 7 ? t.seedNow : "–"}</td><th scope="row">${logo(t.id)}<span><b><button type="button" class="nf-tl" data-nfteam="${t.id}">${esc(t.short)}</button>${cl}</b><em>${rec(t)} · ${esc(t.div.replace(/^(AFC|NFC) /, ""))}</em></span></th>
           <td class="big"><div class="nf-meter"><u style="width:${(o.playoff * 100).toFixed(1)}%"></u></div><b>${whole(o.playoff)}</b>${arrow(o.d)}</td><td>${whole(t.divWin)}</td><td>${whole(t.bye)}</td><td>${pct(o.champ)}${arrow(o.dc)}</td></tr>`;
       }).join("")}</tbody></table></div>`;
     };
@@ -289,9 +289,9 @@
   function matterHtml() {
     const list = (C.games || []).map((g, k) => ({ g, k })).filter(({ g }) => g.stake > 0.02).sort((a, b) => b.g.stake - a.g.stake);
     if (!list.length) return `<div class="nf-h"><h2>Games that matter</h2><p>No game left this week moves anyone's playoff chances much.</p></div>`;
-    const cards = list.map(({ g, k }) => {
+    const cards = list.slice(0, allGames ? 99 : 6).map(({ g, k }) => {
       const h = g.home, a = g.away, b = board(g.gid), live = isLive(b), fin = b && b.completed, ph = g.p, pick = ph >= 0.5 ? h : a;
-      const rows = (g.swing || []).slice(0, 4).map((s) => `<li style="--c:${col(s.t)[0]}">${logo(s.t)}<span><b>${esc(BY[s.t].short)}</b> ${whole(s.h)} to make it if ${esc(BY[h].abbr)} wins, ${whole(s.a)} if ${esc(BY[a].abbr)} wins</span><i>${Math.round(Math.abs(s.h - s.a) * 100)} pts</i></li>`).join("");
+      const rows = (g.swing || []).slice(0, 4).map((s) => `<li style="--c:${col(s.t)[0]}">${logo(s.t)}<span><b><button type="button" class="nf-tl" data-nfteam="${s.t}">${esc(BY[s.t].short)}</button></b> ${whole(s.h)} to make it if ${esc(BY[h].abbr)} wins, ${whole(s.a)} if ${esc(BY[a].abbr)} wins</span><i>${Math.round(Math.abs(s.h - s.a) * 100)} pts</i></li>`).join("");
       return `<article class="nf-card" style="--a:${col(a)[0]};--ad:${col(a)[1]};--h:${col(h)[0]};--hd:${col(h)[1]}">
         <div class="nf-face"><div class="nf-side">${logo(a)}<b>${esc(BY[a].short)}</b><span>${rec(BY[a])}</span></div>
           <div class="nf-vs">${fin || live ? `<strong>${esc(b.away.score)} <i>–</i> ${esc(b.home.score)}</strong><span>${fin ? "Final" : esc(b.status_detail || "Live")}</span>` : `<strong>at</strong><span>${when(g.date)}</span><span>${time(g.date)}${g.tv ? ", " + esc(g.tv) : ""}</span>`}</div>
@@ -303,7 +303,74 @@
           <div class="nf-card-btns">${fin || live ? "" : [[a, 0], [h, 1]].map(([t, v]) => `<button type="button" class="nf-btn nf-sm" data-nfwhat="${k}:${v}" aria-pressed="${whatIf[k] === v}">What if ${esc(BY[t].abbr)} wins?</button>`).join("")}${b ? `<button type="button" class="nf-text" data-nfgame="${b.id}">Everything on this game</button>` : ""}</div>
         </div></article>`;
     }).join("");
-    return `<div class="nf-h"><h2>Games that matter</h2><p>This week's games ranked by how far they move the playoff picture, counting every team they touch.</p></div><div class="nf-cards">${cards}</div>`;
+    return `<div class="nf-h"><h2>Games that matter</h2><p>This week's games ranked by how far they move the playoff picture, counting every team they touch.</p></div><div class="nf-cards">${cards}</div>${list.length > 6 ? `<button type="button" class="nf-btn nf-more" data-nfmore>${allGames ? "Show the top 6" : `Show all ${list.length} games`}</button>` : ""}`;
+  }
+  // ---- the race, in detail -----------------------------------------------------------------
+  const finalRec = (t, W) => { const w = W - 0.5 * t.t, l = 17 - w - t.t; return `${w}-${l}${t.t ? "-" + t.t : ""}`; };
+  const ord = (n) => n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+  const heat = (p, c) => p < 0.005 ? "" : `background:color-mix(in srgb, ${c} ${Math.round(14 + 86 * Math.sqrt(p))}%, #0e1524)`;
+  function pictureHtml() {
+    const grid = (c) => {
+      const rows = C.teams.filter((t) => t.conf === c && t.playoff >= 0.005).map((t) => ({ t, x: t.seeds.slice(1).reduce((s, p, i) => s + p * (i + 1), 0) + t.seeds[0] * 9 }))
+        .sort((a, b) => a.x - b.x);
+      return `<div class="nf-tw"><table class="nf-grid"><caption>${c}</caption><thead><tr><th scope="col">Team</th>${[1, 2, 3, 4, 5, 6, 7].map((k) => `<th scope="col">${k}</th>`).join("")}<th scope="col">Out</th></tr></thead><tbody>${rows.map(({ t }) =>
+        `<tr><th scope="row"><button type="button" class="nf-tl" data-nfteam="${t.id}">${logo(t.id)}<span>${esc(t.abbr)}</span></button><em>${rec(t)}</em></th>${t.seeds.slice(1).map((p, i) => `<td style="${heat(p, col(t.id)[0])}"${p >= 0.5 ? ' class="hi"' : ""}>${p >= 0.005 ? whole(p) : ""}</td>`).join("")}<td class="o" style="${heat(t.seeds[0] * 0.6, "#5b6476")}">${t.seeds[0] >= 0.005 ? whole(t.seeds[0]) : ""}</td></tr>`).join("")}</tbody></table></div>`;
+    };
+    return `<div class="nf-h"><h2>The playoff picture</h2><p>Where every team with a real shot ends up, seed by seed. Seeds 1 to 4 go to the division winners, 5 to 7 are the wild cards. Only No. 1 skips the Wild Card round, and the top seeds host every game they play until the Super Bowl. Tap a team for its full breakdown.</p></div>
+      <div class="nf-two">${CONFS.map(grid).join("")}</div>`;
+  }
+  function divsHtml() {
+    const divs = [...new Set(C.teams.map((t) => t.div))].sort((a, b) => a.slice(4).localeCompare(b.slice(4)) || a.localeCompare(b));
+    const order = CONFS.flatMap((c) => ["East", "North", "South", "West"].map((d) => `${c} ${d}`)).filter((d) => divs.includes(d));
+    const card = (d) => {
+      const ts = C.teams.filter((t) => t.div === d).sort((a, b) => b.divWin - a.divWin || b.w - a.w);
+      const lead = ts[0], settled = lead.divWin >= 0.995 ? "Decided" : lead.divWin >= 0.8 ? "Nearly decided" : ts[1].divWin >= 0.2 ? "A real race" : "Leaning";
+      return `<article class="nf-div" style="--c:${col(lead.id)[0]}"><header><h3>${esc(d)}</h3><span>${settled}</span></header>${ts.map((t) => `<button type="button" class="nf-drow" data-nfteam="${t.id}" style="--c:${col(t.id)[0]}">${logo(t.id)}<b>${esc(t.short)}</b><em>${rec(t)}</em><i class="nf-dbar"><u style="width:${(t.divWin * 100).toFixed(1)}%"></u></i><strong>${t.divWin >= 0.995 ? "✓" : t.divWin === 0 ? "–" : whole(t.divWin)}</strong></button>`).join("")}<footer>Projected: ${ts.map((t) => `${esc(t.abbr)} ${t.projW}`).join(" · ")} wins</footer></article>`;
+    };
+    return `<div class="nf-h"><h2>Division races</h2><p>Each team's chance to win its division, and the wins we expect them to finish with. A division title means a home playoff game.</p></div><div class="nf-divs">${order.map(card).join("")}</div>`;
+  }
+  function teamHtml() {
+    if (!pickTeam) { const s = C.teams.filter((t) => t.playoff > 0.15 && t.playoff < 0.85).sort((a, b) => Math.abs(a.playoff - 0.5) - Math.abs(b.playoff - 0.5)); pickTeam = (s[0] || C.teams[0]).id; }
+    const t = BY[pickTeam], c = col(t.id);
+    const sel = `<select data-nfpickteam aria-label="Pick a team">${CONFS.map((cf) => `<optgroup label="${cf}">${C.teams.filter((x) => x.conf === cf).sort((a, b) => a.short.localeCompare(b.short)).map((x) => `<option value="${x.id}"${x.id === t.id ? " selected" : ""}>${esc(x.short)}</option>`).join("")}</optgroup>`).join("")}</select>`;
+    const tiles = [["Make the playoffs", whole(t.playoff)], ["Win the division", whole(t.divWin)], ["No. 1 seed and the bye", whole(t.bye)], ["Win the Super Bowl", pct(t.champ)]]
+      .map(([l, v]) => `<div class="nf-tile"><span>${l}</span><b>${v}</b></div>`).join("");
+    const seeds = `<div class="nf-seeds" role="img" aria-label="Chance of each seed">${t.seeds.slice(1).map((p, i) => `<div><i style="height:${Math.max(2, p * 100 / Math.max(...t.seeds, 0.01)).toFixed(1)}%"></i><b>${p >= 0.005 ? whole(p) : "–"}</b><span>${i + 1}</span></div>`).join("")}<div class="o"><i style="height:${Math.max(2, t.seeds[0] * 100 / Math.max(...t.seeds, 0.01)).toFixed(1)}%"></i><b>${t.seeds[0] >= 0.005 ? whole(t.seeds[0]) : "–"}</b><span>Out</span></div></div>`;
+    const bw = (t.byWins || []).slice().reverse();
+    const need = bw.filter((r) => r[2] >= 0.5).pop();
+    const recs = bw.length ? `<table class="nf-mini"><thead><tr><th>Finishes</th><th>How often</th><th>Makes it</th><th>Wins division</th></tr></thead><tbody>${bw.map(([W, sh, po, dv]) => `<tr${need && need[0] === W ? ' class="need"' : ""}><th>${finalRec(t, W)}</th><td>${whole(sh)}</td><td><i class="nf-pbar"><u style="width:${(po * 100).toFixed(0)}%"></u></i>${whole(po)}</td><td>${whole(dv)}</td></tr>`).join("")}</tbody></table>` : "";
+    const left = (t.left || []).map((g) => {
+      const o = BY[g.opp], b = board(g.gid), fin = b && b.completed;
+      const mine = fin ? (String(b.home.id) === t.id ? Number(b.home.score) : Number(b.away.score)) : null, theirs = fin ? (String(b.home.id) === t.id ? Number(b.away.score) : Number(b.home.score)) : null;
+      return `<li style="--c:${col(o.id)[0]}"><span class="wk">Wk ${g.week}</span><span class="when">${g.date && !/T05:00/.test(g.date) ? when(g.date) : "Date TBD"}</span><span class="opp">${g.home ? "vs" : "at"} ${logo(o.id)}<button type="button" class="nf-tl" data-nfteam="${o.id}" title="${esc(o.short)}, ${rec(o)}">${esc(o.short)}</button></span>${fin ? `<b class="${mine > theirs ? "w" : "l"}">${mine > theirs ? "W" : mine < theirs ? "L" : "T"} ${mine}-${theirs}</b>` : `<span class="pw"><i style="width:${(g.p * 100).toFixed(0)}%"></i></span><b>${whole(g.p)}</b>`}</li>`;
+    }).join("");
+    const path = [["Divisional round", t.divRound], ["Conference title game", t.confGame], ["Super Bowl", t.sbGame], ["Champion", t.champ]].map(([l, v]) => `<div><span>${l}</span><b>${pct(v)}</b><i><u style="width:${(v * 100).toFixed(1)}%"></u></i></div>`).join("");
+    const nLeft = (t.left || []).length, wl = Math.round(t.projW - 0.5 * t.t);
+    const story = [];
+    if (t.clinch && CLINCH[t.clinch]) story.push(CLINCH[t.clinch] + ".");
+    if (nLeft) story.push(`We expect ${t.xWinsLeft.toFixed(1)} wins from the ${nLeft} games left, for about ${wl}-${17 - wl - t.t}${t.t ? "-" + t.t : ""}.`);
+    if (t.sosRank) story.push(`Their run-in is the ${ord(t.sosRank)} hardest of 32 by our ratings.`);
+    if (need && t.playoff > 0.005 && t.playoff < 0.995) story.push(`${finalRec(t, need[0])} is the worst finish that still gets them in more often than not (${whole(need[2])}).`);
+    return `<div class="nf-h"><h2>Team breakdown</h2><p>Pick any team for its seed chances, the record it needs, every game it has left and its road to the Super Bowl.</p></div>
+      <div class="nf-team" style="--c:${c[0]};--d:${c[1]}">
+        <header class="nf-th">${logo(t.id)}<div><h3>${esc(t.name || t.short)}</h3><p>${rec(t)} · ${esc(t.div)}${t.seedNow && t.seedNow <= 7 ? ` · No. ${t.seedNow} seed today` : t.seedNow ? ` · ${ord(t.seedNow)} in the ${t.conf} today` : ""} · rated ${t.rating > 0 ? "+" : ""}${t.rating.toFixed(1)}</p></div>${sel}</header>
+        <div class="nf-tiles">${tiles}</div>
+        ${story.length ? `<p class="nf-story">${esc(story.join(" "))}</p>` : ""}
+        <div class="nf-tgrid">
+          <section><h4>Where they'll be seeded</h4>${seeds}<h4>Their road</h4><div class="nf-path">${path}</div></section>
+          <section><h4>The record they need</h4>${recs || "<p class=\"nf-muted\">Their season is set.</p>"}</section>
+          <section><h4>Games left</h4>${left ? `<ul class="nf-left">${left}</ul>` : "<p class=\"nf-muted\">No games left.</p>"}<button type="button" class="nf-text" data-nflabteam="${t.id}">Put them in the matchup lab</button></section>
+        </div>
+      </div>`;
+  }
+  function matchupsHtml() {
+    const sb = (C.sbPairs || []).slice(0, 6).map((m) => {
+      const fav = m.afcWins >= 0.5 ? m.afc : m.nfc, fp = Math.max(m.afcWins, 1 - m.afcWins);
+      return `<li style="--a:${col(m.afc)[0]};--h:${col(m.nfc)[0]}"><span class="t">${logo(m.afc)}<b>${esc(BY[m.afc].abbr)}</b></span><span class="v">vs</span><span class="t">${logo(m.nfc)}<b>${esc(BY[m.nfc].abbr)}</b></span><strong>${pct(m.p)}</strong><em>${esc(BY[fav].short)} ${whole(fp)}</em></li>`;
+    }).join("");
+    const wc = (c) => (C.wcPairs[c] || []).slice(0, 5).map((m) => `<li style="--a:${col(m.away)[0]};--h:${col(m.home)[0]}"><span class="t">${logo(m.away)}<b>${esc(BY[m.away].abbr)}</b></span><span class="v">at</span><span class="t">${logo(m.home)}<b>${esc(BY[m.home].abbr)}</b></span><strong>${pct(m.p)}</strong></li>`).join("");
+    return `<div class="nf-h"><h2>Likeliest matchups</h2><p>The games that come up most often when we play it all out. There are hundreds of possible Super Bowls, so even the likeliest one is a long way from a sure thing.</p></div>
+      <div class="nf-mx"><article><h3>Super Bowl LXI</h3><p>How often it happens, and who we'd favor</p><ol class="nf-ml">${sb}</ol></article>${CONFS.map((c) => `<article><h3>${c} Wild Card games</h3><p>Likeliest first-round games</p><ol class="nf-ml">${wc(c)}</ol></article>`).join("")}</div>`;
   }
   function projectedHtml() {
     const conf = (c) => {
@@ -422,7 +489,7 @@
   }
 
   // ---- draw ----------------------------------------------------------------------------------
-  function parts() { return race() ? { race: raceHtml, matter: matterHtml, bracket: projectedHtml, odds: oddsHtml, lab: labHtml } : { bracket: bracketHtml, picks: picksHtml, odds: oddsHtml, lab: labHtml }; }
+  function parts() { return race() ? { race: raceHtml, picture: pictureHtml, divs: divsHtml, team: teamHtml, matter: matterHtml, matchups: matchupsHtml, bracket: projectedHtml, odds: oddsHtml, lab: labHtml } : { bracket: bracketHtml, picks: picksHtml, odds: oddsHtml, lab: labHtml }; }
   function draw(which) {
     const P = parts(), ids = which ? [which] : Object.keys(P);
     ids.forEach((k) => {
@@ -479,6 +546,9 @@
         redrawWhatIf(v);
         return;
       }
+      if ((b = q("nfmore"))) { allGames = !allGames; draw("matter"); return; }
+      if ((b = q("nfteam"))) { pickTeam = b.dataset.nfteam; draw("team"); const t = $id("nf-team"); if (t) t.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); return; }
+      if ((b = q("nflabteam"))) { lab = [b.dataset.nflabteam, lab && lab[0] !== b.dataset.nflabteam ? lab[0] : lab ? lab[1] : C.teams[0].id]; draw("lab"); $id("nf-lab").scrollIntoView({ block: "start" }); return; }
       if ((b = q("nfat"))) { labAt = b.dataset.nfat; draw("lab"); return; }
       if ((b = q("nfjump"))) { const t = $id("nf-" + b.dataset.nfjump); if (t) t.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); return; }
       if ((b = q("nfgame"))) { openGame(b.dataset.nfgame, { push: true }); return; }
@@ -499,6 +569,8 @@
       }
     });
     root.addEventListener("change", (e) => {
+      const tp = e.target.closest("[data-nfpickteam]");
+      if (tp) { pickTeam = tp.value; draw("team"); return; }
       const s = e.target.closest("[data-nflab]");
       if (s) { lab[Number(s.dataset.nflab)] = s.value; draw("lab"); }
     });
@@ -607,6 +679,36 @@ body[data-view="nflp"] .mainnav { background: #060a14; }
 .nf-lab { max-width: 860px; } .nf-face.big { padding-block: 28px; } .nf-lab select { width: min(100%, 210px); min-height: 44px; margin-top: 8px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(255,255,255,.25); background: rgba(0,0,0,.6); color: #fff; font: 700 16px var(--body); } .nf-lab .nf-side strong { font: 900 60px/1 var(--display); color: #fff3d6; margin-top: 8px; }
 .nf-vs .nf-at { display: grid; gap: 4px; margin-top: 8px; } .nf-at button { min-height: 34px; padding: 4px 10px; border-radius: 8px; border: 0; background: rgba(0,0,0,.45); color: var(--ink-soft); font: 700 13px var(--body); cursor: pointer; } .nf-at button[aria-pressed="true"] { background: var(--g); color: #241602; }
 .nf-tape { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; } .nf-tape th { font-weight: 600; font-size: 14px; color: var(--ink-soft); padding: 10px 4px; } .nf-tape td { width: 27%; text-align: center; font: 800 20px var(--display); color: var(--muted); } .nf-tape td.w { color: var(--g); } .nf-tape tr + tr { border-top: 1px solid var(--hair); }
+.nf-tl { border: 0; background: none; padding: 0; color: inherit; font: inherit; cursor: pointer; text-align: left; display: inline-flex; align-items: center; gap: 8px; }
+.nf-tl:hover { color: var(--g); text-decoration: underline; text-underline-offset: 3px; }
+.nf-grid { width: 100%; border-collapse: separate; border-spacing: 3px; font-variant-numeric: tabular-nums; min-width: 520px; }
+.nf-grid caption { text-align: left; font: 900 28px var(--display); color: #fff3d6; padding: 0 0 6px; }
+.nf-grid thead th { font-size: 13px; font-weight: 700; color: var(--muted); padding: 4px; } .nf-grid thead th:first-child { text-align: left; }
+.nf-grid tbody th { text-align: left; padding: 4px 8px 4px 0; white-space: nowrap; } .nf-grid tbody th img { width: 26px; height: 26px; object-fit: contain; } .nf-grid tbody th span { font: 800 17px var(--display); } .nf-grid tbody th em { display: block; font: 500 11.5px var(--body); color: var(--muted); font-style: normal; margin-left: 34px; }
+.nf-grid td { height: 44px; min-width: 46px; text-align: center; border-radius: 6px; background: #0e1524; font-weight: 700; font-size: 14px; color: rgba(255,255,255,.92); } .nf-grid td.hi { color: #fff; box-shadow: inset 0 0 0 2px rgba(255,255,255,.35); } .nf-grid td.o { color: var(--ink-soft); }
+.nf-divs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 16px; }
+.nf-div { border-radius: 14px; background: #0e1524; padding: 14px 14px 10px; box-shadow: inset 0 3px 0 var(--c); }
+.nf-div header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; } .nf-div h3 { font-size: 24px; color: #fff3d6; } .nf-div header span { font-size: 12.5px; font-weight: 700; color: var(--g); }
+.nf-drow { display: grid; grid-template-columns: 26px 1fr auto 70px 46px; align-items: center; gap: 8px; width: 100%; min-height: 44px; border: 0; background: none; color: var(--ink); text-align: left; cursor: pointer; border-top: 1px solid var(--hair); padding: 4px 2px; font: inherit; }
+.nf-drow:hover { background: rgba(255,255,255,.04); } .nf-drow img { width: 26px; height: 26px; object-fit: contain; } .nf-drow b { font: 800 18px var(--display); } .nf-drow em { font-style: normal; font-size: 13px; color: var(--muted); } .nf-drow strong { text-align: right; font: 900 19px var(--display); }
+.nf-dbar { height: 8px; border-radius: 4px; background: rgba(255,255,255,.07); overflow: hidden; } .nf-dbar u { display: block; height: 100%; background: var(--c); }
+.nf-div footer { font-size: 12px; color: var(--muted); padding-top: 8px; border-top: 1px solid var(--hair); margin-top: 2px; }
+.nf-team { border-radius: 18px; overflow: hidden; background: linear-gradient(180deg, color-mix(in srgb, var(--d) 70%, #0e1524), #0e1524 260px); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); padding: 20px clamp(14px, 2vw, 26px) 22px; }
+.nf-th { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; } .nf-th > img { width: 76px; height: 76px; object-fit: contain; filter: drop-shadow(0 8px 16px rgba(0,0,0,.6)); } .nf-th h3 { font-size: clamp(30px, 3.4vw, 44px); color: #fff; text-transform: uppercase; line-height: .95; } .nf-th p { margin-top: 4px; color: rgba(255,255,255,.82); font-size: 14.5px; }
+.nf-th select { margin-left: auto; min-height: 44px; padding: 6px 10px; border-radius: 10px; border: 1px solid rgba(255,255,255,.25); background: rgba(0,0,0,.55); color: #fff; font: 700 16px var(--body); }
+.nf-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 18px; } .nf-tile { background: rgba(0,0,0,.35); border-radius: 12px; padding: 12px 14px; } .nf-tile span { display: block; font-size: 13px; color: var(--ink-soft); font-weight: 600; } .nf-tile b { font: 900 34px/1.1 var(--display); color: #fff3d6; }
+.nf-story { margin-top: 16px !important; font-size: 16px; line-height: 1.55; color: var(--ink); max-width: 90ch; }
+.nf-tgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 22px 30px; margin-top: 18px; } .nf-tgrid section { padding: 0 !important; } .nf-tgrid h4 { font: 700 13px var(--body); color: var(--muted); margin: 4px 0 10px; text-transform: uppercase; letter-spacing: .06em; }
+.nf-seeds { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; height: 150px; align-items: end; } .nf-seeds > div { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; gap: 3px; } .nf-seeds i { width: 100%; border-radius: 4px 4px 0 0; background: var(--c); min-height: 2px; } .nf-seeds .o i { background: #4a5263; } .nf-seeds b { font: 800 13px var(--body); order: -1; } .nf-seeds span { font-size: 12px; color: var(--muted); font-weight: 700; }
+.nf-path { display: grid; gap: 8px; margin-bottom: 4px; } .nf-path div { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; font-size: 14px; } .nf-path span { color: var(--ink-soft); } .nf-path b { font: 800 16px var(--body); } .nf-path i { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: rgba(255,255,255,.08); overflow: hidden; } .nf-path u { display: block; height: 100%; background: var(--g); }
+.nf-mini { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 14.5px; } .nf-mini th, .nf-mini td { padding: 7px 6px; text-align: left; white-space: nowrap; } .nf-mini thead th { font-size: 12px; color: var(--muted); font-weight: 600; } .nf-mini tbody tr { border-top: 1px solid var(--hair); } .nf-mini tbody th { font: 800 17px var(--display); } .nf-mini tr.need { background: rgba(242,184,64,.12); } .nf-mini tr.need th::after { content: " ← the bar"; font: 700 11px var(--body); color: var(--g); }
+.nf-pbar { display: inline-block; vertical-align: middle; width: 52px; height: 7px; border-radius: 3px; background: rgba(255,255,255,.08); margin-right: 8px; overflow: hidden; } .nf-pbar u { display: block; height: 100%; background: var(--c); }
+.nf-left { list-style: none; margin: 0 0 8px; padding: 0; } .nf-left li { display: grid; grid-template-columns: 44px 78px 1fr 60px 42px; align-items: center; gap: 6px; padding: 8px 0; border-top: 1px solid var(--hair); font-size: 14px; } .nf-left .wk { color: var(--muted); font-weight: 700; font-size: 12.5px; } .nf-left .when { color: var(--ink-soft); font-size: 13px; } .nf-left .opp { display: flex; align-items: center; gap: 6px; min-width: 0; color: var(--muted); } .nf-left .opp img { width: 24px; height: 24px; object-fit: contain; } .nf-left .opp .nf-tl { font: 800 16px var(--display); color: var(--ink); } .nf-left .opp em { font-style: normal; font-size: 12px; }
+.nf-left .pw { height: 7px; border-radius: 3px; background: rgba(255,255,255,.08); overflow: hidden; } .nf-left .pw i { display: block; height: 100%; background: var(--c); } .nf-left b { text-align: right; font: 800 15px var(--body); } .nf-left b.w { color: #58dd97; grid-column: 4 / -1; } .nf-left b.l { color: #ff8f84; grid-column: 4 / -1; }
+.nf-muted { color: var(--muted); } .nf-more { margin-top: 18px; }
+.nf-mx { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 18px; } .nf-mx article { background: #0e1524; border-radius: 14px; padding: 16px; } .nf-mx h3 { font-size: 26px; color: #fff3d6; } .nf-mx article > p { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.nf-ml { list-style: none; margin: 10px 0 0; padding: 0; counter-reset: m; } .nf-ml li { display: grid; grid-template-columns: 22px 1fr auto 1fr auto; align-items: center; gap: 8px; padding: 9px 0; border-top: 1px solid var(--hair); counter-increment: m; } .nf-ml li::before { content: counter(m); color: var(--muted); font-weight: 700; font-size: 13px; }
+.nf-ml li:has(em) { grid-template-columns: 22px 1fr auto 1fr auto; } .nf-ml .t { display: flex; align-items: center; gap: 6px; } .nf-ml .t img { width: 28px; height: 28px; object-fit: contain; } .nf-ml .t b { font: 800 18px var(--display); } .nf-ml .v { color: var(--muted); font-size: 13px; } .nf-ml strong { font: 900 20px var(--display); color: var(--g); text-align: right; } .nf-ml em { grid-column: 2 / -1; font-style: normal; font-size: 12.5px; color: var(--muted); margin-top: -4px; }
 .nf-foot { padding: 44px 0 10px; color: var(--muted); font-size: 13.5px; }
 @media (max-width: 700px) {
   .nf-hero { margin-inline: -16px; border-radius: 0; } .nf-next { width: 100%; } .nf-jump a { margin-left: 0; } .nf-btns { margin-left: 0; width: 100%; }
@@ -614,6 +716,8 @@ body[data-view="nflp"] .mainnav { background: #060a14; }
   .nf-tower { flex-direction: row-reverse; justify-content: flex-end; align-items: center; padding: 0 92px 0 0; min-height: 30px; } .nf-cap { margin: 0 -92px 0 0; padding: 0 0 0 8px; display: flex; align-items: center; gap: 7px; width: 92px; flex: none; } .nf-cap img { width: 27px; } .nf-cap b { font-size: 20px; } .nf-bar { width: var(--h); min-width: 4px; height: 24px !important; min-height: 0; border-radius: 0 5px 5px 0; background: linear-gradient(270deg, var(--c), color-mix(in srgb, var(--c) 45%, #070b14)); transition: width .7s; }
   .nf.enter .nf-bar { animation-name: nfRiseW; } .nf-what > b { flex-basis: 100%; }
   .nf-race { min-width: 0; } .nf-race thead th:nth-child(4), .nf-race td:nth-child(4), .nf-race thead th:nth-child(5), .nf-race td:nth-child(5) { display: none; } .nf-race .nf-meter { display: none; } .nf-race td.big { width: auto; }
+  .nf-grid { min-width: 0; border-spacing: 2px; } .nf-grid td { min-width: 0; height: 38px; font-size: 12px; } .nf-grid tbody th em { display: none; } .nf-grid tbody th img { width: 22px; height: 22px; } .nf-grid tbody th span { font-size: 15px; }
+  .nf-left li { grid-template-columns: 38px 1fr 48px 40px; } .nf-left .when { display: none; } .nf-drow { grid-template-columns: 24px 1fr auto 46px; } .nf-drow .nf-dbar { display: none; } .nf-th select { margin-left: 0; width: 100%; }
   .nf-t:not(.nf-race) td:nth-child(n+7), .nf-t:not(.nf-race) thead th:nth-child(n+7) { display: none; } .nf-t:not(.nf-race) { min-width: 520px; }
 }
 @keyframes nfRiseW { from { width: 4px; } }`;
