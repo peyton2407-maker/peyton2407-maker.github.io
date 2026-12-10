@@ -2822,6 +2822,15 @@ body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { po
 .cfp-entry:hover .cfp-entry-b { transform: translateY(-2px); } .cfp-entry:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
 @media (max-width: 640px) { body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { padding: 18px; } .cfp-entry-l { grid-template-columns: repeat(12, 1fr); width: 100%; gap: 4px; } .cfp-entry-l img { width: 100%; height: auto; aspect-ratio: 1; } .cfp-entry-b { width: 100%; justify-content: center; } }
 #tabBar a.tab[data-view="cfp"] { color: var(--sun); }
+.nflp-entry { display: none; }
+body[data-view="nfl"] #boardSection .nflp-entry { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; margin: 0 0 22px; padding: 20px 24px; border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--ink);
+  background: radial-gradient(60% 160% at 0% 0%, rgba(226,54,74,.32), transparent 65%), radial-gradient(60% 160% at 100% 0%, rgba(47,107,234,.3), transparent 65%), linear-gradient(100deg, #141a28, #070a12 70%); box-shadow: inset 0 0 0 1px rgba(242,184,64,.5); }
+.nflp-entry-t { flex: 1 1 290px; } .nflp-entry-t b { display: block; font: 900 clamp(34px, 4vw, 46px)/.95 var(--display); color: #fff3d6; text-transform: uppercase; } .nflp-entry-t span { display: block; margin-top: 6px; color: var(--ink-soft); font-size: 16px; }
+.nflp-entry-l { display: grid; grid-template-columns: repeat(7, 34px); gap: 8px 10px; } .nflp-entry-l img { width: 34px; height: 34px; object-fit: contain; }
+.nflp-entry-b { min-height: 52px; display: inline-flex; align-items: center; padding: 0 24px; border-radius: 12px; background: linear-gradient(180deg, #ffd56f, #eaa92d); color: #241602; font: 800 18px var(--body); box-shadow: 0 8px 30px -6px rgba(242,184,64,.55); transition: transform .15s; }
+.nflp-entry:hover .nflp-entry-b { transform: translateY(-2px); } .nflp-entry:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+@media (max-width: 640px) { body[data-view="nfl"] #boardSection .nflp-entry { padding: 18px; } .nflp-entry-l { grid-template-columns: repeat(7, 1fr); width: 100%; gap: 4px; } .nflp-entry-l img { width: 100%; height: auto; aspect-ratio: 1; } .nflp-entry-b { width: 100%; justify-content: center; } }
+#tabBar a.tab[data-view="nflp"] { color: var(--sun); }
 .cw-head h2 { margin: 0; font: 900 40px/1 var(--display); } .cw-head p { margin: 8px 0 22px; color: var(--ink-soft); line-height: 1.55; max-width: 76ch; }
 .cw-under { margin-top: 34px !important; } .cw-sub { margin: 0 0 4px; font: 800 26px var(--display); } .cw-plays { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; margin: 8px 0 26px; }
 .cw-play { display: grid; gap: 4px; padding: 14px 16px; border-radius: 12px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line-2); cursor: pointer; } .cw-play > b { font: 800 26px/1.05 var(--display); color: var(--sun); } .cw-play em { font: 600 15px var(--body); color: var(--ink-soft); } .cw-play small { color: var(--muted); font-size: 13px; }
@@ -2865,7 +2874,7 @@ body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { po
         <a class="tab" href="#home" data-view="home">Today</a><a class="tab star" href="#system" data-view="system">The System</a><a class="tab star" href="#card" data-view="card">This week's card</a><a class="tab" href="#nflpotd" data-view="nflpotd">NFL play of the day</a><a class="tab" href="#potd" data-view="potd">College play of the day</a><a class="tab star" href="#ladder" data-view="ladder">The Ladder</a><a class="tab" href="#q1" data-view="q1">1st quarter</a>
       </div>
       <div class="subnav-group" data-section="nfl">
-        <a class="tab star" href="#nfl" data-view="nfl">NFL Week</a><a class="tab" href="#q1" data-view="q1">1st quarter</a><a class="tab" href="#prime" data-view="prime">TNF · SNF · MNF</a><a class="tab star" href="#props" data-view="props">Player props</a><a class="tab" href="#tds" data-view="tds">Who scores TDs</a><a class="tab" href="#value" data-view="value">Underdogs</a><a class="tab star" href="#nflpotd" data-view="nflpotd">Play of the day</a><a class="tab" href="#live" data-view="live">Live scores</a><a class="tab" href="#charts" data-view="charts">Game charts</a><a class="tab" href="#nflwx" data-view="nflwx">Weather</a><a class="tab" href="#nflinj" data-view="nflinj">Injuries</a>
+        <a class="tab star" href="#nfl" data-view="nfl">NFL Week</a><a class="tab star" href="#nflp" data-view="nflp">Playoff mode</a><a class="tab" href="#q1" data-view="q1">1st quarter</a><a class="tab" href="#prime" data-view="prime">TNF · SNF · MNF</a><a class="tab star" href="#props" data-view="props">Player props</a><a class="tab" href="#tds" data-view="tds">Who scores TDs</a><a class="tab" href="#value" data-view="value">Underdogs</a><a class="tab star" href="#nflpotd" data-view="nflpotd">Play of the day</a><a class="tab" href="#live" data-view="live">Live scores</a><a class="tab" href="#charts" data-view="charts">Game charts</a><a class="tab" href="#nflwx" data-view="nflwx">Weather</a><a class="tab" href="#nflinj" data-view="nflinj">Injuries</a>
       </div>
       <div class="subnav-group" data-section="cfb">
         <a class="tab star" href="#cfb" data-view="cfb">CFB Week</a><a class="tab star" href="#cfp" data-view="cfp">Playoff mode</a><a class="tab star" href="#cfbpicks" data-view="cfbpicks">College picks</a><a class="tab star" href="#potd" data-view="potd">Play of the day</a><a class="tab" href="#cfbwx" data-view="cfbwx">Weather</a><a class="tab" href="#cfbinj" data-view="cfbinj">Injuries</a><a class="chip-link" href="/split/">The Split</a>
@@ -3154,6 +3163,7 @@ body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { po
     </section>
 
     <section id="boardSection" style="display:none">
+      <a class="nflp-entry" href="#nflp" data-jump="nflp"><span class="nflp-entry-t"><b id="nflpEntryT">The playoff race is on</b><span id="nflpEntryS">Every team's chances, the games that matter this week and the Super Bowl odds.</span></span><span class="nflp-entry-l" id="nflpEntryL" aria-hidden="true"></span><span class="nflp-entry-b">Enter Playoff mode</span></a>
       <a class="cfp-entry" href="#cfp" data-jump="cfp"><span class="cfp-entry-t"><b>The Playoff is here</b><span>Make your bracket, see our picks and follow the title odds.</span></span><span class="cfp-entry-l" aria-hidden="true"><img src="/assets/logos/cfb/61.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/254.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/87.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/154.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/251.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2633.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2390.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/252.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/84.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2641.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/2294.webp" alt="" loading="lazy"><img src="/assets/logos/cfb/68.webp" alt="" loading="lazy"></span><span class="cfp-entry-b">Enter Playoff mode</span></a>
       <div class="controls">
         <div class="league-tabs" id="boardLeague" role="tablist" aria-label="League" style="display:none">
@@ -3245,6 +3255,8 @@ body[data-view="cfb"] #boardSection .cfp-entry, #cfbPicksSection .cfp-entry { po
     </section>
 
     <section id="cfpSection" style="display:none"></section>
+
+    <section id="nflpSection" style="display:none"></section>
 
     <section id="potdSection" style="display:none">
       <div id="potdBoard"></div>
@@ -5343,7 +5355,7 @@ async function pullEpaAndMarkets() {
     });
     if (typeof finishProjections === "function") finishProjections();
     if (typeof renderBoard === "function") renderBoard();
-    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
+    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp(); if (view === "nflp" && typeof renderNflp === "function") renderNflp(); if (view === "nfl" && typeof fillNflpEntry === "function") fillNflpEntry();
     if (view === "parlay" && typeof renderParlays === "function") renderParlays();
     if (view === "builder" && typeof renderBuilder === "function") renderBuilder();
     if (view === "props" && typeof renderProps === "function") renderProps();
@@ -14790,6 +14802,36 @@ function renderCfp() {
   s.onerror = () => { renderCfp.busy = false; s.remove(); root.innerHTML = `<div class="empty">Playoff mode didn't load. Check your connection and tap Playoff mode again.</div>`; };
   document.head.appendChild(s);
 }
+// ---- NFL Playoff mode (#nflp): its code is in /js/nflp.js, loaded the first time it opens ----
+const NFLP_JS = "/js/nflp.js?v=1";
+// a shared bracket: #nflp?b=<13 picks>
+function nflpTakeLink(h) { const m = String(h).match(/[?&]b=([0-7]{12}[0an])\b/); if (m) window.__nflpLink = m[1]; return "nflp"; }
+// replaced by the real one when js/nflp.js loads
+function renderNflp() {
+  const root = document.getElementById("nflpSection");
+  if (!root || renderNflp.busy) return;
+  renderNflp.busy = true;
+  root.innerHTML = `<div class="empty">Opening NFL Playoff mode…</div>`;
+  const s = document.createElement("script");
+  s.src = NFLP_JS;
+  s.onload = () => { if (view === "nflp") renderNflp(); };
+  s.onerror = () => { renderNflp.busy = false; s.remove(); root.innerHTML = `<div class="empty">Playoff mode didn't load. Check your connection and tap Playoff mode again.</div>`; };
+  document.head.appendChild(s);
+}
+// the button on the NFL page: the seven teams in each conference's field today, from the board's ratings
+function fillNflpEntry() {
+  const el = document.getElementById("nflpEntryL");
+  if (!el || el.__done) return;
+  const list = ((DATA && DATA.ratings) || {}).nfl || [];
+  if (!list.length) return;
+  el.__done = true;
+  const top = list.slice().sort((a, b) => (b.playoff_pct || 0) - (a.playoff_pct || 0) || (b.fpi || 0) - (a.fpi || 0)).slice(0, 14);
+  el.innerHTML = top.map((r) => `<img src="/assets/logos/nfl/${r.id}.webp" alt="" loading="lazy">`).join("");
+  if (Date.now() > Date.parse("2027-01-11T06:00:00Z")) {
+    document.getElementById("nflpEntryT").textContent = "The Playoffs are here";
+    document.getElementById("nflpEntryS").textContent = "Make your bracket, see our picks and follow the Super Bowl odds.";
+  }
+}
 // replaced by the real one when js/create.js loads
 function renderCreate() {
   const root = document.getElementById("createSection");
@@ -16689,7 +16731,7 @@ async function pullLiveScores(light) {
     if (typeof renderBoard === "function" && (view === "nfl" || view === "cfb" || view === "all" || view === "live")) renderBoard();
     if (typeof fillOpenNflWeather === "function") fillOpenNflWeather();
     if (typeof fillNflYardProfiles === "function") fillNflYardProfiles();
-    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
+    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp(); if (view === "nflp" && typeof renderNflp === "function") renderNflp(); if (view === "nfl" && typeof fillNflpEntry === "function") fillNflpEntry();
     if (view === "system") renderSystem();
     if (view === "q1parlay") renderQ1Parlay();
     if (view === "q1") renderQ1();
@@ -19127,7 +19169,7 @@ function paintDesk() {
     if (view === "builder" && typeof renderBuilder === "function") renderBuilder();
     if (view === "tds" && typeof renderTdDesk === "function") renderTdDesk();
     if (view === "props" && typeof renderProps === "function") renderProps();
-    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
+    if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp(); if (view === "nflp" && typeof renderNflp === "function") renderNflp(); if (view === "nfl" && typeof fillNflpEntry === "function") fillNflpEntry();
     if (view === "nflwx" && typeof renderNflWeather === "function") renderNflWeather();
     if (view === "cfbwx" && typeof renderCfbWeather === "function") renderCfbWeather();
     if (view === "ratings" && typeof renderRatings === "function") renderRatings();
@@ -20610,7 +20652,7 @@ function renderBoom() {
 const VIEW_TITLE = {
   home: "Today", card: "This week's card", nfl: "NFL Week {nw} projections", prime: "Prime-time NFL games", props: "NFL player props",
   charts: "NFL game charts", live: "Live scores", tds: "Anytime TD odds", value: "Underdog value", nflwx: "NFL weather", nflinj: "NFL injuries",
-  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", q1parlay: "1st quarter parlay room", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks", cfp: "College Football Playoff bracket, picks and title odds",
+  nflpotd: "NFL play of the day", ladder: "The Ladder", q1: "1st quarter player props", system: "The System", q1parlay: "1st quarter parlay room", create: "Create your own", cfb: "College football Week {cw} projections", potd: "College play of the day", cfbpicks: "College picks", cfp: "College Football Playoff bracket, picks and title odds", nflp: "NFL playoff race, bracket and Super Bowl odds",
   cfbwx: "College weather", cfbinj: "College injuries", parlay: "Ready-made tickets", builder: "Parlay builder", score: "Scorecard",
   history: "Past weeks", season: "Playoff odds", bets: "My bets", calc: "Betting calculators", ratings: "Team rankings", all: "All games", alerts: "Alerts", model: "How the model works", boom: "Boom Room"
 };
@@ -20621,7 +20663,7 @@ function viewTitle(v) {
   } catch (e) { t = t.replace(/ Week \{[nc]w\}/, ""); }
   return v === "home" ? "Double Gs — NFL & College Football Projections, Picks and Props" : t.replace(/\s+/g, " ").trim() + " | Double Gs";
 }
-const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+const VIEW_SECTION = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", nflp: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
 function quickMark(v) {
   try {
     document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.view === v));
@@ -20636,6 +20678,7 @@ function afterPaint(fn) { requestAnimationFrame(() => setTimeout(fn, 0)); }
 function goView(v, opts) {
   if (/^create\?/.test(String(v || ""))) { crTakeLink(v); v = "create"; }
   if (/^cfp\?/.test(String(v || ""))) v = cfpTakeLink(v);
+  if (/^nflp\?/.test(String(v || ""))) v = nflpTakeLink(v);
   quickMark(v);
   const token = (goView.n = (goView.n || 0) + 1);
   requestAnimationFrame(() => setTimeout(() => { if (token === goView.n) setView(v, opts); }, 0));
@@ -20643,15 +20686,16 @@ function goView(v, opts) {
 function setView(next, opts) {
   if (/^create\?/.test(String(next || ""))) { crTakeLink(next); next = "create"; }
   if (/^cfp\?/.test(String(next || ""))) next = cfpTakeLink(next);
+  if (/^nflp\?/.test(String(next || ""))) next = nflpTakeLink(next);
   if (next === "heisman" || next === "recruit" || next === "awards" || next === "model") next = next === "awards" ? "nflpotd" : "home";
-  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,cfp:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,q1parlay:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
+  const allowed = {home:1,builder:1,bets:1,calc:1,parlay:1,propp:1,card:1,score:1,history:1,alerts:1,nfl:1,live:1,cfb:1,all:1,props:1,tds:1,value:1,cfbpicks:1,cfp:1,nflp:1,potd:1,nflpotd:1,ladder:1,system:1,q1:1,q1parlay:1,create:1,nflwx:1,cfbwx:1,nflinj:1,cfbinj:1,ratings:1,season:1,model:1,recruit:1,awards:1,charts:1,prime:1,boom:1};
   if (!allowed[next]) next = "home";
   const wantProps = next === "propp";
   if (wantProps) { window.__parlayLg = "props"; next = "parlay"; }
   view = next;
   try {
     document.body.dataset.view = next;
-    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
+    const SECTION_OF = { home: "home", system: "home", card: "home", ladder: "home", create: "create", nfl: "nfl", q1: "nfl", prime: "nfl", props: "nfl", charts: "nfl", live: "nfl", tds: "nfl", value: "nfl", nflwx: "nfl", nflinj: "nfl", nflpotd: "nfl", nflp: "nfl", cfb: "cfb", potd: "cfb", cfbpicks: "cfb", cfp: "cfb", cfbwx: "cfb", cfbinj: "cfb", recruit: "cfb", parlay: "boom", q1parlay: "boom", builder: "boom", bets: "boom", calc: "boom", score: "record", history: "record", ratings: "record", season: "record", all: "record", alerts: "record" };
     // Play of the day is reachable from Home too; stay in Home when coming from there.
     const keepHome = document.body.dataset.section === "home" && (next === "nflpotd" || next === "potd" || next === "q1");
     // The Ladder and the weekly card are in the Boom Room too; stay there when coming from it.
@@ -20692,6 +20736,7 @@ function setView(next, opts) {
   if (next === "props" || next === "builder") { try { loadGamelogs(); } catch (e) {} }
   $("#cfbPicksSection").style.display = next === "cfbpicks" ? "" : "none";
   $("#cfpSection").style.display = next === "cfp" ? "" : "none";
+  $("#nflpSection").style.display = next === "nflp" ? "" : "none";
   const potdS = document.getElementById("potdSection");
   if (potdS) potdS.style.display = next === "potd" ? "" : "none";
   const nflPotdS = document.getElementById("nflPotdSection");
@@ -20791,6 +20836,8 @@ function setView(next, opts) {
   }
   if (next === "cfbpicks") renderCfbPicks();
   if (next === "cfp") renderCfp();
+  if (next === "nflp") renderNflp();
+  if (next === "nfl") { try { fillNflpEntry(); } catch (e) {} }
   if (next === "potd" && typeof renderPotd === "function") renderPotd();
   if (next === "nflpotd" && typeof renderNflPotd === "function") renderNflPotd();
   if (next === "ladder" && typeof renderLadder === "function") renderLadder();
@@ -20872,7 +20919,7 @@ async function loadDeskData() {
       if (view === "home" && typeof renderHome === "function") renderHome();
       if (view === "score" && typeof renderScorecard === "function") renderScorecard();
       if (view === "history" && typeof renderHistory === "function") renderHistory();
-      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
+      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp(); if (view === "nflp" && typeof renderNflp === "function") renderNflp(); if (view === "nfl" && typeof fillNflpEntry === "function") fillNflpEntry();
       if ((view === "cfb" || view === "all") && typeof renderBoard === "function") renderBoard();
     } catch (e) {}
   }).catch(() => {});
@@ -23527,7 +23574,7 @@ async function boot() {
     pbFetchOnce("books", "/data/books.json?t=" + Math.floor(Date.now() / 600000), (d) => { window.PB_BOOKS = d; }).then(() => {
       if (!window.PB_BOOKS) return;
       if (view === "nfl" || view === "cfb" || view === "all" || view === "live") renderBoard();
-      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp();
+      if (view === "cfbpicks" && typeof renderCfbPicks === "function") renderCfbPicks(); if (view === "cfp") renderCfp(); if (view === "nflp" && typeof renderNflp === "function") renderNflp(); if (view === "nfl" && typeof fillNflpEntry === "function") fillNflpEntry();
       if (window.__openGameId) openGame(window.__openGameId, { fromHash: true });
     });
   } catch (e) {}
