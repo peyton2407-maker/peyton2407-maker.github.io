@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 40.5,
-   "lockedAt": "2026-12-10T19:46:35.716Z",
+   "lockedAt": "2026-12-10T20:16:56.587Z",
    "provisional": true
   }
  },
@@ -1566,12 +1566,12 @@
     "kind": "Player prop",
     "line": "Justin Jefferson under 7.5 receptions",
     "hitPct": 60,
-    "why": "We project Justin Jefferson for 7.0 receptions against a line of 7.5. Our checked chance on the under is 60%; the books' own chance is 56%. At -140 (BetMGM) that is 2.8% better than the price. NE is middle of the pack here: 24th of 32 in receptions allowed to WRs (12 a game; league average 11). The under hit in 5 of his last 8 games at this line.",
+    "why": "We project Justin Jefferson for 7.0 receptions against a line of 7.5. Our checked chance on the under is 60%; the books' own chance is 56%. At -140 (BetMGM) that is 3.3% better than the price. NE is middle of the pack here: 24th of 32 in receptions allowed to WRs (12 a game; league average 11). The under hit in 5 of his last 8 games at this line.",
     "label": "Thursday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1,
+    "units": 1.25,
     "prop": {
      "pid": "4262921",
      "name": "Justin Jefferson",
@@ -1581,16 +1581,16 @@
     },
     "price": -140,
     "book": "BetMGM",
-    "ev": 0.028,
+    "ev": 0.033,
     "ours": "MIN -4.4 · total 39.2",
     "score": "MIN 21.8 – NE 17.4",
     "market": "MIN -4.5 · total 40.5",
-    "lockedAt": "2026-12-10T19:46:35.749Z",
+    "lockedAt": "2026-12-10T20:16:56.612Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-11T01:15Z",
     "big": false,
-    "savedAt": 1796931995749
+    "savedAt": 1796933816612
    }
   ],
   "cfb": [
@@ -2747,7 +2747,7 @@
    }
   ]
  },
- "updated": "2026-12-10T19:46:35.716Z",
+ "updated": "2026-12-10T20:16:56.587Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3609,34 +3609,34 @@
    "tier": "value",
    "stake": 1,
    "size": 1,
-   "american": -114,
-   "dec": 1.8772,
-   "chance": 0.5875,
-   "breakEven": 0.5327,
-   "ev": 0.1029,
+   "american": -112,
+   "dec": 1.8929,
+   "chance": 0.5813,
+   "breakEven": 0.5283,
+   "ev": 0.1004,
    "firstKick": "2026-12-11T01:15:00.000Z",
    "legs": [
     {
      "id": "401873109|pp|4569173|rush_yds|under",
-     "label": "Rhamondre Stevenson under 57.5 rush yds",
+     "label": "Rhamondre Stevenson under 56.5 rush yds",
      "kind": "pp",
      "game_id": "401873109",
      "game": "MIN @ NE",
      "league": "nfl",
      "kick": "2026-12-11T01:15Z",
-     "price": -114,
-     "line": 57.5,
-     "win": 0.5875,
-     "bookWin": 0.5327,
-     "value": 0.1029,
+     "price": -112,
+     "line": 56.5,
+     "win": 0.5813,
+     "bookWin": 0.5266,
+     "value": 0.1004,
      "cat": "prop",
-     "why": "We project 49 rush yds against 57.5; our checked chance on the under is 59%, the books' 53%. MIN is middle of the pack here: 19th of 32 in rush yds allowed to RBs (98 a game; league average 93).",
+     "why": "We project 49 rush yds against 56.5; our checked chance on the under is 58%, the books' 53%. MIN is middle of the pack here: 19th of 32 in rush yds allowed to RBs (98 a game; league average 93).",
      "alt": null,
      "prop": {
       "pid": "4569173",
       "stat": "rush_yds",
       "side": "under",
-      "line": 57.5,
+      "line": 56.5,
       "name": "Rhamondre Stevenson"
      },
      "result": null
@@ -3646,7 +3646,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-10T19:46:35.716Z"
+   "lockedAt": "2026-12-10T20:16:56.587Z"
   }
  ],
  "teasers": [
@@ -4317,7 +4317,7 @@
    "kick": "2026-12-13T21:05Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "FanDuel",
+   "book": "bet365",
    "win": 0.7372,
    "bookWin": 0.7163,
    "total": 43.5,
@@ -9127,6 +9127,28 @@
    "mwin": 0.259,
    "ev": 0.037,
    "mev": 0.0102,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401862844|sp|home",
+   "gid": "401862844",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "ARMY -6.5",
+   "game": "NAVY VS ARMY",
+   "kick": "2026-12-12T20:00Z",
+   "line": -6.5,
+   "mainLine": 3,
+   "price": 290,
+   "book": "Fanatics",
+   "win": 0.2717,
+   "mwin": 0.2659,
+   "ev": 0.0598,
+   "mev": 0.0369,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -15811,22 +15833,22 @@
    "pid": "4569173",
    "stat": "rush_yds",
    "side": "under",
-   "line": 57.5,
-   "label": "Rhamondre Stevenson under 57.5 rush yds",
+   "line": 56.5,
+   "label": "Rhamondre Stevenson under 56.5 rush yds",
    "game": "MIN @ NE",
    "opp": "MIN",
    "kick": "2026-12-11T01:15Z",
-   "price": -114,
+   "price": -112,
    "book": "DraftKings",
-   "chance": 0.5872,
-   "books": 0.5321,
-   "ev": 0.1023,
+   "chance": 0.581,
+   "books": 0.526,
+   "ev": 0.0998,
    "last": "4 of 8",
    "form": null,
-   "mainLine": 57.5,
+   "mainLine": 56.5,
    "def": "",
    "day": "2026-12-10",
-   "lockedAt": "2026-12-10T19:46:35.716Z",
+   "lockedAt": "2026-12-10T20:16:56.587Z",
    "provisional": true
   }
  ],
@@ -16247,5 +16269,6 @@
    "result": null,
    "provisional": true
   }
- ]
+ ],
+ "altLadder": []
 }
