@@ -14885,13 +14885,13 @@ function wireBankroll(root, redraw) {
   });
 }
 // ==== THE LADDER ==========================================================================
-// One parlay a game day, 2 or 3 legs, run like the play of the day: picked from every bet type
+// One ticket a game day, 1 to 3 legs (mostly player props), run like the play of the day: picked from every bet type
 // (sides, totals, moneylines, player prop unders), every leg beating its own price at the one
 // book that pays the most for the whole ticket, saved from 12 hours before the first leg, locked
 // 90 minutes before it, and graded leg by leg (final scores; box scores for props). The record
 // tracks tickets, legs, units, ticket size, league and bet type.
 const LADDER_MIN_LEG = 0.01;      // each leg at least 1% better than its price
-const LADDER_MIN_CHANCE = 0.27;   // the ticket hits at least 27% of the time (was 15%, which made nearly every ticket 3 legs)
+const LADDER_MIN_CHANCE = 0.22;   // the ticket hits at least 22% of the time (27% until Dec 10, 2026, when singles joined)
 const LADDER_CAT = { play: "Board play", ml: "Moneyline", dog: "Underdog", fav: "Favorite", total: "Total", prop: "Player prop", teaser: "Teaser" };
 function ladderLegPool(day, minLeg, light) {
   const floor = minLeg == null ? LADDER_MIN_LEG : minLeg;
@@ -14958,6 +14958,16 @@ function ladderLegPool(day, minLeg, light) {
 // ticket, the closest to a fair price with no leg more than 5% under its price and college
 // spreads allowed (half a unit),
 // so quiet days still post one without lowering the bar for the main record.
+// From Dec 10, 2026 a ticket is 1, 2 or 3 legs, ranked by how fast it grows a bankroll bet at
+// its own Kelly size: a single wins most often but pays least, three legs pay most but miss
+// most. A strong single beats a ticket that adds a weaker leg; three legs only win out when all
+// three are strong. (Dec 6-9: the likeliest ticket of 2 or 3 legs; before that the most value
+// on paper. Both landed on 3 legs nearly every day, and those went 1-5 from Nov 8.)
+function ladderGrowth(p, dec) {
+  if (!(p > 0 && p < 1 && dec > 1) || !(p * dec > 1)) return 0;
+  const f = (p * dec - 1) / (dec - 1);
+  return p * Math.log(1 + f * (dec - 1)) + (1 - p) * Math.log(1 - f);
+}
 function ladderSearch(legs, legFloor, evFloor) {
   let best = null;
   const tryBag = (bag) => {
@@ -14966,12 +14976,12 @@ function ladderSearch(legs, legFloor, evFloor) {
     if (!x || (x.r.sameGame && x.r.sameGame.length)) return;
     if (x.mapped.some((m) => !(m.pb.value >= legFloor - 0.005))) return;   // still good at the ticket's book
     if (!(x.r.pAll >= LADDER_MIN_CHANCE) || !(x.r.ev > evFloor)) return;
-    // the likeliest ticket that clears the value bar (until Dec 6, 2026: the most value on paper,
-    // which chased the legs where we disagree with the books most)
     if (x.mapped.some((m) => !(Number(m.pb.price) >= PROP_PRICE_MIN))) return;
-    if (!best || x.r.pAll > best.x.r.pAll) best = { bag, x };
+    const g = ladderGrowth(Number(x.r.pAll), Number(x.r.decEff));
+    if (!best || g > best.g + 1e-9 || (Math.abs(g - best.g) <= 1e-9 && x.r.pAll > best.x.r.pAll)) best = { bag, x, g };
   };
-  for (let i = 0; i < legs.length; i++) for (let j = i + 1; j < legs.length; j++) {
+  for (let i = 0; i < legs.length; i++) for (let j = i + 1; j <= legs.length; j++) {
+    if (j === legs.length) { tryBag([legs[i]]); continue; }
     tryBag([legs[i], legs[j]]);
     for (let k = j + 1; k < legs.length; k++) tryBag([legs[i], legs[j], legs[k]]);
   }
@@ -15002,7 +15012,23 @@ function ladderTzLegs(used) {
   // the likeliest first: road dogs (81% since 2015) ahead of home dogs (77%), then the lower total
   return out.sort((a, b) => (b.road - a.road) || (a.total - b.total) || String(a.g.date).localeCompare(String(b.g.date)));
 }
+// From Dec 10, 2026 the Ladder is back to player props, now 1 to 3 legs: proven NFL prop unders
+// (propProven) first; only a day with no prop ticket falls back to the college unders that pass
+// the play of the day's angles. The next game day with a ticket is the pick.
 function ladderBuild(skip) {
+  for (const day of ladderGameDays(skip).slice(0, 7)) {
+    let pool = [];
+    try { pool = ladderLegPool(day); } catch (e) { pool = []; }
+    if (!pool.length) continue;
+    const props = pool.filter((l) => l.cat === "prop");
+    let best = props.length ? ladderSearch(props, LADDER_MIN_LEG, 0) : null;
+    if (!best && pool.length > props.length) best = ladderSearch(pool, LADDER_MIN_LEG, 0);
+    if (best) return { day, legs: best.bag, x: best.x };
+  }
+  return null;
+}
+// Dec 7-9, 2026: the two-team teaser (kept so those rows still show and grade)
+function ladderBuildTeaser(skip) {
   const used = new Set(ladderRows().filter((r) => r.teaser && (r.locked || r.result)).flatMap((r) => r.legs.map((l) => String(l.game_id))));
   const legs = ladderTzLegs(used);
   let best = null;
@@ -15031,7 +15057,7 @@ function ladderTzRow(pick) {
 // game days before the next ticket that are passes, each with the closest ticket it had (for
 // information, never tracked)
 function ladderPassDays(nextDay) {
-  return [];   // since Dec 7, 2026: a day without a teaser isn't a pass, the Ladder just waits
+  return [];   // a day without a ticket isn't a pass, the Ladder just waits for the next one
   const lockedDays = new Set(ladderRows().filter((r) => r.locked || r.result).map((r) => r.day));
   const memo = ladderPassDays.memo;
   const sig = [nextDay, (DATA.games || []).length, (window.PB_BOOKS || {}).updated, Math.floor(Date.now() / 300000)].join("|");
@@ -15048,7 +15074,7 @@ function ladderPassDays(nextDay) {
 }
 function ladderPassHtml(p) {
   const n = p.near;
-  return `<div class="ladder-pass"><b>No Ladder for ${pbEsc(potdDayName(n && n.firstKick ? n.firstKick : p.day + "T17:00:00Z"))}.</b> No 2- or 3-leg ticket from that day's games had every leg beating its price, so it's a pass: nothing posted, nothing tracked, and a Challenge run waits for the next ticket.${n ? ` The closest was ${n.legs.map((l) => pbEsc(l.label) + " " + pbAm(l.price)).join(" + ")} at ${pbAm(n.american)}${n.book ? " (" + pbEsc(n.book) + ")" : ""}, ${(n.ev >= 0 ? "+" : "−") + Math.abs(n.ev * 100).toFixed(1)}% value by our checked chance, which is why it isn't a bet.` : ""}</div>`;
+  return `<div class="ladder-pass"><b>No Ladder for ${pbEsc(potdDayName(n && n.firstKick ? n.firstKick : p.day + "T17:00:00Z"))}.</b> No 1- to 3-leg ticket from that day's games had every leg beating its price, so it's a pass: nothing posted, nothing tracked, and a Challenge run waits for the next ticket.${n ? ` The closest was ${n.legs.map((l) => pbEsc(l.label) + " " + pbAm(l.price)).join(" + ")} at ${pbAm(n.american)}${n.book ? " (" + pbEsc(n.book) + ")" : ""}, ${(n.ev >= 0 ? "+" : "−") + Math.abs(n.ev * 100).toFixed(1)}% value by our checked chance, which is why it isn't a bet.` : ""}</div>`;
 }
 function ladderRow(pick) {
   if (pick.teaser) return ladderTzRow(pick);
@@ -15319,7 +15345,7 @@ function ladderTicketHtml(row, opts) {
     : o.live ? "Our pick right now. The server saves it from 12 hours before the first leg and locks it 90 minutes before."
     : `Locks 90 minutes before the first leg${row.firstKick ? " (" + new Date(Date.parse(row.firstKick) - LOCK_WINDOW_MS).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) + ")" : ""}; it can still change until then.`;
   return `<article class="prop-card ladder-ticket">
-    <div class="potd-head">${status}<div><b>${row.teaser ? "2-team, 6-point teaser · " + pbAm(row.american) : row.n + "-leg · " + pbAm(row.american)}${row.book ? " at " + pbEsc(row.book) : ""}</b>${row.tier === "light" ? ` <span class="pick-tag lean" title="No ticket cleared the value bar today; this is the closest to a fair price, half a unit">light day · ½u</span>` : ""}
+    <div class="potd-head">${status}<div><b>${row.teaser ? "2-team, 6-point teaser · " + pbAm(row.american) : (row.n === 1 ? "Single · " : row.n + "-leg · ") + pbAm(row.american)}${row.book ? " at " + pbEsc(row.book) : ""}</b>${row.tier === "light" ? ` <span class="pick-tag lean" title="No ticket cleared the value bar today; this is the closest to a fair price, half a unit">light day · ½u</span>` : ""}
       <div class="subn">${pbEsc(potdDayName(row.firstKick || row.day))} · $10 pays ${pbMoney(10 * Number(row.dec))} · checked chance ${pbPct(row.chance)}, needs ${pbPct(row.breakEven)} · ${row.ev >= 0 ? "+" : ""}${(Number(row.ev) * 100).toFixed(1)}% value</div></div>${units}</div>
     ${row.result ? "" : (() => {
       const k = kellyUnits(Number(row.chance), null, { dec: Number(row.dec), cap: 1 });
@@ -15350,14 +15376,15 @@ function ladderRecordHtml(rows) {
     }));
     return Object.keys(m).map((k) => `<div><span class="lbl">${pbEsc(names ? (names[k] || k) : k)} legs</span><b>${m[k].w}-${m[k].l}</b></div>`).join("");
   };
-  const bySize = [2, 3].map((n) => { const t = ladderTally(rows.filter((r) => r.n === n)); return t.n || t.push ? `<div><span class="lbl">${n}-leg tickets</span><b>${t.hit}-${t.miss} · ${u(t.units)}</b></div>` : ""; }).join("");
-  const newT = ladderTally(rows.filter((r) => r.teaser));
-  const eras = `<div><span class="lbl">New Ladder, from Dec 7</span><b>${newT.n ? `${newT.hit}-${newT.miss} · ${u(newT.units)}` : "First ticket to come"}</b></div>`;
+  const bySize = [1, 2, 3].map((n) => { const t = ladderTally(rows.filter((r) => r.n === n && !r.teaser)); return t.n || t.push ? `<div><span class="lbl">${n === 1 ? "Singles" : n + "-leg tickets"}</span><b>${t.hit}-${t.miss} · ${u(t.units)}</b></div>` : ""; }).join("");
+  const newT = ladderTally(rows.filter((r) => !r.teaser && String(r.day) >= "2026-12-10"));
+  const tzT = ladderTally(rows.filter((r) => r.teaser));
+  const eras = `<div><span class="lbl">1-3 leg props, from Dec 10</span><b>${newT.n ? `${newT.hit}-${newT.miss} · ${u(newT.units)}` : "First ticket to come"}</b></div>${tzT.n || tzT.push ? `<div><span class="lbl">Teasers, Dec 7-9</span><b>${tzT.hit}-${tzT.miss} · ${u(tzT.units)}</b></div>` : ""}`;
   const pending = rows.filter((r) => r.locked && !r.result).length;
   const byTier = ["value", "light"].map((t) => { const x = ladderTally(rows.filter((r) => (r.tier || "value") === t)); return x.n || x.push ? `<div><span class="lbl">${t === "value" ? "Value tickets (1u)" : "Light days (½u, retired Nov 4)"}</span><b>${x.hit}-${x.miss} · ${u(x.units)}</b></div>` : ""; }).join("");
   return `<article class="prop-card potd-rec ladder-rec">
     <div class="who"><div><h4>The Ladder</h4>
-      <div class="prop-meta">Two small NFL underdogs on a 6-point teaser, so each can lose by a touchdown and still win. Those teams have covered 351 of 444 times since 2015 (79%), 27-6 this season, and two together have hit 61%. It posts when two games qualify: an underdog of +1.5 to +2.5 and a total of 49 or less. It locks 90 minutes before the first game. Until Dec 7, 2026 the Ladder was 2 or 3 props at long odds; those tickets are still in the record.</div></div>
+      <div class="prop-meta">One to three player props a game day, nearly always NFL prop unders that pass our proven test (our chance a little over the books', a fair price, the matchup on its side, and the side hitting in at least half his recent games). A strong single beats a ticket padded with a weaker leg, so it only adds legs when each one earns its place. Only a day with no prop ticket falls back to a college under. It locks 90 minutes before the first leg. The 3-prop tickets from before Dec 7 and the Dec 7-9 teasers are still in the record.</div></div>
       <div class="pick-score">${T.hit}-${T.miss}</div></div>
     <div class="prop-stats">
       <div><span class="lbl">Tickets</span><b>${T.n ? Math.round((T.hit / T.n) * 100) + "% hit" : "No finished tickets yet"}</b></div>
@@ -15497,7 +15524,7 @@ function renderLadder() {
   try { passes = ladderPassDays(cur ? cur.row.day : null); } catch (e) { passes = []; }
   box.innerHTML = ladderChallengeHtml(rows)
     + (cur ? `<h3 class="ladder-h">${cur.row.locked ? "The ticket" : "Next ticket"}</h3>` + ladderTicketHtml(cur.row, { live: cur.live, builder: true })
-      : `<div class="empty">No Ladder yet. It needs two underdogs of +1.5 to +2.5 in games with a total of 49 or less. ${ladderTzLegs().length === 1 ? "One qualifies so far: " + pbEsc(ladderTzLegs()[0].g[ladderTzLegs()[0].side].abbr) + "." : "Lines move all week, so check back."}</div>`)
+      : `<div class="empty">No Ladder yet. No player prop on the next slate passes our test at a fair price so far. Prop lines post and move through the week, so check back.</div>`)
     + bankrollHtml() + ladderRecordHtml(rows)
     + alertsHtml()
     + (done.length ? `<h3 class="ladder-h">Every ladder</h3>` + done.map((r) => ladderTicketHtml(r)).join("") : "");
@@ -15518,14 +15545,14 @@ function ladderTileHtml() {
   const cur = ladderCurrent();
   const T = ladderTally(ladderRows());
   const rec = T.n ? `${T.hit}-${T.miss} · ${T.units >= 0 ? "+" : "−"}${Math.abs(T.units).toFixed(2)}u` : "New";
-  if (!cur) return `<div class="lbl">The Ladder · ${rec}</div><p class="subn">No Ladder yet. It posts when two small NFL underdogs fit the teaser.</p><a href="#ladder" data-view="ladder" class="ladder-link">See the record</a>`;
+  if (!cur) return `<div class="lbl">The Ladder · ${rec}</div><p class="subn">No Ladder yet. It posts when a player prop passes our test at a fair price.</p><a href="#ladder" data-view="ladder" class="ladder-link">See the record</a>`;
   const r = cur.row;
   const today = potdDayKey(new Date().toISOString());
   const passToday = r.day !== today && (DATA.games || []).some((g) => g && !g.completed && Date.parse(g.date) > Date.now() && potdDayKey(g.date) === today) && !ladderRows().some((x) => x.day === today);
   const CH = ladderChallenge(ladderRows(), chStart());
   const chLine = CH.cur && CH.wins(CH.cur) ? `<div class="ch-tile">Challenge: ${chMoney(CH.start)} → <b>${chMoney(CH.cur.bank)}</b> · rung ${CH.wins(CH.cur)}${r.dec ? ` · next ${chMoney(CH.cur.bank * Number(r.dec))}` : ""}</div>` : `<div class="ch-tile">Challenge: rung 0 · ${chMoney(CH.start)} rides on this ticket${CH.best && CH.best.peak > CH.start ? ` · best run ${chMoney(CH.best.peak)}` : ""}</div>`;
   return `<div class="lbl">The Ladder · ${rec}</div>${chLine}
-    <div class="ladder-tile-price"><b>${pbAm(r.american)}</b> ${r.book ? "at " + pbEsc(r.book) : ""} · ${r.teaser ? "2-team teaser · " + Math.round(r.chance * 100) + "% chance" : r.n + " legs"} · ${r.tier === "light" ? "light day, ½u" : (r.ev >= 0 ? "+" : "") + (r.ev * 100).toFixed(0) + "% value"}</div>
+    <div class="ladder-tile-price"><b>${pbAm(r.american)}</b> ${r.book ? "at " + pbEsc(r.book) : ""} · ${r.teaser ? "2-team teaser · " + Math.round(r.chance * 100) + "% chance" : (r.n === 1 ? "single" : r.n + " legs") + " · " + Math.round(r.chance * 100) + "% chance"} · ${r.tier === "light" ? "light day, ½u" : (r.ev >= 0 ? "+" : "") + (r.ev * 100).toFixed(0) + "% value"}</div>
     <ul class="ladder-tile-legs">${r.legs.map((l) => `<li>${pbEsc(l.label)} <span class="subn">${l.teaser ? "from " + pbLine(l.from) : pbAm(l.price)}</span></li>`).join("")}</ul>
     <div class="subn">${r.locked ? "Locked" : "Locks 90 minutes before the first leg"} · ${pbEsc(potdDayName(r.firstKick || r.day))}${passToday ? " · today is a pass: no ticket beat its price" : ""}</div>
     <a href="#ladder" data-view="ladder" class="ladder-link">The Ladder and its record</a>`;
