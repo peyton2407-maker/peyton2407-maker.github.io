@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 40.5,
-   "lockedAt": "2026-12-10T19:16:46.980Z",
+   "lockedAt": "2026-12-10T19:46:35.716Z",
    "provisional": true
   }
  },
@@ -1585,12 +1585,12 @@
     "ours": "MIN -4.4 · total 39.2",
     "score": "MIN 21.8 – NE 17.4",
     "market": "MIN -4.5 · total 40.5",
-    "lockedAt": "2026-12-10T19:16:47.013Z",
+    "lockedAt": "2026-12-10T19:46:35.749Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-11T01:15Z",
     "big": false,
-    "savedAt": 1796930207013
+    "savedAt": 1796931995749
    }
   ],
   "cfb": [
@@ -2747,7 +2747,7 @@
    }
   ]
  },
- "updated": "2026-12-10T19:16:46.980Z",
+ "updated": "2026-12-10T19:46:35.716Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3600,6 +3600,53 @@
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-06T16:31:43.969Z"
+  },
+  {
+   "key": "ladder:2026-12-10",
+   "day": "2026-12-10",
+   "n": 1,
+   "book": "DraftKings",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "american": -114,
+   "dec": 1.8772,
+   "chance": 0.5875,
+   "breakEven": 0.5327,
+   "ev": 0.1029,
+   "firstKick": "2026-12-11T01:15:00.000Z",
+   "legs": [
+    {
+     "id": "401873109|pp|4569173|rush_yds|under",
+     "label": "Rhamondre Stevenson under 57.5 rush yds",
+     "kind": "pp",
+     "game_id": "401873109",
+     "game": "MIN @ NE",
+     "league": "nfl",
+     "kick": "2026-12-11T01:15Z",
+     "price": -114,
+     "line": 57.5,
+     "win": 0.5875,
+     "bookWin": 0.5327,
+     "value": 0.1029,
+     "cat": "prop",
+     "why": "We project 49 rush yds against 57.5; our checked chance on the under is 59%, the books' 53%. MIN is middle of the pack here: 19th of 32 in rush yds allowed to RBs (98 a game; league average 93).",
+     "alt": null,
+     "prop": {
+      "pid": "4569173",
+      "stat": "rush_yds",
+      "side": "under",
+      "line": 57.5,
+      "name": "Rhamondre Stevenson"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2026-12-10T19:46:35.716Z"
   }
  ],
  "teasers": [
@@ -4191,8 +4238,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7672,
-   "bookWin": 0.7528,
+   "win": 0.7669,
+   "bookWin": 0.7524,
    "total": 43.5,
    "result": null,
    "final": null
@@ -4223,7 +4270,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7297,
+   "win": 0.7296,
    "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
@@ -15779,7 +15826,7 @@
    "mainLine": 57.5,
    "def": "",
    "day": "2026-12-10",
-   "lockedAt": "2026-12-10T19:16:46.980Z",
+   "lockedAt": "2026-12-10T19:46:35.716Z",
    "provisional": true
   }
  ],
