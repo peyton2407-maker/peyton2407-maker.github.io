@@ -156,6 +156,11 @@ ODDS_MARKETS = {"player_pass_yds": "pass_yds", "player_pass_tds": "pass_td", "pl
 # extra markets once the plan has room for them (priced and shown on the props page; not
 # posted as picks until they've been tracked): anytime touchdown, rush attempts, interceptions
 EXTRA_MARKETS = {"player_anytime_td": "td", "player_rush_attempts": "rush_att", "player_pass_interceptions": "pass_int"}
+# alternate lines for the Alt Ladder (Dec 10, 2026): the "X+ yards" ladders the books hang off
+# each player. 4 credits a game, pulled with a regular props pull only when due (alt_due), from
+# the month's spare credits, so they never cut into the core pulls or past the monthly target.
+ALT_MARKETS = {"player_pass_yds_alternate": "pass_yds", "player_rush_yds_alternate": "rush_yds",
+               "player_reception_yds_alternate": "rec_yds", "player_receptions_alternate": "rec"}
 ODDS_BOOKS = {"draftkings": "DraftKings", "fanduel": "FanDuel", "betmgm": "BetMGM", "betrivers": "BetRivers",
               "williamhill_us": "Caesars", "fanatics": "Fanatics", "espnbet": "ESPN BET"}
 FREE_BOOKS = ["draftkings", "fanduel", "betmgm", "betrivers"]   # Caesars and Fanatics need a paid plan
@@ -210,6 +215,15 @@ def due_fresh(kick, fetched, now, tier):
     return hours <= 72 and age >= 12
 
 
+def alt_due(kick, alt_fetched, now):
+    """Alternate lines: once a day within 3 days of kickoff, then every 4 hours in the last 8."""
+    hours = (kick - now) / 3600
+    age = (now - alt_fetched) / 3600 if alt_fetched else 1e9
+    if hours < 0 or hours > 72:
+        return False
+    return age >= (4 if hours <= 8 else 20)
+
+
 def parse_odds_api(payload):
     out = {}
     for bk in payload.get("bookmakers") or []:
@@ -217,7 +231,8 @@ def parse_odds_api(payload):
         if not book:
             continue
         for mk in bk.get("markets") or []:
-            stat = ODDS_MARKETS.get(mk.get("key")) or EXTRA_MARKETS.get(mk.get("key"))
+            alt = mk.get("key") in ALT_MARKETS
+            stat = ALT_MARKETS.get(mk.get("key")) or ODDS_MARKETS.get(mk.get("key")) or EXTRA_MARKETS.get(mk.get("key"))
             if not stat:
                 continue
             for oc in mk.get("outcomes") or []:
@@ -229,7 +244,8 @@ def parse_odds_api(payload):
                 if side not in ("over", "under") or not name or line is None or odds is None or abs(odds) < 100:
                     continue
                 ent = out.setdefault(name_key(name), {"name": name, "stats": {}})
-                ent["stats"].setdefault(stat, []).append({"line": line, "side": side, "odds": int(odds), "book": book})
+                bucket = ent.setdefault("alts", {}) if alt else ent["stats"]
+                bucket.setdefault(stat, []).append({"line": line, "side": side, "odds": int(odds), "book": book})
     return out
 
 
@@ -245,14 +261,16 @@ def odds_api_main(key, nfl, fx):
         old = json.loads(OUT.read_text()) if OUT.exists() else {}
     except Exception:
         old = {}
-    out = {"updated": old.get("updated"), "source": "The Odds API", "games": {}, "fetched": {}}
+    out = {"updated": old.get("updated"), "source": "The Odds API", "games": {}, "fetched": {}, "alt_fetched": {}}
     # keep what we already have for games still to come
     keep = {str(g["id"]) for g in nfl}
     for gid, v in (old.get("games") or {}).items():
         if gid in keep and old.get("source") == "The Odds API":
             out["games"][gid] = v
             out["fetched"][gid] = (old.get("fetched") or {}).get(gid)
-    status = {"source": "The Odds API", "plan": mode, "tier": tier, "monthly": odds_budget.monthly(budget), "board_games": len(nfl), "fetched_now": 0, "fresh_now": 0, "extra_markets": 0, "errors": []}
+            if (old.get("alt_fetched") or {}).get(gid):
+                out["alt_fetched"][gid] = old["alt_fetched"][gid]
+    status = {"source": "The Odds API", "plan": mode, "tier": tier, "monthly": odds_budget.monthly(budget), "board_games": len(nfl), "fetched_now": 0, "fresh_now": 0, "extra_markets": 0, "alt_markets": 0, "errors": []}
     try:
         events, ehdr = (json.loads((fx / "events.json").read_text()), None) if fx else odds_get("/events", {}, key)   # free
         if ehdr:   # free call, but its headers tell the plan size: an upgrade shows up right away
@@ -286,8 +304,14 @@ def odds_api_main(key, nfl, fx):
         markets = dict(ODDS_MARKETS)
         if tier != "free" and odds_budget.can_spend(budget, len(ODDS_MARKETS) + len(EXTRA_MARKETS), "extra" if fresh else "core") and odds_budget.can_spend(budget, len(EXTRA_MARKETS), "extra"):
             markets.update(EXTRA_MARKETS)
-        cost = len(markets)
         pri = "core" if core else ("near" if (kick - now) / 3600 <= 6 else "extra")
+        alt_fetched = books.ts(out["alt_fetched"].get(gid)) if out["alt_fetched"].get(gid) else None
+        with_alt = (tier != "free" and alt_due(kick, alt_fetched, now)
+                    and odds_budget.can_spend(budget, len(markets) + len(ALT_MARKETS), pri)
+                    and odds_budget.can_spend(budget, len(ALT_MARKETS), "near" if (kick - now) / 3600 <= 6 else "extra"))
+        if with_alt:
+            markets.update(ALT_MARKETS)
+        cost = len(markets)
         if not odds_budget.can_spend(budget, cost, pri):
             if core and len(status["errors"]) < 5:
                 status["errors"].append("stopped to keep the last credits")
@@ -301,7 +325,7 @@ def odds_api_main(key, nfl, fx):
             else:
                 payload, hdr = odds_get(f"/events/{ev['id']}/odds", {"bookmakers": ",".join(bks), "markets": ",".join(markets), "oddsFormat": "american"}, key)
             remaining = (hdr or {}).get("x-requests-remaining")
-            odds_budget.record(budget, hdr, "props", cost, f"NFL props · {g.get('short_name') or gid} · {'refresh' if fresh else 'first pull'}{' + extra markets' if len(markets) > len(ODDS_MARKETS) else ''}")
+            odds_budget.record(budget, hdr, "props", cost, f"NFL props · {g.get('short_name') or gid} · {'refresh' if fresh else 'first pull'}{' + extra markets' if len(markets) > len(ODDS_MARKETS) else ''}{' + alt lines' if with_alt else ''}")
             if fresh or len(markets) > len(ODDS_MARKETS):
                 odds_budget.spent_extra(budget, cost if fresh else len(markets) - len(ODDS_MARKETS))
         except Exception as e:
@@ -315,8 +339,17 @@ def odds_api_main(key, nfl, fx):
         if len(markets) > len(ODDS_MARKETS):
             status["extra_markets"] += 1
         if players:
+            stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            if with_alt:
+                status["alt_markets"] += 1
+                out["alt_fetched"][gid] = stamp
+            else:
+                # no alternate lines asked for this time: keep the last ones we have
+                for pk, ent in ((out["games"].get(gid) or {}).items()):
+                    if ent.get("alts") and pk in players:
+                        players[pk]["alts"] = ent["alts"]
             out["games"][gid] = players
-            out["fetched"][gid] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            out["fetched"][gid] = stamp
     status["credits_left"] = remaining if remaining is not None else budget.get("remaining")
     status["games_with_prices"] = len(out["games"])
     if not fx:

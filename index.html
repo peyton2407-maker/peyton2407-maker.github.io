@@ -15563,66 +15563,75 @@ function ladderTileHtml() {
     <a href="#ladder" data-view="ladder" class="ladder-link">The Ladder and its record</a>`;
 }
 // ==== THE ALT LADDER ======================================================================
-// From Dec 10, 2026: one ticket a game day, 2 to 4 alternate spreads and totals, built to hit
-// as often as possible at a payout of about even money or better. Every leg is a half-point
-// alternate line (no pushes) that the books themselves put at 78% or better, with no college
-// spread moved by our rating (it lost five seasons of testing). The chance on each leg is the
-// market's: every book's two-sided price at that exact line with the cut taken out (altFair),
-// nudged only by what our graded spread and total picks have earned (pbKeep). Safe alt lines
-// carry the book's cut, so a leg can be up to 1.5% short of a fair price; the ticket is the
-// likeliest one that still pays -125 or better at one book. Saved 12 hours before the first
-// leg, locked 90 minutes before it, graded on final scores, and tracked on its own.
-const ALTL = { legMin: 0.78, legVal: -0.015, ticketMin: 0.5, decMin: 1.8, maxLegs: 4, priceLo: -700, from: "2026-12-10" };
+// From Dec 10, 2026: one ticket a game day of 2 to 4 alternate player props (the "X+ yards"
+// ladders the books hang off each player; data/props.json "alts", scripts/props.py), built to
+// hit as often as possible at about even money or better. A leg has to pass three tests:
+//  - our checked chance is 78% or better: the books' own chance at that exact line (every book's
+//    two-sided main market, moved to this line along our curve, as postedLean reads it) plus
+//    what our graded prop record backs (pbPropKeep), and the books' chance alone 73% or better;
+//  - he cleared this exact line in at least 75% of his recent games (5 or more played);
+//  - the matchup isn't against it (propDefense), and he isn't on the injury report.
+// Safe alternate lines carry the book's cut, so a leg can be up to 4% short of a fair price;
+// the ticket is the likeliest one that still pays -125 or better at one book, legs from
+// different games and players. Saved 12 hours before the first leg, locked 90 minutes before,
+// graded from box scores (scripts/prop_record.py), and tracked on its own.
+const ALTL = { legMin: 0.78, bookMin: 0.73, histMin: 0.75, legVal: -0.04, ticketMin: 0.5, decMin: 1.8, maxLegs: 4, priceLo: -800,
+  stats: ["pass_yds", "rush_yds", "rec_yds", "rec"], from: "2026-12-10" };
+function altPropOffers(p, stat) {
+  const P = window.PB_PROPS, g = P && P.games && P.games[String(p.game_id)];
+  const ent = g && g[oddsKey(p.name)];
+  if (!ent) return [];
+  return ((ent.stats || {})[stat] || []).concat(((ent.alts || {})[stat] || []).map((o) => Object.assign({ alt: true }, o)));
+}
 function altLadderLegs(day) {
-  const A = window.PB_ALT && window.PB_ALT.games;
-  if (!A) return [];
+  if (typeof nextPropRows !== "function") return [];
   const pool = [];
-  (DATA.games || []).forEach((g) => {
-    if (!g || g.completed || !g.home || !g.away || !(Date.parse(g.date) > Date.now()) || isTbdGame(g)) return;
-    if (typeof pbStarted === "function" && pbStarted(g)) return;
-    if (day && potdDayKey(g.date) !== day) return;
-    const alt = A[String(g.id)];
-    if (!alt || !alt.books) return;
-    const o = g.odds || {};
-    let views = null;
-    try { views = pbViews(g); } catch (e) { views = null; }
-    if (!views) return;
-    const cand = [];
-    [["sp", ["home", "away"]], ["tot", ["over", "under"]]].forEach(([kind, sides]) => {
-      const main = kind === "sp" ? (o.home_spread != null ? Number(o.home_spread) : null) : (o.total != null ? Number(o.total) : null);
-      if (main == null || !Number.isFinite(main)) return;
-      const k = g.league === "cfb" && kind === "sp" ? 0 : pbKeep(g.league, kind === "sp" ? "spread" : "total").k;
-      sides.forEach((side) => {
-        const mainLine = kind === "sp" ? (side === "home" ? main : -main) : main;
-        const lines = new Set();
-        Object.values(alt.books).forEach((b) => Object.keys(((b || {})[kind] || {})[side] || {}).forEach((x) => lines.add(Number(x))));
-        lines.forEach((line) => {
-          if (!Number.isFinite(line) || Math.abs(Math.abs(line % 1) - 0.5) > 1e-9) return;
-          const fair = altFair(alt, kind, side, line);
-          if (!fair || fair.n < 2) return;
-          const b = pbSideAt(kind, side, line, views.bM, views.bT), m = pbSideAt(kind, side, line, views.mM, views.mT);
-          if (!b || !m) return;
-          const win = Math.max(0.01, Math.min(0.99, fair.p + k * (b.win - m.win)));
-          if (win < ALTL.legMin) return;
-          const prices = {};
-          let best = null;
-          Object.keys(alt.books).forEach((bk) => {
-            const pr = ((((alt.books[bk] || {})[kind] || {})[side]) || {})[line.toFixed(1)];
-            if (pr == null || !(Number(pr) >= ALTL.priceLo)) return;
-            prices[bk] = Number(pr);
-            if (!best || pbDec(Number(pr)) > pbDec(best.price)) best = { book: bk, price: Number(pr) };
-          });
-          if (!best) return;
-          const val = win * pbDec(best.price) - 1;
-          if (val < ALTL.legVal) return;
-          const r = { g, kind, side, line, mainLine, win, mwin: fair.p, nBooks: fair.n, prices, best, val };
-          r.label = altLabel(r);
-          cand.push(r);
-        });
+  nextPropRows().forEach((p) => {
+    const g = pbGame(p.game_id);
+    if (!g || g.completed || !(Date.parse(g.date) > Date.now()) || (day && potdDayKey(g.date) !== day)) return;
+    if (p.injury && !/^ACTIVE$/i.test(String(p.injury))) return;
+    let best = null;
+    marketsFor(p).forEach((m) => {
+      if (!ALTL.stats.includes(m.key)) return;
+      const mk = propMarket(p, m.key);
+      if (!mk || !mk.perBook || !mk.perBook.length) return;
+      const offers = altPropOffers(p, m.key);
+      const byLine = new Map();
+      offers.forEach((o) => {
+        const k = o.line + "|" + o.side;
+        const cur = byLine.get(k) || { line: Number(o.line), side: o.side, prices: {}, alt: false };
+        if (cur.prices[o.book] == null || pbDec(o.odds) > pbDec(cur.prices[o.book])) cur.prices[o.book] = Number(o.odds);
+        cur.alt = cur.alt || !!o.alt;
+        byLine.set(k, cur);
+      });
+      byLine.forEach((x) => {
+        const over = ourChance(m.mean, x.line, m.key, false);
+        if (!Number.isFinite(over)) return;
+        const fo = propFairOver(m, Object.assign({}, mk, { line: x.line, fairOver: null }), over);
+        if (fo == null) return;
+        const raw = x.side === "over" ? over : 1 - over, fair = x.side === "over" ? fo : 1 - fo;
+        if (fair < ALTL.bookMin) return;
+        let win = fair;
+        try { const K = pbPropKeep(x.side, m.key); win = K.lift ? pbPropChance(K, raw, fair) : fair + K.k * (raw - fair); } catch (e) { win = fair + 0.25 * (raw - fair); }
+        if (!(win >= ALTL.legMin)) return;
+        const take = x.side === "over" ? "Over" : "Under";
+        const hist = propColdHist(p, m.key, x.line, take);
+        if (!hist || hist.hits == null || hist.n < PROP_MIN_PLAYED || hist.hits / hist.n < ALTL.histMin) return;
+        const def = propDefense(p, m.key, take);
+        if (def && def.against) return;
+        let bp = null;
+        Object.keys(x.prices).forEach((bk) => { if (!(x.prices[bk] >= ALTL.priceLo)) { delete x.prices[bk]; return; } if (!bp || pbDec(x.prices[bk]) > pbDec(bp.price)) bp = { book: bk, price: x.prices[bk] }; });
+        if (!bp) return;
+        const val = win * pbDec(bp.price) - 1;
+        if (val < ALTL.legVal) return;
+        const lbl = (VAL_LBL && VAL_LBL[m.key]) || PROP_LBL[m.key] || m.key;
+        const r = { p, g, stat: m.key, side: x.side, line: x.line, alt: x.alt, win, fair, raw, mean: m.mean, hist, def, prices: x.prices, best: bp, val,
+          label: x.side === "over" && x.line % 1 === 0.5 ? `${p.name} ${x.line + 0.5}+ ${lbl}` : `${p.name} ${x.side} ${x.line} ${lbl}` };
+        // one leg a player: the best price for its chance
+        if (!best || r.val > best.val + 1e-9 || (Math.abs(r.val - best.val) <= 1e-9 && r.win > best.win)) best = r;
       });
     });
-    // up to three lines a game: the best price first, then the likelier
-    cand.sort((a, b) => (b.val - a.val) || (b.win - a.win)).slice(0, 3).forEach((r) => pool.push(r));
+    if (best) pool.push(best);
   });
   return pool.sort((a, b) => (b.val - a.val) || (b.win - a.win)).slice(0, 18);
 }
@@ -15654,7 +15663,7 @@ function altLadderSearch(legs) {
   return best;
 }
 function altLadderBuild(skip) {
-  if (!window.PB_ALT) return null;
+  if (!window.PB_PROPS) return null;
   for (const day of ladderGameDays(skip).slice(0, 7)) {
     let legs = [];
     try { legs = altLadderLegs(day); } catch (e) { legs = []; }
@@ -15668,9 +15677,11 @@ function altLadderRow(pick) {
   const legs = pick.bag.map((r) => {
     const price = r.prices[pick.book];
     return {
-      id: `${r.g.id}|${r.kind}|${r.side}`, label: r.label, kind: r.kind, game_id: String(r.g.id), game: r.g.short_name, league: r.g.league,
-      kick: r.g.date, price, line: r.line, main: r.mainLine, win: +r.win.toFixed(4), bookWin: +r.mwin.toFixed(4), books: r.nBooks,
-      value: +(r.win * pbDec(price) - 1).toFixed(4), cat: r.kind === "sp" ? "altsp" : "alttot", result: null
+      id: `${r.g.id}|pp|${r.p.id}|${r.stat}|${r.side}`, label: r.label, kind: "pp", game_id: String(r.g.id), game: r.g.short_name, league: "nfl",
+      kick: r.g.date, price, line: r.line, win: +r.win.toFixed(4), bookWin: +r.fair.toFixed(4), mean: +Number(r.mean).toFixed(1),
+      hist: r.hist ? { hits: r.hist.hits, n: r.hist.n } : null, def: r.def ? r.def.text : null, alt: !!r.alt,
+      value: +(r.win * pbDec(price) - 1).toFixed(4), cat: "prop",
+      prop: { pid: String(r.p.id), stat: r.stat, side: r.side, line: Number(r.line), name: r.p.name }, result: null
     };
   }).sort((a, b) => String(a.kick).localeCompare(String(b.kick)));
   return {
@@ -15731,11 +15742,10 @@ function altLadderCurrent() {
 }
 function altLadderLegHtml(l, showResult) {
   const res = l.result ? `<span class="potd-res ${l.result === "HIT" ? "hit" : l.result === "MISS" ? "miss" : ""}">${{ HIT: "Hit", MISS: "Miss", PUSH: "Push", VOID: "Void" }[l.result]}</span>` : "";
-  const pts = Math.abs(Number(l.line) - Number(l.main));
-  const main = l.kind === "sp" ? `${String(l.label).split(" ")[0]} ${pbLine(Number(l.main))}` : `${/^Over/.test(l.label) ? "Over" : "Under"} ${pbTot(Number(l.main))}`;
+  const lbl = l.prop ? (PROP_LBL[l.prop.stat] || l.prop.stat) : "";
   return `<li data-id="${pbEsc(String(l.game_id))}"><b>${pbEsc(l.label)}</b> ${showResult ? res : ""}
-    <div class="subn">${pbEsc(l.game || "")} · ${l.kick ? fmt.when(l.kick) : ""} · ${pbAm(l.price)} · ${l.kind === "sp" ? "Alt spread" : "Alt total"} · ${l.league === "nfl" ? "NFL" : "College"}</div>
-    <div class="prop-why">${pts ? `${pts} point${pts === 1 ? "" : "s"} of cushion off the main line (${pbEsc(main)}). ` : ""}Hits ${Math.round(Number(l.win) * 100)}% of the time by our checked chance; the ${l.books || "posting"} books that price both sides of this line say ${Math.round(Number(l.bookWin) * 100)}%.</div>
+    <div class="subn">${pbEsc(l.game || "")} · ${l.kick ? fmt.when(l.kick) : ""} · ${pbAm(l.price)} · ${l.alt ? "Alt line" : "Main line"} (${l.prop ? (l.prop.side === "over" ? "over" : "under") + " " + l.prop.line : ""})</div>
+    <div class="prop-why">We project ${l.mean != null ? l.mean : "—"} ${pbEsc(lbl)}. ${l.hist ? `He cleared this line in ${l.hist.hits} of his last ${l.hist.n} games. ` : ""}Hits ${Math.round(Number(l.win) * 100)}% of the time by our checked chance; the books' own markets say ${Math.round(Number(l.bookWin) * 100)}%.${l.def ? " " + pbEsc(l.def) : ""}</div>
     ${l.final ? `<div class="prop-why"><b>${pbEsc(l.final)}</b></div>` : ""}</li>`;
 }
 function altLadderTicketHtml(row, opts) {
@@ -15749,7 +15759,7 @@ function altLadderTicketHtml(row, opts) {
     : `Locks 90 minutes before the first leg${row.firstKick ? " (" + new Date(Date.parse(row.firstKick) - LOCK_WINDOW_MS).toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" }) + ")" : ""}; it can still change until then.`;
   const edge = Number(row.ev) >= 0 ? `+${(Number(row.ev) * 100).toFixed(1)}% value` : `the book keeps about ${Math.abs(Number(row.ev) * 100).toFixed(1)}%`;
   return `<article class="prop-card ladder-ticket">
-    <div class="potd-head">${status}<div><b>${row.n}-leg alt ladder · ${pbAm(row.american)}${row.book ? " at " + pbEsc(row.book) : ""}</b>
+    <div class="potd-head">${status}<div><b>${row.n}-leg alt prop ladder · ${pbAm(row.american)}${row.book ? " at " + pbEsc(row.book) : ""}</b>
       <div class="subn">${pbEsc(potdDayName(row.firstKick || row.day))} · $10 pays ${pbMoney(10 * Number(row.dec))} · hits ${pbPct(row.chance)} by our checked chance, needs ${pbPct(row.breakEven)} · ${edge}</div></div>${units}</div>
     <ul class="parlay-legs">${(row.legs || []).map((l) => altLadderLegHtml(l, !!row.locked)).join("")}</ul>
     <div class="subn">${lockLine}${row.note ? " " + pbEsc(row.note) : ""}</div>
@@ -15761,12 +15771,11 @@ function altLadderRecordHtml(rows) {
   const u = (x) => `${x >= 0 ? "+" : "−"}${Math.abs(x).toFixed(2)}u`;
   const pending = rows.filter((r) => r.locked && !r.result).length;
   const bySize = [2, 3, 4].map((n) => { const t = ladderTally(rows.filter((r) => r.n === n)); return t.n || t.push ? `<div><span class="lbl">${n}-leg tickets</span><b>${t.hit}-${t.miss} · ${u(t.units)}</b></div>` : ""; }).join("");
-  const byKind = (kind, name) => { const ls = rows.flatMap((r) => r.legs || []).filter((l) => l.kind === kind && (l.result === "HIT" || l.result === "MISS")); const w = ls.filter((l) => l.result === "HIT").length; return ls.length ? `<div><span class="lbl">${name}</span><b>${w}-${ls.length - w}</b></div>` : ""; };
   const exp = rows.filter((r) => r.result === "HIT" || r.result === "MISS");
   const expected = exp.length ? exp.reduce((a, r) => a + Number(r.chance || 0), 0) / exp.length : null;
   return `<article class="prop-card potd-rec ladder-rec">
     <div class="who"><div><h4>The Alt Ladder</h4>
-      <div class="prop-meta">One ticket a game day of 2 to 4 alternate spreads and totals, built to hit. Each leg is an alternate line the books themselves put at 78% or better, on a half point so it can't push. The ticket is the likeliest one that still pays −125 or better at one book, usually about even money. Safe alternate lines carry the book's cut, so this trades a little value for hitting often; no leg is more than 1.5% short of a fair price. It locks 90 minutes before the first leg.</div></div>
+      <div class="prop-meta">One ticket a game day of 2 to 4 player props on alternate lines (the "60+ rushing yards" kind), built to hit. Every leg is one we put at 78% or better, that the books themselves put at 73% or better, and that the player cleared in at least 3 of every 4 of his recent games, with the matchup not against it and no injury tag. The ticket is the likeliest one that still pays −125 or better at one book, usually about even money, one leg a game. Safe alternate lines carry the book's cut, so this trades some value for hitting often; no leg is more than 4% short of a fair price. It locks 90 minutes before the first leg.</div></div>
       <div class="pick-score">${T.hit}-${T.miss}</div></div>
     <div class="prop-stats">
       <div><span class="lbl">Tickets</span><b>${T.n ? Math.round((T.hit / T.n) * 100) + "% hit" + (expected != null ? " · expected " + Math.round(expected * 100) + "%" : "") : "First ticket to come"}</b></div>
@@ -15775,23 +15784,32 @@ function altLadderRecordHtml(rows) {
       ${T.streak ? `<div><span class="lbl">Streak</span><b>${T.streak}</b></div>` : ""}
       ${T.avgDec ? `<div><span class="lbl">Average price</span><b>${pbAm(pbAmerican(T.avgDec))}</b></div>` : ""}
       ${pending ? `<div><span class="lbl">Locked, not finished</span><b>${pending}</b></div>` : ""}
-      ${bySize}${byKind("sp", "Alt spread legs")}${byKind("tot", "Alt total legs")}
+      ${bySize}${["pass_yds", "rush_yds", "rec_yds", "rec"].map((k) => { const ls = rows.flatMap((r) => r.legs || []).filter((l) => l.prop && l.prop.stat === k && (l.result === "HIT" || l.result === "MISS")); const w = ls.filter((l) => l.result === "HIT").length; return ls.length ? `<div><span class="lbl">${pbEsc(PROP_LBL[k] || k)} legs</span><b>${w}-${ls.length - w}</b></div>` : ""; }).join("")}
     </div>
   </article>`;
 }
 function renderAltLadder() {
   const box = document.getElementById("altLadderBoard");
   if (!box) return;
-  if (!window.PB_ALT) {
-    box.innerHTML = `<div class="empty">Pulling the alternate lines…</div>`;
-    try { ensureAlt().then(() => { if (view === "altladder") renderAltLadder(); }); } catch (e) {}
+  // the ticket needs prop prices, projections and game logs; ask once, draw when they land
+  if (!renderAltLadder.__ready) {
+    box.innerHTML = `<div class="empty">Pulling player props and game logs…</div>`;
+    if (!renderAltLadder.__asked) {
+      renderAltLadder.__asked = true;
+      Promise.all([
+        () => pbFetchOnce("props", "/data/props.json?t=" + Math.floor(Date.now() / 600000), (d) => { window.PB_PROPS = d; }),
+        () => typeof ensurePotdProps === "function" ? ensurePotdProps() : null,
+        () => typeof loadGamelogs === "function" ? loadGamelogs() : null
+      ].map((f) => { try { return Promise.resolve(f()).catch(() => {}); } catch (e) { return null; } }))
+        .then(() => { try { refreshWeekProps(); } catch (e) {} renderAltLadder.__ready = true; window.__altLadderLive = null; if (view === "altladder") renderAltLadder(); });
+    }
     return;
   }
   const rows = altLadderRows();
   const cur = altLadderCurrent();
   const done = rows.filter((r) => r.result || (r.locked && cur && cur.row.key !== r.key)).sort((a, b) => String(b.day).localeCompare(String(a.day)));
   box.innerHTML = (cur ? `<h3 class="ladder-h">${cur.row.locked ? "The ticket" : "Next ticket"}</h3>` + altLadderTicketHtml(cur.row, { live: cur.live, builder: true })
-      : `<div class="empty">No Alt Ladder yet. Alternate lines come in during the week for NFL games and two days out for college; it posts once two or more lines pass at a fair enough price.</div>`)
+      : `<div class="empty">No Alt Ladder yet. The books' alternate player lines come in about three days before each game and refresh near kickoff; it posts once two or more props from different games pass every test.</div>`)
     + altLadderRecordHtml(rows)
     + (done.length ? `<h3 class="ladder-h">Every alt ladder</h3>` + done.map((r) => altLadderTicketHtml(r)).join("") : "");
   if (!box.__wired) {

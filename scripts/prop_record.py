@@ -261,7 +261,8 @@ def main():
 
     # 4) the same for player-prop legs of THE LADDER (data/locks.json "ladder" rows); keyed
     # "<ladder key>|<player id>|<stat>"
-    for r in (locks.get("ladder") or []):
+    # (and THE ALT LADDER, data/locks.json "altLadder" rows, the same way)
+    for r in (locks.get("ladder") or []) + (locks.get("altLadder") or []):
         if not r.get("locked") or r.get("result") or not r.get("key"):
             continue
         for leg in r.get("legs") or []:
