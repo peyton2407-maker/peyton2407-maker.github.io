@@ -1,6 +1,28 @@
 {
  "v": 1,
- "plays": {},
+ "plays": {
+  "401873109": {
+   "id": "401873109",
+   "league": "nfl",
+   "week": 14,
+   "short": "MIN @ NE",
+   "home": "NE",
+   "away": "MIN",
+   "date": "2026-12-11T01:15Z",
+   "pick": "NE",
+   "pick_line": "NE +4.5",
+   "total_pick": "UNDER 39.5",
+   "side_play": false,
+   "our_margin": -4.43,
+   "our_total": 38.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": 4.5,
+   "total": 39.5,
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "provisional": true
+  }
+ },
  "potd": {
   "nfl": [
    {
@@ -1533,6 +1555,42 @@
     "close_src": "board",
     "clv": 0,
     "by": "2.5 under 7.5"
+   },
+   {
+    "key": "game:401873109",
+    "week": 14,
+    "day": "2026-12-10",
+    "league": "nfl",
+    "id": "401873109",
+    "game": "MIN @ NE",
+    "kind": "Player prop",
+    "line": "Justin Jefferson under 7.5 receptions",
+    "hitPct": 60,
+    "why": "We project Justin Jefferson for 7.0 receptions against a line of 7.5. Our checked chance on the under is 60%; the books' own chance is 56%. At -140 (BetMGM) that is 2.6% better than the price. NE is middle of the pack here: 24th of 32 in receptions allowed to WRs (12 a game; league average 11). The under hit in 5 of his last 8 games at this line.",
+    "label": "Thursday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "prop": {
+     "pid": "4262921",
+     "name": "Justin Jefferson",
+     "stat": "rec",
+     "side": "under",
+     "line": 7.5
+    },
+    "price": -140,
+    "book": "BetMGM",
+    "ev": 0.026,
+    "ours": "MIN -4.4 · total 38.5",
+    "score": "MIN 21.5 – NE 17.0",
+    "market": "MIN -4.5 · total 39.5",
+    "lockedAt": "2026-12-10T13:16:34.998Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-11T01:15Z",
+    "big": false,
+    "savedAt": 1796908594998
    }
   ],
   "cfb": [
@@ -2689,7 +2747,7 @@
    }
   ]
  },
- "updated": "2026-12-10T13:01:26.714Z",
+ "updated": "2026-12-10T13:16:34.964Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4140,22 +4198,6 @@
    "final": null
   },
   {
-   "id": "401873113|sp|home",
-   "gid": "401873113",
-   "team": "WSH",
-   "side": "home",
-   "game": "HOU @ WSH",
-   "kick": "2026-12-13T18:00Z",
-   "from": 2.5,
-   "to": 8.5,
-   "book": "bet365",
-   "win": 0.7163,
-   "bookWin": 0.7163,
-   "total": 44.5,
-   "result": null,
-   "final": null
-  },
-  {
    "id": "401873119|sp|home",
    "gid": "401873119",
    "team": "CIN",
@@ -4196,7 +4238,7 @@
    "kick": "2026-12-13T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "FanDuel",
+   "book": "BetRivers",
    "win": 0.702,
    "bookWin": 0.7163,
    "total": 42.5,
@@ -15601,6 +15643,27 @@
    "ouResult": "MISS",
    "final": "DAL 10, SEA 14",
    "lockedAt": "2026-12-07T23:46:40.170Z"
+  },
+  {
+   "id": "401873109",
+   "league": "nfl",
+   "week": 14,
+   "game": "MIN @ NE",
+   "kick": "2026-12-11T01:15Z",
+   "spread": 4.5,
+   "total": 39.5,
+   "side": "away",
+   "team": "MIN",
+   "sideP": 0.5751,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5763,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -15630,6 +15693,34 @@
    "def": "",
    "day": "2026-12-07",
    "lockedAt": "2026-12-07T23:46:40.170Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873109|4569173|rush_yds",
+   "lane": "under|rush_yds",
+   "gid": "401873109",
+   "pid": "4569173",
+   "stat": "rush_yds",
+   "side": "under",
+   "line": 55.5,
+   "label": "Rhamondre Stevenson under 55.5 rush yds",
+   "game": "MIN @ NE",
+   "opp": "MIN",
+   "kick": "2026-12-11T01:15Z",
+   "price": -111,
+   "book": "DraftKings",
+   "chance": 0.5652,
+   "books": 0.5101,
+   "ev": 0.0744,
+   "last": "4 of 8",
+   "form": null,
+   "mainLine": 55.5,
+   "def": "",
+   "day": "2026-12-10",
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -15695,6 +15786,72 @@
    "result": "HIT",
    "final": "101 passing yards",
    "lockedAt": "2026-12-07T23:46:40.170Z"
+  },
+  {
+   "key": "401873109|14880",
+   "gid": "401873109",
+   "pid": "14880",
+   "name": "Kirk Cousins",
+   "team": "MIN",
+   "opp": "NE",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8162,
+   "hits": 12,
+   "n": 13,
+   "def": 25,
+   "defn": 32,
+   "pos": "QB",
+   "game": "MIN @ NE",
+   "kick": "2026-12-11T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "provisional": true
+  },
+  {
+   "key": "401873109|4262921",
+   "gid": "401873109",
+   "pid": "4262921",
+   "name": "Justin Jefferson",
+   "team": "MIN",
+   "opp": "NE",
+   "stat": "rec",
+   "line": 1,
+   "p": 0.7493,
+   "hits": 9,
+   "n": 11,
+   "def": 24,
+   "defn": 32,
+   "pos": "WR",
+   "game": "MIN @ NE",
+   "kick": "2026-12-11T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "provisional": true
+  },
+  {
+   "key": "401873109|4569173",
+   "gid": "401873109",
+   "pid": "4569173",
+   "name": "Rhamondre Stevenson",
+   "team": "NE",
+   "opp": "MIN",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.7403,
+   "hits": 9,
+   "n": 12,
+   "def": 19,
+   "defn": 32,
+   "pos": "RB",
+   "game": "MIN @ NE",
+   "kick": "2026-12-11T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -15847,6 +16004,141 @@
    "kick": "2026-12-08T01:15Z",
    "lockedAt": "2026-12-07T23:46:40.170Z",
    "result": "MISS"
+  },
+  {
+   "key": "2026-12-10|safe",
+   "day": "2026-12-10",
+   "kind": "safe",
+   "p": 0.6468,
+   "legs": [
+    {
+     "gid": "401873109",
+     "pid": "14880",
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8162,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    },
+    {
+     "gid": "401873109",
+     "pid": "4262921",
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.7493,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    }
+   ],
+   "kick": "2026-12-11T01:15Z",
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-10|three",
+   "day": "2026-12-10",
+   "kind": "three",
+   "p": 0.4694,
+   "legs": [
+    {
+     "gid": "401873109",
+     "pid": "14880",
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "stat": "pass_yds",
+     "line": 30,
+     "p": 0.7783,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    },
+    {
+     "gid": "401873109",
+     "pid": "4262921",
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.7493,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    },
+    {
+     "gid": "401873109",
+     "pid": "4360569",
+     "name": "Jordan Mason",
+     "team": "MIN",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.7356,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    }
+   ],
+   "kick": "2026-12-11T01:15Z",
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-10|big",
+   "day": "2026-12-10",
+   "kind": "big",
+   "p": 0.1487,
+   "legs": [
+    {
+     "gid": "401873109",
+     "pid": "14880",
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "stat": "pass_yds",
+     "line": 40,
+     "p": 0.602,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    },
+    {
+     "gid": "401873109",
+     "pid": "4262921",
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "stat": "rec_yds",
+     "line": 10,
+     "p": 0.5868,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    },
+    {
+     "gid": "401873109",
+     "pid": "4036133",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "stat": "rec_yds",
+     "line": 5,
+     "p": 0.561,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    },
+    {
+     "gid": "401873109",
+     "pid": "3042519",
+     "name": "Aaron Jones",
+     "team": "MIN",
+     "stat": "rush_yds",
+     "line": 10,
+     "p": 0.5218,
+     "game": "MIN @ NE",
+     "kick": "2026-12-11T01:15Z"
+    }
+   ],
+   "kick": "2026-12-11T01:15Z",
+   "lockedAt": "2026-12-10T13:16:34.964Z",
+   "result": null,
+   "provisional": true
   }
  ]
 }
