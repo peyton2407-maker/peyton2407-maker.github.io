@@ -1,12 +1,22 @@
 {
- "checked_at": "2026-12-10T09:56:36Z",
+ "checked_at": "2026-12-11T11:07:37Z",
  "errors": [],
  "console": [
+  "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+  "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+  "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
   "Failed to load resource: the server responded with a status of 404 ()",
   "Failed to load resource: the server responded with a status of 404 ()"
  ],
  "failed_requests": {},
  "bad_status": {
+  "api.open-meteo.com": {
+   "count": 3,
+   "statuses": {
+    "429": 3
+   },
+   "example": "https://api.open-meteo.com/v1/forecast?latitude=40.8135&longitude=-74.0745&hourly=temperature_2m,precipitation_probability,precipitation,weathercode,windspeed_10m,windgusts_10m,relativehumidity_2m&dai"
+  },
   "a.espncdn.com": {
    "count": 2,
    "statuses": {
@@ -18,20 +28,20 @@
  "screens": {
   "home": {
    "visible": true,
-   "count": 12,
+   "count": 13,
    "summary": [],
    "empty": [],
-   "chars": 1159,
-   "images": 26,
+   "chars": 1202,
+   "images": 28,
    "broken_images": []
   },
   "nfl": {
    "visible": true,
-   "count": 15,
+   "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 4019,
-   "images": 30,
+   "chars": 4146,
+   "images": 42,
    "broken_images": []
   },
   "cfb": {
@@ -39,17 +49,17 @@
    "count": 41,
    "summary": [],
    "empty": [],
-   "chars": 6946,
+   "chars": 7003,
    "images": 65,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 16,
+   "count": 17,
    "summary": [],
    "empty": [],
-   "chars": 2481,
-   "images": 23,
+   "chars": 2485,
+   "images": 26,
    "broken_images": []
   },
   "season": {
@@ -57,16 +67,16 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3246,
+   "chars": 3252,
    "images": 42,
    "broken_images": []
   },
   "score": {
    "visible": true,
-   "count": 621,
+   "count": 622,
    "summary": [],
    "empty": [],
-   "chars": 40526,
+   "chars": 40591,
    "images": 0,
    "broken_images": []
   },
@@ -75,7 +85,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3368,
+   "chars": 3432,
    "images": 35,
    "broken_images": []
   },
@@ -93,7 +103,7 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 7966,
+   "chars": 8685,
    "images": 9,
    "broken_images": []
   },
@@ -102,26 +112,26 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 3931,
-   "images": 25,
+   "chars": 4083,
+   "images": 28,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 31,
+   "count": 30,
    "summary": [],
    "empty": [],
-   "chars": 3746,
-   "images": 5,
+   "chars": 3951,
+   "images": 4,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 7,
+   "count": 72,
    "summary": [],
    "empty": [],
-   "chars": 1571,
-   "images": 7,
+   "chars": 3527,
+   "images": 28,
    "broken_images": []
   },
   "parlay": {
@@ -129,16 +139,16 @@
    "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 2721,
+   "chars": 3584,
    "images": 0,
    "broken_images": []
   },
   "live": {
    "visible": true,
-   "count": 1,
+   "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 742,
+   "chars": 987,
    "images": 0,
    "broken_images": []
   },
@@ -146,12 +156,13 @@
    "visible": true,
    "count": 61,
    "summary": [
-    "530 listed THU \u00b7 4:46 AM ET 530 listed FRI Not posted SAT Not posted S",
-    "530 listed 0 probable \u00b7 75% 166 questionable / GTD \u00b7 50% 4 doubtful \u00b7 "
+    "530 listed THU \u00b7 11:16 PM ET 537 listed FRI \u00b7 6:01 AM ET 537 listed SA",
+    "30 listed ATL @ CLE 90 min before kick TEN @ DET 90 min before kick C",
+    "537 listed 0 probable \u00b7 75% 164 questionable / GTD \u00b7 50% 3 doubtful \u00b7 "
    ],
    "empty": [],
-   "chars": 5713,
-   "images": 8,
+   "chars": 4802,
+   "images": 5,
    "broken_images": []
   },
   "nflwx": {
@@ -159,7 +170,7 @@
    "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 4646,
+   "chars": 4576,
    "images": 30,
    "broken_images": []
   },
@@ -168,7 +179,7 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 4768,
+   "chars": 4947,
    "images": 2,
    "broken_images": []
   },
@@ -188,8 +199,17 @@
     "Winner, MIA/TTU",
     "Winner, TENN/IOWA"
    ],
-   "chars": 5349,
+   "chars": 5351,
    "images": 54,
+   "broken_images": []
+  },
+  "nflp": {
+   "visible": true,
+   "count": 14,
+   "summary": [],
+   "empty": [],
+   "chars": 11759,
+   "images": 228,
    "broken_images": []
   },
   "cfbpicks": {
@@ -197,7 +217,7 @@
    "count": 46,
    "summary": [],
    "empty": [],
-   "chars": 5998,
+   "chars": 5994,
    "images": 104,
    "broken_images": []
   }
@@ -206,7 +226,7 @@
   "open": true,
   "hero": true,
   "shown_twice": false,
-  "logos_ok": 16
+  "logos_ok": 15
  },
  "split": {
   "games": 4,
@@ -215,6 +235,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 31,
- "nfl_games_upcoming": 31
+ "games_with_props": 30,
+ "nfl_games_upcoming": 30
 }
