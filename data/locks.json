@@ -2755,7 +2755,7 @@
    }
   ]
  },
- "updated": "2026-12-11T05:17:07.887Z",
+ "updated": "2026-12-11T06:16:41.234Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -15998,8 +15998,8 @@
    "pos": "QB",
    "game": "MIN @ NE",
    "kick": "2026-12-11T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "94 passing yards",
    "lockedAt": "2026-12-10T23:46:39.242Z"
   },
   {
@@ -16019,8 +16019,8 @@
    "pos": "WR",
    "game": "MIN @ NE",
    "kick": "2026-12-11T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "2 catches",
    "lockedAt": "2026-12-10T23:46:39.242Z"
   },
   {
@@ -16040,8 +16040,8 @@
    "pos": "RB",
    "game": "MIN @ NE",
    "kick": "2026-12-11T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "16 rushing yards",
    "lockedAt": "2026-12-10T23:46:39.242Z"
   }
  ],
@@ -16211,7 +16211,9 @@
      "line": 25,
      "p": 0.8162,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "94 passing yards"
     },
     {
      "gid": "401873109",
@@ -16222,12 +16224,14 @@
      "line": 1,
      "p": 0.7493,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "2 catches"
     }
    ],
    "kick": "2026-12-11T01:15Z",
    "lockedAt": "2026-12-10T23:46:39.242Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-10|three",
@@ -16244,7 +16248,9 @@
      "line": 30,
      "p": 0.7783,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "94 passing yards"
     },
     {
      "gid": "401873109",
@@ -16255,7 +16261,9 @@
      "line": 1,
      "p": 0.7493,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "2 catches"
     },
     {
      "gid": "401873109",
@@ -16266,12 +16274,14 @@
      "line": 5,
      "p": 0.7356,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "15 rushing yards"
     }
    ],
    "kick": "2026-12-11T01:15Z",
    "lockedAt": "2026-12-10T23:46:39.242Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-10|big",
@@ -16288,7 +16298,9 @@
      "line": 40,
      "p": 0.602,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "94 passing yards"
     },
     {
      "gid": "401873109",
@@ -16299,7 +16311,9 @@
      "line": 10,
      "p": 0.5868,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "20 receiving yards"
     },
     {
      "gid": "401873109",
@@ -16310,7 +16324,9 @@
      "line": 5,
      "p": 0.561,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "HIT",
+     "final": "10 receiving yards"
     },
     {
      "gid": "401873109",
@@ -16321,12 +16337,14 @@
      "line": 10,
      "p": 0.5218,
      "game": "MIN @ NE",
-     "kick": "2026-12-11T01:15Z"
+     "kick": "2026-12-11T01:15Z",
+     "result": "MISS",
+     "final": "1 rushing yards"
     }
    ],
    "kick": "2026-12-11T01:15Z",
    "lockedAt": "2026-12-10T23:46:39.242Z",
-   "result": null
+   "result": "MISS"
   }
  ],
  "altLadder": []
