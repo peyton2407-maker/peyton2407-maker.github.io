@@ -1572,9 +1572,9 @@
     "hitPct": 60,
     "why": "We project Justin Jefferson for 7.0 receptions against a line of 7.5. Our checked chance on the under is 60%; the books' own chance is 56%. At -140 (BetMGM) that is 2.8% better than the price. NE is middle of the pack here: 24th of 32 in receptions allowed to WRs (12 a game; league average 11). The under hit in 5 of his last 8 games at this line.",
     "label": "Thursday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Justin Jefferson: 7 receptions",
+    "resultWhy": "It hit. Justin Jefferson under 7.5 receptions cashed.",
     "units": 1,
     "prop": {
      "pid": "4262921",
@@ -1597,7 +1597,8 @@
     "close_line": 7.5,
     "closeAt": "2026-12-11T00:16:55.548Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "0.5 under 7.5"
    }
   ],
   "cfb": [
@@ -2754,7 +2755,7 @@
    }
   ]
  },
- "updated": "2026-12-11T04:31:20.867Z",
+ "updated": "2026-12-11T05:17:07.887Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -3646,7 +3647,7 @@
       "line": 56.5,
       "name": "Rhamondre Stevenson"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-12-11T01:02:04.767Z",
       "line": 55.5,
@@ -3655,14 +3656,17 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 34,
+     "final": "Rhamondre Stevenson: 34 rush yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.87,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-10T23:46:39.242Z"
+   "lockedAt": "2026-12-10T23:46:39.242Z",
+   "paidDec": 1.8696
   }
  ],
  "teasers": [
@@ -15886,9 +15890,9 @@
    "lockedAt": "2026-12-07T23:46:40.170Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "34 rush yds",
+   "units": 0.8696,
    "key": "pp|401873109|4569173|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873109",
