@@ -2755,7 +2755,7 @@
    }
   ]
  },
- "updated": "2026-12-11T15:01:54.370Z",
+ "updated": "2026-12-11T15:47:12.966Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9242,6 +9242,28 @@
    "ev": 0.0464,
    "mev": 0.0163,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873110|tot|under",
+   "gid": "401873110",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 31.5",
+   "game": "ATL @ CLE",
+   "kick": "2026-12-13T18:00Z",
+   "line": 31.5,
+   "mainLine": 35.5,
+   "price": 175,
+   "book": "ESPN BET",
+   "win": 0.3769,
+   "mwin": 0.3634,
+   "ev": 0.0364,
+   "mev": -0.0006,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
