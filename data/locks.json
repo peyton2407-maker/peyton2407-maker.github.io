@@ -2760,27 +2760,53 @@
   ]
  },
  "card": {
-  "weekKey": "nfl-13|cfb-14",
+  "weekKey": "nfl-14|cfb-15",
   "frozen": true,
-  "lockedAt": "2026-12-03T19:16:31.286Z",
+  "lockedAt": "2026-12-12T23:31:26.190Z",
   "title": "Double Gs weekly card",
   "legs": [
    {
-    "id": "401869542",
+    "id": "401874406",
     "league": "cfb",
-    "short": "SDSU @ BOIS",
-    "date": "2026-12-05T01:00Z",
-    "home": "BOIS",
-    "away": "SDSU",
-    "text": "UNDER 57.5",
+    "short": "CIN VS ALA",
+    "date": "2026-12-18T19:30Z",
+    "home": "ALA",
+    "away": "CIN",
+    "text": "ALA -13.5",
+    "pick": "ALA -13.5",
+    "total": "NO PLAY",
+    "proj": "CIN 19.9 – ALA 35.3",
+    "edge": 1.93
+   },
+   {
+    "id": "401874295",
+    "league": "cfb",
+    "short": "IU @ BYU",
+    "date": "2026-12-19T01:00Z",
+    "home": "BYU",
+    "away": "IU",
+    "text": "OVER 43.5",
     "pick": "NO PLAY",
-    "total": "UNDER 57.5",
-    "proj": "SDSU 19.5 – BOIS 36",
-    "edge": -1
+    "total": "OVER 43.5",
+    "proj": "IU 22.2 – BYU 23",
+    "edge": -0.77
+   },
+   {
+    "id": "401874298",
+    "league": "cfb",
+    "short": "TTU @ MIA",
+    "date": "2026-12-20T00:30Z",
+    "home": "MIA",
+    "away": "TTU",
+    "text": "UNDER 64.5",
+    "pick": "NO PLAY",
+    "total": "UNDER 64.5",
+    "proj": "TTU 27.6 – MIA 35",
+    "edge": 0.44
    }
   ]
  },
- "updated": "2026-12-12T23:16:23.919Z",
+ "updated": "2026-12-12T23:31:26.190Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -15663,7 +15689,10 @@
    "ours": 1.9,
    "market": 3,
    "label": "ARMY +3",
-   "lockedAt": "2026-12-12T18:31:32.278Z"
+   "lockedAt": "2026-12-12T18:31:32.278Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "NAVY 24, ARMY 27"
   }
  ],
  "q1": [
