@@ -2755,7 +2755,7 @@
    }
   ]
  },
- "updated": "2026-12-12T04:16:54.805Z",
+ "updated": "2026-12-12T05:16:36.120Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4309,6 +4309,22 @@
    "win": 0.702,
    "bookWin": 0.7163,
    "total": 42.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873113|sp|home",
+   "gid": "401873113",
+   "team": "WSH",
+   "side": "home",
+   "game": "HOU @ WSH",
+   "kick": "2026-12-13T18:00Z",
+   "from": 2.5,
+   "to": 8.5,
+   "book": "BetRivers",
+   "win": 0.7163,
+   "bookWin": 0.7163,
+   "total": 45.5,
    "result": null,
    "final": null
   },
@@ -9113,28 +9129,6 @@
    "result": "HIT",
    "final": "BUF 24, NE 26",
    "units": 2.1
-  },
-  {
-   "id": "401862844|tot|over",
-   "gid": "401862844",
-   "league": "cfb",
-   "kind": "tot",
-   "side": "over",
-   "label": "Over 46.5",
-   "game": "NAVY VS ARMY",
-   "kick": "2026-12-12T20:00Z",
-   "line": 46.5,
-   "mainLine": 36.5,
-   "price": 280,
-   "book": "FanDuel",
-   "win": 0.274,
-   "mwin": 0.2687,
-   "ev": 0.0412,
-   "mev": 0.0209,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
   },
   {
    "id": "401873116|sp|away",
