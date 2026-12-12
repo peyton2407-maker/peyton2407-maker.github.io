@@ -10,16 +10,16 @@
    "away": "NAVY",
    "date": "2026-12-12T20:00Z",
    "pick": "ARMY",
-   "pick_line": "ARMY +2.5",
+   "pick_line": "ARMY +3.0",
    "total_pick": "NO PLAY",
    "side_play": false,
    "our_margin": -1.56,
    "our_total": 37.5,
    "confidence": null,
    "total_play": false,
-   "spread": 2.5,
+   "spread": 3,
    "total": 37.5,
-   "lockedAt": "2026-12-12T14:01:21.292Z",
+   "lockedAt": "2026-12-12T14:16:26.480Z",
    "provisional": true
   },
   "401873109": {
@@ -2776,7 +2776,7 @@
    }
   ]
  },
- "updated": "2026-12-12T14:01:21.292Z",
+ "updated": "2026-12-12T14:16:26.480Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4330,6 +4330,22 @@
    "win": 0.702,
    "bookWin": 0.7163,
    "total": 42.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873113|sp|home",
+   "gid": "401873113",
+   "team": "WSH",
+   "side": "home",
+   "game": "HOU @ WSH",
+   "kick": "2026-12-13T18:00Z",
+   "from": 2.5,
+   "to": 8.5,
+   "book": "BetRivers",
+   "win": 0.7163,
+   "bookWin": 0.7163,
+   "total": 45.5,
    "result": null,
    "final": null
   },
