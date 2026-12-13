@@ -70,10 +70,10 @@
    "spread": -3,
    "total": 37.5,
    "lockedAt": "2026-12-13T16:31:31.589Z",
-   "close_spread": -3,
+   "close_spread": -3.5,
    "close_total": 37.5,
-   "closeAt": "2026-12-13T17:01:53.899Z",
-   "clv_side": 0,
+   "closeAt": "2026-12-13T17:41:02.042Z",
+   "clv_side": -0.5,
    "clv_total": 0
   },
   "401873111": {
@@ -269,7 +269,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T17:31:14.833Z",
+   "lockedAt": "2026-12-13T17:41:02.042Z",
    "provisional": true
   },
   "401873119": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -5.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T17:31:14.833Z",
+   "lockedAt": "2026-12-13T17:41:02.042Z",
    "provisional": true
   },
   "401873121": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T17:31:14.833Z",
+   "lockedAt": "2026-12-13T17:41:02.042Z",
    "provisional": true
   },
   "401873122": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T17:31:14.833Z",
+   "lockedAt": "2026-12-13T17:41:02.042Z",
    "provisional": true
   }
  },
@@ -3154,7 +3154,7 @@
    }
   ]
  },
- "updated": "2026-12-13T17:31:14.833Z",
+ "updated": "2026-12-13T17:41:02.042Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4107,7 +4107,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T17:31:14.833Z",
+      "at": "2026-12-13T17:41:02.042Z",
       "line": 16.5,
       "price": -129,
       "book": "BetRivers",
@@ -4141,11 +4141,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T17:31:14.833Z",
+      "at": "2026-12-13T17:41:02.042Z",
       "line": 46.5,
       "price": -122,
       "book": "BetRivers",
-      "fair": 0.4828,
+      "fair": 0.4825,
       "push": 0,
       "src": "books"
      }
@@ -4875,8 +4875,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.7019,
-   "bookWin": 0.7163,
+   "win": 0.6774,
+   "bookWin": 0.6774,
    "total": 37.5,
    "result": null,
    "final": null
@@ -9833,28 +9833,6 @@
    "ev": 0.0433,
    "mev": -0.0055,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873110|sp|home",
-   "gid": "401873110",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "CLE -10.5",
-   "game": "ATL @ CLE",
-   "kick": "2026-12-13T18:00Z",
-   "line": -10.5,
-   "mainLine": -3,
-   "price": 285,
-   "book": "FanDuel",
-   "win": 0.276,
-   "mwin": 0.2624,
-   "ev": 0.0627,
-   "mev": 0.0104,
-   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -16974,7 +16952,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:31:14.833Z",
+   "lockedAt": "2026-12-13T17:41:02.042Z",
    "provisional": true
   },
   {
@@ -16994,7 +16972,7 @@
    "chance": 0.6716,
    "ev": 0.0862,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:31:14.833Z",
+   "lockedAt": "2026-12-13T17:41:02.042Z",
    "provisional": true
   },
   {
@@ -17022,7 +17000,7 @@
    "mainLine": 78.5,
    "def": "SF is a tough defense here: it allows the 6th-fewest rush yds to RBs (71 a game; league average 93).",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:31:14.833Z",
+   "lockedAt": "2026-12-13T17:41:02.042Z",
    "provisional": true
   }
  ],
