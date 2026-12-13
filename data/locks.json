@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T20:31:24.872Z",
+   "lockedAt": "2026-12-13T21:01:59.519Z",
    "provisional": true
   }
  },
@@ -3205,7 +3205,7 @@
    }
   ]
  },
- "updated": "2026-12-13T20:31:24.872Z",
+ "updated": "2026-12-13T21:01:59.519Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4158,7 +4158,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T20:31:24.872Z",
+      "at": "2026-12-13T21:01:59.519Z",
       "line": 15.5,
       "price": -121,
       "book": "BetRivers",
@@ -4881,8 +4881,8 @@
    "win": 0.7296,
    "bookWin": 0.7163,
    "total": 41.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "IND 27, PHI 0"
   },
   {
    "id": "401873112|sp|home",
@@ -9824,9 +9824,9 @@
    "ev": 0.0408,
    "mev": -0.0058,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "IND 27, PHI 0",
+   "units": 2.7
   },
   {
    "id": "401873117|tot|under",
@@ -16375,7 +16375,10 @@
    "ours": 2.1,
    "market": 3,
    "label": "IND +3",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "HIT",
+   "units": 0.8333,
+   "final": "IND 27, PHI 0"
   },
   {
    "id": "401873113",
