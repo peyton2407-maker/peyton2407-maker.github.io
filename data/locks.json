@@ -146,10 +146,10 @@
    "total": 45.5,
    "lockedAt": "2026-12-13T16:31:31.589Z",
    "close_spread": 3,
-   "close_total": 45.5,
-   "closeAt": "2026-12-13T17:01:53.899Z",
+   "close_total": 44.5,
+   "closeAt": "2026-12-13T17:31:14.833Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": 1
   },
   "401873114": {
    "id": "401873114",
@@ -269,7 +269,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T17:17:02.570Z",
+   "lockedAt": "2026-12-13T17:31:14.833Z",
    "provisional": true
   },
   "401873119": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -5.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T17:17:02.570Z",
+   "lockedAt": "2026-12-13T17:31:14.833Z",
    "provisional": true
   },
   "401873121": {
@@ -328,15 +328,15 @@
    "date": "2026-12-13T21:25Z",
    "pick": "NYG",
    "pick_line": "NYG +9.5",
-   "total_pick": "UNDER 39.5",
+   "total_pick": "OVER 39.5",
    "side_play": false,
    "our_margin": 9.29,
-   "our_total": 38.8,
+   "our_total": 39.9,
    "confidence": null,
    "total_play": false,
    "spread": -9.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T17:17:02.570Z",
+   "lockedAt": "2026-12-13T17:31:14.833Z",
    "provisional": true
   },
   "401873122": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T17:17:02.570Z",
+   "lockedAt": "2026-12-13T17:31:14.833Z",
    "provisional": true
   }
  },
@@ -3154,7 +3154,7 @@
    }
   ]
  },
- "updated": "2026-12-13T17:17:02.570Z",
+ "updated": "2026-12-13T17:31:14.833Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4107,7 +4107,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T17:17:02.570Z",
+      "at": "2026-12-13T17:31:14.833Z",
       "line": 16.5,
       "price": -129,
       "book": "BetRivers",
@@ -4141,7 +4141,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T17:17:02.570Z",
+      "at": "2026-12-13T17:31:14.833Z",
       "line": 46.5,
       "price": -122,
       "book": "BetRivers",
@@ -4862,6 +4862,22 @@
    "win": 0.7296,
    "bookWin": 0.7163,
    "total": 45.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873110|sp|away",
+   "gid": "401873110",
+   "team": "ATL",
+   "side": "away",
+   "game": "ATL @ CLE",
+   "kick": "2026-12-13T18:00Z",
+   "from": 2.5,
+   "to": 8.5,
+   "book": "BetRivers",
+   "win": 0.7019,
+   "bookWin": 0.7163,
+   "total": 37.5,
    "result": null,
    "final": null
   },
@@ -9992,28 +10008,6 @@
    "mwin": 0.2716,
    "ev": 0.0445,
    "mev": -0.0025,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873123|tot|over",
-   "gid": "401873123",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "over",
-   "label": "Over 44.5",
-   "game": "PIT @ JAX",
-   "kick": "2026-12-15T01:15Z",
-   "line": 44.5,
-   "mainLine": 37.5,
-   "price": 230,
-   "book": "FanDuel",
-   "win": 0.3157,
-   "mwin": 0.302,
-   "ev": 0.0419,
-   "mev": -0.0033,
    "src": "proj",
    "result": null,
    "final": null,
@@ -16974,13 +16968,13 @@
    "book": "BetMGM",
    "chance": 0.5844,
    "books": 0.5262,
-   "ev": 0.0927,
+   "ev": 0.0925,
    "last": "4 of 8",
    "form": null,
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:17:02.570Z",
+   "lockedAt": "2026-12-13T17:31:14.833Z",
    "provisional": true
   },
   {
@@ -17000,7 +16994,7 @@
    "chance": 0.6716,
    "ev": 0.0862,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:17:02.570Z",
+   "lockedAt": "2026-12-13T17:31:14.833Z",
    "provisional": true
   },
   {
@@ -17028,7 +17022,7 @@
    "mainLine": 78.5,
    "def": "SF is a tough defense here: it allows the 6th-fewest rush yds to RBs (71 a game; league average 93).",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:17:02.570Z",
+   "lockedAt": "2026-12-13T17:31:14.833Z",
    "provisional": true
   }
  ],
