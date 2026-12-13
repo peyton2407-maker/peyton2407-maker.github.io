@@ -269,8 +269,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T19:31:36.491Z",
-   "provisional": true
+   "lockedAt": "2026-12-13T19:46:42.896Z"
   },
   "401873119": {
    "id": "401873119",
@@ -315,7 +314,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T19:31:36.491Z",
+   "lockedAt": "2026-12-13T19:46:42.896Z",
    "provisional": true
   },
   "401873121": {
@@ -330,13 +329,13 @@
    "pick_line": "NYG +9.5",
    "total_pick": "UNDER 39.5",
    "side_play": false,
-   "our_margin": 9.29,
+   "our_margin": 8.66,
    "our_total": 38.8,
    "confidence": null,
    "total_play": false,
    "spread": -9.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T19:31:36.491Z",
+   "lockedAt": "2026-12-13T19:46:42.896Z",
    "provisional": true
   },
   "401873122": {
@@ -357,7 +356,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T19:31:36.491Z",
+   "lockedAt": "2026-12-13T19:46:42.896Z",
    "provisional": true
   }
  },
@@ -2002,12 +2001,11 @@
     "ours": "LV -1.6 · total 41.7",
     "score": "LAC 20.1 – LV 21.6",
     "market": "LV -3.0 · total 43.5",
-    "lockedAt": "2026-12-13T19:31:36.526Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-13T19:46:42.919Z",
+    "locked": true,
     "kick": "2026-12-13T21:05Z",
     "big": false,
-    "savedAt": 1797190296526
+    "savedAt": 1797191202919
    }
   ],
   "cfb": [
@@ -3190,7 +3188,7 @@
    }
   ]
  },
- "updated": "2026-12-13T19:31:36.491Z",
+ "updated": "2026-12-13T19:46:42.896Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4143,7 +4141,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T19:31:36.491Z",
+      "at": "2026-12-13T19:46:42.896Z",
       "line": 15.5,
       "price": -118,
       "book": "BetRivers",
@@ -4927,7 +4925,7 @@
    "from": -7.5,
    "to": -1.5,
    "book": "FanDuel",
-   "win": 0.7724,
+   "win": 0.7695,
    "bookWin": 0.7724,
    "total": 39.5,
    "result": null,
@@ -9984,6 +9982,28 @@
    "mwin": 0.2687,
    "ev": 0.06,
    "mev": 0.021,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873121|sp|away",
+   "gid": "401873121",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "NYG +4.5",
+   "game": "NYG @ SEA",
+   "kick": "2026-12-13T21:25Z",
+   "line": 4.5,
+   "mainLine": 9.5,
+   "price": 196,
+   "book": "FanDuel",
+   "win": 0.3492,
+   "mwin": 0.3455,
+   "ev": 0.0336,
+   "mev": 0.0228,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -16403,6 +16423,22 @@
    "market": 2.5,
    "label": "CIN +2.5",
    "lockedAt": "2026-12-13T16:31:31.589Z"
+  },
+  {
+   "id": "401873118",
+   "league": "nfl",
+   "gid": "401873118",
+   "side": "away",
+   "team": "LAC",
+   "game": "LAC @ LV",
+   "kick": "2026-12-13T21:05Z",
+   "line": 2.5,
+   "price": 112,
+   "book": "bet365",
+   "ours": 1.6,
+   "market": 3,
+   "label": "LAC +2.5",
+   "lockedAt": "2026-12-13T19:46:42.896Z"
   }
  ],
  "q1": [
@@ -16744,8 +16780,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-13T09:16:42.574Z",
-   "provisional": true
+   "lockedAt": "2026-12-13T19:46:42.896Z"
   },
   {
    "id": "401873120",
@@ -16972,7 +17007,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T19:31:36.491Z",
+   "lockedAt": "2026-12-13T19:46:42.896Z",
    "provisional": true
   },
   {
@@ -17000,7 +17035,7 @@
    "mainLine": 78.5,
    "def": "SF is a tough defense here: it allows the 6th-fewest rush yds to RBs (71 a game; league average 93).",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T19:31:36.491Z",
+   "lockedAt": "2026-12-13T19:46:42.896Z",
    "provisional": true
   },
   {
@@ -17020,7 +17055,7 @@
    "chance": 0.6716,
    "ev": 0.0862,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T19:31:36.491Z",
+   "lockedAt": "2026-12-13T19:46:42.896Z",
    "provisional": true
   }
  ],
@@ -17674,8 +17709,7 @@
    "kick": "2026-12-13T21:05Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-13T09:16:42.574Z",
-   "provisional": true
+   "lockedAt": "2026-12-13T19:46:42.896Z"
   },
   {
    "key": "401873118|4890973",
@@ -17696,8 +17730,7 @@
    "kick": "2026-12-13T21:05Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-13T09:16:42.574Z",
-   "provisional": true
+   "lockedAt": "2026-12-13T19:46:42.896Z"
   },
   {
    "key": "401873120|4361741",
