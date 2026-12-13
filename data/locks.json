@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T22:01:19.818Z",
+   "lockedAt": "2026-12-13T22:16:45.945Z",
    "provisional": true
   }
  },
@@ -1958,9 +1958,9 @@
     "hitPct": 62,
     "why": "We project Evan Engram for 2.2 receptions against a line of 2.5. Our checked chance on the under is 62%; the books' own chance is 58%. At -158 (DraftKings) that is 1.1% better than the price. NYJ is middle of the pack here: 23rd of 32 in receptions allowed to TEs (5.4 a game; league average 5.1). The under hit in 5 of his last 8 games at this line.",
     "label": "Best of Sunday's 12 games",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Evan Engram: 1 receptions",
+    "resultWhy": "It hit. Evan Engram under 2.5 receptions cashed.",
     "units": 0.5,
     "prop": {
      "pid": "3051876",
@@ -1983,7 +1983,8 @@
     "close_line": 2.5,
     "closeAt": "2026-12-13T17:01:53.899Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "1.5 under 2.5"
    },
    {
     "key": "game:401873118",
@@ -2072,13 +2073,13 @@
     "game": "BUF @ GB",
     "kind": "Player prop",
     "line": "James Cook III under 1.5 receptions",
-    "hitPct": 64,
-    "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 64%; the books' own chance is 60%. At -158 (DraftKings) that is 4.2% better than the price. GB is middle of the pack here: 16th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3). The under hit in 4 of his last 8 games at this line.",
+    "hitPct": 63,
+    "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 63%; the books' own chance is 59%. At -158 (DraftKings) that is 2.7% better than the price. GB is middle of the pack here: 16th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3). The under hit in 4 of his last 8 games at this line.",
     "label": "Sunday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1.75,
+    "units": 1,
     "prop": {
      "pid": "4379399",
      "name": "James Cook III",
@@ -2088,16 +2089,16 @@
     },
     "price": -158,
     "book": "DraftKings",
-    "ev": 0.042,
+    "ev": 0.027,
     "ours": "BUF -2.3 · total 51.1",
     "score": "BUF 26.7 – GB 24.4",
     "market": "BUF -2.5 · total 51.5",
-    "lockedAt": "2026-12-13T22:01:19.850Z",
+    "lockedAt": "2026-12-13T22:16:45.971Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-14T01:20Z",
     "big": false,
-    "savedAt": 1797199279850
+    "savedAt": 1797200205971
    }
   ],
   "cfb": [
@@ -3280,7 +3281,7 @@
    }
   ]
  },
- "updated": "2026-12-13T22:01:19.818Z",
+ "updated": "2026-12-13T22:16:45.945Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4265,7 +4266,7 @@
       "line": 46.5,
       "name": "Dylan Sampson"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-12-13T17:46:10.833Z",
       "line": 46.5,
@@ -4274,7 +4275,9 @@
       "fair": 0.4825,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 45,
+     "final": "Dylan Sampson: 45 rush yds"
     }
    ],
    "result": null,
@@ -17051,9 +17054,9 @@
    "lockedAt": "2026-12-10T23:46:39.242Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "45 rush yds",
+   "units": 0.8696,
    "key": "pp|401873110|5081397|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873110",
@@ -17078,9 +17081,9 @@
    "lockedAt": "2026-12-13T16:31:31.589Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "5 rec yds",
+   "units": 0.8547,
    "key": "pp|401873115|3054850|rec_yds",
    "lane": "over|rec_yds",
    "gid": "401873115",
@@ -17105,9 +17108,9 @@
    "lockedAt": "2026-12-13T16:31:31.589Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "MISS",
+   "final": "75 rush yds",
+   "units": -1,
    "key": "pp|401873113|4426348|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873113",
@@ -18551,7 +18554,9 @@
       "line": 24.5,
       "name": "Nico Collins"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 83,
+     "final": "Nico Collins: 83 rec yds"
     },
     {
      "id": "401873117|pp|4871023|rec_yds|over",
@@ -18581,7 +18586,9 @@
       "line": 39.5,
       "name": "Carnell Tate"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 112,
+     "final": "Carnell Tate: 112 rec yds"
     },
     {
      "id": "401873110|pp|5083076|rec_yds|over",
@@ -18611,7 +18618,9 @@
       "line": 14.5,
       "name": "Harold Fannin Jr."
      },
-     "result": null
+     "result": "HIT",
+     "actual": 45,
+     "final": "Harold Fannin Jr.: 45 rec yds"
     },
     {
      "id": "401873116|pp|4567750|rec_yds|over",
@@ -18641,14 +18650,17 @@
       "line": 19.5,
       "name": "Emeka Egbuka"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 39,
+     "final": "Emeka Egbuka: 39 rec yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.81,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "paidDec": 1.8102
   }
  ]
 }
