@@ -229,7 +229,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "lockedAt": "2026-12-13T16:46:58.481Z",
    "provisional": true
   },
   "401873119": {
@@ -270,7 +270,7 @@
    "total_play": false,
    "spread": -5.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "lockedAt": "2026-12-13T16:46:58.481Z",
    "provisional": true
   },
   "401873121": {
@@ -281,17 +281,17 @@
    "home": "SEA",
    "away": "NYG",
    "date": "2026-12-13T21:25Z",
-   "pick": "NYG",
-   "pick_line": "NYG +8.5",
+   "pick": "SEA",
+   "pick_line": "SEA -8.5",
    "total_pick": "UNDER 39.5",
    "side_play": false,
-   "our_margin": 7.96,
+   "our_margin": 8.59,
    "our_total": 38.8,
    "confidence": null,
    "total_play": false,
    "spread": -8.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "lockedAt": "2026-12-13T16:46:58.481Z",
    "provisional": true
   },
   "401873122": {
@@ -312,7 +312,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "lockedAt": "2026-12-13T16:46:58.481Z",
    "provisional": true
   }
  },
@@ -3105,7 +3105,7 @@
    }
   ]
  },
- "updated": "2026-12-13T16:31:31.589Z",
+ "updated": "2026-12-13T16:46:58.481Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4058,7 +4058,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T16:31:31.589Z",
+      "at": "2026-12-13T16:46:58.481Z",
       "line": 16.5,
       "price": -127,
       "book": "BetRivers",
@@ -4092,11 +4092,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T16:31:31.589Z",
+      "at": "2026-12-13T16:46:58.481Z",
       "line": 46.5,
       "price": -115,
       "book": "BetRivers",
-      "fair": 0.4981,
+      "fair": 0.498,
       "push": 0,
       "src": "books"
      }
@@ -4746,7 +4746,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.767,
+   "win": 0.7669,
    "bookWin": 0.7524,
    "total": 43.5,
    "result": null,
@@ -4762,8 +4762,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7602,
-   "bookWin": 0.7527,
+   "win": 0.76,
+   "bookWin": 0.7522,
    "total": 49.5,
    "result": null,
    "final": null
@@ -4778,8 +4778,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7294,
-   "bookWin": 0.7161,
+   "win": 0.7296,
+   "bookWin": 0.7163,
    "total": 41.5,
    "result": null,
    "final": null
@@ -4810,8 +4810,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.7295,
-   "bookWin": 0.7161,
+   "win": 0.7296,
+   "bookWin": 0.7163,
    "total": 45.5,
    "result": null,
    "final": null
@@ -4842,8 +4842,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": "FanDuel",
-   "win": 0.7371,
-   "bookWin": 0.7161,
+   "win": 0.7372,
+   "bookWin": 0.7163,
    "total": 43.5,
    "result": null,
    "final": null
@@ -4858,8 +4858,8 @@
    "from": -8.5,
    "to": -2.5,
    "book": null,
-   "win": 0.7391,
-   "bookWin": 0.7432,
+   "win": 0.7432,
+   "bookWin": 0.7433,
    "total": 39.5,
    "result": null,
    "final": null
@@ -4874,8 +4874,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7527,
-   "bookWin": 0.7527,
+   "win": 0.7524,
+   "bookWin": 0.7522,
    "total": 51.5,
    "result": null,
    "final": null
@@ -9679,28 +9679,6 @@
    "units": null
   },
   {
-   "id": "401873110|sp|away",
-   "gid": "401873110",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "ATL -1.5",
-   "game": "ATL @ CLE",
-   "kick": "2026-12-13T18:00Z",
-   "line": -1.5,
-   "mainLine": 3,
-   "price": 175,
-   "book": "ESPN BET",
-   "win": 0.3791,
-   "mwin": 0.364,
-   "ev": 0.0426,
-   "mev": 0.0009,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873111|sp|away",
    "gid": "401873111",
    "league": "nfl",
@@ -9713,9 +9691,9 @@
    "mainLine": -16.5,
    "price": 300,
    "book": "BetRivers",
-   "win": 0.2585,
+   "win": 0.2552,
    "mwin": 0.2621,
-   "ev": 0.0583,
+   "ev": 0.0449,
    "mev": 0.0728,
    "src": "mkt",
    "result": null,
@@ -9823,9 +9801,9 @@
    "mainLine": 16.5,
    "price": 250,
    "book": "BetMGM",
-   "win": 0.2955,
+   "win": 0.2995,
    "mwin": 0.2912,
-   "ev": 0.044,
+   "ev": 0.0583,
    "mev": 0.0291,
    "src": "mkt",
    "result": null,
@@ -9849,6 +9827,28 @@
    "mwin": 0.2475,
    "ev": 0.0403,
    "mev": -0.0099,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873110|sp|home",
+   "gid": "401873110",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "CLE -8.5",
+   "game": "ATL @ CLE",
+   "kick": "2026-12-13T18:00Z",
+   "line": -8.5,
+   "mainLine": -3,
+   "price": 230,
+   "book": "FanDuel",
+   "win": 0.316,
+   "mwin": 0.3016,
+   "ev": 0.0429,
+   "mev": -0.0046,
    "src": "proj",
    "result": null,
    "final": null,
@@ -9889,9 +9889,9 @@
    "mainLine": 8.5,
    "price": 196,
    "book": "FanDuel",
-   "win": 0.3532,
+   "win": 0.3486,
    "mwin": 0.3485,
-   "ev": 0.0456,
+   "ev": 0.0319,
    "mev": 0.0316,
    "src": "mkt",
    "result": null,
@@ -16903,7 +16903,7 @@
    "mainLine": 43.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "lockedAt": "2026-12-13T16:46:58.481Z",
    "provisional": true
   },
   {
@@ -16931,7 +16931,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "lockedAt": "2026-12-13T16:46:58.481Z",
    "provisional": true
   },
   {
@@ -16951,7 +16951,7 @@
    "chance": 0.6716,
    "ev": 0.0862,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "lockedAt": "2026-12-13T16:46:58.481Z",
    "provisional": true
   }
  ],
