@@ -2806,7 +2806,7 @@
    }
   ]
  },
- "updated": "2026-12-13T01:31:59.926Z",
+ "updated": "2026-12-13T02:01:24.686Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9353,6 +9353,28 @@
    "ev": 0.0309,
    "mev": -0.0101,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873111|sp|away",
+   "gid": "401873111",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "CHI -25",
+   "game": "CHI @ MIA",
+   "kick": "2026-12-13T18:00Z",
+   "line": -25,
+   "mainLine": -16.5,
+   "price": 295,
+   "book": "BetRivers",
+   "win": 0.2552,
+   "mwin": 0.2621,
+   "ev": 0.0321,
+   "mev": 0.0597,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
