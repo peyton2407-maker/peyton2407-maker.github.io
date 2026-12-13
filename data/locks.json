@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -3,
    "total": 36.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873111": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": 16.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873112": {
@@ -111,7 +111,7 @@
    "total_play": false,
    "spread": 3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873113": {
@@ -132,7 +132,7 @@
    "total_play": false,
    "spread": 3,
    "total": 45.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873114": {
@@ -144,16 +144,16 @@
    "away": "IND",
    "date": "2026-12-13T18:00Z",
    "pick": "IND",
-   "pick_line": "IND +3.0",
+   "pick_line": "IND +2.5",
    "total_pick": "UNDER 42.5",
    "side_play": false,
-   "our_margin": 2.07,
+   "our_margin": 1.72,
    "our_total": 41.2,
    "confidence": null,
    "total_play": false,
-   "spread": -3,
+   "spread": -2.5,
    "total": 42.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873115": {
@@ -174,7 +174,7 @@
    "total_play": false,
    "spread": -5.5,
    "total": 45.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873116": {
@@ -195,7 +195,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 43.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873117": {
@@ -216,7 +216,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   "401873119": {
@@ -237,7 +237,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 48.5,
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   }
  },
@@ -1843,12 +1843,12 @@
     "ours": "BAL -0.9 · total 42.8",
     "score": "TB 20.9 – BAL 21.8",
     "market": "BAL -2.5 · total 43.5",
-    "lockedAt": "2026-12-13T06:16:31.624Z",
+    "lockedAt": "2026-12-13T07:02:01.727Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-13T18:00Z",
     "big": true,
-    "savedAt": 1797142591624
+    "savedAt": 1797145321727
    }
   ],
   "cfb": [
@@ -3031,7 +3031,7 @@
    }
   ]
  },
- "updated": "2026-12-13T06:16:31.563Z",
+ "updated": "2026-12-13T07:02:01.667Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4304,7 +4304,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-13T06:16:31.563Z"
+   "lockedAt": "2026-12-13T07:02:01.667Z"
   }
  ],
  "teaserLegs": [
@@ -4685,9 +4685,9 @@
    "kick": "2026-12-13T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "BetMGM",
-   "win": 0.7296,
-   "bookWin": 0.7163,
+   "book": null,
+   "win": 0.76,
+   "bookWin": 0.7524,
    "total": 42.5,
    "result": null,
    "final": null
@@ -9610,28 +9610,6 @@
    "ev": 0.0603,
    "mev": 0.0297,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873114|sp|away",
-   "gid": "401873114",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "IND -4",
-   "game": "IND @ PHI",
-   "kick": "2026-12-13T18:00Z",
-   "line": -4,
-   "mainLine": 3,
-   "price": 245,
-   "book": "ESPN BET",
-   "win": 0.2948,
-   "mwin": 0.2818,
-   "ev": 0.0408,
-   "mev": -0.0045,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -16293,11 +16271,11 @@
    "week": 14,
    "game": "IND @ PHI",
    "kick": "2026-12-13T18:00Z",
-   "spread": -3,
+   "spread": -2.5,
    "total": 42.5,
    "side": "home",
    "team": "PHI",
-   "sideP": 0.5503,
+   "sideP": 0.542,
    "ou": "under",
    "ouLine": 9.5,
    "ouP": 0.5579,
@@ -16305,7 +16283,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-13T06:01:27.940Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   {
@@ -16473,7 +16451,7 @@
    "mainLine": 5.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   {
@@ -16493,7 +16471,7 @@
    "chance": 0.5963,
    "ev": 0.1194,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   {
@@ -16521,7 +16499,7 @@
    "mainLine": 11.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   {
@@ -16549,7 +16527,7 @@
    "mainLine": 7.5,
    "def": "DEN is a soft defense here: it allows the 4th-most rec yds to RBs (40 a game; league average 32).",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   {
@@ -16577,7 +16555,7 @@
    "mainLine": 91.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   },
   {
@@ -16605,7 +16583,7 @@
    "mainLine": 3.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T06:16:31.563Z",
+   "lockedAt": "2026-12-13T07:02:01.667Z",
    "provisional": true
   }
  ],
@@ -17715,9 +17693,9 @@
    "sgpCut": null,
    "american": -119,
    "dec": 1.8384,
-   "chance": 0.7219,
+   "chance": 0.7216,
    "breakEven": 0.544,
-   "ev": 0.3271,
+   "ev": 0.3265,
    "firstKick": "2026-12-13T18:00:00.000Z",
    "legs": [
     {
@@ -17790,16 +17768,16 @@
      "kick": "2026-12-13T18:00Z",
      "price": -499,
      "line": 14.5,
-     "win": 0.8754,
-     "bookWin": 0.8776,
-     "mean": 39.6,
+     "win": 0.8751,
+     "bookWin": 0.8772,
+     "mean": 39.7,
      "hist": {
       "hits": 7,
       "n": 8
      },
      "def": "IND is middle of the pack here: 22nd of 32 in rec yds allowed to WRs (154 a game; league average 148).",
      "alt": true,
-     "value": 0.0509,
+     "value": 0.0504,
      "cat": "prop",
      "prop": {
       "pid": "4870795",
@@ -17845,7 +17823,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-13T06:16:31.563Z"
+   "lockedAt": "2026-12-13T07:02:01.667Z"
   }
  ]
 }
