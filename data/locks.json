@@ -269,7 +269,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T18:01:28.629Z",
+   "lockedAt": "2026-12-13T18:16:55.701Z",
    "provisional": true
   },
   "401873119": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T18:01:28.629Z",
+   "lockedAt": "2026-12-13T18:16:55.701Z",
    "provisional": true
   },
   "401873121": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T18:01:28.629Z",
+   "lockedAt": "2026-12-13T18:16:55.701Z",
    "provisional": true
   },
   "401873122": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T18:01:28.629Z",
+   "lockedAt": "2026-12-13T18:16:55.701Z",
    "provisional": true
   }
  },
@@ -1981,33 +1981,33 @@
     "id": "401873118",
     "game": "LAC @ LV",
     "kind": "Player prop",
-    "line": "Ashton Jeanty under 43.5 rush yds",
+    "line": "Ladd McConkey under 4.5 receptions",
     "hitPct": 56,
-    "why": "We project Ashton Jeanty for 43 rush yds against a line of 43.5. Our checked chance on the under is 56%; the books' own chance is 50%. At -112 (DraftKings) that is 6.2% better than the price. LAC is middle of the pack here: 21st of 32 in rush yds allowed to RBs (103 a game; league average 93). The under hit in 7 of his last 8 games at this line.",
+    "why": "We project Ladd McConkey for 4.0 receptions against a line of 4.5. Our checked chance on the under is 56%; the books' own chance is 52%. At -115 (BetMGM) that is 5.3% better than the price. LV is middle of the pack here: 9th of 32 in receptions allowed to WRs (10 a game; league average 11). The under hit in 3 of his last 5 games at this line.",
     "label": "Sunday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1.75,
+    "units": 1.5,
     "prop": {
-     "pid": "4890973",
-     "name": "Ashton Jeanty",
-     "stat": "rush_yds",
+     "pid": "4612826",
+     "name": "Ladd McConkey",
+     "stat": "rec",
      "side": "under",
-     "line": 43.5
+     "line": 4.5
     },
-    "price": -112,
-    "book": "DraftKings",
-    "ev": 0.062,
+    "price": -115,
+    "book": "BetMGM",
+    "ev": 0.053,
     "ours": "LV -1.6 · total 41.7",
     "score": "LAC 20.1 – LV 21.6",
     "market": "LV -3.0 · total 43.5",
-    "lockedAt": "2026-12-13T18:01:28.662Z",
+    "lockedAt": "2026-12-13T18:16:55.727Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-13T21:05Z",
     "big": false,
-    "savedAt": 1797184888662
+    "savedAt": 1797185815727
    }
   ],
   "cfb": [
@@ -3190,7 +3190,7 @@
    }
   ]
  },
- "updated": "2026-12-13T18:01:28.629Z",
+ "updated": "2026-12-13T18:16:55.701Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4143,11 +4143,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T18:01:28.629Z",
-      "line": 16.5,
-      "price": -129,
+      "at": "2026-12-13T18:16:55.701Z",
+      "line": 15.5,
+      "price": -115,
       "book": "BetRivers",
-      "fair": 0.5,
+      "fair": null,
       "push": 0,
       "src": "books"
      }
@@ -16957,42 +16957,22 @@
    "pid": "4433970",
    "stat": "rush_yds",
    "side": "under",
-   "line": 14.5,
-   "label": "J.J. McCarthy under 14.5 rush yds",
+   "line": 15.5,
+   "label": "J.J. McCarthy under 15.5 rush yds",
    "game": "NYG @ SEA",
    "opp": "SEA",
    "kick": "2026-12-13T21:25Z",
    "price": -115,
-   "book": "BetMGM",
-   "chance": 0.5844,
-   "books": 0.5262,
-   "ev": 0.0925,
+   "book": "BetRivers",
+   "chance": 0.6087,
+   "books": 0.5505,
+   "ev": 0.1379,
    "last": "4 of 8",
    "form": null,
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T18:01:28.629Z",
-   "provisional": true
-  },
-  {
-   "result": null,
-   "final": null,
-   "units": null,
-   "key": "td|401873120|3117251",
-   "lane": "td",
-   "gid": "401873120",
-   "tp": "3117251",
-   "opp": "LAR",
-   "label": "Christian McCaffrey anytime touchdown",
-   "game": "LAR @ SF",
-   "kick": "2026-12-13T21:25Z",
-   "price": -162,
-   "book": "BetRivers",
-   "chance": 0.6716,
-   "ev": 0.0862,
-   "day": "2026-12-13",
-   "lockedAt": "2026-12-13T18:01:28.629Z",
+   "lockedAt": "2026-12-13T18:16:55.701Z",
    "provisional": true
   },
   {
@@ -17012,15 +16992,35 @@
    "kick": "2026-12-13T21:25Z",
    "price": 100,
    "book": "Fanatics",
-   "chance": 0.5416,
-   "books": 0.4817,
-   "ev": 0.0832,
+   "chance": 0.5485,
+   "books": 0.4887,
+   "ev": 0.0969,
    "last": "4 of 8",
    "form": null,
    "mainLine": 78.5,
    "def": "SF is a tough defense here: it allows the 6th-fewest rush yds to RBs (71 a game; league average 93).",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T18:01:28.629Z",
+   "lockedAt": "2026-12-13T18:16:55.701Z",
+   "provisional": true
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "td|401873120|3117251",
+   "lane": "td",
+   "gid": "401873120",
+   "tp": "3117251",
+   "opp": "LAR",
+   "label": "Christian McCaffrey anytime touchdown",
+   "game": "LAR @ SF",
+   "kick": "2026-12-13T21:25Z",
+   "price": -162,
+   "book": "BetRivers",
+   "chance": 0.6716,
+   "ev": 0.0862,
+   "day": "2026-12-13",
+   "lockedAt": "2026-12-13T18:16:55.701Z",
    "provisional": true
   }
  ],
