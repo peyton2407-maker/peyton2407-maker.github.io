@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T21:01:59.519Z",
+   "lockedAt": "2026-12-13T21:16:43.466Z",
    "provisional": true
   }
  },
@@ -2023,6 +2023,41 @@
     "closeAt": "2026-12-13T20:16:39.272Z",
     "close_src": "board",
     "clv": 0
+   },
+   {
+    "key": "game:401873120",
+    "week": 14,
+    "day": "2026-12-13",
+    "league": "nfl",
+    "id": "401873120",
+    "game": "LAR @ SF",
+    "kind": "Player prop",
+    "line": "Konata Mumpfield under 3.5 receptions",
+    "hitPct": 53,
+    "why": "We project Konata Mumpfield for 3.5 receptions against a line of 3.5. Our checked chance on the under is 53%; the books' own chance is 49%. At -102 (DraftKings) that is 4.6% better than the price. SF is middle of the pack here: 24th of 32 in receptions allowed to WRs (12 a game; league average 11). The under hit in 6 of his last 7 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.25,
+    "prop": {
+     "pid": "4710855",
+     "name": "Konata Mumpfield",
+     "stat": "rec",
+     "side": "under",
+     "line": 3.5
+    },
+    "price": -102,
+    "book": "DraftKings",
+    "ev": 0.046,
+    "ours": "SF -4.7 · total 48.0",
+    "score": "LAR 21.7 – SF 26.3",
+    "market": "SF -4.5 · total 46.5",
+    "lockedAt": "2026-12-13T21:16:43.496Z",
+    "locked": true,
+    "kick": "2026-12-13T21:25Z",
+    "big": false,
+    "savedAt": 1797196603496
    }
   ],
   "cfb": [
@@ -3205,7 +3240,7 @@
    }
   ]
  },
- "updated": "2026-12-13T21:01:59.519Z",
+ "updated": "2026-12-13T21:16:43.466Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4158,7 +4193,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T21:01:59.519Z",
+      "at": "2026-12-13T21:16:43.466Z",
       "line": 15.5,
       "price": -121,
       "book": "BetRivers",
@@ -4488,8 +4523,8 @@
      "win": 0.7609,
      "bookWin": 0.7517,
      "total": 53.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "TEN 24, DET 31"
     }
    ],
    "result": null,
@@ -4865,8 +4900,8 @@
    "win": 0.76,
    "bookWin": 0.7522,
    "total": 49.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "KC 20, CIN 30"
   },
   {
    "id": "401873114|sp|away",
@@ -4913,8 +4948,8 @@
    "win": 0.7296,
    "bookWin": 0.7163,
    "total": 45.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "HOU 19, WSH 22"
   },
   {
    "id": "401873118|sp|away",
@@ -9780,9 +9815,9 @@
    "ev": 0.0449,
    "mev": 0.0728,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CHI 29, MIA 23",
+   "units": -1
   },
   {
    "id": "401873111|tot|under",
@@ -9802,9 +9837,9 @@
    "ev": 0.0335,
    "mev": -0.0005,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CHI 29, MIA 23",
+   "units": -1
   },
   {
    "id": "401873114|sp|away",
@@ -9846,9 +9881,9 @@
    "ev": 0.035,
    "mev": 0.0184,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "TEN 24, DET 31",
+   "units": -1
   },
   {
    "id": "401873113|sp|home",
@@ -9868,9 +9903,9 @@
    "ev": 0.0433,
    "mev": -0.0055,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "HOU 19, WSH 22",
+   "units": -1
   },
   {
    "id": "401873116|tot|under",
@@ -9912,9 +9947,9 @@
    "ev": 0.0329,
    "mev": -0.0016,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "ATL 13, CLE 27",
+   "units": -1
   },
   {
    "id": "401873119|sp|home",
@@ -9934,9 +9969,9 @@
    "ev": 0.0327,
    "mev": 0.0022,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "KC 20, CIN 30",
+   "units": 3
   },
   {
    "id": "401873115|sp|home",
@@ -9956,9 +9991,9 @@
    "ev": 0.0317,
    "mev": 0.0046,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "NO 35, CAR 52",
+   "units": 2.9
   },
   {
    "id": "401873118|sp|away",
@@ -16311,7 +16346,10 @@
    "ours": 2.8,
    "market": 3,
    "label": "ATL +3.5",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "ATL 13, CLE 27"
   },
   {
    "id": "401873117",
@@ -16327,7 +16365,10 @@
    "ours": -10.9,
    "market": -9.5,
    "label": "DET -9.5",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "TEN 24, DET 31"
   },
   {
    "id": "401873111",
@@ -16343,7 +16384,10 @@
    "ours": 16,
    "market": 16.5,
    "label": "MIA +17",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "HIT",
+   "units": 0.9259,
+   "final": "CHI 29, MIA 23"
   },
   {
    "id": "401873112",
@@ -16394,7 +16438,10 @@
    "ours": 2.4,
    "market": 3,
    "label": "WSH +3",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "HIT",
+   "units": 0.9346,
+   "final": "HOU 19, WSH 22"
   },
   {
    "id": "401873115",
@@ -16410,7 +16457,10 @@
    "ours": -5.9,
    "market": -5.5,
    "label": "CAR -5.5",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "HIT",
+   "units": 0.9259,
+   "final": "NO 35, CAR 52"
   },
   {
    "id": "401873116",
@@ -16442,7 +16492,10 @@
    "ours": 1.9,
    "market": 2.5,
    "label": "CIN +2.5",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "HIT",
+   "units": 0.9709,
+   "final": "KC 20, CIN 30"
   },
   {
    "id": "401873118",
