@@ -64,12 +64,12 @@
    "total_pick": "UNDER 36.5",
    "side_play": false,
    "our_margin": 2.8,
-   "our_total": 34.1,
+   "our_total": 35.2,
    "confidence": null,
    "total_play": false,
    "spread": -3,
    "total": 36.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873111": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": 16.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873112": {
@@ -111,7 +111,7 @@
    "total_play": false,
    "spread": 3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873113": {
@@ -132,7 +132,7 @@
    "total_play": false,
    "spread": 3,
    "total": 45.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873114": {
@@ -153,7 +153,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 42.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873115": {
@@ -169,12 +169,12 @@
    "total_pick": "UNDER 45.5",
    "side_play": false,
    "our_margin": 5.91,
-   "our_total": 45.1,
+   "our_total": 44,
    "confidence": null,
    "total_play": false,
    "spread": -5.5,
    "total": 45.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873116": {
@@ -195,7 +195,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 43.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873117": {
@@ -216,7 +216,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   "401873119": {
@@ -229,15 +229,15 @@
    "date": "2026-12-13T18:00Z",
    "pick": "CIN",
    "pick_line": "CIN +2.5",
-   "total_pick": "OVER 48.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
    "our_margin": -1.87,
-   "our_total": 49.6,
+   "our_total": 48.5,
    "confidence": null,
    "total_play": false,
    "spread": 2.5,
    "total": 48.5,
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   }
  },
@@ -1843,12 +1843,12 @@
     "ours": "BAL -0.9 · total 42.8",
     "score": "TB 20.9 – BAL 21.8",
     "market": "BAL -2.5 · total 43.5",
-    "lockedAt": "2026-12-13T08:16:15.729Z",
+    "lockedAt": "2026-12-13T08:31:18.896Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-13T18:00Z",
     "big": true,
-    "savedAt": 1797149775729
+    "savedAt": 1797150678896
    }
   ],
   "cfb": [
@@ -3031,7 +3031,7 @@
    }
   ]
  },
- "updated": "2026-12-13T08:16:15.672Z",
+ "updated": "2026-12-13T08:31:18.847Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4304,7 +4304,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-13T08:16:15.672Z"
+   "lockedAt": "2026-12-13T08:31:18.847Z"
   }
  ],
  "teaserLegs": [
@@ -9698,28 +9698,6 @@
    "ev": 0.0317,
    "mev": 0.0163,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873110|tot|under",
-   "gid": "401873110",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 29.5",
-   "game": "ATL @ CLE",
-   "kick": "2026-12-13T18:00Z",
-   "line": 29.5,
-   "mainLine": 36.5,
-   "price": 230,
-   "book": "ESPN BET",
-   "win": 0.3128,
-   "mwin": 0.2985,
-   "ev": 0.0322,
-   "mev": -0.0151,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -16465,15 +16443,15 @@
    "kick": "2026-12-13T18:00Z",
    "price": -118,
    "book": "BetRivers",
-   "chance": 0.6073,
-   "books": 0.5888,
-   "ev": 0.122,
+   "chance": 0.6077,
+   "books": 0.5894,
+   "ev": 0.1228,
    "last": "6 of 8",
    "form": 0.7548,
    "mainLine": 5.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   {
@@ -16493,7 +16471,7 @@
    "chance": 0.5963,
    "ev": 0.1194,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   {
@@ -16521,7 +16499,7 @@
    "mainLine": 11.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   {
@@ -16541,15 +16519,15 @@
    "kick": "2026-12-13T18:00Z",
    "price": -105,
    "book": "ESPN BET",
-   "chance": 0.5479,
+   "chance": 0.5476,
    "books": 0.4917,
-   "ev": 0.0696,
+   "ev": 0.0691,
    "last": "6 of 8",
    "form": null,
    "mainLine": 91.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   {
@@ -16577,7 +16555,7 @@
    "mainLine": 3.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   },
   {
@@ -16605,7 +16583,7 @@
    "mainLine": 1.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T08:16:15.672Z",
+   "lockedAt": "2026-12-13T08:31:18.847Z",
    "provisional": true
   }
  ],
@@ -17715,9 +17693,9 @@
    "sgpCut": null,
    "american": -121,
    "dec": 1.8266,
-   "chance": 0.7232,
+   "chance": 0.7206,
    "breakEven": 0.5475,
-   "ev": 0.321,
+   "ev": 0.3162,
    "firstKick": "2026-12-13T18:00:00.000Z",
    "legs": [
     {
@@ -17730,16 +17708,16 @@
      "kick": "2026-12-13T18:00Z",
      "price": -450,
      "line": 4.5,
-     "win": 0.8956,
-     "bookWin": 0.8865,
-     "mean": 26.7,
+     "win": 0.8944,
+     "bookWin": 0.8883,
+     "mean": 26.5,
      "hist": {
       "hits": 6,
       "n": 8
      },
      "def": "CIN is middle of the pack here: 9th of 32 in rec yds allowed to WRs (138 a game; league average 148).",
      "alt": true,
-     "value": 0.0946,
+     "value": 0.0932,
      "cat": "prop",
      "prop": {
       "pid": "4683062",
@@ -17790,16 +17768,16 @@
      "kick": "2026-12-13T18:00Z",
      "price": -750,
      "line": 14.5,
-     "win": 0.9279,
-     "bookWin": 0.9316,
-     "mean": 41.9,
+     "win": 0.9258,
+     "bookWin": 0.9291,
+     "mean": 42.4,
      "hist": {
       "hits": 6,
       "n": 8
      },
      "def": "ATL is middle of the pack here: 18th of 32 in rec yds allowed to TEs (53 a game; league average 53).",
      "alt": true,
-     "value": 0.0517,
+     "value": 0.0492,
      "cat": "prop",
      "prop": {
       "pid": "5083076",
@@ -17845,7 +17823,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-13T08:16:15.672Z"
+   "lockedAt": "2026-12-13T08:31:18.847Z"
   }
  ]
 }
