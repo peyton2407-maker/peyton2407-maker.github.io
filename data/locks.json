@@ -269,7 +269,12 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T19:46:42.896Z"
+   "lockedAt": "2026-12-13T19:46:42.896Z",
+   "close_spread": -3,
+   "close_total": 43.5,
+   "closeAt": "2026-12-13T20:16:39.272Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873119": {
    "id": "401873119",
@@ -354,7 +359,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T20:01:43.915Z",
+   "lockedAt": "2026-12-13T20:16:39.272Z",
    "provisional": true
   }
  },
@@ -2003,7 +2008,11 @@
     "locked": true,
     "kick": "2026-12-13T21:05Z",
     "big": false,
-    "savedAt": 1797191202919
+    "savedAt": 1797191202919,
+    "close_line": 4.5,
+    "closeAt": "2026-12-13T20:16:39.272Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3186,7 +3195,7 @@
    }
   ]
  },
- "updated": "2026-12-13T20:01:43.915Z",
+ "updated": "2026-12-13T20:16:39.272Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4139,9 +4148,9 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T20:01:43.915Z",
+      "at": "2026-12-13T20:16:39.272Z",
       "line": 15.5,
-      "price": -118,
+      "price": -121,
       "book": "BetRivers",
       "fair": null,
       "push": 0,
@@ -4923,7 +4932,7 @@
    "from": -7.5,
    "to": -1.5,
    "book": "FanDuel",
-   "win": 0.7695,
+   "win": 0.7724,
    "bookWin": 0.7724,
    "total": 39.5,
    "result": null,
@@ -9954,11 +9963,11 @@
    "mainLine": 3,
    "price": 275,
    "book": "ESPN BET",
-   "win": 0.2805,
-   "mwin": 0.2592,
-   "ev": 0.0758,
-   "mev": -0.005,
-   "src": "proj",
+   "win": 0.2838,
+   "mwin": 0.2624,
+   "ev": 0.0881,
+   "mev": 0.0073,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -9976,10 +9985,10 @@
    "mainLine": 43.5,
    "price": 280,
    "book": "ESPN BET",
-   "win": 0.2789,
-   "mwin": 0.2687,
-   "ev": 0.06,
-   "mev": 0.021,
+   "win": 0.2764,
+   "mwin": 0.2661,
+   "ev": 0.0503,
+   "mev": 0.0114,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -9998,10 +10007,10 @@
    "mainLine": 9.5,
    "price": 196,
    "book": "FanDuel",
-   "win": 0.3492,
-   "mwin": 0.3455,
-   "ev": 0.0336,
-   "mev": 0.0228,
+   "win": 0.3486,
+   "mwin": 0.3485,
+   "ev": 0.0319,
+   "mev": 0.0316,
    "src": "mkt",
    "result": null,
    "final": null,
