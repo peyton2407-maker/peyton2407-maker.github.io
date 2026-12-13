@@ -269,7 +269,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T18:42:14.948Z",
+   "lockedAt": "2026-12-13T18:46:23.436Z",
    "provisional": true
   },
   "401873119": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T18:42:14.948Z",
+   "lockedAt": "2026-12-13T18:46:23.436Z",
    "provisional": true
   },
   "401873121": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T18:42:14.948Z",
+   "lockedAt": "2026-12-13T18:46:23.436Z",
    "provisional": true
   },
   "401873122": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T18:42:14.948Z",
+   "lockedAt": "2026-12-13T18:46:23.436Z",
    "provisional": true
   }
  },
@@ -2002,12 +2002,12 @@
     "ours": "LV -1.6 · total 41.7",
     "score": "LAC 20.1 – LV 21.6",
     "market": "LV -3.0 · total 43.5",
-    "lockedAt": "2026-12-13T18:42:14.984Z",
+    "lockedAt": "2026-12-13T18:46:23.468Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-13T21:05Z",
     "big": false,
-    "savedAt": 1797187334984
+    "savedAt": 1797187583468
    }
   ],
   "cfb": [
@@ -3190,7 +3190,7 @@
    }
   ]
  },
- "updated": "2026-12-13T18:42:14.948Z",
+ "updated": "2026-12-13T18:46:23.436Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4143,7 +4143,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T18:42:14.948Z",
+      "at": "2026-12-13T18:46:23.436Z",
       "line": 15.5,
       "price": -115,
       "book": "BetRivers",
@@ -9951,39 +9951,39 @@
    "league": "nfl",
    "kind": "sp",
    "side": "away",
-   "label": "LAC -4.5",
+   "label": "LAC -4",
    "game": "LAC @ LV",
    "kick": "2026-12-13T21:05Z",
-   "line": -4.5,
+   "line": -4,
    "mainLine": 3,
-   "price": 300,
+   "price": 275,
    "book": "ESPN BET",
-   "win": 0.2764,
-   "mwin": 0.255,
-   "ev": 0.1055,
-   "mev": 0.0201,
-   "src": "mkt",
+   "win": 0.2805,
+   "mwin": 0.2592,
+   "ev": 0.0758,
+   "mev": -0.005,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
   },
   {
-   "id": "401873121|sp|away",
-   "gid": "401873121",
+   "id": "401873118|tot|under",
+   "gid": "401873118",
    "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "NYG +4.5",
-   "game": "NYG @ SEA",
-   "kick": "2026-12-13T21:25Z",
-   "line": 4.5,
-   "mainLine": 8.5,
-   "price": 196,
-   "book": "FanDuel",
-   "win": 0.3486,
-   "mwin": 0.3485,
-   "ev": 0.0319,
-   "mev": 0.0316,
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 35.5",
+   "game": "LAC @ LV",
+   "kick": "2026-12-13T21:05Z",
+   "line": 35.5,
+   "mainLine": 43.5,
+   "price": 280,
+   "book": "ESPN BET",
+   "win": 0.2789,
+   "mwin": 0.2687,
+   "ev": 0.06,
+   "mev": 0.021,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -9995,18 +9995,18 @@
    "league": "nfl",
    "kind": "sp",
    "side": "away",
-   "label": "PIT -1",
+   "label": "PIT +3",
    "game": "PIT @ JAX",
    "kick": "2026-12-15T01:15Z",
-   "line": -1,
+   "line": 3,
    "mainLine": 6.5,
-   "price": 260,
-   "book": "BetMGM",
-   "win": 0.2845,
-   "mwin": 0.2716,
-   "ev": 0.0445,
-   "mev": -0.0025,
-   "src": "proj",
+   "price": 180,
+   "book": "ESPN BET",
+   "win": 0.3484,
+   "mwin": 0.3341,
+   "ev": 0.0562,
+   "mev": 0.0152,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -16581,9 +16581,9 @@
    "ouLine": 9.5,
    "ouP": 0.5106,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "MISS",
+   "final": "TEN 0, DET 7",
    "lockedAt": "2026-12-13T16:31:31.589Z"
   },
   {
@@ -16601,9 +16601,9 @@
    "ouLine": 9.5,
    "ouP": 0.5763,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "MISS",
+   "final": "CHI 10, MIA 3",
    "lockedAt": "2026-12-13T16:31:31.589Z"
   },
   {
@@ -16621,9 +16621,9 @@
    "ouLine": 9.5,
    "ouP": 0.5517,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "MISS",
+   "final": "DEN 7, NYJ 3",
    "lockedAt": "2026-12-13T16:31:31.589Z"
   },
   {
@@ -16701,9 +16701,9 @@
    "ouLine": 9.5,
    "ouP": 0.5517,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "HIT",
+   "final": "TB 0, BAL 9",
    "lockedAt": "2026-12-13T16:31:31.589Z"
   },
   {
@@ -16972,7 +16972,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T18:42:14.948Z",
+   "lockedAt": "2026-12-13T18:46:23.436Z",
    "provisional": true
   },
   {
@@ -17000,7 +17000,7 @@
    "mainLine": 78.5,
    "def": "SF is a tough defense here: it allows the 6th-fewest rush yds to RBs (71 a game; league average 93).",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T18:42:14.948Z",
+   "lockedAt": "2026-12-13T18:46:23.436Z",
    "provisional": true
   },
   {
@@ -17020,7 +17020,7 @@
    "chance": 0.6716,
    "ev": 0.0862,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T18:42:14.948Z",
+   "lockedAt": "2026-12-13T18:46:23.436Z",
    "provisional": true
   }
  ],
