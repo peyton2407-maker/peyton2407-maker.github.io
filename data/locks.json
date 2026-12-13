@@ -319,7 +319,12 @@
    "total_play": false,
    "spread": -4.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T20:01:43.915Z"
+   "lockedAt": "2026-12-13T20:01:43.915Z",
+   "close_spread": -4.5,
+   "close_total": 46.5,
+   "closeAt": "2026-12-13T20:31:24.872Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873121": {
    "id": "401873121",
@@ -339,7 +344,12 @@
    "total_play": false,
    "spread": -9.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T20:01:43.915Z"
+   "lockedAt": "2026-12-13T20:01:43.915Z",
+   "close_spread": -9.5,
+   "close_total": 39.5,
+   "closeAt": "2026-12-13T20:31:24.872Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873122": {
    "id": "401873122",
@@ -359,7 +369,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T20:16:39.272Z",
+   "lockedAt": "2026-12-13T20:31:24.872Z",
    "provisional": true
   }
  },
@@ -3195,7 +3205,7 @@
    }
   ]
  },
- "updated": "2026-12-13T20:16:39.272Z",
+ "updated": "2026-12-13T20:31:24.872Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4148,7 +4158,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T20:16:39.272Z",
+      "at": "2026-12-13T20:31:24.872Z",
       "line": 15.5,
       "price": -121,
       "book": "BetRivers",
