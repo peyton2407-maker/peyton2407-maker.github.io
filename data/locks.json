@@ -269,7 +269,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-13T17:46:10.833Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   },
   "401873119": {
@@ -305,17 +305,17 @@
    "home": "SF",
    "away": "LAR",
    "date": "2026-12-13T21:25Z",
-   "pick": "LAR",
-   "pick_line": "LAR +5.5",
+   "pick": "SF",
+   "pick_line": "SF -4.5",
    "total_pick": "OVER 46.5",
    "side_play": false,
-   "our_margin": 5.39,
+   "our_margin": 4.69,
    "our_total": 48,
    "confidence": null,
    "total_play": false,
-   "spread": -5.5,
+   "spread": -4.5,
    "total": 46.5,
-   "lockedAt": "2026-12-13T17:46:10.833Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   },
   "401873121": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 39.5,
-   "lockedAt": "2026-12-13T17:46:10.833Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   },
   "401873122": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T17:46:10.833Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   }
  },
@@ -1972,6 +1972,42 @@
     "closeAt": "2026-12-13T17:01:53.899Z",
     "close_src": "board",
     "clv": 0
+   },
+   {
+    "key": "game:401873118",
+    "week": 14,
+    "day": "2026-12-13",
+    "league": "nfl",
+    "id": "401873118",
+    "game": "LAC @ LV",
+    "kind": "Player prop",
+    "line": "Ashton Jeanty under 43.5 rush yds",
+    "hitPct": 56,
+    "why": "We project Ashton Jeanty for 43 rush yds against a line of 43.5. Our checked chance on the under is 56%; the books' own chance is 50%. At -112 (DraftKings) that is 6.2% better than the price. LAC is middle of the pack here: 21st of 32 in rush yds allowed to RBs (103 a game; league average 93). The under hit in 7 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.75,
+    "prop": {
+     "pid": "4890973",
+     "name": "Ashton Jeanty",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 43.5
+    },
+    "price": -112,
+    "book": "DraftKings",
+    "ev": 0.062,
+    "ours": "LV -1.6 · total 41.7",
+    "score": "LAC 20.1 – LV 21.6",
+    "market": "LV -3.0 · total 43.5",
+    "lockedAt": "2026-12-13T18:01:28.662Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-13T21:05Z",
+    "big": false,
+    "savedAt": 1797184888662
    }
   ],
   "cfb": [
@@ -3154,7 +3190,7 @@
    }
   ]
  },
- "updated": "2026-12-13T17:46:10.833Z",
+ "updated": "2026-12-13T18:01:28.629Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4107,7 +4143,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-13T17:46:10.833Z",
+      "at": "2026-12-13T18:01:28.629Z",
       "line": 16.5,
       "price": -129,
       "book": "BetRivers",
@@ -4907,8 +4943,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7524,
-   "bookWin": 0.7522,
+   "win": 0.7525,
+   "bookWin": 0.7524,
    "total": 51.5,
    "result": null,
    "final": null
@@ -16717,11 +16753,11 @@
    "week": 14,
    "game": "LAR @ SF",
    "kick": "2026-12-13T21:25Z",
-   "spread": -5.5,
+   "spread": -4.5,
    "total": 46.5,
    "side": "home",
    "team": "SF",
-   "sideP": 0.5915,
+   "sideP": 0.5751,
    "ou": "under",
    "ouLine": 9.5,
    "ouP": 0.5331,
@@ -16729,7 +16765,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-13T09:31:44.501Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   },
   {
@@ -16936,7 +16972,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:46:10.833Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   },
   {
@@ -16956,7 +16992,7 @@
    "chance": 0.6716,
    "ev": 0.0862,
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:46:10.833Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   },
   {
@@ -16976,15 +17012,15 @@
    "kick": "2026-12-13T21:25Z",
    "price": 100,
    "book": "Fanatics",
-   "chance": 0.5419,
-   "books": 0.4818,
-   "ev": 0.0837,
+   "chance": 0.5416,
+   "books": 0.4817,
+   "ev": 0.0832,
    "last": "4 of 8",
    "form": null,
    "mainLine": 78.5,
    "def": "SF is a tough defense here: it allows the 6th-fewest rush yds to RBs (71 a game; league average 93).",
    "day": "2026-12-13",
-   "lockedAt": "2026-12-13T17:46:10.833Z",
+   "lockedAt": "2026-12-13T18:01:28.629Z",
    "provisional": true
   }
  ],
