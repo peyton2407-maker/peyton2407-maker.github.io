@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T21:16:43.466Z",
+   "lockedAt": "2026-12-13T21:31:41.135Z",
    "provisional": true
   }
  },
@@ -2057,7 +2057,47 @@
     "locked": true,
     "kick": "2026-12-13T21:25Z",
     "big": false,
-    "savedAt": 1797196603496
+    "savedAt": 1797196603496,
+    "close_line": 3.5,
+    "closeAt": "2026-12-13T21:31:41.135Z",
+    "close_src": "board",
+    "clv": 0
+   },
+   {
+    "key": "game:401873122",
+    "week": 14,
+    "day": "2026-12-13",
+    "league": "nfl",
+    "id": "401873122",
+    "game": "BUF @ GB",
+    "kind": "Player prop",
+    "line": "James Cook III under 1.5 receptions",
+    "hitPct": 64,
+    "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 64%; the books' own chance is 60%. At -158 (DraftKings) that is 4.2% better than the price. GB is middle of the pack here: 16th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3). The under hit in 4 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.75,
+    "prop": {
+     "pid": "4379399",
+     "name": "James Cook III",
+     "stat": "rec",
+     "side": "under",
+     "line": 1.5
+    },
+    "price": -158,
+    "book": "DraftKings",
+    "ev": 0.042,
+    "ours": "BUF -2.3 · total 51.1",
+    "score": "BUF 26.7 – GB 24.4",
+    "market": "BUF -2.5 · total 51.5",
+    "lockedAt": "2026-12-13T21:31:41.168Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-14T01:20Z",
+    "big": false,
+    "savedAt": 1797197501168
    }
   ],
   "cfb": [
@@ -3240,7 +3280,7 @@
    }
   ]
  },
- "updated": "2026-12-13T21:16:43.466Z",
+ "updated": "2026-12-13T21:31:41.135Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4507,8 +4547,8 @@
      "win": 0.767,
      "bookWin": 0.7524,
      "total": 43.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "TB 33, BAL 32"
     },
     {
      "id": "401873117|sp|home",
@@ -4527,8 +4567,8 @@
      "final": "TEN 24, DET 31"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.8333,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-13T16:31:31.589Z"
@@ -4884,8 +4924,8 @@
    "win": 0.7669,
    "bookWin": 0.7524,
    "total": 43.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "TB 33, BAL 32"
   },
   {
    "id": "401873119|sp|home",
@@ -4932,8 +4972,8 @@
    "win": 0.702,
    "bookWin": 0.7163,
    "total": 43.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "DEN 24, NYJ 22"
   },
   {
    "id": "401873113|sp|home",
@@ -9771,9 +9811,9 @@
    "ev": 0.0501,
    "mev": -0.0099,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "TB 33, BAL 32",
+   "units": -1
   },
   {
    "id": "401873112|sp|away",
@@ -9793,9 +9833,9 @@
    "ev": 0.0475,
    "mev": 0.0001,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "DEN 24, NYJ 22",
+   "units": -1
   },
   {
    "id": "401873111|sp|away",
@@ -9925,9 +9965,9 @@
    "ev": 0.0383,
    "mev": 0.0126,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "TB 33, BAL 32",
+   "units": -1
   },
   {
    "id": "401873110|tot|under",
@@ -16403,7 +16443,10 @@
    "ours": -3.5,
    "market": -3,
    "label": "DEN -2.5",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "DEN 24, NYJ 22"
   },
   {
    "id": "401873114",
@@ -16476,7 +16519,10 @@
    "ours": 0.4,
    "market": 2.5,
    "label": "TB +2.5",
-   "lockedAt": "2026-12-13T16:31:31.589Z"
+   "lockedAt": "2026-12-13T16:31:31.589Z",
+   "result": "HIT",
+   "units": 0.9259,
+   "final": "TB 33, BAL 32"
   },
   {
    "id": "401873119",
