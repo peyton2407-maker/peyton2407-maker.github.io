@@ -1,26 +1,37 @@
 {
- "checked_at": "2026-12-13T09:16:55Z",
+ "checked_at": "2026-12-14T09:41:05Z",
  "errors": [],
- "console": [],
+ "console": [
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()"
+ ],
  "failed_requests": {},
- "bad_status": {},
+ "bad_status": {
+  "a.espncdn.com": {
+   "count": 2,
+   "statuses": {
+    "404": 2
+   },
+   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-2.png"
+  }
+ },
  "screens": {
   "home": {
    "visible": true,
-   "count": 25,
+   "count": 20,
    "summary": [],
    "empty": [],
-   "chars": 2909,
-   "images": 58,
+   "chars": 1551,
+   "images": 48,
    "broken_images": []
   },
   "nfl": {
    "visible": true,
-   "count": 14,
+   "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4237,
-   "images": 42,
+   "chars": 786,
+   "images": 16,
    "broken_images": []
   },
   "cfb": {
@@ -28,17 +39,17 @@
    "count": 40,
    "summary": [],
    "empty": [],
-   "chars": 6813,
+   "chars": 6815,
    "images": 64,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 30,
+   "count": 17,
    "summary": [],
    "empty": [],
-   "chars": 2489,
-   "images": 56,
+   "chars": 2549,
+   "images": 22,
    "broken_images": []
   },
   "season": {
@@ -46,7 +57,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3248,
+   "chars": 3211,
    "images": 42,
    "broken_images": []
   },
@@ -55,7 +66,7 @@
    "count": 620,
    "summary": [],
    "empty": [],
-   "chars": 40485,
+   "chars": 40500,
    "images": 0,
    "broken_images": []
   },
@@ -64,7 +75,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3487,
+   "chars": 3450,
    "images": 35,
    "broken_images": []
   },
@@ -82,8 +93,8 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 8777,
-   "images": 9,
+   "chars": 6983,
+   "images": 12,
    "broken_images": []
   },
   "tds": {
@@ -91,44 +102,46 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4102,
-   "images": 28,
+   "chars": 2431,
+   "images": 15,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 30,
+   "count": 17,
    "summary": [],
    "empty": [],
-   "chars": 3933,
-   "images": 4,
+   "chars": 3762,
+   "images": 6,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 72,
+   "count": 7,
    "summary": [],
    "empty": [],
-   "chars": 3520,
-   "images": 35,
+   "chars": 1570,
+   "images": 7,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 5,
+   "count": 3,
    "summary": [],
-   "empty": [],
-   "chars": 3393,
+   "empty": [
+    "No NFL parlay this week. No two plays are far enough off the number to make a ticket priced fair or better."
+   ],
+   "chars": 1745,
    "images": 0,
    "broken_images": []
   },
   "live": {
    "visible": true,
-   "count": 2,
+   "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 3358,
-   "images": 18,
+   "chars": 742,
+   "images": 0,
    "broken_images": []
   },
   "nflinj": {
@@ -136,12 +149,13 @@
    "count": 61,
    "summary": [
     "530 listed THU \u00b7 11:16 PM ET 537 listed FRI \u00b7 11:01 PM ET 484 listed S",
-    "477 listed SUN \u00b7 4:16 AM ET 476 listed MIN @ NE 30 listed ATL @ CLE 90",
-    "476 listed 0 probable \u00b7 75% 68 questionable / GTD \u00b7 50% 5 doubtful \u00b7 2"
+    "477 listed SUN \u00b7 11:37 PM ET 590 listed MON \u00b7 4:01 AM ET 590 listed MI",
+    "30 listed ATL @ CLE 37 listed TEN @ DET 41 listed CHI @ MIA 36 listed",
+    "27 listed IND @ PHI 28 listed HOU @ WSH 40 listed NO @ CAR 33 listed "
    ],
    "empty": [],
-   "chars": 4899,
-   "images": 7,
+   "chars": 5022,
+   "images": 10,
    "broken_images": []
   },
   "nflwx": {
@@ -149,7 +163,7 @@
    "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 4512,
+   "chars": 3937,
    "images": 30,
    "broken_images": []
   },
@@ -158,8 +172,8 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 5007,
-   "images": 2,
+   "chars": 4437,
+   "images": 0,
    "broken_images": []
   },
   "cfp": {
@@ -178,7 +192,7 @@
     "Winner, MIA/TTU",
     "Winner, TENN/IOWA"
    ],
-   "chars": 5349,
+   "chars": 5348,
    "images": 54,
    "broken_images": []
   },
@@ -187,8 +201,8 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 11747,
-   "images": 228,
+   "chars": 9529,
+   "images": 178,
    "broken_images": []
   },
   "cfbpicks": {
@@ -205,7 +219,7 @@
   "open": true,
   "hero": true,
   "shown_twice": false,
-  "logos_ok": 15
+  "logos_ok": 17
  },
  "split": {
   "games": 4,
@@ -214,6 +228,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 30,
- "nfl_games_upcoming": 30
+ "games_with_props": 17,
+ "nfl_games_upcoming": 17
 }
