@@ -369,7 +369,12 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-14T00:01:58.206Z"
+   "lockedAt": "2026-12-14T00:01:58.206Z",
+   "close_spread": 2.5,
+   "close_total": 51.5,
+   "closeAt": "2026-12-14T00:27:46.866Z",
+   "clv_side": 0,
+   "clv_total": 0
   }
  },
  "potd": {
@@ -2096,7 +2101,11 @@
     "locked": true,
     "kick": "2026-12-14T01:20Z",
     "big": false,
-    "savedAt": 1797206518230
+    "savedAt": 1797206518230,
+    "close_line": 1.5,
+    "closeAt": "2026-12-14T00:27:46.866Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3279,7 +3288,7 @@
    }
   ]
  },
- "updated": "2026-12-14T00:16:34.867Z",
+ "updated": "2026-12-14T00:27:46.866Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -16577,7 +16586,10 @@
    "ours": -4.7,
    "market": -4.5,
    "label": "SF -4.5",
-   "lockedAt": "2026-12-13T20:01:43.915Z"
+   "lockedAt": "2026-12-13T20:01:43.915Z",
+   "result": "HIT",
+   "units": 0.885,
+   "final": "LAR 12, SF 27"
   },
   {
    "id": "401873121",
