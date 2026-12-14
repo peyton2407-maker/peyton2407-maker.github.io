@@ -360,16 +360,16 @@
    "away": "PIT",
    "date": "2026-12-15T01:15Z",
    "pick": "PIT",
-   "pick_line": "PIT +6.0",
+   "pick_line": "PIT +5.5",
    "total_pick": "OVER 37.5",
    "side_play": false,
-   "our_margin": 5.55,
+   "our_margin": 5.2,
    "our_total": 38.5,
    "confidence": null,
    "total_play": false,
-   "spread": -6,
+   "spread": -5.5,
    "total": 37.5,
-   "lockedAt": "2026-12-14T21:17:10.751Z",
+   "lockedAt": "2026-12-14T21:31:56.855Z",
    "provisional": true
   }
  },
@@ -3274,7 +3274,7 @@
    }
   ]
  },
- "updated": "2026-12-14T21:17:10.751Z",
+ "updated": "2026-12-14T21:31:56.855Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -17025,11 +17025,11 @@
    "week": 14,
    "game": "PIT @ JAX",
    "kick": "2026-12-15T01:15Z",
-   "spread": -6,
+   "spread": -5.5,
    "total": 37.5,
    "side": "home",
    "team": "JAX",
-   "sideP": 0.5996,
+   "sideP": 0.5915,
    "ou": "under",
    "ouLine": 9.5,
    "ouP": 0.5884,
@@ -17037,7 +17037,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "lockedAt": "2026-12-14T21:31:56.855Z",
    "provisional": true
   }
  ],
@@ -18067,8 +18067,8 @@
    "pos": "QB",
    "game": "BUF @ GB",
    "kick": "2026-12-14T01:20Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "42 passing yards",
    "lockedAt": "2026-12-14T00:01:58.206Z"
   },
   {
@@ -18088,8 +18088,8 @@
    "pos": "RB",
    "game": "BUF @ GB",
    "kick": "2026-12-14T01:20Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "15 rushing yards",
    "lockedAt": "2026-12-14T00:01:58.206Z"
   },
   {
@@ -18109,8 +18109,8 @@
    "pos": "QB",
    "game": "BUF @ GB",
    "kick": "2026-12-14T01:20Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "58 passing yards",
    "lockedAt": "2026-12-14T00:01:58.206Z"
   },
   {
@@ -18122,7 +18122,7 @@
    "opp": "PIT",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8157,
+   "p": 0.8129,
    "hits": 11,
    "n": 12,
    "def": 21,
@@ -18132,7 +18132,7 @@
    "kick": "2026-12-15T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "lockedAt": "2026-12-14T21:31:56.855Z",
    "provisional": true
   },
   {
@@ -18144,7 +18144,7 @@
    "opp": "JAX",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.7695,
+   "p": 0.7696,
    "hits": 9,
    "n": 12,
    "def": 2,
@@ -18154,7 +18154,7 @@
    "kick": "2026-12-15T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "lockedAt": "2026-12-14T21:31:56.855Z",
    "provisional": true
   }
  ],
@@ -18613,7 +18613,7 @@
    "key": "2026-12-14|safe",
    "day": "2026-12-14",
    "kind": "safe",
-   "p": 0.6097,
+   "p": 0.6075,
    "legs": [
     {
      "gid": "401873123",
@@ -18622,7 +18622,7 @@
      "team": "JAX",
      "stat": "pass_yds",
      "line": 25,
-     "p": 0.8157,
+     "p": 0.8129,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     },
@@ -18633,13 +18633,13 @@
      "team": "PIT",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.7695,
+     "p": 0.7696,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     }
    ],
    "kick": "2026-12-15T01:15Z",
-   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "lockedAt": "2026-12-14T21:31:56.855Z",
    "result": null,
    "provisional": true
   },
@@ -18647,7 +18647,7 @@
    "key": "2026-12-14|three",
    "day": "2026-12-14",
    "kind": "three",
-   "p": 0.3736,
+   "p": 0.3717,
    "legs": [
     {
      "gid": "401873123",
@@ -18656,7 +18656,7 @@
      "team": "JAX",
      "stat": "pass_yds",
      "line": 30,
-     "p": 0.7766,
+     "p": 0.7733,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     },
@@ -18667,7 +18667,7 @@
      "team": "PIT",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.7695,
+     "p": 0.7696,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     },
@@ -18678,13 +18678,13 @@
      "team": "JAX",
      "stat": "rec",
      "line": 1,
-     "p": 0.6086,
+     "p": 0.6076,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     }
    ],
    "kick": "2026-12-15T01:15Z",
-   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "lockedAt": "2026-12-14T21:31:56.855Z",
    "result": null,
    "provisional": true
   },
@@ -18692,7 +18692,7 @@
    "key": "2026-12-14|big",
    "day": "2026-12-14",
    "kind": "big",
-   "p": 0.1302,
+   "p": 0.1291,
    "legs": [
     {
      "gid": "401873123",
@@ -18701,7 +18701,7 @@
      "team": "JAX",
      "stat": "rec",
      "line": 1,
-     "p": 0.6086,
+     "p": 0.6076,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     },
@@ -18712,7 +18712,7 @@
      "team": "JAX",
      "stat": "rec",
      "line": 1,
-     "p": 0.5731,
+     "p": 0.5716,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     },
@@ -18723,7 +18723,7 @@
      "team": "JAX",
      "stat": "pass_yds",
      "line": 50,
-     "p": 0.5124,
+     "p": 0.5087,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     },
@@ -18734,13 +18734,13 @@
      "team": "JAX",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.5054,
+     "p": 0.5053,
      "game": "PIT @ JAX",
      "kick": "2026-12-15T01:15Z"
     }
    ],
    "kick": "2026-12-15T01:15Z",
-   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "lockedAt": "2026-12-14T21:31:56.855Z",
    "result": null,
    "provisional": true
   }
