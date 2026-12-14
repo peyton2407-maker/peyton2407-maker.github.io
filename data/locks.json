@@ -369,8 +369,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 51.5,
-   "lockedAt": "2026-12-13T22:16:45.945Z",
-   "provisional": true
+   "lockedAt": "2026-12-14T00:01:58.206Z"
   }
  },
  "potd": {
@@ -2073,13 +2072,13 @@
     "game": "BUF @ GB",
     "kind": "Player prop",
     "line": "James Cook III under 1.5 receptions",
-    "hitPct": 63,
-    "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 63%; the books' own chance is 59%. At -158 (DraftKings) that is 2.7% better than the price. GB is middle of the pack here: 16th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3). The under hit in 4 of his last 8 games at this line.",
+    "hitPct": 62,
+    "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 62%; the books' own chance is 58%. At -158 (DraftKings) that is 1.6% better than the price. GB is middle of the pack here: 16th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3). The under hit in 4 of his last 8 games at this line.",
     "label": "Sunday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1,
+    "units": 0.75,
     "prop": {
      "pid": "4379399",
      "name": "James Cook III",
@@ -2089,16 +2088,15 @@
     },
     "price": -158,
     "book": "DraftKings",
-    "ev": 0.027,
+    "ev": 0.016,
     "ours": "BUF -2.3 · total 51.1",
     "score": "BUF 26.7 – GB 24.4",
     "market": "BUF -2.5 · total 51.5",
-    "lockedAt": "2026-12-13T22:16:45.971Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-14T00:01:58.230Z",
+    "locked": true,
     "kick": "2026-12-14T01:20Z",
     "big": false,
-    "savedAt": 1797200205971
+    "savedAt": 1797206518230
    }
   ],
   "cfb": [
@@ -3281,7 +3279,7 @@
    }
   ]
  },
- "updated": "2026-12-13T22:16:45.945Z",
+ "updated": "2026-12-14T00:01:58.206Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -16593,6 +16591,22 @@
    "market": 9.5,
    "label": "NYG +9.5",
    "lockedAt": "2026-12-13T20:01:43.915Z"
+  },
+  {
+   "id": "401873122",
+   "league": "nfl",
+   "gid": "401873122",
+   "side": "home",
+   "team": "GB",
+   "game": "BUF @ GB",
+   "kick": "2026-12-14T01:20Z",
+   "line": 2.5,
+   "price": -102,
+   "book": "DraftKings",
+   "ours": 2.3,
+   "market": 2.5,
+   "label": "GB +2.5",
+   "lockedAt": "2026-12-14T00:01:58.206Z"
   }
  ],
  "q1": [
@@ -16994,8 +17008,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-13T13:31:37.195Z",
-   "provisional": true
+   "lockedAt": "2026-12-14T00:01:58.206Z"
   }
  ],
  "system": [
@@ -18026,8 +18039,7 @@
    "kick": "2026-12-14T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-13T13:31:37.195Z",
-   "provisional": true
+   "lockedAt": "2026-12-14T00:01:58.206Z"
   },
   {
    "key": "401873122|4379399",
@@ -18048,8 +18060,7 @@
    "kick": "2026-12-14T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-13T13:31:37.195Z",
-   "provisional": true
+   "lockedAt": "2026-12-14T00:01:58.206Z"
   },
   {
    "key": "401873122|4036378",
@@ -18070,8 +18081,7 @@
    "kick": "2026-12-14T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-13T13:31:37.195Z",
-   "provisional": true
+   "lockedAt": "2026-12-14T00:01:58.206Z"
   }
  ],
  "q1x": [
