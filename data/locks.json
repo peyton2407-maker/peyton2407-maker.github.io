@@ -2082,9 +2082,9 @@
     "hitPct": 62,
     "why": "We project James Cook III for 1.2 receptions against a line of 1.5. Our checked chance on the under is 62%; the books' own chance is 58%. At -158 (DraftKings) that is 1.6% better than the price. GB is middle of the pack here: 16th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3). The under hit in 4 of his last 8 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "James Cook III: 3 receptions",
+    "resultWhy": "It missed. James Cook III under 1.5 receptions did not cash.",
     "units": 0.75,
     "prop": {
      "pid": "4379399",
@@ -2107,7 +2107,8 @@
     "close_line": 1.5,
     "closeAt": "2026-12-14T00:27:46.866Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "1.5 over 1.5"
    }
   ],
   "cfb": [
@@ -3290,7 +3291,7 @@
    }
   ]
  },
- "updated": "2026-12-14T04:46:37.685Z",
+ "updated": "2026-12-14T05:03:29.712Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10114,28 +10115,6 @@
    "result": "MISS",
    "final": "NYG 10, SEA 38",
    "units": -1
-  },
-  {
-   "id": "401873123|sp|away",
-   "gid": "401873123",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "PIT +3",
-   "game": "PIT @ JAX",
-   "kick": "2026-12-15T01:15Z",
-   "line": 3,
-   "mainLine": 6.5,
-   "price": 175,
-   "book": "ESPN BET",
-   "win": 0.3464,
-   "mwin": 0.3321,
-   "ev": 0.0331,
-   "mev": -0.0071,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
   }
  ],
  "tdPicks": [
