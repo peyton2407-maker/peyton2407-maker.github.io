@@ -3290,7 +3290,7 @@
    }
   ]
  },
- "updated": "2026-12-14T04:01:44.655Z",
+ "updated": "2026-12-14T04:46:37.685Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5050,8 +5050,8 @@
    "win": 0.7525,
    "bookWin": 0.7524,
    "total": 51.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "BUF 40, GB 37"
   }
  ],
  "altLines": [
@@ -16628,7 +16628,10 @@
    "ours": 2.3,
    "market": 2.5,
    "label": "GB +2.5",
-   "lockedAt": "2026-12-14T00:01:58.206Z"
+   "lockedAt": "2026-12-14T00:01:58.206Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "BUF 40, GB 37"
   }
  ],
  "q1": [
