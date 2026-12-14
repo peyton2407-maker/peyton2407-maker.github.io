@@ -2002,9 +2002,9 @@
     "hitPct": 56,
     "why": "We project Ladd McConkey for 4.0 receptions against a line of 4.5. Our checked chance on the under is 56%; the books' own chance is 52%. At -115 (BetMGM) that is 5.3% better than the price. LV is middle of the pack here: 9th of 32 in receptions allowed to WRs (10 a game; league average 11). The under hit in 3 of his last 5 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Ladd McConkey: 6 receptions",
+    "resultWhy": "It missed. Ladd McConkey under 4.5 receptions did not cash.",
     "units": 1.5,
     "prop": {
      "pid": "4612826",
@@ -2027,7 +2027,8 @@
     "close_line": 4.5,
     "closeAt": "2026-12-13T20:16:39.272Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "1.5 over 4.5"
    },
    {
     "key": "game:401873120",
@@ -2041,9 +2042,9 @@
     "hitPct": 53,
     "why": "We project Konata Mumpfield for 3.5 receptions against a line of 3.5. Our checked chance on the under is 53%; the books' own chance is 49%. At -102 (DraftKings) that is 4.6% better than the price. SF is middle of the pack here: 24th of 32 in receptions allowed to WRs (12 a game; league average 11). The under hit in 6 of his last 7 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Konata Mumpfield: 5 receptions",
+    "resultWhy": "It missed. Konata Mumpfield under 3.5 receptions did not cash.",
     "units": 1.25,
     "prop": {
      "pid": "4710855",
@@ -2066,7 +2067,8 @@
     "close_line": 3.5,
     "closeAt": "2026-12-13T21:31:41.135Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "1.5 over 3.5"
    },
    {
     "key": "game:401873122",
@@ -3288,7 +3290,7 @@
    }
   ]
  },
- "updated": "2026-12-14T00:27:46.866Z",
+ "updated": "2026-12-14T00:32:16.428Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5030,8 +5032,8 @@
    "win": 0.7724,
    "bookWin": 0.7724,
    "total": 39.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "NYG 10, SEA 38"
   },
   {
    "id": "401873122|sp|home",
@@ -10107,9 +10109,9 @@
    "ev": 0.0319,
    "mev": 0.0316,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "NYG 10, SEA 38",
+   "units": -1
   },
   {
    "id": "401873123|sp|away",
@@ -16605,7 +16607,10 @@
    "ours": 8.7,
    "market": 9.5,
    "label": "NYG +9.5",
-   "lockedAt": "2026-12-13T20:01:43.915Z"
+   "lockedAt": "2026-12-13T20:01:43.915Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "NYG 10, SEA 38"
   },
   {
    "id": "401873122",
