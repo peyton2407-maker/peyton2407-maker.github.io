@@ -3290,7 +3290,7 @@
    }
   ]
  },
- "updated": "2026-12-14T00:32:16.428Z",
+ "updated": "2026-12-14T01:17:01.253Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4241,7 +4241,7 @@
       "line": 16.5,
       "name": "J.J. McCarthy"
      },
-     "result": null,
+     "result": "MISS",
      "close": {
       "at": "2026-12-13T21:16:43.466Z",
       "line": 15.5,
@@ -4250,7 +4250,9 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 35,
+     "final": "J.J. McCarthy: 35 rush yds"
     },
     {
      "id": "401873110|pp|5081397|rush_yds|under",
@@ -4289,8 +4291,8 @@
      "final": "Dylan Sampson: 45 rush yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-13T16:31:31.589Z"
@@ -10124,13 +10126,13 @@
    "kick": "2026-12-15T01:15Z",
    "line": 3,
    "mainLine": 6.5,
-   "price": 180,
+   "price": 175,
    "book": "ESPN BET",
-   "win": 0.3484,
-   "mwin": 0.3341,
-   "ev": 0.0562,
-   "mev": 0.0152,
-   "src": "mkt",
+   "win": 0.3464,
+   "mwin": 0.3321,
+   "ev": 0.0331,
+   "mev": -0.0071,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
