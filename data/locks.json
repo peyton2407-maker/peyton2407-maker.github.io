@@ -3279,7 +3279,7 @@
    }
   ]
  },
- "updated": "2026-12-14T00:01:58.206Z",
+ "updated": "2026-12-14T00:16:34.867Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5005,8 +5005,8 @@
    "win": 0.7372,
    "bookWin": 0.7163,
    "total": 43.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "LAC 41, LV 18"
   },
   {
    "id": "401873121|sp|home",
@@ -10054,9 +10054,9 @@
    "ev": 0.0881,
    "mev": 0.0073,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "LAC 41, LV 18",
+   "units": 2.75
   },
   {
    "id": "401873118|tot|under",
@@ -10076,9 +10076,9 @@
    "ev": 0.0503,
    "mev": 0.0114,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "LAC 41, LV 18",
+   "units": -1
   },
   {
    "id": "401873121|sp|away",
@@ -16558,7 +16558,10 @@
    "ours": 1.6,
    "market": 3,
    "label": "LAC +2.5",
-   "lockedAt": "2026-12-13T19:46:42.896Z"
+   "lockedAt": "2026-12-13T19:46:42.896Z",
+   "result": "HIT",
+   "units": 1.12,
+   "final": "LAC 41, LV 18"
   },
   {
    "id": "401873120",
