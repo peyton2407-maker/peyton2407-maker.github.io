@@ -350,6 +350,27 @@
    "closeAt": "2026-12-14T00:27:46.866Z",
    "clv_side": 0,
    "clv_total": 0
+  },
+  "401873123": {
+   "id": "401873123",
+   "league": "nfl",
+   "week": 14,
+   "short": "PIT @ JAX",
+   "home": "JAX",
+   "away": "PIT",
+   "date": "2026-12-15T01:15Z",
+   "pick": "PIT",
+   "pick_line": "PIT +6.0",
+   "total_pick": "OVER 37.5",
+   "side_play": false,
+   "our_margin": 5.55,
+   "our_total": 38.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -6,
+   "total": 37.5,
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "provisional": true
   }
  },
  "potd": {
@@ -3253,7 +3274,7 @@
    }
   ]
  },
- "updated": "2026-12-14T11:02:04.216Z",
+ "updated": "2026-12-14T13:16:59.708Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -16975,6 +16996,27 @@
    "ouResult": "MISS",
    "final": "BUF 7, GB 3",
    "lockedAt": "2026-12-14T00:01:58.206Z"
+  },
+  {
+   "id": "401873123",
+   "league": "nfl",
+   "week": 14,
+   "game": "PIT @ JAX",
+   "kick": "2026-12-15T01:15Z",
+   "spread": -6,
+   "total": 37.5,
+   "side": "home",
+   "team": "JAX",
+   "sideP": 0.5996,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5884,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -17185,6 +17227,34 @@
    "ev": 0.0862,
    "day": "2026-12-13",
    "lockedAt": "2026-12-13T20:01:43.915Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873123|4038815|rec_yds",
+   "lane": "under|rec_yds",
+   "gid": "401873123",
+   "pid": "4038815",
+   "stat": "rec_yds",
+   "side": "under",
+   "line": 8.5,
+   "label": "Rico Dowdle under 8.5 rec yds",
+   "game": "PIT @ JAX",
+   "opp": "JAX",
+   "kick": "2026-12-15T01:15Z",
+   "price": -120,
+   "book": "BetMGM",
+   "chance": 0.5558,
+   "books": 0.5485,
+   "ev": 0.0191,
+   "last": "4 of 7",
+   "form": null,
+   "mainLine": 7.5,
+   "def": "",
+   "day": "2026-12-14",
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -18048,6 +18118,50 @@
    "result": null,
    "final": null,
    "lockedAt": "2026-12-14T00:01:58.206Z"
+  },
+  {
+   "key": "401873123|4360310",
+   "gid": "401873123",
+   "pid": "4360310",
+   "name": "Trevor Lawrence",
+   "team": "JAX",
+   "opp": "PIT",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8157,
+   "hits": 11,
+   "n": 12,
+   "def": 21,
+   "defn": 32,
+   "pos": "QB",
+   "game": "PIT @ JAX",
+   "kick": "2026-12-15T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "provisional": true
+  },
+  {
+   "key": "401873123|4569987",
+   "gid": "401873123",
+   "pid": "4569987",
+   "name": "Jaylen Warren",
+   "team": "PIT",
+   "opp": "JAX",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.7695,
+   "hits": 9,
+   "n": 12,
+   "def": 2,
+   "defn": 32,
+   "pos": "RB",
+   "game": "PIT @ JAX",
+   "kick": "2026-12-15T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -18500,6 +18614,141 @@
    "kick": "2026-12-13T18:00Z",
    "lockedAt": "2026-12-13T16:31:31.589Z",
    "result": "HIT"
+  },
+  {
+   "key": "2026-12-14|safe",
+   "day": "2026-12-14",
+   "kind": "safe",
+   "p": 0.6097,
+   "legs": [
+    {
+     "gid": "401873123",
+     "pid": "4360310",
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8157,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    },
+    {
+     "gid": "401873123",
+     "pid": "4569987",
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.7695,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    }
+   ],
+   "kick": "2026-12-15T01:15Z",
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-14|three",
+   "day": "2026-12-14",
+   "kind": "three",
+   "p": 0.3736,
+   "legs": [
+    {
+     "gid": "401873123",
+     "pid": "4360310",
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "stat": "pass_yds",
+     "line": 30,
+     "p": 0.7766,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    },
+    {
+     "gid": "401873123",
+     "pid": "4569987",
+     "name": "Jaylen Warren",
+     "team": "PIT",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.7695,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    },
+    {
+     "gid": "401873123",
+     "pid": "3916433",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6086,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    }
+   ],
+   "kick": "2026-12-15T01:15Z",
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-14|big",
+   "day": "2026-12-14",
+   "kind": "big",
+   "p": 0.1302,
+   "legs": [
+    {
+     "gid": "401873123",
+     "pid": "3916433",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6086,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    },
+    {
+     "gid": "401873123",
+     "pid": "4430539",
+     "name": "Brenton Strange",
+     "team": "JAX",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.5731,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    },
+    {
+     "gid": "401873123",
+     "pid": "4360310",
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "stat": "pass_yds",
+     "line": 50,
+     "p": 0.5124,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    },
+    {
+     "gid": "401873123",
+     "pid": "4362619",
+     "name": "Chris Rodriguez Jr.",
+     "team": "JAX",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.5054,
+     "game": "PIT @ JAX",
+     "kick": "2026-12-15T01:15Z"
+    }
+   ],
+   "kick": "2026-12-15T01:15Z",
+   "lockedAt": "2026-12-14T13:16:59.708Z",
+   "result": null,
+   "provisional": true
   }
  ],
  "altLadder": [
