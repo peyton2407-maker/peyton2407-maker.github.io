@@ -3273,7 +3273,7 @@
    }
   ]
  },
- "updated": "2026-12-14T23:46:43.380Z",
+ "updated": "2026-12-15T00:01:48.465Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -18929,6 +18929,150 @@
    "provisional": false,
    "lockedAt": "2026-12-13T16:31:31.589Z",
    "paidDec": 1.8102
+  },
+  {
+   "key": "altl:2026-12-14",
+   "day": "2026-12-14",
+   "n": 4,
+   "book": "FanDuel",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "sgp": true,
+   "sgpCut": 0.85,
+   "american": -120,
+   "dec": 1.8358,
+   "chance": 0.5434,
+   "breakEven": 0.5447,
+   "ev": -0.0024,
+   "firstKick": "2026-12-15T01:15:00.000Z",
+   "legs": [
+    {
+     "id": "401873123|pp|3916433|rec_yds|over",
+     "label": "Jakobi Meyers 25+ rec yds",
+     "kind": "pp",
+     "game_id": "401873123",
+     "game": "PIT @ JAX",
+     "league": "nfl",
+     "kick": "2026-12-15T01:15Z",
+     "price": -750,
+     "line": 24.5,
+     "win": 0.9132,
+     "bookWin": 0.918,
+     "mean": 53.9,
+     "hist": {
+      "hits": 7,
+      "n": 8
+     },
+     "def": "PIT is middle of the pack here: 19th of 32 in rec yds allowed to WRs (151 a game; league average 149).",
+     "alt": true,
+     "value": 0.035,
+     "cat": "prop",
+     "prop": {
+      "pid": "3916433",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 24.5,
+      "name": "Jakobi Meyers"
+     },
+     "result": null
+    },
+    {
+     "id": "401873123|pp|4882093|rec_yds|over",
+     "label": "Bhayshul Tuten 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873123",
+     "game": "PIT @ JAX",
+     "league": "nfl",
+     "kick": "2026-12-15T01:15Z",
+     "price": -320,
+     "line": 4.5,
+     "win": 0.7842,
+     "bookWin": 0.7849,
+     "mean": 17.2,
+     "hist": {
+      "hits": 5,
+      "n": 6
+     },
+     "def": "PIT is a soft defense here: it allows the 1st-most rec yds to RBs (44 a game; league average 32).",
+     "alt": true,
+     "value": 0.0293,
+     "cat": "prop",
+     "prop": {
+      "pid": "4882093",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Bhayshul Tuten"
+     },
+     "result": null
+    },
+    {
+     "id": "401873123|pp|4685261|rec_yds|over",
+     "label": "Germie Bernard 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873123",
+     "game": "PIT @ JAX",
+     "league": "nfl",
+     "kick": "2026-12-15T01:15Z",
+     "price": -700,
+     "line": 4.5,
+     "win": 0.8916,
+     "bookWin": 0.8619,
+     "mean": 29.1,
+     "hist": {
+      "hits": 7,
+      "n": 8
+     },
+     "def": "JAX is a soft defense here: it allows the 3rd-most rec yds to WRs (170 a game; league average 149).",
+     "alt": true,
+     "value": 0.0189,
+     "cat": "prop",
+     "prop": {
+      "pid": "4685261",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Germie Bernard"
+     },
+     "result": null
+    },
+    {
+     "id": "401873123|pp|4430539|rec_yds|over",
+     "label": "Brenton Strange 15+ rec yds",
+     "kind": "pp",
+     "game_id": "401873123",
+     "game": "PIT @ JAX",
+     "league": "nfl",
+     "kick": "2026-12-15T01:15Z",
+     "price": -600,
+     "line": 14.5,
+     "win": 0.8511,
+     "bookWin": 0.858,
+     "mean": 30.8,
+     "hist": {
+      "hits": 6,
+      "n": 7
+     },
+     "def": "PIT is middle of the pack here: 13th of 32 in rec yds allowed to TEs (47 a game; league average 53).",
+     "alt": true,
+     "value": -0.0071,
+     "cat": "prop",
+     "prop": {
+      "pid": "4430539",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 14.5,
+      "name": "Brenton Strange"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-15T00:01:48.465Z"
   }
  ]
 }
