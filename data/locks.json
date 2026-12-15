@@ -2902,7 +2902,7 @@
    }
   ]
  },
- "updated": "2026-12-15T05:32:06.355Z",
+ "updated": "2026-12-15T06:16:55.694Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9847,6 +9847,28 @@
    "ev": 0.0517,
    "mev": 0.0524,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873126|sp|home",
+   "gid": "401873126",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "BUF -7.5",
+   "game": "CHI @ BUF",
+   "kick": "2026-12-20T01:20Z",
+   "line": -7.5,
+   "mainLine": -2.5,
+   "price": 235,
+   "book": "FanDuel",
+   "win": 0.3244,
+   "mwin": 0.295,
+   "ev": 0.0866,
+   "mev": -0.0118,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
