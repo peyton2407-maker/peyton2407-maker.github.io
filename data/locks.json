@@ -2902,7 +2902,7 @@
    }
   ]
  },
- "updated": "2026-12-15T05:01:34.473Z",
+ "updated": "2026-12-15T05:14:52.916Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4688,11 +4688,11 @@
    "side": "home",
    "game": "JAX @ HOU",
    "kick": "2026-12-20T18:00Z",
-   "from": 2.5,
-   "to": 8.5,
+   "from": 1.5,
+   "to": 7.5,
    "book": null,
-   "win": 0.7606,
-   "bookWin": 0.7528,
+   "win": 0.7565,
+   "bookWin": 0.749,
    "total": 46.5,
    "result": null,
    "final": null
@@ -18819,7 +18819,9 @@
       "line": 24.5,
       "name": "Jakobi Meyers"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 88,
+     "final": "Jakobi Meyers: 88 rec yds"
     },
     {
      "id": "401873123|pp|4882093|rec_yds|over",
@@ -18849,7 +18851,9 @@
       "line": 4.5,
       "name": "Bhayshul Tuten"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 0,
+     "final": "Bhayshul Tuten: 0 rec yds"
     },
     {
      "id": "401873123|pp|4685261|rec_yds|over",
@@ -18879,7 +18883,9 @@
       "line": 4.5,
       "name": "Germie Bernard"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 26,
+     "final": "Germie Bernard: 26 rec yds"
     },
     {
      "id": "401873123|pp|4430539|rec_yds|over",
@@ -18909,11 +18915,13 @@
       "line": 14.5,
       "name": "Brenton Strange"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 0,
+     "final": "Brenton Strange: 0 rec yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-15T00:01:48.465Z"
