@@ -19,7 +19,28 @@
    "total_play": false,
    "spread": -4,
    "total": 53.5,
-   "lockedAt": "2026-12-15T13:31:37.863Z",
+   "lockedAt": "2026-12-15T14:01:40.384Z",
+   "provisional": true
+  },
+  "401874404": {
+   "id": "401874404",
+   "league": "cfb",
+   "week": 16,
+   "short": "BUFF VS UNT",
+   "home": "UNT",
+   "away": "BUFF",
+   "date": "2026-12-16T02:00Z",
+   "pick": "BUFF",
+   "pick_line": "BUFF +12.5",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 10.7,
+   "our_total": 57.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -12.5,
+   "total": 57.5,
+   "lockedAt": "2026-12-15T14:01:40.384Z",
    "provisional": true
   }
  },
@@ -2687,6 +2708,36 @@
     "close_src": "board",
     "clv": 1,
     "by": "Final total 77, 18.5 over 58.5"
+   },
+   {
+    "key": "slate:2026-12-15",
+    "week": 16,
+    "day": "2026-12-15",
+    "league": "cfb",
+    "id": "401874404",
+    "game": "BUFF VS UNT",
+    "kind": "Moneyline",
+    "line": "UNT ML -440",
+    "hitPct": 77,
+    "why": "North Texas just has to win. Our model gives them 77% and has them winning by 11.5; on our team ratings alone they're 7.4 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Surest winner · Tuesday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -440,
+    "book": "DraftKings",
+    "bookPct": 78,
+    "ev": -0.05,
+    "ours": "UNT -10.7 · total 57.5",
+    "score": "BUFF 23.4 – UNT 34.1",
+    "market": "UNT -12.5 · total 57.5",
+    "lockedAt": "2026-12-15T14:01:40.415Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-16T02:00Z",
+    "big": true,
+    "savedAt": 1797343300415
    }
   ],
   "cfbHit": [
@@ -2911,12 +2962,12 @@
     "ours": "TLSA -5.2 · total 53.5",
     "score": "KENN 24.1 – TLSA 29.4",
     "market": "TLSA -4.0 · total 53.5",
-    "lockedAt": "2026-12-15T13:31:37.905Z",
+    "lockedAt": "2026-12-15T14:01:40.420Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-15T22:30Z",
     "big": true,
-    "savedAt": 1797341497905
+    "savedAt": 1797343300420
    }
   ]
  },
@@ -2954,7 +3005,7 @@
    }
   ]
  },
- "updated": "2026-12-15T13:31:37.863Z",
+ "updated": "2026-12-15T14:01:40.384Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
