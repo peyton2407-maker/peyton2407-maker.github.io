@@ -11,15 +11,15 @@
    "date": "2026-12-15T22:30Z",
    "pick": "TLSA",
    "pick_line": "TLSA -4.0",
-   "total_pick": "NO PLAY",
+   "total_pick": "UNDER 52.5",
    "side_play": false,
    "our_margin": 5.23,
-   "our_total": 53.5,
+   "our_total": 52.9,
    "confidence": null,
    "total_play": false,
    "spread": -4,
-   "total": 53.5,
-   "lockedAt": "2026-12-15T15:16:53.561Z",
+   "total": 52.5,
+   "lockedAt": "2026-12-15T15:31:39.757Z",
    "provisional": true
   },
   "401874404": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -12.5,
    "total": 57.5,
-   "lockedAt": "2026-12-15T15:16:53.561Z",
+   "lockedAt": "2026-12-15T15:31:39.757Z",
    "provisional": true
   }
  },
@@ -2732,12 +2732,12 @@
     "ours": "UNT -10.7 · total 57.5",
     "score": "BUFF 23.4 – UNT 34.1",
     "market": "UNT -12.5 · total 57.5",
-    "lockedAt": "2026-12-15T15:16:53.592Z",
+    "lockedAt": "2026-12-15T15:31:39.783Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-16T02:00Z",
     "big": true,
-    "savedAt": 1797347813592
+    "savedAt": 1797348699783
    }
   ],
   "cfbHit": [
@@ -2959,15 +2959,15 @@
     "book": "FanDuel",
     "bookPct": 63,
     "ev": 0.014,
-    "ours": "TLSA -5.2 · total 53.5",
-    "score": "KENN 24.1 – TLSA 29.4",
-    "market": "TLSA -4.0 · total 53.5",
-    "lockedAt": "2026-12-15T15:16:53.596Z",
+    "ours": "TLSA -5.2 · total 52.9",
+    "score": "KENN 23.8 – TLSA 29.1",
+    "market": "TLSA -4.0 · total 52.5",
+    "lockedAt": "2026-12-15T15:31:39.786Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-15T22:30Z",
     "big": true,
-    "savedAt": 1797347813596
+    "savedAt": 1797348699786
    }
   ]
  },
@@ -3005,7 +3005,7 @@
    }
   ]
  },
- "updated": "2026-12-15T15:16:53.561Z",
+ "updated": "2026-12-15T15:31:39.757Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4785,22 +4785,6 @@
    "final": null
   },
   {
-   "id": "401873131|sp|away",
-   "gid": "401873131",
-   "team": "IND",
-   "side": "away",
-   "game": "IND @ TEN",
-   "kick": "2026-12-20T18:00Z",
-   "from": 1.5,
-   "to": 7.5,
-   "book": "BetRivers",
-   "win": 0.7905,
-   "bookWin": 0.7905,
-   "total": 47.5,
-   "result": null,
-   "final": null
-  },
-  {
    "id": "401873130|sp|away",
    "gid": "401873130",
    "team": "CLE",
@@ -4829,6 +4813,22 @@
    "win": 0.7243,
    "bookWin": 0.7528,
    "total": 38.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873131|sp|home",
+   "gid": "401873131",
+   "team": "TEN",
+   "side": "home",
+   "game": "IND @ TEN",
+   "kick": "2026-12-20T18:00Z",
+   "from": 1.5,
+   "to": 7.5,
+   "book": "DraftKings",
+   "win": 0.7835,
+   "bookWin": 0.7905,
+   "total": 48.5,
    "result": null,
    "final": null
   }
@@ -9926,12 +9926,12 @@
    "game": "KENN VS TLSA",
    "kick": "2026-12-15T22:30Z",
    "line": 64.5,
-   "mainLine": 53.5,
+   "mainLine": 52.5,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2734,
+   "win": 0.2753,
    "mwin": 0.2734,
-   "ev": 0.0387,
+   "ev": 0.0461,
    "mev": 0.0387,
    "src": "mkt",
    "result": null,
