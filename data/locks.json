@@ -19,7 +19,7 @@
    "total_play": true,
    "spread": -4,
    "total": 55.5,
-   "lockedAt": "2026-12-15T18:16:22.755Z",
+   "lockedAt": "2026-12-15T19:17:00.288Z",
    "provisional": true
   },
   "401874404": {
@@ -32,15 +32,15 @@
    "date": "2026-12-16T02:00Z",
    "pick": "BUFF",
    "pick_line": "BUFF +12.5",
-   "total_pick": "NO PLAY",
+   "total_pick": "UNDER 56.5",
    "side_play": false,
    "our_margin": 10.7,
-   "our_total": 57.5,
+   "our_total": 56.9,
    "confidence": null,
    "total_play": false,
    "spread": -12.5,
-   "total": 57.5,
-   "lockedAt": "2026-12-15T18:16:22.755Z",
+   "total": 56.5,
+   "lockedAt": "2026-12-15T19:17:00.288Z",
    "provisional": true
   }
  },
@@ -2729,15 +2729,15 @@
     "book": "DraftKings",
     "bookPct": 78,
     "ev": -0.05,
-    "ours": "UNT -10.7 · total 57.5",
-    "score": "BUFF 23.4 – UNT 34.1",
-    "market": "UNT -12.5 · total 57.5",
-    "lockedAt": "2026-12-15T18:16:22.788Z",
+    "ours": "UNT -10.7 · total 56.9",
+    "score": "BUFF 23.1 – UNT 33.8",
+    "market": "UNT -12.5 · total 56.5",
+    "lockedAt": "2026-12-15T19:17:00.320Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-16T02:00Z",
     "big": true,
-    "savedAt": 1797358582788
+    "savedAt": 1797362220320
    }
   ],
   "cfbHit": [
@@ -2962,12 +2962,12 @@
     "ours": "TLSA -5.3 · total 54.5",
     "score": "KENN 24.6 – TLSA 29.9",
     "market": "TLSA -4.0 · total 55.5",
-    "lockedAt": "2026-12-15T18:16:22.792Z",
+    "lockedAt": "2026-12-15T19:17:00.323Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-15T22:30Z",
     "big": true,
-    "savedAt": 1797358582792
+    "savedAt": 1797362220323
    }
   ]
  },
@@ -3005,7 +3005,7 @@
    }
   ]
  },
- "updated": "2026-12-15T18:16:22.755Z",
+ "updated": "2026-12-15T19:17:00.288Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9895,28 +9895,6 @@
    "units": -1
   },
   {
-   "id": "401874403|sp|home",
-   "gid": "401874403",
-   "league": "cfb",
-   "kind": "sp",
-   "side": "home",
-   "label": "TLSA -13.5",
-   "game": "KENN VS TLSA",
-   "kick": "2026-12-15T22:30Z",
-   "line": -13.5,
-   "mainLine": -4,
-   "price": 282,
-   "book": "DraftKings",
-   "win": 0.273,
-   "mwin": 0.2699,
-   "ev": 0.0427,
-   "mev": 0.0312,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873125|sp|away",
    "gid": "401873125",
    "league": "nfl",
@@ -10043,6 +10021,28 @@
    "mwin": 0.2815,
    "ev": 0.0366,
    "mev": -0.0147,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873127|sp|home",
+   "gid": "401873127",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "WSH -12.5",
+   "game": "ATL @ WSH",
+   "kick": "2026-12-20T18:00Z",
+   "line": -12.5,
+   "mainLine": -5.5,
+   "price": 240,
+   "book": "FanDuel",
+   "win": 0.3061,
+   "mwin": 0.2909,
+   "ev": 0.0406,
+   "mev": -0.0109,
    "src": "proj",
    "result": null,
    "final": null,
