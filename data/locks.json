@@ -19,7 +19,7 @@
    "total_play": true,
    "spread": -4,
    "total": 55.5,
-   "lockedAt": "2026-12-15T19:53:55.833Z",
+   "lockedAt": "2026-12-15T20:16:33.175Z",
    "provisional": true
   },
   "401874404": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 56.5,
-   "lockedAt": "2026-12-15T19:53:55.833Z",
+   "lockedAt": "2026-12-15T20:16:33.175Z",
    "provisional": true
   }
  },
@@ -2718,8 +2718,8 @@
     "game": "BUFF VS UNT",
     "kind": "Moneyline",
     "line": "UNT ML -440",
-    "hitPct": 77,
-    "why": "North Texas just has to win. Our model gives them 77% and has them winning by 11.5; on our team ratings alone they're 7.4 points better. In testing since 2022, picks like this won about 80%.",
+    "hitPct": 79,
+    "why": "North Texas just has to win. Our model gives them 79% and has them winning by 12.3; on our team ratings alone they're 7.4 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Surest winner · Tuesday",
     "result": null,
     "final": null,
@@ -2728,16 +2728,16 @@
     "price": -440,
     "book": "DraftKings",
     "bookPct": 78,
-    "ev": -0.05,
+    "ev": -0.031,
     "ours": "UNT -11.3 · total 56.9",
     "score": "BUFF 22.8 – UNT 34.1",
     "market": "UNT -13.5 · total 56.5",
-    "lockedAt": "2026-12-15T19:53:55.867Z",
+    "lockedAt": "2026-12-15T20:16:33.211Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-16T02:00Z",
     "big": true,
-    "savedAt": 1797364435867
+    "savedAt": 1797365793211
    }
   ],
   "cfbHit": [
@@ -2947,27 +2947,27 @@
     "id": "401874403",
     "game": "KENN VS TLSA",
     "kind": "Moneyline",
-    "line": "TLSA ML -184",
+    "line": "TLSA ML -182",
     "hitPct": 66,
-    "why": "Tulsa just has to win. Our model gives them 66% and has them winning by 5.9; on our team ratings alone they're 13.7 points better. In testing since 2022, picks like this won about 80%.",
+    "why": "Tulsa just has to win. Our model gives them 66% and has them winning by 5.5; on our team ratings alone they're 13.7 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Second pick · Tuesday",
     "result": null,
     "final": null,
     "resultWhy": "",
     "units": 1,
-    "price": -184,
+    "price": -182,
     "book": "FanDuel",
     "bookPct": 63,
-    "ev": 0.019,
+    "ev": 0.015,
     "ours": "TLSA -5.3 · total 54.5",
     "score": "KENN 24.6 – TLSA 29.9",
     "market": "TLSA -4.0 · total 55.5",
-    "lockedAt": "2026-12-15T19:53:55.871Z",
+    "lockedAt": "2026-12-15T20:16:33.215Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-15T22:30Z",
     "big": true,
-    "savedAt": 1797364435871
+    "savedAt": 1797365793215
    }
   ]
  },
@@ -3005,7 +3005,7 @@
    }
   ]
  },
- "updated": "2026-12-15T19:53:55.833Z",
+ "updated": "2026-12-15T20:16:33.175Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4793,10 +4793,10 @@
    "kick": "2026-12-20T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "FanDuel",
+   "book": "Caesars",
    "win": 0.7016,
    "bookWin": 0.7163,
-   "total": 39.5,
+   "total": 40.5,
    "result": null,
    "final": null
   },
@@ -9895,6 +9895,28 @@
    "units": -1
   },
   {
+   "id": "401874403|sp|home",
+   "gid": "401874403",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "TLSA -13.5",
+   "game": "KENN VS TLSA",
+   "kick": "2026-12-15T22:30Z",
+   "line": -13.5,
+   "mainLine": -4,
+   "price": 282,
+   "book": "DraftKings",
+   "win": 0.2801,
+   "mwin": 0.2771,
+   "ev": 0.0699,
+   "mev": 0.0584,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401873125|sp|away",
    "gid": "401873125",
    "league": "nfl",
@@ -10043,6 +10065,28 @@
    "mwin": 0.2909,
    "ev": 0.0406,
    "mev": -0.0109,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873132|sp|away",
+   "gid": "401873132",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "JAX -3",
+   "game": "JAX @ HOU",
+   "kick": "2026-12-20T18:00Z",
+   "line": -3,
+   "mainLine": 3.5,
+   "price": 230,
+   "book": "Fanatics",
+   "win": 0.2971,
+   "mwin": 0.2702,
+   "ev": 0.0545,
+   "mev": -0.0372,
    "src": "proj",
    "result": null,
    "final": null,
