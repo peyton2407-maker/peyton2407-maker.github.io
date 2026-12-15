@@ -19,8 +19,7 @@
    "total_play": true,
    "spread": -3.5,
    "total": 55.5,
-   "lockedAt": "2026-12-15T20:55:15.872Z",
-   "provisional": true
+   "lockedAt": "2026-12-15T21:01:39.147Z"
   },
   "401874404": {
    "id": "401874404",
@@ -40,7 +39,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 56.5,
-   "lockedAt": "2026-12-15T20:55:15.872Z",
+   "lockedAt": "2026-12-15T21:01:39.147Z",
    "provisional": true
   }
  },
@@ -2732,12 +2731,12 @@
     "ours": "UNT -11.3 · total 56.9",
     "score": "BUFF 22.8 – UNT 34.1",
     "market": "UNT -13.5 · total 56.5",
-    "lockedAt": "2026-12-15T20:55:15.902Z",
+    "lockedAt": "2026-12-15T21:01:39.179Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-16T02:00Z",
     "big": true,
-    "savedAt": 1797368115902
+    "savedAt": 1797368499179
    }
   ],
   "cfbHit": [
@@ -2962,12 +2961,11 @@
     "ours": "TLSA -5.0 · total 54.5",
     "score": "KENN 24.8 – TLSA 29.7",
     "market": "TLSA -3.5 · total 55.5",
-    "lockedAt": "2026-12-15T20:55:15.906Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-15T21:01:39.182Z",
+    "locked": true,
     "kick": "2026-12-15T22:30Z",
     "big": true,
-    "savedAt": 1797368115906
+    "savedAt": 1797368499182
    }
   ]
  },
@@ -3005,7 +3003,7 @@
    }
   ]
  },
- "updated": "2026-12-15T20:55:15.872Z",
+ "updated": "2026-12-15T21:01:39.147Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4793,10 +4791,10 @@
    "kick": "2026-12-20T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": null,
-   "win": 0.739,
-   "bookWin": 0.7528,
-   "total": 40.5,
+   "book": "Caesars",
+   "win": 0.7016,
+   "bookWin": 0.7163,
+   "total": 41.5,
    "result": null,
    "final": null
   },
@@ -16716,6 +16714,22 @@
    "result": "MISS",
    "units": -1,
    "final": "PIT 9, JAX 27"
+  },
+  {
+   "id": "401874403",
+   "league": "cfb",
+   "gid": "401874403",
+   "side": "home",
+   "team": "TLSA",
+   "game": "KENN VS TLSA",
+   "kick": "2026-12-15T22:30Z",
+   "line": -3,
+   "price": -130,
+   "book": "BetRivers",
+   "ours": -5,
+   "market": -3.5,
+   "label": "TLSA -3",
+   "lockedAt": "2026-12-15T21:01:39.147Z"
   }
  ],
  "q1": [
