@@ -1,6 +1,28 @@
 {
  "v": 1,
- "plays": {},
+ "plays": {
+  "401874403": {
+   "id": "401874403",
+   "league": "cfb",
+   "week": 16,
+   "short": "KENN VS TLSA",
+   "home": "TLSA",
+   "away": "KENN",
+   "date": "2026-12-15T22:30Z",
+   "pick": "TLSA",
+   "pick_line": "TLSA -4.0",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 5.3,
+   "our_total": 53.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -4,
+   "total": 53.5,
+   "lockedAt": "2026-12-15T10:31:27.912Z",
+   "provisional": true
+  }
+ },
  "potd": {
   "nfl": [
    {
@@ -2865,6 +2887,36 @@
     "savedAt": 1796508095687,
     "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
     "by": "Final total 77, 18.5 over 58.5"
+   },
+   {
+    "key": "slate:2026-12-15",
+    "week": 16,
+    "day": "2026-12-15",
+    "league": "cfbHit",
+    "id": "401874403",
+    "game": "KENN VS TLSA",
+    "kind": "Moneyline",
+    "line": "TLSA ML -182",
+    "hitPct": 66,
+    "why": "Tulsa just has to win. Our model gives them 66% and has them winning by 5.9; on our team ratings alone they're 13.7 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Second pick · Tuesday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -182,
+    "book": "FanDuel",
+    "bookPct": 64,
+    "ev": 0.025,
+    "ours": "TLSA -5.3 · total 53.5",
+    "score": "KENN 24.1 – TLSA 29.4",
+    "market": "TLSA -4.0 · total 53.5",
+    "lockedAt": "2026-12-15T10:31:27.973Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-15T22:30Z",
+    "big": true,
+    "savedAt": 1797330687973
    }
   ]
  },
@@ -2902,7 +2954,7 @@
    }
   ]
  },
- "updated": "2026-12-15T07:46:33.792Z",
+ "updated": "2026-12-15T10:31:27.912Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9974,9 +10026,9 @@
    "mainLine": 38.5,
    "price": 260,
    "book": "Fanatics",
-   "win": 0.291,
+   "win": 0.2908,
    "mwin": 0.2865,
-   "ev": 0.0476,
+   "ev": 0.047,
    "mev": 0.0315,
    "src": "mkt",
    "result": null,
