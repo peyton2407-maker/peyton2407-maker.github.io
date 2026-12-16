@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-16T22:01:57.574Z",
+   "lockedAt": "2026-12-16T22:17:06.248Z",
    "provisional": true
   }
  },
@@ -3034,7 +3034,7 @@
    }
   ]
  },
- "updated": "2026-12-16T22:01:57.574Z",
+ "updated": "2026-12-16T22:17:06.248Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10084,10 +10084,32 @@
    "mainLine": -3,
    "price": 300,
    "book": "BetMGM",
-   "win": 0.264,
-   "mwin": 0.25,
-   "ev": 0.0861,
-   "mev": 0.0296,
+   "win": 0.2591,
+   "mwin": 0.2451,
+   "ev": 0.0665,
+   "mev": 0.01,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873126|tot|under",
+   "gid": "401873126",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 53.5",
+   "game": "CHI @ BUF",
+   "kick": "2026-12-20T01:20Z",
+   "line": 53.5,
+   "mainLine": 56.5,
+   "price": 140,
+   "book": "ESPN BET",
+   "win": 0.4317,
+   "mwin": 0.421,
+   "ev": 0.036,
+   "mev": 0.0103,
    "src": "mkt",
    "result": null,
    "final": null,
