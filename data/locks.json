@@ -2958,9 +2958,9 @@
     "hitPct": 66,
     "why": "Tulsa just has to win. Our model gives them 66% and has them winning by 5.5; on our team ratings alone they're 13.7 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Second pick · Tuesday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "KENN 23 – TLSA 29",
+    "resultWhy": "It hit. TLSA ML -182 cashed. Final was KENN 23 – TLSA 29.",
     "units": 1,
     "price": -182,
     "book": "FanDuel",
@@ -2973,7 +2973,8 @@
     "locked": true,
     "kick": "2026-12-15T22:30Z",
     "big": true,
-    "savedAt": 1797368499182
+    "savedAt": 1797368499182,
+    "by": "Won by 6"
    }
   ]
  },
@@ -3011,7 +3012,7 @@
    }
   ]
  },
- "updated": "2026-12-16T01:16:42.584Z",
+ "updated": "2026-12-16T02:01:45.782Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9918,9 +9919,9 @@
    "ev": 0.0473,
    "mev": 0.0348,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "KENN 23, TLSA 29",
+   "units": -1
   },
   {
    "id": "401874403|tot|under",
@@ -9940,9 +9941,9 @@
    "ev": 0.0553,
    "mev": 0.0182,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "KENN 23, TLSA 29",
+   "units": -1
   },
   {
    "id": "401873125|sp|away",
@@ -16737,7 +16738,10 @@
    "ours": -5,
    "market": -3.5,
    "label": "TLSA -3",
-   "lockedAt": "2026-12-15T21:01:39.147Z"
+   "lockedAt": "2026-12-15T21:01:39.147Z",
+   "result": "HIT",
+   "units": 0.7692,
+   "final": "KENN 23, TLSA 29"
   },
   {
    "id": "401874404",
