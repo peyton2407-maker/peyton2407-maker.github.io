@@ -1,27 +1,28 @@
 {
- "checked_at": "2026-12-15T15:40:18Z",
+ "checked_at": "2026-12-16T09:37:20Z",
  "errors": [],
  "console": [
-  "Failed to load resource: the server responded with a status of 503 ()"
+  "Failed to load resource: the server responded with a status of 404 ()",
+  "Failed to load resource: the server responded with a status of 404 ()"
  ],
  "failed_requests": {},
  "bad_status": {
-  "peyton2407-maker.github.io": {
-   "count": 1,
+  "a.espncdn.com": {
+   "count": 2,
    "statuses": {
-    "503": 1
+    "404": 2
    },
-   "example": "https://peyton2407-maker.github.io/assets/logos/nfl/22.webp?v=42"
+   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
   }
  },
  "screens": {
   "home": {
    "visible": true,
-   "count": 13,
+   "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 1298,
-   "images": 30,
+   "chars": 1207,
+   "images": 32,
    "broken_images": []
   },
   "nfl": {
@@ -29,26 +30,26 @@
    "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 4528,
+   "chars": 4638,
    "images": 46,
    "broken_images": []
   },
   "cfb": {
    "visible": true,
-   "count": 40,
+   "count": 38,
    "summary": [],
    "empty": [],
-   "chars": 7604,
+   "chars": 7476,
    "images": 65,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 16,
+   "count": 17,
    "summary": [],
    "empty": [],
-   "chars": 2489,
-   "images": 12,
+   "chars": 2484,
+   "images": 13,
    "broken_images": []
   },
   "season": {
@@ -56,7 +57,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3242,
+   "chars": 3252,
    "images": 42,
    "broken_images": []
   },
@@ -65,7 +66,7 @@
    "count": 630,
    "summary": [],
    "empty": [],
-   "chars": 40994,
+   "chars": 41069,
    "images": 0,
    "broken_images": []
   },
@@ -74,7 +75,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3393,
+   "chars": 3169,
    "images": 35,
    "broken_images": []
   },
@@ -92,7 +93,7 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 7251,
+   "chars": 6348,
    "images": 12,
    "broken_images": []
   },
@@ -101,34 +102,34 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4068,
+   "chars": 4071,
    "images": 26,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 16,
+   "count": 32,
    "summary": [],
    "empty": [],
-   "chars": 3665,
+   "chars": 3617,
    "images": 6,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 7,
+   "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 1549,
-   "images": 6,
+   "chars": 1202,
+   "images": 5,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 3,
+   "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 2196,
+   "chars": 2655,
    "images": 0,
    "broken_images": []
   },
@@ -137,22 +138,20 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 929,
-   "images": 2,
+   "chars": 995,
+   "images": 0,
    "broken_images": []
   },
   "nflinj": {
    "visible": true,
    "count": 61,
    "summary": [
-    "530 listed THU \u00b7 11:16 PM ET 537 listed FRI \u00b7 11:01 PM ET 484 listed S",
-    "477 listed SUN \u00b7 11:37 PM ET 590 listed TUE \u00b7 10:31 AM ET 616 listed M",
-    "30 listed ATL @ CLE 37 listed TEN @ DET 41 listed CHI @ MIA 36 listed",
-    "27 listed IND @ PHI 28 listed HOU @ WSH 40 listed NO @ CAR 33 listed "
+    "501 listed THU Not posted FRI Not posted SAT Not posted SUN Not posted",
+    "501 listed 0 probable \u00b7 75% 137 questionable / GTD \u00b7 50% 6 doubtful \u00b7 "
    ],
    "empty": [],
-   "chars": 4607,
-   "images": 9,
+   "chars": 4387,
+   "images": 5,
    "broken_images": []
   },
   "nflwx": {
@@ -160,7 +159,7 @@
    "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 5401,
+   "chars": 4189,
    "images": 32,
    "broken_images": []
   },
@@ -169,7 +168,7 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 5274,
+   "chars": 5267,
    "images": 2,
    "broken_images": []
   },
@@ -189,7 +188,7 @@
     "Winner, MIA/TTU",
     "Winner, TENN/IOWA"
    ],
-   "chars": 5350,
+   "chars": 5352,
    "images": 54,
    "broken_images": []
   },
@@ -198,17 +197,17 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 11501,
-   "images": 220,
+   "chars": 11436,
+   "images": 219,
    "broken_images": []
   },
   "cfbpicks": {
    "visible": true,
-   "count": 44,
+   "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 5834,
-   "images": 100,
+   "chars": 5583,
+   "images": 96,
    "broken_images": []
   }
  },
@@ -225,6 +224,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 16,
- "nfl_games_upcoming": 16
+ "games_with_props": 32,
+ "nfl_games_upcoming": 32
 }
