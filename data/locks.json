@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 54.5,
-   "lockedAt": "2026-12-16T16:01:48.333Z",
+   "lockedAt": "2026-12-16T16:16:41.394Z",
    "provisional": true
   }
  },
@@ -3034,7 +3034,7 @@
    }
   ]
  },
- "updated": "2026-12-16T16:01:48.333Z",
+ "updated": "2026-12-16T16:16:41.394Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -9966,6 +9966,50 @@
    "result": "MISS",
    "final": "KENN 23, TLSA 29",
    "units": -1
+  },
+  {
+   "id": "401874405|sp|home",
+   "gid": "401874405",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "FAU -6.5",
+   "game": "CONN @ FAU",
+   "kick": "2026-12-18T16:00Z",
+   "line": -6.5,
+   "mainLine": 2.5,
+   "price": 250,
+   "book": "DraftKings",
+   "win": 0.3042,
+   "mwin": 0.3016,
+   "ev": 0.0647,
+   "mev": 0.0557,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874405|sp|away",
+   "gid": "401874405",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "CONN -9.5",
+   "game": "CONN @ FAU",
+   "kick": "2026-12-18T16:00Z",
+   "line": -9.5,
+   "mainLine": -2.5,
+   "price": 265,
+   "book": "DraftKings",
+   "win": 0.2904,
+   "mwin": 0.2929,
+   "ev": 0.0599,
+   "mev": 0.0691,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401873126|sp|home",
