@@ -1,28 +1,17 @@
 {
- "checked_at": "2026-12-16T09:37:20Z",
+ "checked_at": "2026-12-17T01:54:40Z",
  "errors": [],
- "console": [
-  "Failed to load resource: the server responded with a status of 404 ()",
-  "Failed to load resource: the server responded with a status of 404 ()"
- ],
+ "console": [],
  "failed_requests": {},
- "bad_status": {
-  "a.espncdn.com": {
-   "count": 2,
-   "statuses": {
-    "404": 2
-   },
-   "example": "https://a.espncdn.com/i/teamlogos/ncaa/500/-1.png"
-  }
- },
+ "bad_status": {},
  "screens": {
   "home": {
    "visible": true,
-   "count": 14,
+   "count": 15,
    "summary": [],
    "empty": [],
-   "chars": 1207,
-   "images": 32,
+   "chars": 1415,
+   "images": 34,
    "broken_images": []
   },
   "nfl": {
@@ -30,7 +19,7 @@
    "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 4638,
+   "chars": 4614,
    "images": 46,
    "broken_images": []
   },
@@ -39,17 +28,17 @@
    "count": 38,
    "summary": [],
    "empty": [],
-   "chars": 7476,
+   "chars": 7431,
    "images": 65,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 17,
+   "count": 20,
    "summary": [],
    "empty": [],
-   "chars": 2484,
-   "images": 13,
+   "chars": 2506,
+   "images": 17,
    "broken_images": []
   },
   "season": {
@@ -57,16 +46,16 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3252,
+   "chars": 3241,
    "images": 42,
    "broken_images": []
   },
   "score": {
    "visible": true,
-   "count": 630,
+   "count": 631,
    "summary": [],
    "empty": [],
-   "chars": 41069,
+   "chars": 41134,
    "images": 0,
    "broken_images": []
   },
@@ -75,7 +64,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3169,
+   "chars": 3115,
    "images": 35,
    "broken_images": []
   },
@@ -93,7 +82,7 @@
    "count": 80,
    "summary": [],
    "empty": [],
-   "chars": 6348,
+   "chars": 6750,
    "images": 12,
    "broken_images": []
   },
@@ -102,7 +91,7 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 4071,
+   "chars": 4064,
    "images": 26,
    "broken_images": []
   },
@@ -112,24 +101,24 @@
    "summary": [],
    "empty": [],
    "chars": 3617,
-   "images": 6,
+   "images": 4,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 5,
+   "count": 18,
    "summary": [],
    "empty": [],
-   "chars": 1202,
-   "images": 5,
+   "chars": 3490,
+   "images": 18,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 5,
+   "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 2655,
+   "chars": 2316,
    "images": 0,
    "broken_images": []
   },
@@ -138,19 +127,19 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 995,
-   "images": 0,
+   "chars": 891,
+   "images": 2,
    "broken_images": []
   },
   "nflinj": {
    "visible": true,
    "count": 61,
    "summary": [
-    "501 listed THU Not posted FRI Not posted SAT Not posted SUN Not posted",
-    "501 listed 0 probable \u00b7 75% 137 questionable / GTD \u00b7 50% 6 doubtful \u00b7 "
+    "537 listed THU Not posted FRI Not posted SAT Not posted SUN Not posted",
+    "537 listed 0 probable \u00b7 75% 168 questionable / GTD \u00b7 50% 6 doubtful \u00b7 "
    ],
    "empty": [],
-   "chars": 4387,
+   "chars": 4319,
    "images": 5,
    "broken_images": []
   },
@@ -159,7 +148,7 @@
    "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 4189,
+   "chars": 4187,
    "images": 32,
    "broken_images": []
   },
@@ -168,7 +157,7 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 5267,
+   "chars": 5272,
    "images": 2,
    "broken_images": []
   },
@@ -188,7 +177,7 @@
     "Winner, MIA/TTU",
     "Winner, TENN/IOWA"
    ],
-   "chars": 5352,
+   "chars": 5357,
    "images": 54,
    "broken_images": []
   },
@@ -197,7 +186,7 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 11436,
+   "chars": 11448,
    "images": 219,
    "broken_images": []
   },
@@ -206,7 +195,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 5583,
+   "chars": 5600,
    "images": 96,
    "broken_images": []
   }
