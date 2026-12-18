@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 44.5,
-   "lockedAt": "2026-12-18T18:16:44.947Z",
+   "lockedAt": "2026-12-18T18:32:13.634Z",
    "provisional": true
   },
   "401874403": {
@@ -140,7 +140,12 @@
    "total_play": false,
    "spread": -14,
    "total": 55.5,
-   "lockedAt": "2026-12-18T18:01:31.073Z"
+   "lockedAt": "2026-12-18T18:01:31.073Z",
+   "close_spread": -14,
+   "close_total": 55.5,
+   "closeAt": "2026-12-18T18:32:13.634Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401932016": {
    "id": "401932016",
@@ -3156,7 +3161,7 @@
    }
   ]
  },
- "updated": "2026-12-18T18:16:44.947Z",
+ "updated": "2026-12-18T18:32:13.634Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
