@@ -94,7 +94,7 @@
    "total_play": true,
    "spread": 1.5,
    "total": 69.5,
-   "lockedAt": "2026-12-18T05:16:32.159Z",
+   "lockedAt": "2026-12-18T06:01:31.110Z",
    "provisional": true
   },
   "401932016": {
@@ -3111,7 +3111,7 @@
    }
   ]
  },
- "updated": "2026-12-18T05:16:32.159Z",
+ "updated": "2026-12-18T06:01:31.110Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -18795,8 +18795,8 @@
    "pos": "QB",
    "game": "SF @ LAC",
    "kick": "2026-12-18T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "124 passing yards",
    "lockedAt": "2026-12-17T23:47:00.863Z"
   },
   {
@@ -18816,8 +18816,8 @@
    "pos": "RB",
    "game": "SF @ LAC",
    "kick": "2026-12-18T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "37 rushing yards",
    "lockedAt": "2026-12-17T23:47:00.863Z"
   },
   {
@@ -18837,8 +18837,8 @@
    "pos": "RB",
    "game": "SF @ LAC",
    "kick": "2026-12-18T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "11 rushing yards",
    "lockedAt": "2026-12-17T23:47:00.863Z"
   }
  ],
@@ -19458,7 +19458,9 @@
      "line": 25,
      "p": 0.8894,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "124 passing yards"
     },
     {
      "gid": "401873124",
@@ -19469,12 +19471,14 @@
      "line": 5,
      "p": 0.8303,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "37 rushing yards"
     }
    ],
    "kick": "2026-12-18T01:15Z",
    "lockedAt": "2026-12-17T23:47:00.863Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-17|three",
@@ -19491,7 +19495,9 @@
      "line": 40,
      "p": 0.7505,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "124 passing yards"
     },
     {
      "gid": "401873124",
@@ -19502,7 +19508,9 @@
      "line": 1,
      "p": 0.6533,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "1 catches"
     },
     {
      "gid": "401873124",
@@ -19513,12 +19521,14 @@
      "line": 1,
      "p": 0.6492,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "2 catches"
     }
    ],
    "kick": "2026-12-18T01:15Z",
    "lockedAt": "2026-12-17T23:47:00.863Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-17|big",
@@ -19535,7 +19545,9 @@
      "line": 5,
      "p": 0.6254,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "18 receiving yards"
     },
     {
      "gid": "401873124",
@@ -19546,7 +19558,9 @@
      "line": 5,
      "p": 0.6101,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "38 receiving yards"
     },
     {
      "gid": "401873124",
@@ -19557,7 +19571,9 @@
      "line": 60,
      "p": 0.538,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "HIT",
+     "final": "124 passing yards"
     },
     {
      "gid": "401873124",
@@ -19568,12 +19584,14 @@
      "line": 5,
      "p": 0.5004,
      "game": "SF @ LAC",
-     "kick": "2026-12-18T01:15Z"
+     "kick": "2026-12-18T01:15Z",
+     "result": "MISS",
+     "final": "4 receiving yards"
     }
    ],
    "kick": "2026-12-18T01:15Z",
    "lockedAt": "2026-12-17T23:47:00.863Z",
-   "result": null
+   "result": "MISS"
   }
  ],
  "altLadder": [
