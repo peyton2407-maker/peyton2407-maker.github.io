@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 44.5,
-   "lockedAt": "2026-12-18T18:01:31.073Z",
+   "lockedAt": "2026-12-18T18:16:44.947Z",
    "provisional": true
   },
   "401874403": {
@@ -3156,7 +3156,7 @@
    }
   ]
  },
- "updated": "2026-12-18T18:01:31.073Z",
+ "updated": "2026-12-18T18:16:44.947Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10215,6 +10215,28 @@
    "units": null
   },
   {
+   "id": "401874406|tot|under",
+   "gid": "401874406",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 45.5",
+   "game": "CIN VS ALA",
+   "kick": "2026-12-18T19:30Z",
+   "line": 45.5,
+   "mainLine": 55.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2838,
+   "mwin": 0.2838,
+   "ev": 0.0785,
+   "mev": 0.0785,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401874298|sp|home",
    "gid": "401874298",
    "league": "cfb",
@@ -10363,6 +10385,28 @@
    "mwin": 0.2712,
    "ev": 0.0445,
    "mev": 0.0445,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873132|sp|away",
+   "gid": "401873132",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "JAX -2.5",
+   "game": "JAX @ HOU",
+   "kick": "2026-12-20T18:00Z",
+   "line": -2.5,
+   "mainLine": 3.5,
+   "price": 225,
+   "book": "ESPN BET",
+   "win": 0.3293,
+   "mwin": 0.3147,
+   "ev": 0.0701,
+   "mev": 0.0226,
    "src": "mkt",
    "result": null,
    "final": null,
