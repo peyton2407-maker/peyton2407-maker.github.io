@@ -94,7 +94,7 @@
    "total_play": true,
    "spread": 1.5,
    "total": 69.5,
-   "lockedAt": "2026-12-18T05:01:22.183Z",
+   "lockedAt": "2026-12-18T05:16:32.159Z",
    "provisional": true
   },
   "401932016": {
@@ -1868,9 +1868,9 @@
     "hitPct": 54,
     "why": "We project Ladd McConkey for 66 rec yds against a line of 65.5. Our checked chance on the under is 54%; the books' own chance is 50%. At -111 (DraftKings) that is 1.9% better than the price. SF is middle of the pack here: 16th of 32 in rec yds allowed to WRs (148 a game; league average 149). The under hit in 4 of his last 6 games at this line.",
     "label": "Thursday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Ladd McConkey: 33 rec yds",
+    "resultWhy": "It hit. Ladd McConkey under 65.5 rec yds cashed.",
     "units": 0.5,
     "prop": {
      "pid": "4612826",
@@ -1893,7 +1893,8 @@
     "close_line": 67.5,
     "closeAt": "2026-12-18T00:17:11.282Z",
     "close_src": "board",
-    "clv": -2
+    "clv": -2,
+    "by": "32.5 under 65.5"
    }
   ],
   "cfb": [
@@ -3110,7 +3111,7 @@
    }
   ]
  },
- "updated": "2026-12-18T05:01:22.183Z",
+ "updated": "2026-12-18T05:16:32.159Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4155,7 +4156,7 @@
       "line": 67.5,
       "name": "Ladd McConkey"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-12-18T00:32:13.419Z",
       "line": 66.5,
@@ -4164,14 +4165,17 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 33,
+     "final": "Ladd McConkey: 33 rec yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.87,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-17T23:47:00.863Z"
+   "lockedAt": "2026-12-17T23:47:00.863Z",
+   "paidDec": 1.8696
   }
  ],
  "teasers": [
