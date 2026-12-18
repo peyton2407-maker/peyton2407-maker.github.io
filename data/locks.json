@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 43.5,
-   "lockedAt": "2026-12-18T22:16:16.533Z",
+   "lockedAt": "2026-12-18T23:17:09.249Z",
    "provisional": true
   },
   "401874403": {
@@ -3161,7 +3161,7 @@
    }
   ]
  },
- "updated": "2026-12-18T22:16:16.533Z",
+ "updated": "2026-12-18T23:17:09.249Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10237,9 +10237,9 @@
    "ev": 0.0785,
    "mev": 0.0785,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CIN 27, ALA 37",
+   "units": -1
   },
   {
    "id": "401874295|sp|away",
@@ -17173,7 +17173,10 @@
    "ours": -14.5,
    "market": -14,
    "label": "ALA -16",
-   "lockedAt": "2026-12-18T18:01:31.073Z"
+   "lockedAt": "2026-12-18T18:01:31.073Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "CIN 27, ALA 37"
   }
  ],
  "q1": [
