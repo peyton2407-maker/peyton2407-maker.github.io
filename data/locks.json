@@ -64,7 +64,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T20:31:22.430Z",
+   "lockedAt": "2026-12-19T20:46:11.925Z",
    "provisional": true
   },
   "401874295": {
@@ -160,7 +160,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 61.5,
-   "lockedAt": "2026-12-19T20:31:22.430Z",
+   "lockedAt": "2026-12-19T20:46:11.925Z",
    "provisional": true
   },
   "401874403": {
@@ -3082,12 +3082,12 @@
     "ours": "MIA -8.6 · total 61.5",
     "score": "TTU 26.4 – MIA 35.0",
     "market": "MIA -7.5 · total 61.5",
-    "lockedAt": "2026-12-19T20:31:22.472Z",
+    "lockedAt": "2026-12-19T20:46:11.940Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797712282472
+    "savedAt": 1797713171940
    }
   ],
   "cfbHit": [
@@ -3342,7 +3342,7 @@
    }
   ]
  },
- "updated": "2026-12-19T20:31:22.430Z",
+ "updated": "2026-12-19T20:46:11.925Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4448,7 +4448,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-19T20:31:22.430Z",
+      "at": "2026-12-19T20:46:11.925Z",
       "line": 45.5,
       "price": -111,
       "book": "DraftKings",
@@ -4482,7 +4482,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-19T20:31:22.430Z",
+      "at": "2026-12-19T20:46:11.925Z",
       "line": 58.5,
       "price": -113,
       "book": "DraftKings",
@@ -5264,7 +5264,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7016,
+   "win": 0.7015,
    "bookWin": 0.7163,
    "total": 41.5,
    "result": null,
@@ -10536,9 +10536,9 @@
    "ev": 0.0533,
    "mev": 0.0445,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "IOWA 25, TENN 24",
+   "units": -1
   },
   {
    "id": "401874296|sp|away",
@@ -10558,9 +10558,9 @@
    "ev": 0.038,
    "mev": 0.0381,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "IOWA 25, TENN 24",
+   "units": -1
   },
   {
    "id": "401873126|sp|home",
@@ -17532,7 +17532,10 @@
    "ours": 3.4,
    "market": 3.5,
    "label": "IOWA +3.5",
-   "lockedAt": "2026-12-19T15:31:51.425Z"
+   "lockedAt": "2026-12-19T15:31:51.425Z",
+   "result": "HIT",
+   "units": 0.9434,
+   "final": "IOWA 25, TENN 24"
   },
   {
    "id": "401874297",
@@ -18338,7 +18341,7 @@
    "mainLine": 40.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T20:31:22.430Z",
+   "lockedAt": "2026-12-19T20:46:11.925Z",
    "provisional": true
   }
  ],
@@ -20641,9 +20644,9 @@
    "sgpCut": 0.85,
    "american": -124,
    "dec": 1.8085,
-   "chance": 0.6111,
+   "chance": 0.6116,
    "breakEven": 0.5529,
-   "ev": 0.1052,
+   "ev": 0.106,
    "firstKick": "2026-12-20T01:20:00.000Z",
    "legs": [
     {
@@ -20716,16 +20719,16 @@
      "kick": "2026-12-20T01:20Z",
      "price": -349,
      "line": 9.5,
-     "win": 0.8048,
-     "bookWin": 0.7709,
-     "mean": 33.8,
+     "win": 0.8054,
+     "bookWin": 0.7716,
+     "mean": 33.7,
      "hist": {
       "hits": 4,
       "n": 5
      },
      "def": "BUF is a soft defense here: it allows the 7th-most rec yds to TEs (62 a game; league average 53).",
      "alt": true,
-     "value": 0.0354,
+     "value": 0.0362,
      "cat": "prop",
      "prop": {
       "pid": "4685504",
@@ -20771,7 +20774,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T20:31:22.430Z"
+   "lockedAt": "2026-12-19T20:46:11.925Z"
   }
  ]
 }
