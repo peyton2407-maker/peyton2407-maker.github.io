@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T17:16:37.500Z",
+   "lockedAt": "2026-12-19T17:46:08.975Z",
    "provisional": true
   },
   "401873126": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T17:16:37.500Z",
+   "lockedAt": "2026-12-19T17:46:08.975Z",
    "provisional": true
   },
   "401874295": {
@@ -127,16 +127,16 @@
    "away": "BOIS",
    "date": "2026-12-19T20:30Z",
    "pick": "BOIS",
-   "pick_line": "BOIS +17.5",
+   "pick_line": "BOIS +18.5",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": 16,
+   "our_margin": 15.55,
    "our_total": 51.5,
    "confidence": null,
    "total_play": false,
-   "spread": -17.5,
+   "spread": -18.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T17:16:37.500Z",
+   "lockedAt": "2026-12-19T17:46:08.975Z",
    "provisional": true
   },
   "401874298": {
@@ -157,7 +157,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 62.5,
-   "lockedAt": "2026-12-19T17:16:37.500Z",
+   "lockedAt": "2026-12-19T17:46:08.975Z",
    "provisional": true
   },
   "401874403": {
@@ -2088,12 +2088,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T17:16:37.529Z",
+    "lockedAt": "2026-12-19T17:46:09.000Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797700597529
+    "savedAt": 1797702369000
    }
   ],
   "cfb": [
@@ -3080,12 +3080,12 @@
     "ours": "MIA -8.6 · total 62.5",
     "score": "TTU 26.9 – MIA 35.5",
     "market": "MIA -7.5 · total 62.5",
-    "lockedAt": "2026-12-19T17:16:37.535Z",
+    "lockedAt": "2026-12-19T17:46:09.005Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797700597535
+    "savedAt": 1797702369005
    }
   ],
   "cfbHit": [
@@ -3340,7 +3340,7 @@
    }
   ]
  },
- "updated": "2026-12-19T17:16:37.500Z",
+ "updated": "2026-12-19T17:46:08.975Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4451,7 +4451,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T17:16:37.500Z"
+   "lockedAt": "2026-12-19T17:46:08.975Z"
   }
  ],
  "teasers": [
@@ -10534,6 +10534,28 @@
    "mwin": 0.2732,
    "ev": 0.0382,
    "mev": 0.0382,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874297|sp|away",
+   "gid": "401874297",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "BOIS +10.5",
+   "game": "BOIS @ TEX",
+   "kick": "2026-12-19T20:30Z",
+   "line": 10.5,
+   "mainLine": 18.5,
+   "price": 195,
+   "book": "ESPN BET",
+   "win": 0.3492,
+   "mwin": 0.3414,
+   "ev": 0.0303,
+   "mev": 0.0071,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -18169,7 +18191,7 @@
    "mainLine": 11.5,
    "def": "PHI is a tough defense here: it allows the 1st-fewest rec yds to RBs (19 a game; league average 32).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T17:16:37.500Z",
+   "lockedAt": "2026-12-19T17:46:08.975Z",
    "provisional": true
   },
   {
@@ -18197,7 +18219,7 @@
    "mainLine": 42.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T17:16:37.500Z",
+   "lockedAt": "2026-12-19T17:46:08.975Z",
    "provisional": true
   }
  ],
@@ -20636,7 +20658,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T17:16:37.500Z"
+   "lockedAt": "2026-12-19T17:46:08.975Z"
   }
  ]
 }
