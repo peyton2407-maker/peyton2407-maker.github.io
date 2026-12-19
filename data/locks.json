@@ -3165,7 +3165,7 @@
    }
   ]
  },
- "updated": "2026-12-19T03:31:53.041Z",
+ "updated": "2026-12-19T04:17:25.166Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10252,6 +10252,28 @@
    "units": null
   },
   {
+   "id": "401873125|sp|home",
+   "gid": "401873125",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "PHI +4",
+   "game": "SEA @ PHI",
+   "kick": "2026-12-19T22:00Z",
+   "line": 4,
+   "mainLine": 11.5,
+   "price": 285,
+   "book": "BetRivers",
+   "win": 0.2669,
+   "mwin": 0.2668,
+   "ev": 0.0497,
+   "mev": 0.0494,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401874298|tot|under",
    "gid": "401874298",
    "league": "cfb",
@@ -11412,10 +11434,10 @@
    "game": "CHI @ BUF",
    "kick": "2026-12-20T01:20Z",
    "price": -110,
-   "book": "Fanatics",
+   "book": "DraftKings",
    "books": 6,
-   "ours": 0.5093,
-   "mkt": 0.4267,
+   "ours": 0.5013,
+   "mkt": 0.4257,
    "win": 0.5711,
    "ev": 0.0903,
    "rule": "likely",
