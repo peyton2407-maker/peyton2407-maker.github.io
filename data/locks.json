@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T21:46:38.640Z",
+   "lockedAt": "2026-12-19T22:01:45.000Z",
    "provisional": true
   },
   "401874295": {
@@ -155,17 +155,17 @@
    "home": "MIA",
    "away": "TTU",
    "date": "2026-12-20T00:30Z",
-   "pick": "MIA",
-   "pick_line": "MIA -7.5",
+   "pick": "TTU",
+   "pick_line": "TTU +8.5",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": 8.6,
+   "our_margin": 8.15,
    "our_total": 61.5,
    "confidence": null,
    "total_play": false,
-   "spread": -7.5,
+   "spread": -8.5,
    "total": 61.5,
-   "lockedAt": "2026-12-19T21:46:38.640Z",
+   "lockedAt": "2026-12-19T22:01:45.000Z",
    "provisional": true
   },
   "401874403": {
@@ -2105,6 +2105,42 @@
     "closeAt": "2026-12-19T21:01:49.263Z",
     "close_src": "board",
     "clv": 0
+   },
+   {
+    "key": "game:401873126",
+    "week": 15,
+    "day": "2026-12-19",
+    "league": "nfl",
+    "id": "401873126",
+    "game": "CHI @ BUF",
+    "kind": "Player prop",
+    "line": "Khalil Shakir under 58.5 rec yds",
+    "hitPct": 56,
+    "why": "We project Khalil Shakir for 52 rec yds against a line of 58.5. Our checked chance on the under is 56%; the books' own chance is 52%. At -113 (DraftKings) that is 4.9% better than the price. CHI is middle of the pack here: 23rd of 32 in rec yds allowed to WRs (157 a game; league average 149). The under hit in 4 of his last 8 games at this line.",
+    "label": "Saturday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.5,
+    "prop": {
+     "pid": "4373678",
+     "name": "Khalil Shakir",
+     "stat": "rec_yds",
+     "side": "under",
+     "line": 58.5
+    },
+    "price": -113,
+    "book": "DraftKings",
+    "ev": 0.049,
+    "ours": "BUF -3.4 · total 54.6",
+    "score": "CHI 25.6 – BUF 29.0",
+    "market": "BUF -3.0 · total 56.5",
+    "lockedAt": "2026-12-19T22:01:45.029Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-20T01:20Z",
+    "big": false,
+    "savedAt": 1797717705029
    }
   ],
   "cfb": [
@@ -3086,17 +3122,17 @@
     "units": 1,
     "price": -295,
     "book": "Caesars",
-    "bookPct": 72,
+    "bookPct": 73,
     "ev": -0.029,
-    "ours": "MIA -8.6 · total 61.5",
-    "score": "TTU 26.4 – MIA 35.0",
-    "market": "MIA -7.5 · total 61.5",
-    "lockedAt": "2026-12-19T21:46:38.660Z",
+    "ours": "MIA -8.2 · total 61.5",
+    "score": "TTU 26.7 – MIA 34.8",
+    "market": "MIA -8.5 · total 61.5",
+    "lockedAt": "2026-12-19T22:01:45.034Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797716798660
+    "savedAt": 1797717705034
    }
   ],
   "cfbHit": [
@@ -3351,7 +3387,7 @@
    }
   ]
  },
- "updated": "2026-12-19T21:46:38.640Z",
+ "updated": "2026-12-19T22:01:45.000Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4491,7 +4527,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-19T21:46:38.640Z",
+      "at": "2026-12-19T22:01:45.000Z",
       "line": 58.5,
       "price": -113,
       "book": "DraftKings",
@@ -18350,7 +18386,7 @@
    "mainLine": 40.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T21:46:38.640Z",
+   "lockedAt": "2026-12-19T22:01:45.000Z",
    "provisional": true
   }
  ],
@@ -20783,7 +20819,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T21:46:38.640Z"
+   "lockedAt": "2026-12-19T22:01:45.000Z"
   }
  ]
 }
