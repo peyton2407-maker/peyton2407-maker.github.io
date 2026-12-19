@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T16:01:19.798Z",
+   "lockedAt": "2026-12-19T16:16:26.329Z",
    "provisional": true
   },
   "401873126": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T16:01:19.798Z",
+   "lockedAt": "2026-12-19T16:16:26.329Z",
    "provisional": true
   },
   "401874295": {
@@ -113,8 +113,8 @@
    "total": 36.5,
    "lockedAt": "2026-12-19T15:31:51.425Z",
    "close_spread": -3.5,
-   "close_total": 37.5,
-   "closeAt": "2026-12-19T16:01:19.798Z",
+   "close_total": 36.5,
+   "closeAt": "2026-12-19T16:16:26.329Z",
    "clv_side": 0,
    "clv_total": null
   },
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T16:01:19.798Z",
+   "lockedAt": "2026-12-19T16:16:26.329Z",
    "provisional": true
   },
   "401874298": {
@@ -157,7 +157,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 62.5,
-   "lockedAt": "2026-12-19T16:01:19.798Z",
+   "lockedAt": "2026-12-19T16:16:26.329Z",
    "provisional": true
   },
   "401874403": {
@@ -2088,12 +2088,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T16:01:19.834Z",
+    "lockedAt": "2026-12-19T16:16:26.367Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797696079834
+    "savedAt": 1797696986367
    }
   ],
   "cfb": [
@@ -3080,12 +3080,12 @@
     "ours": "MIA -8.6 · total 62.5",
     "score": "TTU 26.9 – MIA 35.5",
     "market": "MIA -7.5 · total 62.5",
-    "lockedAt": "2026-12-19T16:01:19.844Z",
+    "lockedAt": "2026-12-19T16:16:26.375Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797696079844
+    "savedAt": 1797696986375
    }
   ],
   "cfbHit": [
@@ -3340,7 +3340,7 @@
    }
   ]
  },
- "updated": "2026-12-19T16:01:19.798Z",
+ "updated": "2026-12-19T16:16:26.329Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4414,11 +4414,11 @@
    "tier": "value",
    "stake": 1,
    "size": 1,
-   "american": -113,
-   "dec": 1.885,
+   "american": -117,
+   "dec": 1.8547,
    "chance": 0.5638,
-   "breakEven": 0.5305,
-   "ev": 0.0628,
+   "breakEven": 0.5392,
+   "ev": 0.0457,
    "firstKick": "2026-12-19T22:00:00.000Z",
    "legs": [
     {
@@ -4429,11 +4429,11 @@
      "game": "SEA @ PHI",
      "league": "nfl",
      "kick": "2026-12-19T22:00Z",
-     "price": -113,
+     "price": -117,
      "line": 45.5,
      "win": 0.5638,
      "bookWin": 0.5235,
-     "value": 0.0628,
+     "value": 0.0457,
      "cat": "prop",
      "why": "We project 41 rush yds against 44.5; our checked chance on the under is 55%, the books' 51%. SEA is a tough defense here: it allows the 1st-fewest rush yds to RBs (65 a game; league average 93).",
      "alt": null,
@@ -4451,7 +4451,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T16:01:19.798Z"
+   "lockedAt": "2026-12-19T16:16:26.329Z"
   }
  ],
  "teasers": [
@@ -10472,6 +10472,50 @@
    "result": "MISS",
    "final": "IU 21, BYU 31",
    "units": -1
+  },
+  {
+   "id": "401874296|tot|under",
+   "gid": "401874296",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 28.5",
+   "game": "IOWA @ TENN",
+   "kick": "2026-12-19T17:00Z",
+   "line": 28.5,
+   "mainLine": 36.5,
+   "price": 290,
+   "book": "FanDuel",
+   "win": 0.2678,
+   "mwin": 0.2678,
+   "ev": 0.0445,
+   "mev": 0.0445,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874296|sp|away",
+   "gid": "401874296",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "IOWA -3.5",
+   "game": "IOWA @ TENN",
+   "kick": "2026-12-19T17:00Z",
+   "line": -3.5,
+   "mainLine": 3.5,
+   "price": 253,
+   "book": "ESPN BET",
+   "win": 0.294,
+   "mwin": 0.2941,
+   "ev": 0.038,
+   "mev": 0.0381,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401874297|tot|under",
@@ -18104,28 +18148,28 @@
    "result": null,
    "final": null,
    "units": null,
-   "key": "pp|401873125|3929630|rush_yds",
-   "lane": "under|rush_yds",
+   "key": "pp|401873125|4426385|rec_yds",
+   "lane": "under|rec_yds",
    "gid": "401873125",
-   "pid": "3929630",
-   "stat": "rush_yds",
+   "pid": "4426385",
+   "stat": "rec_yds",
    "side": "under",
-   "line": 45.5,
-   "label": "Saquon Barkley under 45.5 rush yds",
+   "line": 12.5,
+   "label": "Zach Charbonnet under 12.5 rec yds",
    "game": "SEA @ PHI",
-   "opp": "SEA",
+   "opp": "PHI",
    "kick": "2026-12-19T22:00Z",
    "price": -113,
    "book": "BetRivers",
-   "chance": 0.5647,
-   "books": 0.5229,
-   "ev": 0.0644,
-   "last": "4 of 7",
+   "chance": 0.5703,
+   "books": 0.5378,
+   "ev": 0.075,
+   "last": "4 of 6",
    "form": null,
-   "mainLine": 44.5,
-   "def": "SEA is a tough defense here: it allows the 1st-fewest rush yds to RBs (65 a game; league average 93).",
+   "mainLine": 11.5,
+   "def": "PHI is a tough defense here: it allows the 1st-fewest rec yds to RBs (19 a game; league average 32).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T16:01:19.798Z",
+   "lockedAt": "2026-12-19T16:16:26.329Z",
    "provisional": true
   },
   {
@@ -18153,7 +18197,7 @@
    "mainLine": 43.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T16:01:19.798Z",
+   "lockedAt": "2026-12-19T16:16:26.329Z",
    "provisional": true
   }
  ],
@@ -20592,7 +20636,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T16:01:19.798Z"
+   "lockedAt": "2026-12-19T16:16:26.329Z"
   }
  ]
 }
