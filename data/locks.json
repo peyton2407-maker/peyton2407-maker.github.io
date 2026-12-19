@@ -26,6 +26,27 @@
    "clv_side": 0.5,
    "clv_total": 0
   },
+  "401873125": {
+   "id": "401873125",
+   "league": "nfl",
+   "week": 15,
+   "short": "SEA @ PHI",
+   "home": "PHI",
+   "away": "SEA",
+   "date": "2026-12-19T22:00Z",
+   "pick": "PHI",
+   "pick_line": "PHI +11.5",
+   "total_pick": "UNDER 39.5",
+   "side_play": false,
+   "our_margin": -11.41,
+   "our_total": 38.2,
+   "confidence": null,
+   "total_play": false,
+   "spread": 11.5,
+   "total": 39.5,
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "provisional": true
+  },
   "401874295": {
    "id": "401874295",
    "league": "cfb",
@@ -69,7 +90,7 @@
    "total_play": false,
    "spread": -4,
    "total": 36.5,
-   "lockedAt": "2026-12-19T09:16:42.582Z",
+   "lockedAt": "2026-12-19T10:01:16.274Z",
    "provisional": true
   },
   "401874297": {
@@ -90,7 +111,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T09:16:42.582Z",
+   "lockedAt": "2026-12-19T10:01:16.274Z",
    "provisional": true
   },
   "401874403": {
@@ -1991,6 +2012,42 @@
     "close_src": "board",
     "clv": -2,
     "by": "32.5 under 65.5"
+   },
+   {
+    "key": "game:401873125",
+    "week": 15,
+    "day": "2026-12-19",
+    "league": "nfl",
+    "id": "401873125",
+    "game": "SEA @ PHI",
+    "kind": "Player prop",
+    "line": "Saquon Barkley under 45.5 rush yds",
+    "hitPct": 57,
+    "why": "We project Saquon Barkley for 41 rush yds against a line of 45.5. Our checked chance on the under is 57%; the books' own chance is 53%. At -115 (DraftKings) that is 6.5% better than the price. SEA is a tough defense here: it allows the 1st-fewest rush yds to RBs (65 a game; league average 93). The under hit in 4 of his last 7 games at this line.",
+    "label": "Saturday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 2,
+    "prop": {
+     "pid": "3929630",
+     "name": "Saquon Barkley",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 45.5
+    },
+    "price": -115,
+    "book": "DraftKings",
+    "ev": 0.065,
+    "ours": "SEA -11.4 · total 38.2",
+    "score": "SEA 24.8 – PHI 13.4",
+    "market": "SEA -11.5 · total 39.5",
+    "lockedAt": "2026-12-19T10:01:16.295Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-19T22:00Z",
+    "big": false,
+    "savedAt": 1797674476295
    }
   ],
   "cfb": [
@@ -3207,7 +3264,7 @@
    }
   ]
  },
- "updated": "2026-12-19T09:16:42.582Z",
+ "updated": "2026-12-19T10:01:16.274Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4272,6 +4329,53 @@
    "provisional": false,
    "lockedAt": "2026-12-17T23:47:00.863Z",
    "paidDec": 1.8696
+  },
+  {
+   "key": "ladder:2026-12-19",
+   "day": "2026-12-19",
+   "n": 1,
+   "book": "DraftKings",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "american": -115,
+   "dec": 1.8696,
+   "chance": 0.568,
+   "breakEven": 0.5349,
+   "ev": 0.0619,
+   "firstKick": "2026-12-19T22:00:00.000Z",
+   "legs": [
+    {
+     "id": "401873125|pp|3929630|rush_yds|under",
+     "label": "Saquon Barkley under 45.5 rush yds",
+     "kind": "pp",
+     "game_id": "401873125",
+     "game": "SEA @ PHI",
+     "league": "nfl",
+     "kick": "2026-12-19T22:00Z",
+     "price": -115,
+     "line": 45.5,
+     "win": 0.568,
+     "bookWin": 0.5278,
+     "value": 0.0619,
+     "cat": "prop",
+     "why": "We project 41 rush yds against 45.5; our checked chance on the under is 57%, the books' 53%. SEA is a tough defense here: it allows the 1st-fewest rush yds to RBs (65 a game; league average 93).",
+     "alt": null,
+     "prop": {
+      "pid": "3929630",
+      "stat": "rush_yds",
+      "side": "under",
+      "line": 45.5,
+      "name": "Saquon Barkley"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2026-12-19T10:01:16.274Z"
   }
  ],
  "teasers": [
@@ -17624,6 +17728,27 @@
    "ouResult": "MISS",
    "final": "SF 14, LAC 7",
    "lockedAt": "2026-12-17T23:47:00.863Z"
+  },
+  {
+   "id": "401873125",
+   "league": "nfl",
+   "week": 15,
+   "game": "SEA @ PHI",
+   "kick": "2026-12-19T22:00Z",
+   "spread": 11.5,
+   "total": 39.5,
+   "side": "away",
+   "team": "SEA",
+   "sideP": 0.6844,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5763,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -17861,6 +17986,34 @@
    "def": "",
    "day": "2026-12-17",
    "lockedAt": "2026-12-17T23:47:00.863Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873125|4360698|rush_yds",
+   "lane": "under|rush_yds",
+   "gid": "401873125",
+   "pid": "4360698",
+   "stat": "rush_yds",
+   "side": "under",
+   "line": 19.5,
+   "label": "Joe Milton III under 19.5 rush yds",
+   "game": "SEA @ PHI",
+   "opp": "SEA",
+   "kick": "2026-12-19T22:00Z",
+   "price": -106,
+   "book": "BetRivers",
+   "chance": 0.5559,
+   "books": 0.5101,
+   "ev": 0.0803,
+   "last": "4 of 5",
+   "form": null,
+   "mainLine": 19.5,
+   "def": "",
+   "day": "2026-12-19",
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -18829,6 +18982,72 @@
    "result": "HIT",
    "final": "11 rushing yards",
    "lockedAt": "2026-12-17T23:47:00.863Z"
+  },
+  {
+   "key": "401873125|4426385",
+   "gid": "401873125",
+   "pid": "4426385",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
+   "opp": "PHI",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8625,
+   "hits": 6,
+   "n": 6,
+   "def": 27,
+   "defn": 32,
+   "pos": "RB",
+   "game": "SEA @ PHI",
+   "kick": "2026-12-19T22:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "provisional": true
+  },
+  {
+   "key": "401873125|3912547",
+   "gid": "401873125",
+   "pid": "3912547",
+   "name": "Sam Darnold",
+   "team": "SEA",
+   "opp": "PHI",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.7759,
+   "hits": 8,
+   "n": 10,
+   "def": 22,
+   "defn": 32,
+   "pos": "QB",
+   "game": "SEA @ PHI",
+   "kick": "2026-12-19T22:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "provisional": true
+  },
+  {
+   "key": "401873125|4430878",
+   "gid": "401873125",
+   "pid": "4430878",
+   "name": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "opp": "PHI",
+   "stat": "rec",
+   "line": 1,
+   "p": 0.7563,
+   "hits": 12,
+   "n": 13,
+   "def": 28,
+   "defn": 32,
+   "pos": "WR",
+   "game": "SEA @ PHI",
+   "kick": "2026-12-19T22:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -19581,6 +19800,141 @@
    "kick": "2026-12-18T01:15Z",
    "lockedAt": "2026-12-17T23:47:00.863Z",
    "result": "MISS"
+  },
+  {
+   "key": "2026-12-19|safe",
+   "day": "2026-12-19",
+   "kind": "safe",
+   "p": 0.7459,
+   "legs": [
+    {
+     "gid": "401873126",
+     "pid": "3918298",
+     "name": "Josh Allen",
+     "team": "BUF",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8648,
+     "game": "CHI @ BUF",
+     "kick": "2026-12-20T01:20Z"
+    },
+    {
+     "gid": "401873125",
+     "pid": "4426385",
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.8625,
+     "game": "SEA @ PHI",
+     "kick": "2026-12-19T22:00Z"
+    }
+   ],
+   "kick": "2026-12-19T22:00Z",
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-19|three",
+   "day": "2026-12-19",
+   "kind": "three",
+   "p": 0.4923,
+   "legs": [
+    {
+     "gid": "401873126",
+     "pid": "4259545",
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.7885,
+     "game": "CHI @ BUF",
+     "kick": "2026-12-20T01:20Z"
+    },
+    {
+     "gid": "401873125",
+     "pid": "3912547",
+     "name": "Sam Darnold",
+     "team": "SEA",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.7759,
+     "game": "SEA @ PHI",
+     "kick": "2026-12-19T22:00Z"
+    },
+    {
+     "gid": "401873125",
+     "pid": "4430878",
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.7563,
+     "game": "SEA @ PHI",
+     "kick": "2026-12-19T22:00Z"
+    }
+   ],
+   "kick": "2026-12-19T22:00Z",
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-19|big",
+   "day": "2026-12-19",
+   "kind": "big",
+   "p": 0.16,
+   "legs": [
+    {
+     "gid": "401873125",
+     "pid": "4430878",
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "stat": "rec_yds",
+     "line": 10,
+     "p": 0.6169,
+     "game": "SEA @ PHI",
+     "kick": "2026-12-19T22:00Z"
+    },
+    {
+     "gid": "401873125",
+     "pid": "4887558",
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "stat": "rush_yds",
+     "line": 10,
+     "p": 0.5924,
+     "game": "SEA @ PHI",
+     "kick": "2026-12-19T22:00Z"
+    },
+    {
+     "gid": "401873125",
+     "pid": "4426385",
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "stat": "rush_yds",
+     "line": 15,
+     "p": 0.5912,
+     "game": "SEA @ PHI",
+     "kick": "2026-12-19T22:00Z"
+    },
+    {
+     "gid": "401873125",
+     "pid": "3912547",
+     "name": "Sam Darnold",
+     "team": "SEA",
+     "stat": "pass_yds",
+     "line": 40,
+     "p": 0.5705,
+     "game": "SEA @ PHI",
+     "kick": "2026-12-19T22:00Z"
+    }
+   ],
+   "kick": "2026-12-19T22:00Z",
+   "lockedAt": "2026-12-19T10:01:16.274Z",
+   "result": null,
+   "provisional": true
   }
  ],
  "altLadder": [
@@ -19888,6 +20242,150 @@
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-15T00:01:48.465Z"
+  },
+  {
+   "key": "altl:2026-12-19",
+   "day": "2026-12-19",
+   "n": 4,
+   "book": "FanDuel",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "sgp": true,
+   "sgpCut": 0.85,
+   "american": -125,
+   "dec": 1.8005,
+   "chance": 0.6446,
+   "breakEven": 0.5554,
+   "ev": 0.1606,
+   "firstKick": "2026-12-19T22:00:00.000Z",
+   "legs": [
+    {
+     "id": "401873125|pp|2977187|rec_yds|over",
+     "label": "Cooper Kupp 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873125",
+     "game": "SEA @ PHI",
+     "league": "nfl",
+     "kick": "2026-12-19T22:00Z",
+     "price": -420,
+     "line": 4.5,
+     "win": 0.8445,
+     "bookWin": 0.8115,
+     "mean": 25.2,
+     "hist": {
+      "hits": 7,
+      "n": 8
+     },
+     "def": "PHI is a soft defense here: it allows the 2nd-most rec yds to WRs (182 a game; league average 149).",
+     "alt": true,
+     "value": 0.0456,
+     "cat": "prop",
+     "prop": {
+      "pid": "2977187",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Cooper Kupp"
+     },
+     "result": null
+    },
+    {
+     "id": "401873126|pp|4385690|rec_yds|over",
+     "label": "Dalton Kincaid 15+ rec yds",
+     "kind": "pp",
+     "game_id": "401873126",
+     "game": "CHI @ BUF",
+     "league": "nfl",
+     "kick": "2026-12-20T01:20Z",
+     "price": -750,
+     "line": 14.5,
+     "win": 0.9551,
+     "bookWin": 0.9616,
+     "mean": 35.3,
+     "hist": {
+      "hits": 6,
+      "n": 7
+     },
+     "def": "CHI is middle of the pack here: 11th of 32 in rec yds allowed to TEs (46 a game; league average 53).",
+     "alt": true,
+     "value": 0.0824,
+     "cat": "prop",
+     "prop": {
+      "pid": "4385690",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 14.5,
+      "name": "Dalton Kincaid"
+     },
+     "result": null
+    },
+    {
+     "id": "401873126|pp|4373678|rec_yds|over",
+     "label": "Khalil Shakir 25+ rec yds",
+     "kind": "pp",
+     "game_id": "401873126",
+     "game": "CHI @ BUF",
+     "league": "nfl",
+     "kick": "2026-12-20T01:20Z",
+     "price": -670,
+     "line": 24.5,
+     "win": 0.9322,
+     "bookWin": 0.9373,
+     "mean": 51.8,
+     "hist": {
+      "hits": 8,
+      "n": 8
+     },
+     "def": "CHI is middle of the pack here: 23rd of 32 in rec yds allowed to WRs (157 a game; league average 149).",
+     "alt": true,
+     "value": 0.0713,
+     "cat": "prop",
+     "prop": {
+      "pid": "4373678",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 24.5,
+      "name": "Khalil Shakir"
+     },
+     "result": null
+    },
+    {
+     "id": "401873126|pp|4379399|rec|over",
+     "label": "James Cook III 1+ receptions",
+     "kind": "pp",
+     "game_id": "401873126",
+     "game": "CHI @ BUF",
+     "league": "nfl",
+     "kick": "2026-12-20T01:20Z",
+     "price": -490,
+     "line": 0.5,
+     "win": 0.8573,
+     "bookWin": 0.8637,
+     "mean": 1.3,
+     "hist": {
+      "hits": 6,
+      "n": 8
+     },
+     "def": "CHI is middle of the pack here: 19th of 32 in receptions allowed to RBs (4.5 a game; league average 4.3).",
+     "alt": true,
+     "value": 0.0322,
+     "cat": "prop",
+     "prop": {
+      "pid": "4379399",
+      "stat": "rec",
+      "side": "over",
+      "line": 0.5,
+      "name": "James Cook III"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2026-12-19T10:01:16.274Z"
   }
  ]
 }
