@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T17:46:08.975Z",
+   "lockedAt": "2026-12-19T18:01:26.921Z",
    "provisional": true
   },
   "401873126": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T17:46:08.975Z",
+   "lockedAt": "2026-12-19T18:01:26.921Z",
    "provisional": true
   },
   "401874295": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": -18.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T17:46:08.975Z",
+   "lockedAt": "2026-12-19T18:01:26.921Z",
    "provisional": true
   },
   "401874298": {
@@ -157,7 +157,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 62.5,
-   "lockedAt": "2026-12-19T17:46:08.975Z",
+   "lockedAt": "2026-12-19T18:01:26.921Z",
    "provisional": true
   },
   "401874403": {
@@ -2088,12 +2088,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T17:46:09.000Z",
+    "lockedAt": "2026-12-19T18:01:26.948Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797702369000
+    "savedAt": 1797703286948
    }
   ],
   "cfb": [
@@ -3080,12 +3080,12 @@
     "ours": "MIA -8.6 · total 62.5",
     "score": "TTU 26.9 – MIA 35.5",
     "market": "MIA -7.5 · total 62.5",
-    "lockedAt": "2026-12-19T17:46:09.005Z",
+    "lockedAt": "2026-12-19T18:01:26.955Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797702369005
+    "savedAt": 1797703286955
    }
   ],
   "cfbHit": [
@@ -3340,7 +3340,7 @@
    }
   ]
  },
- "updated": "2026-12-19T17:46:08.975Z",
+ "updated": "2026-12-19T18:01:26.921Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4451,7 +4451,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T17:46:08.975Z"
+   "lockedAt": "2026-12-19T18:01:26.921Z"
   }
  ],
  "teasers": [
@@ -10667,6 +10667,28 @@
    "ev": 0.0543,
    "mev": 0.003,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873135|sp|away",
+   "gid": "401873135",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "NYJ -13.5",
+   "game": "NYJ @ ARI",
+   "kick": "2026-12-20T21:05Z",
+   "line": -13.5,
+   "mainLine": -4.5,
+   "price": 285,
+   "book": "FanDuel",
+   "win": 0.2687,
+   "mwin": 0.2687,
+   "ev": 0.0343,
+   "mev": 0.0343,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -18191,7 +18213,7 @@
    "mainLine": 11.5,
    "def": "PHI is a tough defense here: it allows the 1st-fewest rec yds to RBs (19 a game; league average 32).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T17:46:08.975Z",
+   "lockedAt": "2026-12-19T18:01:26.921Z",
    "provisional": true
   },
   {
@@ -18219,7 +18241,7 @@
    "mainLine": 42.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T17:46:08.975Z",
+   "lockedAt": "2026-12-19T18:01:26.921Z",
    "provisional": true
   }
  ],
@@ -20658,7 +20680,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T17:46:08.975Z"
+   "lockedAt": "2026-12-19T18:01:26.921Z"
   }
  ]
 }
