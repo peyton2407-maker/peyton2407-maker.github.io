@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T11:16:17.726Z",
+   "lockedAt": "2026-12-19T12:32:01.180Z",
    "provisional": true
   },
   "401874295": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": -4,
    "total": 36.5,
-   "lockedAt": "2026-12-19T11:16:17.726Z",
+   "lockedAt": "2026-12-19T12:32:01.180Z",
    "provisional": true
   },
   "401874297": {
@@ -111,7 +111,28 @@
    "total_play": false,
    "spread": -17.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T11:16:17.726Z",
+   "lockedAt": "2026-12-19T12:32:01.180Z",
+   "provisional": true
+  },
+  "401874298": {
+   "id": "401874298",
+   "league": "cfb",
+   "week": 16,
+   "short": "TTU @ MIA",
+   "home": "MIA",
+   "away": "TTU",
+   "date": "2026-12-20T00:30Z",
+   "pick": "MIA",
+   "pick_line": "MIA -7.5",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 8.6,
+   "our_total": 63.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -7.5,
+   "total": 63.5,
+   "lockedAt": "2026-12-19T12:32:01.180Z",
    "provisional": true
   },
   "401874403": {
@@ -2042,12 +2063,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T11:16:17.760Z",
+    "lockedAt": "2026-12-19T12:32:01.205Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797678977760
+    "savedAt": 1797683521205
    }
   ],
   "cfb": [
@@ -3010,6 +3031,36 @@
     "big": true,
     "savedAt": 1797381090119,
     "by": "Won by 9"
+   },
+   {
+    "key": "slate:2026-12-19",
+    "week": 16,
+    "day": "2026-12-19",
+    "league": "cfb",
+    "id": "401874298",
+    "game": "TTU @ MIA",
+    "kind": "Moneyline",
+    "line": "MIA ML -295",
+    "hitPct": 72,
+    "why": "Miami just has to win. Our model gives them 72% and has them winning by 8.5; on our team ratings alone they're 12.5 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Surest winner · Saturday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -295,
+    "book": "Caesars",
+    "bookPct": 72,
+    "ev": -0.031,
+    "ours": "MIA -8.6 · total 63.5",
+    "score": "TTU 27.4 – MIA 36.0",
+    "market": "MIA -7.5 · total 63.5",
+    "lockedAt": "2026-12-19T12:32:01.210Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-20T00:30Z",
+    "big": true,
+    "savedAt": 1797683521210
    }
   ],
   "cfbHit": [
@@ -3264,7 +3315,7 @@
    }
   ]
  },
- "updated": "2026-12-19T11:16:17.726Z",
+ "updated": "2026-12-19T12:32:01.180Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4375,7 +4426,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T11:16:17.726Z"
+   "lockedAt": "2026-12-19T12:32:01.180Z"
   }
  ],
  "teasers": [
@@ -17990,7 +18041,7 @@
    "mainLine": 11.5,
    "def": "PHI is a tough defense here: it allows the 1st-fewest rec yds to RBs (19 a game; league average 32).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T11:16:17.726Z",
+   "lockedAt": "2026-12-19T12:32:01.180Z",
    "provisional": true
   }
  ],
@@ -20363,7 +20414,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T11:16:17.726Z"
+   "lockedAt": "2026-12-19T12:32:01.180Z"
   }
  ]
 }
