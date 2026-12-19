@@ -69,7 +69,28 @@
    "total_play": false,
    "spread": -4,
    "total": 36.5,
-   "lockedAt": "2026-12-19T08:16:46.713Z",
+   "lockedAt": "2026-12-19T08:31:34.671Z",
+   "provisional": true
+  },
+  "401874297": {
+   "id": "401874297",
+   "league": "cfb",
+   "week": 16,
+   "short": "BOIS @ TEX",
+   "home": "TEX",
+   "away": "BOIS",
+   "date": "2026-12-19T20:30Z",
+   "pick": "BOIS",
+   "pick_line": "BOIS +17.5",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 16,
+   "our_total": 51.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -17.5,
+   "total": 51.5,
+   "lockedAt": "2026-12-19T08:31:34.671Z",
    "provisional": true
   },
   "401874403": {
@@ -3186,7 +3207,7 @@
    }
   ]
  },
- "updated": "2026-12-19T08:16:46.713Z",
+ "updated": "2026-12-19T08:31:34.671Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10422,6 +10443,28 @@
    "ev": 0.0495,
    "mev": 0.021,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873133|tot|under",
+   "gid": "401873133",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 34.5",
+   "game": "MIA @ GB",
+   "kick": "2026-12-20T18:00Z",
+   "line": 34.5,
+   "mainLine": 42.5,
+   "price": 260,
+   "book": "Fanatics",
+   "win": 0.2863,
+   "mwin": 0.2771,
+   "ev": 0.0306,
+   "mev": -0.0026,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
