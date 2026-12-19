@@ -44,7 +44,28 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T13:17:06.289Z",
+   "lockedAt": "2026-12-19T13:31:41.560Z",
+   "provisional": true
+  },
+  "401873126": {
+   "id": "401873126",
+   "league": "nfl",
+   "week": 15,
+   "short": "CHI @ BUF",
+   "home": "BUF",
+   "away": "CHI",
+   "date": "2026-12-20T01:20Z",
+   "pick": "BUF",
+   "pick_line": "BUF -3.5",
+   "total_pick": "UNDER 55.5",
+   "side_play": false,
+   "our_margin": 3.73,
+   "our_total": 53.9,
+   "confidence": null,
+   "total_play": false,
+   "spread": -3.5,
+   "total": 55.5,
+   "lockedAt": "2026-12-19T13:31:41.560Z",
    "provisional": true
   },
   "401874295": {
@@ -90,7 +111,7 @@
    "total_play": false,
    "spread": -4,
    "total": 36.5,
-   "lockedAt": "2026-12-19T13:17:06.289Z",
+   "lockedAt": "2026-12-19T13:31:41.560Z",
    "provisional": true
   },
   "401874297": {
@@ -111,7 +132,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T13:17:06.289Z",
+   "lockedAt": "2026-12-19T13:31:41.560Z",
    "provisional": true
   },
   "401874298": {
@@ -132,7 +153,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 63.5,
-   "lockedAt": "2026-12-19T13:17:06.289Z",
+   "lockedAt": "2026-12-19T13:31:41.560Z",
    "provisional": true
   },
   "401874403": {
@@ -2063,12 +2084,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T13:17:06.317Z",
+    "lockedAt": "2026-12-19T13:31:41.584Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797686226317
+    "savedAt": 1797687101584
    }
   ],
   "cfb": [
@@ -3055,12 +3076,12 @@
     "ours": "MIA -8.6 · total 63.5",
     "score": "TTU 27.4 – MIA 36.0",
     "market": "MIA -7.5 · total 63.5",
-    "lockedAt": "2026-12-19T13:17:06.323Z",
+    "lockedAt": "2026-12-19T13:31:41.589Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797686226323
+    "savedAt": 1797687101589
    }
   ],
   "cfbHit": [
@@ -3315,7 +3336,7 @@
    }
   ]
  },
- "updated": "2026-12-19T13:17:06.289Z",
+ "updated": "2026-12-19T13:31:41.560Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4426,7 +4447,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T13:17:06.289Z"
+   "lockedAt": "2026-12-19T13:31:41.560Z"
   }
  ],
  "teasers": [
@@ -10502,12 +10523,12 @@
    "game": "CHI @ BUF",
    "kick": "2026-12-20T01:20Z",
    "line": -11.5,
-   "mainLine": -3,
+   "mainLine": -3.5,
    "price": 300,
    "book": "BetMGM",
-   "win": 0.2723,
+   "win": 0.2589,
    "mwin": 0.2587,
-   "ev": 0.0894,
+   "ev": 0.0354,
    "mev": 0.0348,
    "src": "mkt",
    "result": null,
@@ -17778,6 +17799,27 @@
    "final": null,
    "lockedAt": "2026-12-19T10:01:16.274Z",
    "provisional": true
+  },
+  {
+   "id": "401873126",
+   "league": "nfl",
+   "week": 15,
+   "game": "CHI @ BUF",
+   "kick": "2026-12-20T01:20Z",
+   "spread": -3.5,
+   "total": 55.5,
+   "side": "home",
+   "team": "BUF",
+   "sideP": 0.5586,
+   "ou": "over",
+   "ouLine": 9.5,
+   "ouP": 0.5231,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-19T13:31:41.560Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -18041,7 +18083,35 @@
    "mainLine": 11.5,
    "def": "PHI is a tough defense here: it allows the 1st-fewest rec yds to RBs (19 a game; league average 32).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T13:17:06.289Z",
+   "lockedAt": "2026-12-19T13:31:41.560Z",
+   "provisional": true
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873126|4385690|rec_yds",
+   "lane": "under|rec_yds",
+   "gid": "401873126",
+   "pid": "4385690",
+   "stat": "rec_yds",
+   "side": "under",
+   "line": 44.5,
+   "label": "Dalton Kincaid under 44.5 rec yds",
+   "game": "CHI @ BUF",
+   "opp": "CHI",
+   "kick": "2026-12-20T01:20Z",
+   "price": -118,
+   "book": "BetRivers",
+   "chance": 0.5711,
+   "books": 0.5331,
+   "ev": 0.0551,
+   "last": "5 of 7",
+   "form": null,
+   "mainLine": 43.5,
+   "def": "",
+   "day": "2026-12-19",
+   "lockedAt": "2026-12-19T13:31:41.560Z",
    "provisional": true
   }
  ],
@@ -19076,6 +19146,72 @@
    "result": null,
    "final": null,
    "lockedAt": "2026-12-19T10:01:16.274Z",
+   "provisional": true
+  },
+  {
+   "key": "401873126|3918298",
+   "gid": "401873126",
+   "pid": "3918298",
+   "name": "Josh Allen",
+   "team": "BUF",
+   "opp": "CHI",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8648,
+   "hits": 10,
+   "n": 13,
+   "def": 17,
+   "defn": 32,
+   "pos": "QB",
+   "game": "CHI @ BUF",
+   "kick": "2026-12-20T01:20Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-19T13:31:41.560Z",
+   "provisional": true
+  },
+  {
+   "key": "401873126|4431611",
+   "gid": "401873126",
+   "pid": "4431611",
+   "name": "Caleb Williams",
+   "team": "CHI",
+   "opp": "BUF",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8253,
+   "hits": 8,
+   "n": 10,
+   "def": 20,
+   "defn": 32,
+   "pos": "QB",
+   "game": "CHI @ BUF",
+   "kick": "2026-12-20T01:20Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-19T13:31:41.560Z",
+   "provisional": true
+  },
+  {
+   "key": "401873126|4259545",
+   "gid": "401873126",
+   "pid": "4259545",
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "opp": "BUF",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.7885,
+   "hits": 10,
+   "n": 12,
+   "def": 7,
+   "defn": 32,
+   "pos": "RB",
+   "game": "CHI @ BUF",
+   "kick": "2026-12-20T01:20Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-19T13:31:41.560Z",
    "provisional": true
   }
  ],
@@ -20284,9 +20420,9 @@
    "sgpCut": 0.85,
    "american": -125,
    "dec": 1.8005,
-   "chance": 0.6439,
+   "chance": 0.6443,
    "breakEven": 0.5554,
-   "ev": 0.1593,
+   "ev": 0.16,
    "firstKick": "2026-12-19T22:00:00.000Z",
    "legs": [
     {
@@ -20330,15 +20466,15 @@
      "price": -750,
      "line": 14.5,
      "win": 0.9551,
-     "bookWin": 0.9616,
-     "mean": 35.3,
+     "bookWin": 0.9618,
+     "mean": 35.1,
      "hist": {
       "hits": 6,
       "n": 7
      },
      "def": "CHI is middle of the pack here: 11th of 32 in rec yds allowed to TEs (46 a game; league average 53).",
      "alt": true,
-     "value": 0.0824,
+     "value": 0.0825,
      "cat": "prop",
      "prop": {
       "pid": "4385690",
@@ -20359,16 +20495,16 @@
      "kick": "2026-12-20T01:20Z",
      "price": -670,
      "line": 24.5,
-     "win": 0.9312,
-     "bookWin": 0.9362,
-     "mean": 51.8,
+     "win": 0.9317,
+     "bookWin": 0.9368,
+     "mean": 51.5,
      "hist": {
       "hits": 8,
       "n": 8
      },
      "def": "CHI is middle of the pack here: 23rd of 32 in rec yds allowed to WRs (157 a game; league average 149).",
      "alt": true,
-     "value": 0.0702,
+     "value": 0.0707,
      "cat": "prop",
      "prop": {
       "pid": "4373678",
@@ -20414,7 +20550,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T13:17:06.289Z"
+   "lockedAt": "2026-12-19T13:31:41.560Z"
   }
  ]
 }
