@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T22:31:13.353Z",
+   "lockedAt": "2026-12-19T23:01:16.477Z",
    "provisional": true
   },
   "401874295": {
@@ -165,8 +165,7 @@
    "total_play": false,
    "spread": -8.5,
    "total": 61.5,
-   "lockedAt": "2026-12-19T22:31:13.353Z",
-   "provisional": true
+   "lockedAt": "2026-12-19T23:01:16.477Z"
   },
   "401874403": {
    "id": "401874403",
@@ -2135,12 +2134,12 @@
     "ours": "BUF -3.4 · total 54.6",
     "score": "CHI 25.6 – BUF 29.0",
     "market": "BUF -3.0 · total 56.5",
-    "lockedAt": "2026-12-19T22:31:13.387Z",
+    "lockedAt": "2026-12-19T23:01:16.502Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T01:20Z",
     "big": false,
-    "savedAt": 1797719473387
+    "savedAt": 1797721276502
    }
   ],
   "cfb": [
@@ -3127,12 +3126,11 @@
     "ours": "MIA -8.2 · total 61.5",
     "score": "TTU 26.7 – MIA 34.8",
     "market": "MIA -8.5 · total 61.5",
-    "lockedAt": "2026-12-19T22:31:13.391Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-19T23:01:16.505Z",
+    "locked": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797719473391
+    "savedAt": 1797721276505
    }
   ],
   "cfbHit": [
@@ -3387,7 +3385,7 @@
    }
   ]
  },
- "updated": "2026-12-19T22:31:13.353Z",
+ "updated": "2026-12-19T23:01:16.477Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4527,7 +4525,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-19T22:31:13.353Z",
+      "at": "2026-12-19T23:01:16.477Z",
       "line": 56.5,
       "price": -111,
       "book": "DraftKings",
@@ -17613,6 +17611,22 @@
    "market": -11.5,
    "label": "SEA -11.5",
    "lockedAt": "2026-12-19T20:31:22.430Z"
+  },
+  {
+   "id": "401874298",
+   "league": "cfb",
+   "gid": "401874298",
+   "side": "away",
+   "team": "TTU",
+   "game": "TTU @ MIA",
+   "kick": "2026-12-20T00:30Z",
+   "line": 7,
+   "price": 108,
+   "book": "BetRivers",
+   "ours": 8.2,
+   "market": 8.5,
+   "label": "TTU +7",
+   "lockedAt": "2026-12-19T23:01:16.477Z"
   }
  ],
  "q1": [
@@ -18386,7 +18400,7 @@
    "mainLine": 40.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T22:31:13.353Z",
+   "lockedAt": "2026-12-19T23:01:16.477Z",
    "provisional": true
   }
  ],
@@ -20819,7 +20833,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T22:31:13.353Z"
+   "lockedAt": "2026-12-19T23:01:16.477Z"
   }
  ]
 }
