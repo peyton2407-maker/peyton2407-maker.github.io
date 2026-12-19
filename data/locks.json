@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T13:01:28.768Z",
+   "lockedAt": "2026-12-19T13:17:06.289Z",
    "provisional": true
   },
   "401874295": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": -4,
    "total": 36.5,
-   "lockedAt": "2026-12-19T13:01:28.768Z",
+   "lockedAt": "2026-12-19T13:17:06.289Z",
    "provisional": true
   },
   "401874297": {
@@ -111,7 +111,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T13:01:28.768Z",
+   "lockedAt": "2026-12-19T13:17:06.289Z",
    "provisional": true
   },
   "401874298": {
@@ -132,7 +132,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 63.5,
-   "lockedAt": "2026-12-19T13:01:28.768Z",
+   "lockedAt": "2026-12-19T13:17:06.289Z",
    "provisional": true
   },
   "401874403": {
@@ -2063,12 +2063,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T13:01:28.803Z",
+    "lockedAt": "2026-12-19T13:17:06.317Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797685288803
+    "savedAt": 1797686226317
    }
   ],
   "cfb": [
@@ -3049,18 +3049,18 @@
     "resultWhy": "",
     "units": 1,
     "price": -295,
-    "book": "Caesars",
+    "book": "BetMGM",
     "bookPct": 72,
     "ev": -0.031,
     "ours": "MIA -8.6 · total 63.5",
     "score": "TTU 27.4 – MIA 36.0",
     "market": "MIA -7.5 · total 63.5",
-    "lockedAt": "2026-12-19T13:01:28.811Z",
+    "lockedAt": "2026-12-19T13:17:06.323Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797685288811
+    "savedAt": 1797686226323
    }
   ],
   "cfbHit": [
@@ -3315,7 +3315,7 @@
    }
   ]
  },
- "updated": "2026-12-19T13:01:28.768Z",
+ "updated": "2026-12-19T13:17:06.289Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4426,7 +4426,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T13:01:28.768Z"
+   "lockedAt": "2026-12-19T13:17:06.289Z"
   }
  ],
  "teasers": [
@@ -10449,22 +10449,22 @@
    "units": -1
   },
   {
-   "id": "401874296|tot|over",
+   "id": "401874296|tot|under",
    "gid": "401874296",
    "league": "cfb",
    "kind": "tot",
-   "side": "over",
-   "label": "Over 46.5",
+   "side": "under",
+   "label": "Under 27.5",
    "game": "IOWA @ TENN",
    "kick": "2026-12-19T17:00Z",
-   "line": 46.5,
+   "line": 27.5,
    "mainLine": 36.5,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.2698,
-   "mwin": 0.2698,
-   "ev": 0.0388,
-   "mev": 0.0388,
+   "win": 0.268,
+   "mwin": 0.268,
+   "ev": 0.032,
+   "mev": 0.032,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -18041,7 +18041,7 @@
    "mainLine": 11.5,
    "def": "PHI is a tough defense here: it allows the 1st-fewest rec yds to RBs (19 a game; league average 32).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T13:01:28.768Z",
+   "lockedAt": "2026-12-19T13:17:06.289Z",
    "provisional": true
   }
  ],
@@ -20414,7 +20414,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T13:01:28.768Z"
+   "lockedAt": "2026-12-19T13:17:06.289Z"
   }
  ]
 }
