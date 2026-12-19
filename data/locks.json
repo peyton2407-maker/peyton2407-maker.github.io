@@ -3165,7 +3165,7 @@
    }
   ]
  },
- "updated": "2026-12-19T04:17:25.166Z",
+ "updated": "2026-12-19T04:32:18.965Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10247,9 +10247,9 @@
    "ev": 0.0318,
    "mev": 0.0318,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "IU 21, BYU 31",
+   "units": -1
   },
   {
    "id": "401873125|sp|home",
@@ -17202,7 +17202,10 @@
    "ours": 0.7,
    "market": 1.5,
    "label": "IU +1",
-   "lockedAt": "2026-12-18T23:31:38.984Z"
+   "lockedAt": "2026-12-18T23:31:38.984Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "IU 21, BYU 31"
   }
  ],
  "q1": [
