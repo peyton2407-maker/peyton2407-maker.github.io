@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T14:46:27.207Z",
+   "lockedAt": "2026-12-19T15:31:51.425Z",
    "provisional": true
   },
   "401873126": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T14:46:27.207Z",
+   "lockedAt": "2026-12-19T15:31:51.425Z",
    "provisional": true
   },
   "401874295": {
@@ -111,8 +111,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 36.5,
-   "lockedAt": "2026-12-19T14:46:27.207Z",
-   "provisional": true
+   "lockedAt": "2026-12-19T15:31:51.425Z"
   },
   "401874297": {
    "id": "401874297",
@@ -132,7 +131,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T14:46:27.207Z",
+   "lockedAt": "2026-12-19T15:31:51.425Z",
    "provisional": true
   },
   "401874298": {
@@ -153,7 +152,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 63.5,
-   "lockedAt": "2026-12-19T14:46:27.207Z",
+   "lockedAt": "2026-12-19T15:31:51.425Z",
    "provisional": true
   },
   "401874403": {
@@ -2084,12 +2083,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T14:46:27.239Z",
+    "lockedAt": "2026-12-19T15:31:51.452Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797691587239
+    "savedAt": 1797694311452
    }
   ],
   "cfb": [
@@ -3076,12 +3075,12 @@
     "ours": "MIA -8.6 · total 63.5",
     "score": "TTU 27.4 – MIA 36.0",
     "market": "MIA -7.5 · total 63.5",
-    "lockedAt": "2026-12-19T14:46:27.246Z",
+    "lockedAt": "2026-12-19T15:31:51.458Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797691587246
+    "savedAt": 1797694311458
    }
   ],
   "cfbHit": [
@@ -3336,7 +3335,7 @@
    }
   ]
  },
- "updated": "2026-12-19T14:46:27.207Z",
+ "updated": "2026-12-19T15:31:51.425Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4447,7 +4446,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T14:46:27.207Z"
+   "lockedAt": "2026-12-19T15:31:51.425Z"
   }
  ],
  "teasers": [
@@ -10618,28 +10617,6 @@
    "mwin": 0.295,
    "ev": 0.0543,
    "mev": 0.003,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873133|tot|under",
-   "gid": "401873133",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 34.5",
-   "game": "MIA @ GB",
-   "kick": "2026-12-20T18:00Z",
-   "line": 34.5,
-   "mainLine": 42.5,
-   "price": 260,
-   "book": "Fanatics",
-   "win": 0.2863,
-   "mwin": 0.2771,
-   "ev": 0.0306,
-   "mev": -0.0026,
    "src": "proj",
    "result": null,
    "final": null,
@@ -17402,6 +17379,22 @@
    "result": "MISS",
    "units": -1,
    "final": "IU 21, BYU 31"
+  },
+  {
+   "id": "401874296",
+   "league": "cfb",
+   "gid": "401874296",
+   "side": "away",
+   "team": "IOWA",
+   "game": "IOWA @ TENN",
+   "kick": "2026-12-19T17:00Z",
+   "line": 3.5,
+   "price": -106,
+   "book": "FanDuel",
+   "ours": 3.4,
+   "market": 3.5,
+   "label": "IOWA +3.5",
+   "lockedAt": "2026-12-19T15:31:51.425Z"
   }
  ],
  "q1": [
@@ -18149,7 +18142,7 @@
    "mainLine": 44.5,
    "def": "SEA is a tough defense here: it allows the 1st-fewest rush yds to RBs (65 a game; league average 93).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T14:46:27.207Z",
+   "lockedAt": "2026-12-19T15:31:51.425Z",
    "provisional": true
   },
   {
@@ -18177,7 +18170,7 @@
    "mainLine": 43.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T14:46:27.207Z",
+   "lockedAt": "2026-12-19T15:31:51.425Z",
    "provisional": true
   }
  ],
@@ -20616,7 +20609,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T14:46:27.207Z"
+   "lockedAt": "2026-12-19T15:31:51.425Z"
   }
  ]
 }
