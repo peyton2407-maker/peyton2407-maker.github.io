@@ -3165,7 +3165,7 @@
    }
   ]
  },
- "updated": "2026-12-19T00:46:23.268Z",
+ "updated": "2026-12-19T01:16:40.637Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4988,22 +4988,6 @@
    "final": "BUF 40, GB 37"
   },
   {
-   "id": "401873126|sp|away",
-   "gid": "401873126",
-   "team": "CHI",
-   "side": "away",
-   "game": "CHI @ BUF",
-   "kick": "2026-12-20T01:20Z",
-   "from": 2.5,
-   "to": 8.5,
-   "book": "bet365",
-   "win": 0.6774,
-   "bookWin": 0.6775,
-   "total": 56.5,
-   "result": null,
-   "final": null
-  },
-  {
    "id": "401873130|sp|away",
    "gid": "401873130",
    "team": "CLE",
@@ -5012,7 +4996,7 @@
    "kick": "2026-12-20T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "bet365",
+   "book": "BetRivers",
    "win": 0.7015,
    "bookWin": 0.7163,
    "total": 41.5,
@@ -10262,6 +10246,28 @@
    "mwin": 0.3275,
    "ev": 0.0318,
    "mev": 0.0318,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874298|tot|under",
+   "gid": "401874298",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 52.5",
+   "game": "TTU @ MIA",
+   "kick": "2026-12-20T00:30Z",
+   "line": 52.5,
+   "mainLine": 63.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2771,
+   "mwin": 0.2771,
+   "ev": 0.0528,
+   "mev": 0.0528,
    "src": "mkt",
    "result": null,
    "final": null,
