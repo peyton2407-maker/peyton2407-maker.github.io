@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 11.5,
    "total": 39.5,
-   "lockedAt": "2026-12-19T19:16:25.855Z",
+   "lockedAt": "2026-12-19T19:31:32.410Z",
    "provisional": true
   },
   "401873126": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-19T19:16:25.855Z",
+   "lockedAt": "2026-12-19T19:31:32.410Z",
    "provisional": true
   },
   "401874295": {
@@ -136,7 +136,12 @@
    "total_play": false,
    "spread": -18.5,
    "total": 51.5,
-   "lockedAt": "2026-12-19T19:01:51.777Z"
+   "lockedAt": "2026-12-19T19:01:51.777Z",
+   "close_spread": -18.5,
+   "close_total": 51.5,
+   "closeAt": "2026-12-19T19:31:32.410Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401874298": {
    "id": "401874298",
@@ -156,7 +161,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 61.5,
-   "lockedAt": "2026-12-19T19:16:25.855Z",
+   "lockedAt": "2026-12-19T19:31:32.410Z",
    "provisional": true
   },
   "401874403": {
@@ -2087,12 +2092,12 @@
     "ours": "SEA -11.4 · total 38.2",
     "score": "SEA 24.8 – PHI 13.4",
     "market": "SEA -11.5 · total 39.5",
-    "lockedAt": "2026-12-19T19:16:25.885Z",
+    "lockedAt": "2026-12-19T19:31:32.443Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-19T22:00Z",
     "big": false,
-    "savedAt": 1797707785885
+    "savedAt": 1797708692443
    }
   ],
   "cfb": [
@@ -3079,12 +3084,12 @@
     "ours": "MIA -8.6 · total 61.9",
     "score": "TTU 26.6 – MIA 35.3",
     "market": "MIA -7.5 · total 61.5",
-    "lockedAt": "2026-12-19T19:16:25.892Z",
+    "lockedAt": "2026-12-19T19:31:32.451Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797707785892
+    "savedAt": 1797708692451
    }
   ],
   "cfbHit": [
@@ -3339,7 +3344,7 @@
    }
   ]
  },
- "updated": "2026-12-19T19:16:25.855Z",
+ "updated": "2026-12-19T19:31:32.410Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4475,7 +4480,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T19:16:25.855Z"
+   "lockedAt": "2026-12-19T19:31:32.410Z"
   }
  ],
  "teasers": [
@@ -18297,7 +18302,7 @@
    "mainLine": 45.5,
    "def": "SEA is a tough defense here: it allows the 1st-fewest rush yds to RBs (65 a game; league average 93).",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T19:16:25.855Z",
+   "lockedAt": "2026-12-19T19:31:32.410Z",
    "provisional": true
   },
   {
@@ -18325,7 +18330,7 @@
    "mainLine": 64.5,
    "def": "",
    "day": "2026-12-19",
-   "lockedAt": "2026-12-19T19:16:25.855Z",
+   "lockedAt": "2026-12-19T19:31:32.410Z",
    "provisional": true
   }
  ],
@@ -20764,7 +20769,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-19T19:16:25.855Z"
+   "lockedAt": "2026-12-19T19:31:32.410Z"
   }
  ]
 }
