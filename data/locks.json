@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -4,
    "total": 36.5,
-   "lockedAt": "2026-12-19T06:16:41.442Z",
+   "lockedAt": "2026-12-19T07:07:06.423Z",
    "provisional": true
   },
   "401874403": {
@@ -3186,7 +3186,7 @@
    }
   ]
  },
- "updated": "2026-12-19T06:16:41.442Z",
+ "updated": "2026-12-19T07:07:06.423Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10273,6 +10273,28 @@
    "units": -1
   },
   {
+   "id": "401874296|tot|over",
+   "gid": "401874296",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 46.5",
+   "game": "IOWA @ TENN",
+   "kick": "2026-12-19T17:00Z",
+   "line": 46.5,
+   "mainLine": 36.5,
+   "price": 285,
+   "book": "FanDuel",
+   "win": 0.2698,
+   "mwin": 0.2698,
+   "ev": 0.0388,
+   "mev": 0.0388,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401873125|sp|home",
    "gid": "401873125",
    "league": "nfl",
@@ -10509,28 +10531,6 @@
    "mwin": 0.3101,
    "ev": 0.034,
    "mev": 0.0078,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873138|sp|home",
-   "gid": "401873138",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "MIN -8.5",
-   "game": "DET @ MIN",
-   "kick": "2026-12-21T01:20Z",
-   "line": -8.5,
-   "mainLine": -4.5,
-   "price": 210,
-   "book": "FanDuel",
-   "win": 0.3373,
-   "mwin": 0.347,
-   "ev": 0.0456,
-   "mev": 0.0757,
    "src": "mkt",
    "result": null,
    "final": null,
