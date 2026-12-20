@@ -246,10 +246,10 @@
    "total": 44.5,
    "lockedAt": "2026-12-20T16:31:23.002Z",
    "close_spread": -13.5,
-   "close_total": 44.5,
-   "closeAt": "2026-12-20T17:31:41.287Z",
+   "close_total": 45.5,
+   "closeAt": "2026-12-20T17:39:32.364Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401873134": {
    "id": "401873134",
@@ -294,7 +294,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-20T17:31:41.287Z",
+   "lockedAt": "2026-12-20T17:39:32.364Z",
    "provisional": true
   },
   "401873136": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 51.5,
-   "lockedAt": "2026-12-20T17:31:41.287Z",
+   "lockedAt": "2026-12-20T17:39:32.364Z",
    "provisional": true
   },
   "401873137": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-20T17:31:41.287Z",
+   "lockedAt": "2026-12-20T17:39:32.364Z",
    "provisional": true
   },
   "401873138": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T17:31:41.287Z",
+   "lockedAt": "2026-12-20T17:39:32.364Z",
    "provisional": true
   },
   "401874295": {
@@ -3723,7 +3723,7 @@
    }
   ]
  },
- "updated": "2026-12-20T17:31:41.287Z",
+ "updated": "2026-12-20T17:39:32.364Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4923,7 +4923,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-20T17:31:41.287Z",
+      "at": "2026-12-20T17:39:32.364Z",
       "line": 77.5,
       "price": -113,
       "book": "BetRivers",
@@ -5753,7 +5753,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.739,
+   "win": 0.7389,
    "bookWin": 0.7528,
    "total": 40.5,
    "result": null,
@@ -5769,7 +5769,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7242,
+   "win": 0.724,
    "bookWin": 0.7528,
    "total": 39.5,
    "result": null,
@@ -5785,9 +5785,9 @@
    "from": 1.5,
    "to": 7.5,
    "book": null,
-   "win": 0.7564,
+   "win": 0.7565,
    "bookWin": 0.749,
-   "total": 46.5,
+   "total": 47.5,
    "result": null,
    "final": null
   }
@@ -11332,28 +11332,6 @@
    "mwin": 0.275,
    "ev": 0.1013,
    "mev": 0.0314,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873137|tot|under",
-   "gid": "401873137",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 38.5",
-   "game": "DEN @ LV",
-   "kick": "2026-12-20T21:25Z",
-   "line": 38.5,
-   "mainLine": 44.5,
-   "price": 225,
-   "book": "ESPN BET",
-   "win": 0.3172,
-   "mwin": 0.3099,
-   "ev": 0.031,
-   "mev": 0.0071,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -19491,6 +19469,26 @@
    "def": "",
    "day": "2026-12-20",
    "lockedAt": "2026-12-20T17:01:35.081Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "td|401873137|4702555",
+   "lane": "td",
+   "gid": "401873137",
+   "tp": "4702555",
+   "opp": "LV",
+   "label": "Jonah Coleman anytime touchdown",
+   "game": "DEN @ LV",
+   "kick": "2026-12-20T21:25Z",
+   "price": -145,
+   "book": "DraftKings",
+   "chance": 0.6094,
+   "ev": 0.0297,
+   "day": "2026-12-20",
+   "lockedAt": "2026-12-20T17:39:32.364Z",
+   "provisional": true
   }
  ],
  "q1p": [
