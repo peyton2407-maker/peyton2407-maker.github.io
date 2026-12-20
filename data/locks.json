@@ -294,7 +294,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-20T18:46:21.738Z",
+   "lockedAt": "2026-12-20T19:01:37.629Z",
    "provisional": true
   },
   "401873136": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 51.5,
-   "lockedAt": "2026-12-20T18:46:21.738Z",
+   "lockedAt": "2026-12-20T19:01:37.629Z",
    "provisional": true
   },
   "401873137": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-20T18:46:21.738Z",
+   "lockedAt": "2026-12-20T19:01:37.629Z",
    "provisional": true
   },
   "401873138": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T18:46:21.738Z",
+   "lockedAt": "2026-12-20T19:01:37.629Z",
    "provisional": true
   },
   "401874295": {
@@ -2507,12 +2507,12 @@
     "ours": "NYJ -3.9 · total 42.4",
     "score": "NYJ 23.1 – ARI 19.3",
     "market": "NYJ -4.5 · total 42.5",
-    "lockedAt": "2026-12-20T18:46:21.772Z",
+    "lockedAt": "2026-12-20T19:01:37.657Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T21:05Z",
     "big": false,
-    "savedAt": 1797792381772
+    "savedAt": 1797793297657
    }
   ],
   "cfb": [
@@ -3759,7 +3759,7 @@
    }
   ]
  },
- "updated": "2026-12-20T18:46:21.738Z",
+ "updated": "2026-12-20T19:01:37.629Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -18849,9 +18849,9 @@
    "ouLine": 9.5,
    "ouP": 0.5331,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "MISS",
+   "final": "IND 0, TEN 14",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -18889,9 +18889,9 @@
    "ouLine": 9.5,
    "ouP": 0.5763,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "PUSH",
+   "ouResult": "HIT",
+   "final": "BAL 0, PIT 0",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -19501,7 +19501,7 @@
    "chance": 0.6094,
    "ev": 0.0447,
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T18:46:21.738Z",
+   "lockedAt": "2026-12-20T19:01:37.629Z",
    "provisional": true
   }
  ],
