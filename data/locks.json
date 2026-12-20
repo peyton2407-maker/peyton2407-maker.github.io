@@ -296,10 +296,10 @@
    "total": 43.5,
    "lockedAt": "2026-12-20T19:46:32.334Z",
    "close_spread": 4.5,
-   "close_total": 43.5,
-   "closeAt": "2026-12-20T20:16:43.347Z",
+   "close_total": 42.5,
+   "closeAt": "2026-12-20T21:01:17.803Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": 1
   },
   "401873136": {
    "id": "401873136",
@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T20:46:18.897Z",
+   "lockedAt": "2026-12-20T21:01:17.803Z",
    "provisional": true
   },
   "401874295": {
@@ -3774,7 +3774,7 @@
    }
   ]
  },
- "updated": "2026-12-20T20:46:18.897Z",
+ "updated": "2026-12-20T21:01:17.803Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5318,8 +5318,8 @@
      "win": 0.7242,
      "bookWin": 0.7528,
      "total": 40.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "CLE 13, NYG 21"
     }
    ],
    "result": null,
@@ -5807,8 +5807,8 @@
    "win": 0.7389,
    "bookWin": 0.7528,
    "total": 40.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "CLE 13, NYG 21"
   },
   {
    "id": "401873128|sp|away",
@@ -11208,9 +11208,9 @@
    "ev": 0.0377,
    "mev": -0.0095,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "CLE 13, NYG 21",
+   "units": 2.3
   },
   {
    "id": "401873127|sp|home",
@@ -11318,9 +11318,9 @@
    "ev": 0.1022,
    "mev": 0.1022,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "MIA 7, GB 28",
+   "units": -1
   },
   {
    "id": "401873137|sp|away",
@@ -18233,7 +18233,10 @@
    "ours": 13.4,
    "market": 13.5,
    "label": "MIA +13.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "MIA 7, GB 28"
   },
   {
    "id": "401873131",
@@ -18265,7 +18268,10 @@
    "ours": -3.4,
    "market": -2.5,
    "label": "NYG -2.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "HIT",
+   "units": 0.8475,
+   "final": "CLE 13, NYG 21"
   },
   {
    "id": "401873128",
