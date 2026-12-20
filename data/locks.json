@@ -361,15 +361,15 @@
    "date": "2026-12-21T01:20Z",
    "pick": "DET",
    "pick_line": "DET +3.5",
-   "total_pick": "UNDER 45.5",
+   "total_pick": "UNDER 46.5",
    "side_play": false,
    "our_margin": 2.75,
-   "our_total": 44.9,
+   "our_total": 45.6,
    "confidence": null,
    "total_play": false,
    "spread": -3.5,
-   "total": 45.5,
-   "lockedAt": "2026-12-20T21:46:47.424Z",
+   "total": 46.5,
+   "lockedAt": "2026-12-20T22:01:48.547Z",
    "provisional": true
   },
   "401874295": {
@@ -2579,12 +2579,12 @@
     "kind": "Player prop",
     "line": "Sam LaPorta under 37.5 rec yds",
     "hitPct": 54,
-    "why": "We project Sam LaPorta for 42 rec yds against a line of 37.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -112 (DraftKings) that is 2.7% better than the price. MIN is middle of the pack here: 13th of 32 in rec yds allowed to TEs (47 a game; league average 53). The under hit in 6 of his last 8 games at this line.",
+    "why": "We project Sam LaPorta for 42 rec yds against a line of 37.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -112 (DraftKings) that is 1.4% better than the price. MIN is middle of the pack here: 13th of 32 in rec yds allowed to TEs (47 a game; league average 53). The under hit in 6 of his last 8 games at this line.",
     "label": "Sunday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 0.75,
+    "units": 0.5,
     "prop": {
      "pid": "4430027",
      "name": "Sam LaPorta",
@@ -2594,16 +2594,16 @@
     },
     "price": -112,
     "book": "DraftKings",
-    "ev": 0.027,
-    "ours": "MIN -2.8 · total 44.9",
-    "score": "DET 21.1 – MIN 23.8",
-    "market": "MIN -3.5 · total 45.5",
-    "lockedAt": "2026-12-20T21:46:47.458Z",
+    "ev": 0.014,
+    "ours": "MIN -2.8 · total 45.6",
+    "score": "DET 21.4 – MIN 24.2",
+    "market": "MIN -3.5 · total 46.5",
+    "lockedAt": "2026-12-20T22:01:48.587Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-21T01:20Z",
     "big": false,
-    "savedAt": 1797803207458
+    "savedAt": 1797804108587
    }
   ],
   "cfb": [
@@ -3850,7 +3850,7 @@
    }
   ]
  },
- "updated": "2026-12-20T21:46:47.424Z",
+ "updated": "2026-12-20T22:01:48.547Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -19197,9 +19197,9 @@
    "ouLine": 9.5,
    "ouP": 0.5455,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "PUSH",
+   "ouResult": "HIT",
+   "final": "DEN 3, LV 3",
    "lockedAt": "2026-12-20T20:01:53.056Z"
   },
   {
@@ -19217,9 +19217,9 @@
    "ouLine": 9.5,
    "ouP": 0.5019,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "PUSH",
+   "ouResult": "HIT",
+   "final": "DAL 0, LAR 0",
    "lockedAt": "2026-12-20T20:01:53.056Z"
   },
   {
@@ -19229,18 +19229,18 @@
    "game": "DET @ MIN",
    "kick": "2026-12-21T01:20Z",
    "spread": -3.5,
-   "total": 45.5,
+   "total": 46.5,
    "side": "home",
    "team": "MIN",
    "sideP": 0.5586,
    "ou": "under",
    "ouLine": 9.5,
-   "ouP": 0.5393,
+   "ouP": 0.5331,
    "best": false,
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-20T15:46:47.499Z",
+   "lockedAt": "2026-12-20T22:01:48.547Z",
    "provisional": true
   }
  ],
@@ -19562,9 +19562,9 @@
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "68 rush yds",
+   "units": 0.8772,
    "key": "pp|401873127|4430807|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873127",
@@ -19705,7 +19705,7 @@
    "chance": 0.6481,
    "ev": 0.0532,
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T21:46:47.424Z",
+   "lockedAt": "2026-12-20T22:01:48.547Z",
    "provisional": true
   }
  ],
