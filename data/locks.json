@@ -3400,7 +3400,7 @@
    }
   ]
  },
- "updated": "2026-12-20T05:31:26.790Z",
+ "updated": "2026-12-20T05:46:30.050Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -19521,8 +19521,8 @@
    "pos": "RB",
    "game": "SEA @ PHI",
    "kick": "2026-12-19T22:00Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "4 rushing yards",
    "lockedAt": "2026-12-19T20:31:22.430Z"
   },
   {
@@ -19542,8 +19542,8 @@
    "pos": "QB",
    "game": "SEA @ PHI",
    "kick": "2026-12-19T22:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "34 passing yards",
    "lockedAt": "2026-12-19T20:31:22.430Z"
   },
   {
@@ -19563,8 +19563,8 @@
    "pos": "WR",
    "game": "SEA @ PHI",
    "kick": "2026-12-19T22:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "1 catches",
    "lockedAt": "2026-12-19T20:31:22.430Z"
   },
   {
@@ -19584,8 +19584,8 @@
    "pos": "QB",
    "game": "CHI @ BUF",
    "kick": "2026-12-20T01:20Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "59 passing yards",
    "lockedAt": "2026-12-20T00:01:40.326Z"
   },
   {
@@ -19605,8 +19605,8 @@
    "pos": "QB",
    "game": "CHI @ BUF",
    "kick": "2026-12-20T01:20Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "121 passing yards",
    "lockedAt": "2026-12-20T00:01:40.326Z"
   },
   {
@@ -19626,8 +19626,8 @@
    "pos": "RB",
    "game": "CHI @ BUF",
    "kick": "2026-12-20T01:20Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "19 rushing yards",
    "lockedAt": "2026-12-20T00:01:40.326Z"
   }
  ],
@@ -20397,7 +20397,9 @@
      "line": 25,
      "p": 0.8648,
      "game": "CHI @ BUF",
-     "kick": "2026-12-20T01:20Z"
+     "kick": "2026-12-20T01:20Z",
+     "result": "HIT",
+     "final": "59 passing yards"
     },
     {
      "gid": "401873125",
@@ -20408,12 +20410,14 @@
      "line": 5,
      "p": 0.8633,
      "game": "SEA @ PHI",
-     "kick": "2026-12-19T22:00Z"
+     "kick": "2026-12-19T22:00Z",
+     "result": "MISS",
+     "final": "4 rushing yards"
     }
    ],
    "kick": "2026-12-19T22:00Z",
    "lockedAt": "2026-12-19T20:31:22.430Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-19|three",
@@ -20430,7 +20434,9 @@
      "line": 5,
      "p": 0.7885,
      "game": "CHI @ BUF",
-     "kick": "2026-12-20T01:20Z"
+     "kick": "2026-12-20T01:20Z",
+     "result": "HIT",
+     "final": "19 rushing yards"
     },
     {
      "gid": "401873125",
@@ -20441,7 +20447,9 @@
      "line": 25,
      "p": 0.7833,
      "game": "SEA @ PHI",
-     "kick": "2026-12-19T22:00Z"
+     "kick": "2026-12-19T22:00Z",
+     "result": "HIT",
+     "final": "34 passing yards"
     },
     {
      "gid": "401873125",
@@ -20452,12 +20460,14 @@
      "line": 1,
      "p": 0.7571,
      "game": "SEA @ PHI",
-     "kick": "2026-12-19T22:00Z"
+     "kick": "2026-12-19T22:00Z",
+     "result": "HIT",
+     "final": "1 catches"
     }
    ],
    "kick": "2026-12-19T22:00Z",
    "lockedAt": "2026-12-19T20:31:22.430Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-19|big",
@@ -20474,7 +20484,9 @@
      "line": 10,
      "p": 0.6174,
      "game": "SEA @ PHI",
-     "kick": "2026-12-19T22:00Z"
+     "kick": "2026-12-19T22:00Z",
+     "result": "HIT",
+     "final": "11 receiving yards"
     },
     {
      "gid": "401873125",
@@ -20485,7 +20497,9 @@
      "line": 10,
      "p": 0.5925,
      "game": "SEA @ PHI",
-     "kick": "2026-12-19T22:00Z"
+     "kick": "2026-12-19T22:00Z",
+     "result": "MISS",
+     "final": "0 rushing yards"
     },
     {
      "gid": "401873125",
@@ -20496,7 +20510,9 @@
      "line": 15,
      "p": 0.5896,
      "game": "SEA @ PHI",
-     "kick": "2026-12-19T22:00Z"
+     "kick": "2026-12-19T22:00Z",
+     "result": "MISS",
+     "final": "4 rushing yards"
     },
     {
      "gid": "401873125",
@@ -20507,12 +20523,14 @@
      "line": 40,
      "p": 0.5808,
      "game": "SEA @ PHI",
-     "kick": "2026-12-19T22:00Z"
+     "kick": "2026-12-19T22:00Z",
+     "result": "MISS",
+     "final": "34 passing yards"
     }
    ],
    "kick": "2026-12-19T22:00Z",
    "lockedAt": "2026-12-19T20:31:22.430Z",
-   "result": null
+   "result": "MISS"
   }
  ],
  "altLadder": [
