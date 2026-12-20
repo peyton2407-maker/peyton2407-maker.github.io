@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T21:31:27.189Z",
+   "lockedAt": "2026-12-20T21:46:47.424Z",
    "provisional": true
   },
   "401874295": {
@@ -2598,12 +2598,12 @@
     "ours": "MIN -2.8 · total 44.9",
     "score": "DET 21.1 – MIN 23.8",
     "market": "MIN -3.5 · total 45.5",
-    "lockedAt": "2026-12-20T21:31:27.215Z",
+    "lockedAt": "2026-12-20T21:46:47.458Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-21T01:20Z",
     "big": false,
-    "savedAt": 1797802287215
+    "savedAt": 1797803207458
    }
   ],
   "cfb": [
@@ -3850,7 +3850,7 @@
    }
   ]
  },
- "updated": "2026-12-20T21:31:27.189Z",
+ "updated": "2026-12-20T21:46:47.424Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5902,8 +5902,8 @@
    "win": 0.724,
    "bookWin": 0.7528,
    "total": 39.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "BAL 13, PIT 13"
   },
   {
    "id": "401873131|sp|away",
@@ -11265,9 +11265,9 @@
    "ev": 0.1092,
    "mev": 0.0105,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "BAL 13, PIT 13",
+   "units": -1
   },
   {
    "id": "401873130|sp|home",
@@ -18391,7 +18391,10 @@
    "ours": -3.4,
    "market": -2.5,
    "label": "PIT -2.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "BAL 13, PIT 13"
   },
   {
    "id": "401873134",
@@ -19174,9 +19177,9 @@
    "ouLine": 9.5,
    "ouP": 0.5517,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "HIT",
+   "final": "NYJ 7, ARI 0",
    "lockedAt": "2026-12-20T19:46:32.334Z"
   },
   {
@@ -19702,7 +19705,7 @@
    "chance": 0.6481,
    "ev": 0.0532,
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T21:31:27.189Z",
+   "lockedAt": "2026-12-20T21:46:47.424Z",
    "provisional": true
   }
  ],
