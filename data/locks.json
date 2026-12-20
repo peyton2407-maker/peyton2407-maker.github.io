@@ -294,7 +294,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-20T17:39:32.364Z",
+   "lockedAt": "2026-12-20T18:01:34.497Z",
    "provisional": true
   },
   "401873136": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 51.5,
-   "lockedAt": "2026-12-20T17:39:32.364Z",
+   "lockedAt": "2026-12-20T18:01:34.497Z",
    "provisional": true
   },
   "401873137": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-20T17:39:32.364Z",
+   "lockedAt": "2026-12-20T18:01:34.497Z",
    "provisional": true
   },
   "401873138": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T17:39:32.364Z",
+   "lockedAt": "2026-12-20T18:01:34.497Z",
    "provisional": true
   },
   "401874295": {
@@ -2477,6 +2477,42 @@
     "closeAt": "2026-12-20T17:31:41.287Z",
     "close_src": "board",
     "clv": 0
+   },
+   {
+    "key": "game:401873135",
+    "week": 15,
+    "day": "2026-12-20",
+    "league": "nfl",
+    "id": "401873135",
+    "game": "NYJ @ ARI",
+    "kind": "Player prop",
+    "line": "Garrett Wilson under 58.5 rec yds",
+    "hitPct": 53,
+    "why": "We project Garrett Wilson for 53 rec yds against a line of 58.5. Our checked chance on the under is 53%; the books' own chance is 50%. At -110 (DraftKings) that is 1.7% better than the price. ARI is middle of the pack here: 14th of 32 in rec yds allowed to WRs (147 a game; league average 149). The under hit in 4 of his last 7 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 0.5,
+    "prop": {
+     "pid": "4569618",
+     "name": "Garrett Wilson",
+     "stat": "rec_yds",
+     "side": "under",
+     "line": 58.5
+    },
+    "price": -110,
+    "book": "DraftKings",
+    "ev": 0.017,
+    "ours": "NYJ -3.9 · total 42.4",
+    "score": "NYJ 23.1 – ARI 19.3",
+    "market": "NYJ -4.5 · total 42.5",
+    "lockedAt": "2026-12-20T18:01:34.529Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-20T21:05Z",
+    "big": false,
+    "savedAt": 1797789694529
    }
   ],
   "cfb": [
@@ -3723,7 +3759,7 @@
    }
   ]
  },
- "updated": "2026-12-20T17:39:32.364Z",
+ "updated": "2026-12-20T18:01:34.497Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -19487,7 +19523,7 @@
    "chance": 0.6094,
    "ev": 0.0297,
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T17:39:32.364Z",
+   "lockedAt": "2026-12-20T18:01:34.497Z",
    "provisional": true
   }
  ],
