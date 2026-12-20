@@ -94,7 +94,7 @@
    "total_play": false,
    "spread": -5.5,
    "total": 43.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873128": {
@@ -115,7 +115,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 39.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873129": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": 3,
    "total": 55.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873130": {
@@ -157,7 +157,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 41.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873131": {
@@ -178,7 +178,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 46.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873132": {
@@ -199,7 +199,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 40.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873133": {
@@ -220,7 +220,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 43.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873134": {
@@ -241,7 +241,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 42.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401873135": {
@@ -262,7 +262,49 @@
    "total_play": false,
    "spread": 4.5,
    "total": 43.5,
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  "401873136": {
+   "id": "401873136",
+   "league": "nfl",
+   "week": 15,
+   "short": "DAL @ LAR",
+   "home": "LAR",
+   "away": "DAL",
+   "date": "2026-12-20T21:25Z",
+   "pick": "LAR",
+   "pick_line": "LAR -3.5",
+   "total_pick": "OVER 51.5",
+   "side_play": false,
+   "our_margin": 4.08,
+   "our_total": 51.6,
+   "confidence": null,
+   "total_play": false,
+   "spread": -3.5,
+   "total": 51.5,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  "401873137": {
+   "id": "401873137",
+   "league": "nfl",
+   "week": 15,
+   "short": "DEN @ LV",
+   "home": "LV",
+   "away": "DEN",
+   "date": "2026-12-20T21:25Z",
+   "pick": "DEN",
+   "pick_line": "DEN -7.0",
+   "total_pick": "UNDER 45.5",
+   "side_play": false,
+   "our_margin": -7.46,
+   "our_total": 43.7,
+   "confidence": null,
+   "total_play": false,
+   "spread": 7,
+   "total": 45.5,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   "401874295": {
@@ -2373,12 +2415,12 @@
     "ours": "CIN -2.8 · total 54.9",
     "score": "CIN 28.8 – CAR 26.1",
     "market": "CIN -3.0 · total 55.5",
-    "lockedAt": "2026-12-20T09:16:44.308Z",
+    "lockedAt": "2026-12-20T09:31:31.701Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T18:00Z",
     "big": true,
-    "savedAt": 1797758204308
+    "savedAt": 1797759091701
    }
   ],
   "cfb": [
@@ -3625,7 +3667,7 @@
    }
   ]
  },
- "updated": "2026-12-20T09:16:44.225Z",
+ "updated": "2026-12-20T09:31:31.640Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4830,7 +4872,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-20T09:16:44.225Z"
+   "lockedAt": "2026-12-20T09:31:31.640Z"
   }
  ],
  "teasers": [
@@ -5168,7 +5210,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-20T09:16:44.225Z"
+   "lockedAt": "2026-12-20T09:31:31.640Z"
   }
  ],
  "teaserLegs": [
@@ -18709,6 +18751,48 @@
    "final": null,
    "lockedAt": "2026-12-20T09:16:44.225Z",
    "provisional": true
+  },
+  {
+   "id": "401873137",
+   "league": "nfl",
+   "week": 15,
+   "game": "DEN @ LV",
+   "kick": "2026-12-20T21:25Z",
+   "spread": 7,
+   "total": 45.5,
+   "side": "away",
+   "team": "DEN",
+   "sideP": 0.6156,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5393,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  {
+   "id": "401873136",
+   "league": "nfl",
+   "week": 15,
+   "game": "DAL @ LAR",
+   "kick": "2026-12-20T21:25Z",
+   "spread": -3.5,
+   "total": 51.5,
+   "side": "home",
+   "team": "LAR",
+   "sideP": 0.5586,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5019,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -19026,7 +19110,7 @@
    "mainLine": 76.5,
    "def": "",
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   {
@@ -19054,7 +19138,7 @@
    "mainLine": 84.5,
    "def": "",
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   {
@@ -19082,7 +19166,7 @@
    "mainLine": 62.5,
    "def": "PIT is a tough defense here: it allows the 6th-fewest rush yds to RBs (74 a game; league average 93).",
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   {
@@ -19110,35 +19194,35 @@
    "mainLine": 11.5,
    "def": "",
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   },
   {
    "result": null,
    "final": null,
    "units": null,
-   "key": "pp|401873131|4883647|rec_yds",
-   "lane": "under|rec_yds",
-   "gid": "401873131",
-   "pid": "4883647",
-   "stat": "rec_yds",
+   "key": "pp|401873137|4890973|rush_yds",
+   "lane": "under|rush_yds",
+   "gid": "401873137",
+   "pid": "4890973",
+   "stat": "rush_yds",
    "side": "under",
-   "line": 31.5,
-   "label": "Elic Ayomanor under 31.5 rec yds",
-   "game": "IND @ TEN",
-   "opp": "IND",
-   "kick": "2026-12-20T18:00Z",
-   "price": -112,
+   "line": 46.5,
+   "label": "Ashton Jeanty under 46.5 rush yds",
+   "game": "DEN @ LV",
+   "opp": "DEN",
+   "kick": "2026-12-20T21:25Z",
+   "price": -114,
    "book": "DraftKings",
-   "chance": 0.5586,
-   "books": 0.5229,
-   "ev": 0.0574,
-   "last": "4 of 8",
+   "chance": 0.5668,
+   "books": 0.524,
+   "ev": 0.064,
+   "last": "6 of 8",
    "form": null,
-   "mainLine": 31.5,
+   "mainLine": 46.5,
    "def": "",
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T09:16:44.225Z",
+   "lockedAt": "2026-12-20T09:31:31.640Z",
    "provisional": true
   }
  ],
@@ -20784,6 +20868,138 @@
    "final": null,
    "lockedAt": "2026-12-20T09:16:44.225Z",
    "provisional": true
+  },
+  {
+   "key": "401873137|4702555",
+   "gid": "401873137",
+   "pid": "4702555",
+   "name": "Jonah Coleman",
+   "team": "DEN",
+   "opp": "LV",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8099,
+   "hits": 4,
+   "n": 8,
+   "def": 32,
+   "defn": 32,
+   "pos": "RB",
+   "game": "DEN @ LV",
+   "kick": "2026-12-20T21:25Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  {
+   "key": "401873137|4426338",
+   "gid": "401873137",
+   "pid": "4426338",
+   "name": "Bo Nix",
+   "team": "DEN",
+   "opp": "LV",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8092,
+   "hits": 10,
+   "n": 13,
+   "def": 27,
+   "defn": 32,
+   "pos": "QB",
+   "game": "DEN @ LV",
+   "kick": "2026-12-20T21:25Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  {
+   "key": "401873137|4890973",
+   "gid": "401873137",
+   "pid": "4890973",
+   "name": "Ashton Jeanty",
+   "team": "LV",
+   "opp": "DEN",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.7578,
+   "hits": 11,
+   "n": 13,
+   "def": 20,
+   "defn": 32,
+   "pos": "RB",
+   "game": "DEN @ LV",
+   "kick": "2026-12-20T21:25Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  {
+   "key": "401873136|4361579",
+   "gid": "401873136",
+   "pid": "4361579",
+   "name": "Javonte Williams",
+   "team": "DAL",
+   "opp": "LAR",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8664,
+   "hits": 13,
+   "n": 13,
+   "def": 4,
+   "defn": 32,
+   "pos": "RB",
+   "game": "DAL @ LAR",
+   "kick": "2026-12-20T21:25Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  {
+   "key": "401873136|4429096",
+   "gid": "401873136",
+   "pid": "4429096",
+   "name": "Blake Corum",
+   "team": "LAR",
+   "opp": "DAL",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8543,
+   "hits": 10,
+   "n": 13,
+   "def": 31,
+   "defn": 32,
+   "pos": "RB",
+   "game": "DAL @ LAR",
+   "kick": "2026-12-20T21:25Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
+  },
+  {
+   "key": "401873136|2577417",
+   "gid": "401873136",
+   "pid": "2577417",
+   "name": "Dak Prescott",
+   "team": "DAL",
+   "opp": "LAR",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8434,
+   "hits": 12,
+   "n": 13,
+   "def": 4,
+   "defn": 32,
+   "pos": "QB",
+   "game": "DAL @ LAR",
+   "kick": "2026-12-20T21:25Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-20T09:31:31.640Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -22363,7 +22579,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-20T09:16:44.225Z"
+   "lockedAt": "2026-12-20T09:31:31.640Z"
   }
  ]
 }
