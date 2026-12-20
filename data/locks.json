@@ -3398,7 +3398,7 @@
    }
   ]
  },
- "updated": "2026-12-20T01:31:16.098Z",
+ "updated": "2026-12-20T01:46:24.580Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5353,10 +5353,10 @@
    "kick": "2026-12-20T18:00Z",
    "from": 1.5,
    "to": 7.5,
-   "book": null,
-   "win": 0.749,
-   "bookWin": 0.749,
-   "total": 48.5,
+   "book": "DraftKings",
+   "win": 0.7835,
+   "bookWin": 0.7905,
+   "total": 47.5,
    "result": null,
    "final": null
   }
@@ -10769,6 +10769,28 @@
    "mwin": 0.3147,
    "ev": 0.0384,
    "mev": 0.0384,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873131|sp|away",
+   "gid": "401873131",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "IND -7.5",
+   "game": "IND @ TEN",
+   "kick": "2026-12-20T18:00Z",
+   "line": -7.5,
+   "mainLine": 1.5,
+   "price": 290,
+   "book": "FanDuel",
+   "win": 0.2673,
+   "mwin": 0.2603,
+   "ev": 0.0424,
+   "mev": 0.0151,
    "src": "mkt",
    "result": null,
    "final": null,
