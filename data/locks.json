@@ -246,10 +246,10 @@
    "total": 44.5,
    "lockedAt": "2026-12-20T16:31:23.002Z",
    "close_spread": -13.5,
-   "close_total": 45.5,
-   "closeAt": "2026-12-20T17:01:35.081Z",
+   "close_total": 44.5,
+   "closeAt": "2026-12-20T17:31:41.287Z",
    "clv_side": 0,
-   "clv_total": -1
+   "clv_total": 0
   },
   "401873134": {
    "id": "401873134",
@@ -294,7 +294,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-20T17:16:40.894Z",
+   "lockedAt": "2026-12-20T17:31:41.287Z",
    "provisional": true
   },
   "401873136": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 51.5,
-   "lockedAt": "2026-12-20T17:16:40.894Z",
+   "lockedAt": "2026-12-20T17:31:41.287Z",
    "provisional": true
   },
   "401873137": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-20T17:16:40.894Z",
+   "lockedAt": "2026-12-20T17:31:41.287Z",
    "provisional": true
   },
   "401873138": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T17:16:40.894Z",
+   "lockedAt": "2026-12-20T17:31:41.287Z",
    "provisional": true
   },
   "401874295": {
@@ -2472,7 +2472,11 @@
     "locked": true,
     "kick": "2026-12-20T18:00Z",
     "big": true,
-    "savedAt": 1797787000974
+    "savedAt": 1797787000974,
+    "close_line": 26.5,
+    "closeAt": "2026-12-20T17:31:41.287Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3719,7 +3723,7 @@
    }
   ]
  },
- "updated": "2026-12-20T17:16:40.894Z",
+ "updated": "2026-12-20T17:31:41.287Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4919,7 +4923,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-20T17:16:40.894Z",
+      "at": "2026-12-20T17:31:41.287Z",
       "line": 77.5,
       "price": -113,
       "book": "BetRivers",
@@ -20625,27 +20629,6 @@
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
-   "key": "401873133|4711533",
-   "gid": "401873133",
-   "pid": "4711533",
-   "name": "Ollie Gordon II",
-   "team": "MIA",
-   "opp": "GB",
-   "stat": "rush_yds",
-   "line": 5,
-   "p": 0.8026,
-   "hits": 10,
-   "n": 11,
-   "def": 30,
-   "defn": 32,
-   "pos": "RB",
-   "game": "MIA @ GB",
-   "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
-   "lockedAt": "2026-12-20T16:31:23.002Z"
-  },
-  {
    "key": "401873131|4242335",
    "gid": "401873131",
    "pid": "4242335",
@@ -21043,6 +21026,27 @@
    "result": null,
    "final": null,
    "lockedAt": "2026-12-20T16:31:23.002Z"
+  },
+  {
+   "key": "401873133|4248528",
+   "gid": "401873133",
+   "pid": "4248528",
+   "name": "Christian Watson",
+   "team": "GB",
+   "opp": "MIA",
+   "stat": "rec",
+   "line": 1,
+   "p": 0.7158,
+   "hits": 11,
+   "n": 13,
+   "def": 10,
+   "defn": 32,
+   "pos": "WR",
+   "game": "MIA @ GB",
+   "kick": "2026-12-20T18:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-20T17:31:41.287Z"
   },
   {
    "key": "401873135|4373626",
