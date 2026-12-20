@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T21:01:17.803Z",
+   "lockedAt": "2026-12-20T21:16:28.215Z",
    "provisional": true
   },
   "401874295": {
@@ -2463,9 +2463,9 @@
     "hitPct": 58,
     "why": "We project Savion Williams for 28 rec yds against a line of 26.5. Our checked chance on the under is 58%; the books' own chance is 54%. At -114 (DraftKings) that is 8.1% better than the price. MIA is a tough defense here: it allows the 8th-fewest rec yds to WRs (141 a game; league average 149). The under hit in 4 of his last 8 games at this line.",
     "label": "Best of Sunday's 11 games",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Savion Williams: 62 rec yds",
+    "resultWhy": "It missed. Savion Williams under 26.5 rec yds did not cash.",
     "units": 2,
     "prop": {
      "pid": "4431487",
@@ -2488,7 +2488,8 @@
     "close_line": 26.5,
     "closeAt": "2026-12-20T17:31:41.287Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "35.5 over 26.5"
    },
    {
     "key": "game:401873135",
@@ -2528,6 +2529,41 @@
     "closeAt": "2026-12-20T20:16:43.347Z",
     "close_src": "board",
     "clv": 0
+   },
+   {
+    "key": "game:401873137",
+    "week": 15,
+    "day": "2026-12-20",
+    "league": "nfl",
+    "id": "401873137",
+    "game": "DEN @ LV",
+    "kind": "Player prop",
+    "line": "Ashton Jeanty under 46.5 rush yds",
+    "hitPct": 57,
+    "why": "We project Ashton Jeanty for 40 rush yds against a line of 46.5. Our checked chance on the under is 57%; the books' own chance is 53%. At -114 (DraftKings) that is 7.3% better than the price. DEN is middle of the pack here: 20th of 32 in rush yds allowed to RBs (98 a game; league average 93). The under hit in 6 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 2,
+    "prop": {
+     "pid": "4890973",
+     "name": "Ashton Jeanty",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 46.5
+    },
+    "price": -114,
+    "book": "DraftKings",
+    "ev": 0.073,
+    "ours": "DEN -7.1 · total 43.0",
+    "score": "DEN 25.0 – LV 18.0",
+    "market": "DEN -6.5 · total 44.5",
+    "lockedAt": "2026-12-20T21:16:28.244Z",
+    "locked": true,
+    "kick": "2026-12-20T21:25Z",
+    "big": false,
+    "savedAt": 1797801388244
    }
   ],
   "cfb": [
@@ -3774,7 +3810,7 @@
    }
   ]
  },
- "updated": "2026-12-20T21:01:17.803Z",
+ "updated": "2026-12-20T21:16:28.215Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4972,7 +5008,7 @@
       "line": 78.5,
       "name": "Bijan Robinson"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-12-20T17:39:32.364Z",
       "line": 77.5,
@@ -4981,14 +5017,17 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 68,
+     "final": "Bijan Robinson: 68 rush yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.877,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "paidDec": 1.8772
   }
  ],
  "teasers": [
@@ -5302,8 +5341,8 @@
      "win": 0.7564,
      "bookWin": 0.749,
      "total": 46.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "IND 14, TEN 20"
     },
     {
      "id": "401873130|sp|away",
@@ -5322,8 +5361,8 @@
      "final": "CLE 13, NYG 21"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.8333,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-20T16:31:23.002Z"
@@ -5839,8 +5878,8 @@
    "win": 0.7565,
    "bookWin": 0.749,
    "total": 47.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "IND 14, TEN 20"
   }
  ],
  "altLines": [
@@ -11230,9 +11269,9 @@
    "ev": 0.0928,
    "mev": 0.0366,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "ATL 22, WSH 21",
+   "units": -1
   },
   {
    "id": "401873134|tot|under",
@@ -11296,9 +11335,9 @@
    "ev": 0.0301,
    "mev": 0.0301,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CIN 20, CAR 45",
+   "units": -1
   },
   {
    "id": "401873133|sp|away",
@@ -11333,12 +11372,34 @@
    "kick": "2026-12-20T21:25Z",
    "line": -15.5,
    "mainLine": -6.5,
-   "price": 275,
-   "book": "BetMGM",
+   "price": 280,
+   "book": "Fanatics",
    "win": 0.2887,
    "mwin": 0.2699,
-   "ev": 0.0827,
-   "mev": 0.0123,
+   "ev": 0.0972,
+   "mev": 0.0258,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873136|sp|home",
+   "gid": "401873136",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "LAR -13",
+   "game": "DAL @ LAR",
+   "kick": "2026-12-20T21:25Z",
+   "line": -13,
+   "mainLine": -4.5,
+   "price": 300,
+   "book": "BetMGM",
+   "win": 0.2539,
+   "mwin": 0.2539,
+   "ev": 0.0301,
+   "mev": 0.0301,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12351,10 +12412,10 @@
    "game": "DEN @ LV",
    "kick": "2026-12-20T21:25Z",
    "price": -140,
-   "book": "FanDuel",
+   "book": "DraftKings",
    "books": 6,
    "ours": 0.5927,
-   "mkt": 0.5335,
+   "mkt": 0.5271,
    "win": 0.5991,
    "ev": 0.027,
    "rule": "likely",
@@ -12372,13 +12433,13 @@
    "opp": "MIN",
    "game": "DET @ MIN",
    "kick": "2026-12-21T01:20Z",
-   "price": -180,
-   "book": "FanDuel",
+   "price": -160,
+   "book": "BetMGM",
    "books": 6,
    "ours": 0.5666,
-   "mkt": 0.555,
+   "mkt": 0.5558,
    "win": 0.6481,
-   "ev": 0.0082,
+   "ev": 0.0532,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -18252,7 +18313,10 @@
    "ours": 0.7,
    "market": 1.5,
    "label": "IND +1.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "IND 14, TEN 20"
   },
   {
    "id": "401873130",
@@ -18319,7 +18383,10 @@
    "ours": -6.3,
    "market": -5.5,
    "label": "WSH -5.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "ATL 22, WSH 21"
   },
   {
    "id": "401873129",
@@ -18335,7 +18402,10 @@
    "ours": 2.8,
    "market": 3,
    "label": "CAR +3.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "HIT",
+   "units": 0.8475,
+   "final": "CIN 20, CAR 45"
   },
   {
    "id": "401873132",
@@ -19568,6 +19638,26 @@
    "ev": 0.0447,
    "day": "2026-12-20",
    "lockedAt": "2026-12-20T20:01:53.056Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "td|401873138|4429795",
+   "lane": "td",
+   "gid": "401873138",
+   "tp": "4429795",
+   "opp": "MIN",
+   "label": "Jahmyr Gibbs anytime touchdown",
+   "game": "DET @ MIN",
+   "kick": "2026-12-21T01:20Z",
+   "price": -160,
+   "book": "BetMGM",
+   "chance": 0.6481,
+   "ev": 0.0532,
+   "day": "2026-12-20",
+   "lockedAt": "2026-12-20T21:16:28.215Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -22918,7 +23008,9 @@
       "line": 39.5,
       "name": "Bijan Robinson"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 68,
+     "final": "Bijan Robinson: 68 rush yds"
     },
     {
      "id": "401873137|pp|4372016|rec_yds|over",
