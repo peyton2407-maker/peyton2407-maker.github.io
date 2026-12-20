@@ -3397,7 +3397,7 @@
    }
   ]
  },
- "updated": "2026-12-20T00:23:10.585Z",
+ "updated": "2026-12-20T01:01:46.669Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4537,7 +4537,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-20T00:23:10.585Z",
+      "at": "2026-12-20T01:01:46.669Z",
       "line": 56.5,
       "price": -112,
       "book": "DraftKings",
@@ -10635,9 +10635,9 @@
    "ev": 0.0314,
    "mev": 0.0052,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "SEA 25, PHI 17",
+   "units": -1
   },
   {
    "id": "401874298|sp|away",
@@ -17691,7 +17691,10 @@
    "ours": -11.7,
    "market": -11.5,
    "label": "SEA -11.5",
-   "lockedAt": "2026-12-19T20:31:22.430Z"
+   "lockedAt": "2026-12-19T20:31:22.430Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "SEA 25, PHI 17"
   },
   {
    "id": "401874298",
