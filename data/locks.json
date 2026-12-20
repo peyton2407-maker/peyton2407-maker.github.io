@@ -294,7 +294,12 @@
    "total_play": false,
    "spread": 4.5,
    "total": 43.5,
-   "lockedAt": "2026-12-20T19:46:32.334Z"
+   "lockedAt": "2026-12-20T19:46:32.334Z",
+   "close_spread": 4.5,
+   "close_total": 43.5,
+   "closeAt": "2026-12-20T20:16:43.347Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873136": {
    "id": "401873136",
@@ -354,7 +359,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T20:01:53.056Z",
+   "lockedAt": "2026-12-20T20:16:43.347Z",
    "provisional": true
   },
   "401874295": {
@@ -2508,7 +2513,11 @@
     "locked": true,
     "kick": "2026-12-20T21:05Z",
     "big": false,
-    "savedAt": 1797795992361
+    "savedAt": 1797795992361,
+    "close_line": 58.5,
+    "closeAt": "2026-12-20T20:16:43.347Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3755,7 +3764,7 @@
    }
   ]
  },
- "updated": "2026-12-20T20:01:53.056Z",
+ "updated": "2026-12-20T20:16:43.347Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11364,50 +11373,6 @@
    "mwin": 0.4204,
    "ev": 0.0863,
    "mev": 0.0091,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401874408|sp|home",
-   "gid": "401874408",
-   "league": "cfb",
-   "kind": "sp",
-   "side": "home",
-   "label": "TXST -24.5",
-   "game": "WMU VS TXST",
-   "kick": "2026-12-21T19:30Z",
-   "line": -24.5,
-   "mainLine": -13.5,
-   "price": 285,
-   "book": "FanDuel",
-   "win": 0.2716,
-   "mwin": 0.2757,
-   "ev": 0.0456,
-   "mev": 0.0616,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401874408|sp|away",
-   "gid": "401874408",
-   "league": "cfb",
-   "kind": "sp",
-   "side": "away",
-   "label": "WMU +5.5",
-   "game": "WMU VS TXST",
-   "kick": "2026-12-21T19:30Z",
-   "line": 5.5,
-   "mainLine": 13.5,
-   "price": 220,
-   "book": "FanDuel",
-   "win": 0.3249,
-   "mwin": 0.3201,
-   "ev": 0.0396,
-   "mev": 0.0242,
    "src": "mkt",
    "result": null,
    "final": null,
