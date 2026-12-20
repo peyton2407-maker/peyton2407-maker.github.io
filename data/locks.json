@@ -320,10 +320,10 @@
    "spread": -3.5,
    "total": 51.5,
    "lockedAt": "2026-12-20T20:01:53.056Z",
-   "close_spread": -3.5,
+   "close_spread": -4.5,
    "close_total": 51.5,
-   "closeAt": "2026-12-20T20:31:19.364Z",
-   "clv_side": 0,
+   "closeAt": "2026-12-20T20:46:18.897Z",
+   "clv_side": 1,
    "clv_total": 0
   },
   "401873137": {
@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T20:31:19.364Z",
+   "lockedAt": "2026-12-20T20:46:18.897Z",
    "provisional": true
   },
   "401874295": {
@@ -3774,7 +3774,7 @@
    }
   ]
  },
- "updated": "2026-12-20T20:31:19.364Z",
+ "updated": "2026-12-20T20:46:18.897Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11317,28 +11317,6 @@
    "mwin": 0.3008,
    "ev": 0.1022,
    "mev": 0.1022,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873136|sp|home",
-   "gid": "401873136",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "LAR -11.5",
-   "game": "DAL @ LAR",
-   "kick": "2026-12-20T21:25Z",
-   "line": -11.5,
-   "mainLine": -3.5,
-   "price": 267,
-   "book": "DraftKings",
-   "win": 0.2862,
-   "mwin": 0.2771,
-   "ev": 0.0505,
-   "mev": 0.0168,
    "src": "mkt",
    "result": null,
    "final": null,
