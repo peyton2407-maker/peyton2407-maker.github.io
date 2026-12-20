@@ -2127,9 +2127,9 @@
     "hitPct": 54,
     "why": "We project Rome Odunze for 65 rec yds against a line of 65.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -110 (Fanatics) that is 3.9% better than the price. BUF is middle of the pack here: 9th of 32 in rec yds allowed to WRs (142 a game; league average 149). The under hit in 4 of his last 8 games at this line.",
     "label": "Saturday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Rome Odunze: 102 rec yds",
+    "resultWhy": "It missed. Rome Odunze under 65.5 rec yds did not cash.",
     "units": 1,
     "prop": {
      "pid": "4431299",
@@ -2152,7 +2152,8 @@
     "close_line": 63.5,
     "closeAt": "2026-12-20T01:16:16.858Z",
     "close_src": "board",
-    "clv": 2
+    "clv": 2,
+    "by": "36.5 over 65.5"
    }
   ],
   "cfb": [
@@ -3128,9 +3129,9 @@
     "hitPct": 73,
     "why": "Miami just has to win. Our model gives them 73% and has them winning by 8.5; on our team ratings alone they're 12.5 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Surest winner · Saturday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "TTU 33 – MIA 35",
+    "resultWhy": "It hit. MIA ML -295 cashed. Final was TTU 33 – MIA 35.",
     "units": 1,
     "price": -295,
     "book": "BetMGM",
@@ -3143,7 +3144,8 @@
     "locked": true,
     "kick": "2026-12-20T00:30Z",
     "big": true,
-    "savedAt": 1797721276505
+    "savedAt": 1797721276505,
+    "by": "Won by 2"
    }
   ],
   "cfbHit": [
@@ -3398,7 +3400,7 @@
    }
   ]
  },
- "updated": "2026-12-20T05:01:12.338Z",
+ "updated": "2026-12-20T05:16:24.799Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4538,7 +4540,7 @@
       "line": 58.5,
       "name": "Khalil Shakir"
      },
-     "result": null,
+     "result": "MISS",
      "close": {
       "at": "2026-12-20T01:16:16.858Z",
       "line": 56.5,
@@ -4547,11 +4549,13 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 130,
+     "final": "Khalil Shakir: 130 rec yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-19T20:31:22.430Z"
@@ -5345,17 +5349,17 @@
    "final": null
   },
   {
-   "id": "401873131|sp|away",
+   "id": "401873131|sp|home",
    "gid": "401873131",
-   "team": "IND",
-   "side": "away",
+   "team": "TEN",
+   "side": "home",
    "game": "IND @ TEN",
    "kick": "2026-12-20T18:00Z",
    "from": 1.5,
    "to": 7.5,
-   "book": "DraftKings",
-   "win": 0.7905,
-   "bookWin": 0.7905,
+   "book": null,
+   "win": 0.749,
+   "bookWin": 0.749,
    "total": 47.5,
    "result": null,
    "final": null
@@ -10660,9 +10664,9 @@
    "ev": 0.0543,
    "mev": 0.0544,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "TTU 33, MIA 35",
+   "units": -1
   },
   {
    "id": "401873126|sp|home",
@@ -10879,6 +10883,28 @@
    "mwin": 0.2699,
    "ev": 0.0471,
    "mev": 0.0123,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873138|sp|home",
+   "gid": "401873138",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "MIN -9.5",
+   "game": "DET @ MIN",
+   "kick": "2026-12-21T01:20Z",
+   "line": -9.5,
+   "mainLine": -4.5,
+   "price": 220,
+   "book": "FanDuel",
+   "win": 0.3225,
+   "mwin": 0.332,
+   "ev": 0.0319,
+   "mev": 0.0625,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -17713,7 +17739,10 @@
    "ours": 8.2,
    "market": 8.5,
    "label": "TTU +7",
-   "lockedAt": "2026-12-19T23:01:16.477Z"
+   "lockedAt": "2026-12-19T23:01:16.477Z",
+   "result": "HIT",
+   "units": 1.08,
+   "final": "TTU 33, MIA 35"
   },
   {
    "id": "401873126",
@@ -20837,7 +20866,9 @@
       "line": 24.5,
       "name": "Luther Burden III"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 92,
+     "final": "Luther Burden III: 92 rec yds"
     },
     {
      "id": "401873126|pp|4385690|rec_yds|over",
@@ -20867,7 +20898,9 @@
       "line": 14.5,
       "name": "Dalton Kincaid"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 6,
+     "final": "Dalton Kincaid: 6 rec yds"
     },
     {
      "id": "401873126|pp|4685504|rec_yds|over",
@@ -20897,7 +20930,9 @@
       "line": 9.5,
       "name": "Sam Roush"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 22,
+     "final": "Sam Roush: 22 rec yds"
     },
     {
      "id": "401873126|pp|3915416|rec|over",
@@ -20927,11 +20962,13 @@
       "line": 2.5,
       "name": "DJ Moore"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 6,
+     "final": "DJ Moore: 6 receptions"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-20T00:01:40.326Z"
