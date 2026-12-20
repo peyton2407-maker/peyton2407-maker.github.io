@@ -69,7 +69,12 @@
    "total_play": false,
    "spread": -3,
    "total": 56.5,
-   "lockedAt": "2026-12-20T00:01:40.326Z"
+   "lockedAt": "2026-12-20T00:01:40.326Z",
+   "close_spread": -3,
+   "close_total": 56.5,
+   "closeAt": "2026-12-20T00:23:10.585Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401874295": {
    "id": "401874295",
@@ -2142,7 +2147,11 @@
     "locked": true,
     "kick": "2026-12-20T01:20Z",
     "big": false,
-    "savedAt": 1797724900357
+    "savedAt": 1797724900357,
+    "close_line": 66.5,
+    "closeAt": "2026-12-20T00:23:10.585Z",
+    "close_src": "board",
+    "clv": -1
    }
   ],
   "cfb": [
@@ -3388,7 +3397,7 @@
    }
   ]
  },
- "updated": "2026-12-20T00:17:13.430Z",
+ "updated": "2026-12-20T00:23:10.585Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4528,7 +4537,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-20T00:17:13.430Z",
+      "at": "2026-12-20T00:23:10.585Z",
       "line": 56.5,
       "price": -112,
       "book": "DraftKings",
@@ -10797,9 +10806,9 @@
    "mainLine": 4.5,
    "price": 255,
    "book": "FanDuel",
-   "win": 0.2924,
+   "win": 0.3012,
    "mwin": 0.2924,
-   "ev": 0.0382,
+   "ev": 0.0693,
    "mev": 0.0382,
    "src": "mkt",
    "result": null,
@@ -17663,7 +17672,10 @@
    "ours": 15.6,
    "market": 18.5,
    "label": "BOIS +18",
-   "lockedAt": "2026-12-19T19:01:51.777Z"
+   "lockedAt": "2026-12-19T19:01:51.777Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "BOIS 18, TEX 44"
   },
   {
    "id": "401873125",
