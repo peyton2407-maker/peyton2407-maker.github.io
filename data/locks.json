@@ -294,7 +294,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-20T18:16:50.664Z",
+   "lockedAt": "2026-12-20T18:46:21.738Z",
    "provisional": true
   },
   "401873136": {
@@ -315,7 +315,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 51.5,
-   "lockedAt": "2026-12-20T18:16:50.664Z",
+   "lockedAt": "2026-12-20T18:46:21.738Z",
    "provisional": true
   },
   "401873137": {
@@ -336,7 +336,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-20T18:16:50.664Z",
+   "lockedAt": "2026-12-20T18:46:21.738Z",
    "provisional": true
   },
   "401873138": {
@@ -357,7 +357,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T18:16:50.664Z",
+   "lockedAt": "2026-12-20T18:46:21.738Z",
    "provisional": true
   },
   "401874295": {
@@ -2507,12 +2507,12 @@
     "ours": "NYJ -3.9 · total 42.4",
     "score": "NYJ 23.1 – ARI 19.3",
     "market": "NYJ -4.5 · total 42.5",
-    "lockedAt": "2026-12-20T18:16:50.699Z",
+    "lockedAt": "2026-12-20T18:46:21.772Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-20T21:05Z",
     "big": false,
-    "savedAt": 1797790610699
+    "savedAt": 1797792381772
    }
   ],
   "cfb": [
@@ -3759,7 +3759,7 @@
    }
   ]
  },
- "updated": "2026-12-20T18:16:50.664Z",
+ "updated": "2026-12-20T18:46:21.738Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -18829,9 +18829,9 @@
    "ouLine": 9.5,
    "ouP": 0.5455,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "PUSH",
+   "ouResult": "HIT",
+   "final": "MIA 0, GB 0",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -18869,9 +18869,9 @@
    "ouLine": 9.5,
    "ouP": 0.5702,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "MISS",
+   "ouResult": "HIT",
+   "final": "CLE 3, NYG 0",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -18909,9 +18909,9 @@
    "ouLine": 9.5,
    "ouP": 0.5517,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "MISS",
+   "ouResult": "HIT",
+   "final": "NO 3, TB 0",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -18929,9 +18929,9 @@
    "ouLine": 9.5,
    "ouP": 0.5517,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "PUSH",
+   "ouResult": "HIT",
+   "final": "ATL 0, WSH 0",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -18949,9 +18949,9 @@
    "ouLine": 9.5,
    "ouP": 0.5293,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "MISS",
+   "ouResult": "HIT",
+   "final": "CIN 7, CAR 14",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -18969,9 +18969,9 @@
    "ouLine": 9.5,
    "ouP": 0.5702,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "MISS",
+   "ouResult": "HIT",
+   "final": "JAX 3, HOU 0",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -19501,7 +19501,7 @@
    "chance": 0.6094,
    "ev": 0.0447,
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T18:16:50.664Z",
+   "lockedAt": "2026-12-20T18:46:21.738Z",
    "provisional": true
   }
  ],
