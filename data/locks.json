@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-12-20T22:01:48.547Z",
+   "lockedAt": "2026-12-20T22:17:15.011Z",
    "provisional": true
   },
   "401874295": {
@@ -2598,12 +2598,12 @@
     "ours": "MIN -2.8 · total 45.6",
     "score": "DET 21.4 – MIN 24.2",
     "market": "MIN -3.5 · total 46.5",
-    "lockedAt": "2026-12-20T22:01:48.587Z",
+    "lockedAt": "2026-12-20T22:17:15.039Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-21T01:20Z",
     "big": false,
-    "savedAt": 1797804108587
+    "savedAt": 1797805035039
    }
   ],
   "cfb": [
@@ -3850,7 +3850,7 @@
    }
   ]
  },
- "updated": "2026-12-20T22:01:48.547Z",
+ "updated": "2026-12-20T22:17:15.011Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11451,18 +11451,18 @@
    "league": "nfl",
    "kind": "sp",
    "side": "away",
-   "label": "DET +2.5",
+   "label": "DET -3.5",
    "game": "DET @ MIN",
    "kick": "2026-12-21T01:20Z",
-   "line": 2.5,
+   "line": -3.5,
    "mainLine": 3.5,
-   "price": 140,
-   "book": "BetRivers",
-   "win": 0.4526,
-   "mwin": 0.4204,
-   "ev": 0.0863,
-   "mev": 0.0091,
-   "src": "mkt",
+   "price": 285,
+   "book": "FanDuel",
+   "win": 0.2847,
+   "mwin": 0.2576,
+   "ev": 0.0963,
+   "mev": -0.0081,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -19535,9 +19535,9 @@
    "lockedAt": "2026-12-20T00:01:40.326Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "MISS",
+   "final": "66 rec yds",
+   "units": -1,
    "key": "pp|401873131|4431353|rec_yds",
    "lane": "under|rec_yds",
    "gid": "401873131",
@@ -19589,9 +19589,9 @@
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "29 rec yds",
+   "units": 0.9091,
    "key": "pp|401873134|5220680|rec_yds",
    "lane": "under|rec_yds",
    "gid": "401873134",
@@ -19616,9 +19616,9 @@
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "40 rush yds",
+   "units": 0.9091,
    "key": "pp|401873128|3043078|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873128",
@@ -19643,9 +19643,9 @@
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "0 rec yds",
+   "units": 0.8696,
    "key": "pp|401873129|3116164|rec_yds",
    "lane": "under|rec_yds",
    "gid": "401873129",
@@ -19705,7 +19705,7 @@
    "chance": 0.6481,
    "ev": 0.0532,
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T22:01:48.547Z",
+   "lockedAt": "2026-12-20T22:17:15.011Z",
    "provisional": true
   }
  ],
