@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T21:16:28.215Z",
+   "lockedAt": "2026-12-20T21:31:27.189Z",
    "provisional": true
   },
   "401874295": {
@@ -2563,7 +2563,47 @@
     "locked": true,
     "kick": "2026-12-20T21:25Z",
     "big": false,
-    "savedAt": 1797801388244
+    "savedAt": 1797801388244,
+    "close_line": 46.5,
+    "closeAt": "2026-12-20T21:31:27.189Z",
+    "close_src": "board",
+    "clv": 0
+   },
+   {
+    "key": "game:401873138",
+    "week": 15,
+    "day": "2026-12-20",
+    "league": "nfl",
+    "id": "401873138",
+    "game": "DET @ MIN",
+    "kind": "Player prop",
+    "line": "Sam LaPorta under 37.5 rec yds",
+    "hitPct": 54,
+    "why": "We project Sam LaPorta for 42 rec yds against a line of 37.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -112 (DraftKings) that is 2.7% better than the price. MIN is middle of the pack here: 13th of 32 in rec yds allowed to TEs (47 a game; league average 53). The under hit in 6 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 0.75,
+    "prop": {
+     "pid": "4430027",
+     "name": "Sam LaPorta",
+     "stat": "rec_yds",
+     "side": "under",
+     "line": 37.5
+    },
+    "price": -112,
+    "book": "DraftKings",
+    "ev": 0.027,
+    "ours": "MIN -2.8 · total 44.9",
+    "score": "DET 21.1 – MIN 23.8",
+    "market": "MIN -3.5 · total 45.5",
+    "lockedAt": "2026-12-20T21:31:27.215Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-21T01:20Z",
+    "big": false,
+    "savedAt": 1797802287215
    }
   ],
   "cfb": [
@@ -3810,7 +3850,7 @@
    }
   ]
  },
- "updated": "2026-12-20T21:16:28.215Z",
+ "updated": "2026-12-20T21:31:27.189Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11291,9 +11331,9 @@
    "ev": 0.0439,
    "mev": 0.034,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "NO 32, TB 20",
+   "units": -1
   },
   {
    "id": "401873132|tot|under",
@@ -11313,9 +11353,9 @@
    "ev": 0.0418,
    "mev": 0.026,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "JAX 16, HOU 10",
+   "units": 2.9
   },
   {
    "id": "401873129|sp|away",
@@ -18367,7 +18407,10 @@
    "ours": -6.8,
    "market": -6.5,
    "label": "TB -6.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "NO 32, TB 20"
   },
   {
    "id": "401873127",
@@ -18421,7 +18464,10 @@
    "ours": -3.8,
    "market": -3.5,
    "label": "HOU -3.5",
-   "lockedAt": "2026-12-20T16:31:23.002Z"
+   "lockedAt": "2026-12-20T16:31:23.002Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "JAX 16, HOU 10"
   },
   {
    "id": "401873135",
@@ -19656,7 +19702,7 @@
    "chance": 0.6481,
    "ev": 0.0532,
    "day": "2026-12-20",
-   "lockedAt": "2026-12-20T21:16:28.215Z",
+   "lockedAt": "2026-12-20T21:31:27.189Z",
    "provisional": true
   }
  ],
