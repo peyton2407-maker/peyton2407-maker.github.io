@@ -3398,7 +3398,7 @@
    }
   ]
  },
- "updated": "2026-12-20T02:16:44.330Z",
+ "updated": "2026-12-20T02:46:42.611Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -10753,28 +10753,6 @@
    "units": null
   },
   {
-   "id": "401873129|sp|away",
-   "gid": "401873129",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "CIN -9.5",
-   "game": "CIN @ CAR",
-   "kick": "2026-12-20T18:00Z",
-   "line": -9.5,
-   "mainLine": -3.5,
-   "price": 230,
-   "book": "FanDuel",
-   "win": 0.3147,
-   "mwin": 0.3147,
-   "ev": 0.0384,
-   "mev": 0.0384,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873131|sp|away",
    "gid": "401873131",
    "league": "nfl",
@@ -10792,6 +10770,28 @@
    "ev": 0.0424,
    "mev": 0.0151,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873129|sp|home",
+   "gid": "401873129",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "CAR -2.5",
+   "game": "CIN @ CAR",
+   "kick": "2026-12-20T18:00Z",
+   "line": -2.5,
+   "mainLine": 3,
+   "price": 195,
+   "book": "ESPN BET",
+   "win": 0.3499,
+   "mwin": 0.3346,
+   "ev": 0.0322,
+   "mev": -0.0129,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
