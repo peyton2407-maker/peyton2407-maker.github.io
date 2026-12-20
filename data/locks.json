@@ -2087,9 +2087,9 @@
     "hitPct": 56,
     "why": "We project Saquon Barkley for 41 rush yds against a line of 45.5. Our checked chance on the under is 56%; the books' own chance is 52%. At -111 (DraftKings) that is 6.8% better than the price. SEA is a tough defense here: it allows the 1st-fewest rush yds to RBs (65 a game; league average 93). The under hit in 4 of his last 7 games at this line.",
     "label": "Saturday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Saquon Barkley: 37 rush yds",
+    "resultWhy": "It hit. Saquon Barkley under 45.5 rush yds cashed.",
     "units": 2,
     "prop": {
      "pid": "3929630",
@@ -2112,7 +2112,8 @@
     "close_line": 45.5,
     "closeAt": "2026-12-19T21:01:49.263Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "8.5 under 45.5"
    },
    {
     "key": "game:401873126",
@@ -2148,10 +2149,10 @@
     "kick": "2026-12-20T01:20Z",
     "big": false,
     "savedAt": 1797724900357,
-    "close_line": 66.5,
-    "closeAt": "2026-12-20T00:23:10.585Z",
+    "close_line": 63.5,
+    "closeAt": "2026-12-20T01:16:16.858Z",
     "close_src": "board",
-    "clv": -1
+    "clv": 2
    }
   ],
   "cfb": [
@@ -3397,7 +3398,7 @@
    }
   ]
  },
- "updated": "2026-12-20T01:01:46.669Z",
+ "updated": "2026-12-20T01:16:16.858Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4501,7 +4502,7 @@
       "line": 45.5,
       "name": "Saquon Barkley"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-12-19T21:46:38.640Z",
       "line": 45.5,
@@ -4510,7 +4511,9 @@
       "fair": 0.5205,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 37,
+     "final": "Saquon Barkley: 37 rush yds"
     },
     {
      "id": "401873126|pp|4373678|rec_yds|under",
@@ -4537,7 +4540,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-20T01:01:46.669Z",
+      "at": "2026-12-20T01:16:16.858Z",
       "line": 56.5,
       "price": -112,
       "book": "DraftKings",
@@ -10667,39 +10670,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "BUF -11",
+   "label": "BUF -7.5",
    "game": "CHI @ BUF",
    "kick": "2026-12-20T01:20Z",
-   "line": -11,
+   "line": -7.5,
    "mainLine": -3,
-   "price": 300,
-   "book": "BetMGM",
-   "win": 0.2679,
-   "mwin": 0.2542,
-   "ev": 0.0849,
-   "mev": 0.0301,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873126|tot|under",
-   "gid": "401873126",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 48.5",
-   "game": "CHI @ BUF",
-   "kick": "2026-12-20T01:20Z",
-   "line": 48.5,
-   "mainLine": 56.5,
-   "price": 240,
-   "book": "ESPN BET",
-   "win": 0.3086,
-   "mwin": 0.2999,
-   "ev": 0.0492,
-   "mev": 0.0195,
+   "price": 200,
+   "book": "FanDuel",
+   "win": 0.3525,
+   "mwin": 0.3374,
+   "ev": 0.0576,
+   "mev": 0.0121,
    "src": "mkt",
    "result": null,
    "final": null,
