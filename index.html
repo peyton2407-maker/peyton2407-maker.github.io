@@ -9118,8 +9118,18 @@ function loadQ1P() {
 function q1pLabel(stat, t) { return `${t}+ ${stat === "rec" && Number(t) === 1 ? "catch" : Q1P_LBL[stat]}`; }
 function q1pTag(g, name) {
   const nm = (x) => String(x || "").toLowerCase().replace(/[^a-z ]/g, "").replace(/ (jr|sr|ii|iii|iv)$/, "").trim();
-  const r = ((g && g.injuries) || []).find((x) => nm(x.name) === nm(name));
+  // the whole report first: g.injuries keeps only a game's 8 biggest injuries, so a backup ruled
+  // out could be missed. A row over two weeks old is stale for a player who has played since.
+  const all = (((typeof DATA !== "undefined" && DATA && DATA.injuries) || {}).nfl) || [];
+  const r = (g && all.find((x) => nm(x.name) === nm(name) && (sameSquad(x.team, g.home) || sameSquad(x.team, g.away)) && !(Date.now() - Date.parse(x.date) > 14 * 864e5)))
+    || ((g && g.injuries) || []).find((x) => nm(x.name) === nm(name) && !all.some((y) => nm(y.name) === nm(name)));
   return r ? String(r.tag || r.status || "").toUpperCase() : "";
+}
+// is the player in this prop ("Bijan Robinson under 78.5 rush yds", "Bijan Robinson 40+ rush yds") out?
+function propLabelOut(gid, label) { return q1pOut(pbGame(gid), String(label || "").split(/ (?:under|over) | \d+\+ /i)[0]); }
+// a locked ticket that hasn't started and has a player who's been ruled out since it locked
+function ticketHasOut(r, now) {
+  return !!r && !r.result && Date.parse(r.firstKick) > now && (r.legs || []).some((l) => l.prop && propLabelOut(String(l.id).split("|")[0], l.label));
 }
 function q1pOut(g, name) { return /OUT|IR|DOUBT|SUSP|INACT|PUP|NFI/.test(q1pTag(g, name)); }
 function q1pPlayers(gid) {
@@ -9147,8 +9157,19 @@ function q1pLockRun(out, changes, now) {
       const kick = g && Date.parse(g.date), gid = g && String(g.id);
       if (!g || g.league !== "nfl" || g.completed || !(kick > now && kick - now <= LOCK_EARLY_MS)) return;
       const mine = L.filter((x) => x.gid === gid);
-      if (mine.length && mine.every((x) => !x.provisional)) return;
       if (!D.players.some((x) => x.gid === gid)) return;
+      if (mine.length && mine.every((x) => !x.provisional)) {
+        // Inactives come out right as the picks lock: until kickoff, a locked player who's ruled
+        // out comes off and the next likeliest pick takes his place. The others stay as locked.
+        const gone = mine.filter((x) => q1pOut(g, x.name));
+        if (!gone.length) return;
+        const keep = mine.filter((x) => !gone.includes(x));
+        const add = q1pPicks(gid).filter((x) => !keep.some((k) => k.pid === x.pid)).slice(0, Math.max(0, Q1P_PER - keep.length))
+          .map((x) => Object.assign(x, { lockedAt: new Date(now).toISOString() }));
+        L = L.filter((x) => !gone.includes(x)).concat(add);
+        changes.push(`1st quarter props ${g.short_name}: ${gone.map((x) => x.name).join(", ")} out${add.length ? ", now " + add.map((x) => x.name + " " + q1pLabel(x.stat, x.line)).join(", ") : ""}`);
+        return;
+      }
       const locked = kick - now <= LOCK_WINDOW_MS;
       const next = q1pPicks(gid).map((x) => Object.assign(x, { lockedAt: new Date(now).toISOString() }, locked ? {} : { provisional: true }));
       const sig = (r) => r.map((x) => [x.key, x.stat, x.line, x.p, !!x.provisional].join("~")).sort().join("|");
@@ -9169,7 +9190,7 @@ function q1pLockRun(out, changes, now) {
 }
 // the saved picks for a game once there are any, so every visitor sees the same ones
 function q1pFor(g) {
-  const saved = q1pRows().filter((x) => x.gid === String(g.id));
+  const saved = q1pRows().filter((x) => x.gid === String(g.id) && !(Date.parse(x.kick) > Date.now() && q1pOut(g, x.name)));
   return saved.length ? saved : q1pPicks(g.id);
 }
 function q1pDef(x) {
@@ -9259,6 +9280,8 @@ function q1xBuild(day, kind, now) {
   walk(0, []);
   return best;
 }
+// a parlay that hasn't started with a player who's been ruled out
+function q1xHasOut(x, now) { return Date.parse(x.kick) > now && x.legs.some((l) => q1pOut(pbGame(l.gid), l.name)); }
 function q1xRows() { return ((window.GG_LOCKS && window.GG_LOCKS.q1x) || []).filter(Boolean); }
 function q1xGrade(row) {
   const D = window.Q1P;
@@ -9278,7 +9301,7 @@ function q1xLockRun(out, changes, now) {
     const days = new Set((DATA.games || []).filter((g) => g && g.league === "nfl" && !g.completed && Date.parse(g.date) > now && Date.parse(g.date) - now <= LOCK_EARLY_MS).map((g) => potdDayKey(g.date)));
     days.forEach((day) => Q1X_KINDS.forEach((kind) => {
       const key = day + "|" + kind.key, was = L.find((x) => x.key === key);
-      if (was && (!was.provisional || Date.parse(was.kick) <= now)) return;
+      if (was && (!was.provisional || Date.parse(was.kick) <= now) && !q1xHasOut(was, now)) return;
       const b = q1xBuild(day, kind, now);
       L = L.filter((x) => x.key !== key);
       if (!b) { if (was) changes.push("1st quarter parlay dropped " + key); return; }
@@ -9352,7 +9375,7 @@ function renderQ1Parlay() {
   const games = (DATA.games || []).filter((g) => g.league === "nfl" && !g.completed && Date.parse(g.date) > now && Date.parse(g.date) < now + 7 * 864e5 && q1pPlayers(g.id).length).sort((a, b) => String(a.date).localeCompare(String(b.date)));
   const g = games.find((x) => String(x.id) === S.game) || games[0];
   const day = games.length ? potdDayKey(games[0].date) : null;
-  const saved = q1xRows().filter((x) => x.day === day && Date.parse(x.kick) > now);
+  const saved = q1xRows().filter((x) => x.day === day && Date.parse(x.kick) > now && !q1xHasOut(x, now));
   const picks = day ? (saved.length ? saved : Q1X_KINDS.map((k) => { const b = q1xBuild(day, k, now); return b ? { kind: k.key, p: b.p, legs: b.legs, kick: b.legs.map((l) => l.kick).sort()[0] } : null; }).filter(Boolean)) : [];
   window.__q1xPicks = picks;
   const done = q1xRows().filter((x) => x.result).reverse(), wait = q1xRows().filter((x) => !x.result && Date.parse(x.kick) <= now);
@@ -9555,12 +9578,14 @@ function sysLockRun(out, changes, now) {
   });
   // pick: every day with a game in the next 12 hours
   const soon = (x) => { const k = Date.parse(x.kick); return k > now && k - now <= LOCK_EARLY_MS; };
-  const held = all.filter((x) => !x.provisional), was = new Map(all.filter((x) => x.provisional).map((x) => [x.key, x]));
+  const isOut = (x) => !!x.pid && !x.result && Date.parse(x.kick) > now && propLabelOut(x.gid, x.label);
+  all.filter((x) => !x.provisional && isOut(x)).forEach((x) => changes.push("System dropped " + x.label + " (player out)"));
+  const held = all.filter((x) => !x.provisional && !isOut(x)), was = new Map(all.filter((x) => x.provisional).map((x) => [x.key, x]));
   // the feeds the props need didn't load: leave what's saved alone
   const propsOk = !!(window.GAMELOGS && window.PB_PROPS && sysLanes().length && nextPropRows().length);
   const next = propsOk ? [] : [...was.values()];
   const days = new Map();
-  const cand = (propsOk ? sysPropPicks() : []).concat(src.filter((s) => !s.src.result && sysOn(s.row.lane) && Number(s.row.price) >= PROP_PRICE_MIN).map((s) => s.row)).filter(soon).sort((a, b) => b.ev - a.ev);
+  const cand = (propsOk ? sysPropPicks() : []).concat(src.filter((s) => !s.src.result && sysOn(s.row.lane) && Number(s.row.price) >= PROP_PRICE_MIN).map((s) => s.row)).filter((x) => soon(x) && !isOut(x)).sort((a, b) => b.ev - a.ev);
   if (propsOk) cand.forEach((x) => {
     const day = potdDayKey(x.kick), prop = !!x.pid;
     if (!days.has(day)) days.set(day, held.filter((h) => h.day === day));
@@ -14808,7 +14833,7 @@ function renderCfp() {
   document.head.appendChild(s);
 }
 // ---- NFL Playoff mode (#nflp): its code is in /js/nflp.js, loaded the first time it opens ----
-const NFLP_JS = "/js/nflp.js?v=1";
+const NFLP_JS = "/js/nflp.js?v=3c42f95861";
 // a shared bracket: #nflp?b=<13 picks>
 function nflpTakeLink(h) { const m = String(h).match(/[?&]b=([0-7]{12}[0an])\b/); if (m) window.__nflpLink = m[1]; return "nflp"; }
 // replaced by the real one when js/nflp.js loads
@@ -15177,10 +15202,12 @@ function ladderLockRun(out, changes, now, iso, due, early) {
       changes.push("kept provisional ladder " + r.day);
     }
   });
+  mine.forEach((r, k) => { if (r.locked && ticketHasOut(r, now)) { mine.delete(k); changes.push("dropped ladder " + r.day + " (a player was ruled out)"); } });
   const lockedDays = new Set([...mine.values()].filter((r) => r.locked).map((r) => r.day));
   window.__ladderFresh = true;
   let pick = null;
   try { pick = ladderBuild(lockedDays); } finally { window.__ladderFresh = false; }
+  if (pick && ticketHasOut(ladderRow(pick), now)) pick = null;
   // a saved ticket that isn't the pick any more (its day turned into a pass, or the pick moved
   // to another day) comes off before it can lock
   const pickKey = pick ? "ladder:" + pick.day : null;
@@ -15705,8 +15732,10 @@ function altLadderLockRun(out, changes, now, iso, due, early) {
       changes.push("kept provisional alt ladder " + r.day);
     }
   });
+  mine.forEach((r, k) => { if (r.locked && ticketHasOut(r, now)) { mine.delete(k); changes.push("dropped alt ladder " + r.day + " (a player was ruled out)"); } });
   const lockedDays = new Set([...mine.values()].filter((r) => r.locked).map((r) => r.day));
-  const pick = altLadderBuild(lockedDays);
+  let pick = altLadderBuild(lockedDays);
+  if (pick && ticketHasOut(altLadderRow(pick), now)) pick = null;
   const pickKey = pick ? "altl:" + pick.day : null;
   [...mine.entries()].forEach(([k, r]) => {
     if (r.provisional && !r.locked && !r.result && k !== pickKey && Date.parse(r.firstKick) > now) { mine.delete(k); changes.push("dropped provisional alt ladder " + r.day); }
