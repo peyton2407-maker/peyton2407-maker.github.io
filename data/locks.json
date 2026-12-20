@@ -319,7 +319,12 @@
    "total_play": false,
    "spread": -3.5,
    "total": 51.5,
-   "lockedAt": "2026-12-20T20:01:53.056Z"
+   "lockedAt": "2026-12-20T20:01:53.056Z",
+   "close_spread": -3.5,
+   "close_total": 51.5,
+   "closeAt": "2026-12-20T20:31:19.364Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873137": {
    "id": "401873137",
@@ -339,7 +344,12 @@
    "total_play": false,
    "spread": 6.5,
    "total": 44.5,
-   "lockedAt": "2026-12-20T20:01:53.056Z"
+   "lockedAt": "2026-12-20T20:01:53.056Z",
+   "close_spread": 6.5,
+   "close_total": 44.5,
+   "closeAt": "2026-12-20T20:31:19.364Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873138": {
    "id": "401873138",
@@ -359,7 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-20T20:16:43.347Z",
+   "lockedAt": "2026-12-20T20:31:19.364Z",
    "provisional": true
   },
   "401874295": {
@@ -3764,7 +3774,7 @@
    }
   ]
  },
- "updated": "2026-12-20T20:16:43.347Z",
+ "updated": "2026-12-20T20:31:19.364Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12366,9 +12376,31 @@
    "book": "FanDuel",
    "books": 6,
    "ours": 0.5927,
-   "mkt": 0.538,
-   "win": 0.6094,
-   "ev": 0.0447,
+   "mkt": 0.5335,
+   "win": 0.5991,
+   "ev": 0.027,
+   "rule": "likely",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "key": "401873138|4429795",
+   "gid": "401873138",
+   "pid": "4429795",
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
+   "opp": "MIN",
+   "game": "DET @ MIN",
+   "kick": "2026-12-21T01:20Z",
+   "price": -180,
+   "book": "FanDuel",
+   "books": 6,
+   "ours": 0.5666,
+   "mkt": 0.555,
+   "win": 0.6481,
+   "ev": 0.0082,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -21307,7 +21339,7 @@
    "opp": "MIN",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8814,
+   "p": 0.8815,
    "hits": 11,
    "n": 12,
    "def": 17,
@@ -21317,7 +21349,7 @@
    "kick": "2026-12-21T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-20T14:52:03.201Z",
+   "lockedAt": "2026-12-20T20:31:19.364Z",
    "provisional": true
   },
   {
@@ -21329,7 +21361,7 @@
    "opp": "DET",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8369,
+   "p": 0.8318,
    "hits": 13,
    "n": 14,
    "def": 31,
@@ -21339,7 +21371,7 @@
    "kick": "2026-12-21T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-20T14:52:03.201Z",
+   "lockedAt": "2026-12-20T20:31:19.364Z",
    "provisional": true
   },
   {
@@ -21351,7 +21383,7 @@
    "opp": "MIN",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.7957,
+   "p": 0.8016,
    "hits": 11,
    "n": 13,
    "def": 2,
@@ -21361,7 +21393,7 @@
    "kick": "2026-12-21T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-20T14:52:03.201Z",
+   "lockedAt": "2026-12-20T20:31:19.364Z",
    "provisional": true
   }
  ],
