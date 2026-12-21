@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-20T17:31:31Z",
+ "updated": "2026-12-21T21:18:45Z",
  "method": "Every game since Sept 21: the last board posted before kickoff, the chance it gave each side, and the final score. keep = how much of the board's lean over the market's price held up.",
  "leagues": {
   "nfl": {
    "spread": {
-    "n": 174,
-    "lean_hits": 95,
-    "lean_rate": 0.546,
-    "keep": 1.2,
-    "keep_se": 0.75,
+    "n": 186,
+    "lean_hits": 101,
+    "lean_rate": 0.543,
+    "keep": 1.19,
+    "keep_se": 0.73,
     "buckets": [
      {
       "from": 0.5,
       "to": 0.55,
-      "n": 135,
+      "n": 143,
       "board": 0.52,
-      "actual": 0.526
+      "actual": 0.524
      },
      {
       "from": 0.55,
       "to": 0.6,
-      "n": 28,
+      "n": 32,
       "board": 0.575,
-      "actual": 0.536
+      "actual": 0.531
      },
      {
       "from": 0.6,
@@ -48,18 +48,18 @@
     ]
    },
    "total": {
-    "n": 178,
-    "lean_hits": 83,
-    "lean_rate": 0.466,
+    "n": 190,
+    "lean_hits": 89,
+    "lean_rate": 0.468,
     "keep": 0.0,
-    "keep_se": 0.4,
+    "keep_se": 0.39,
     "buckets": [
      {
       "from": 0.5,
       "to": 0.55,
-      "n": 167,
-      "board": 0.518,
-      "actual": 0.479
+      "n": 179,
+      "board": 0.519,
+      "actual": 0.48
      },
      {
       "from": 0.55,
@@ -78,101 +78,109 @@
     ]
    },
    "ml": {
-    "n": 161,
-    "lean_hits": 76,
-    "lean_rate": 0.472,
+    "n": 172,
+    "lean_hits": 82,
+    "lean_rate": 0.477,
     "keep": 1.2,
-    "keep_se": 0.87,
+    "keep_se": 0.91,
     "buckets": []
    },
    "props": {
-    "n": 1494,
-    "lean_hits": 801,
-    "lean_rate": 0.536,
-    "keep": 0.17,
-    "keep_se": 0.11,
+    "n": 1654,
+    "lean_hits": 876,
+    "lean_rate": 0.53,
+    "keep": 0.15,
+    "keep_se": 0.1,
     "buckets": []
    },
    "props_over": {
-    "n": 480,
-    "lean_hits": 255,
-    "lean_rate": 0.531,
-    "keep": 0.14,
+    "n": 529,
+    "lean_hits": 278,
+    "lean_rate": 0.526,
+    "keep": 0.09,
     "keep_se": 0.17,
     "buckets": []
    },
    "props_under": {
-    "n": 1014,
-    "lean_hits": 546,
-    "lean_rate": 0.538,
+    "n": 1125,
+    "lean_hits": 598,
+    "lean_rate": 0.532,
     "keep": 0.18,
-    "keep_se": 0.13,
+    "keep_se": 0.12,
     "buckets": []
    },
    "props_over_rec": {
-    "n": 164,
-    "lean_hits": 86,
-    "lean_rate": 0.524,
-    "keep": 0.1,
-    "keep_se": 0.43,
+    "n": 175,
+    "lean_hits": 93,
+    "lean_rate": 0.531,
+    "keep": 0.06,
+    "keep_se": 0.41,
     "buckets": []
    },
    "props_under_rec": {
-    "n": 418,
-    "lean_hits": 225,
-    "lean_rate": 0.538,
-    "keep": 0.11,
-    "keep_se": 0.22,
+    "n": 445,
+    "lean_hits": 239,
+    "lean_rate": 0.537,
+    "keep": 0.14,
+    "keep_se": 0.21,
     "buckets": []
    },
    "props_over_rec_yds": {
-    "n": 172,
-    "lean_hits": 100,
-    "lean_rate": 0.581,
-    "keep": 0.3,
-    "keep_se": 0.26,
-    "buckets": []
-   },
-   "props_under_rec_yds": {
-    "n": 287,
-    "lean_hits": 156,
-    "lean_rate": 0.544,
-    "keep": 0.27,
-    "keep_se": 0.25,
-    "buckets": []
-   },
-   "props_over_rush_yds": {
-    "n": 87,
-    "lean_hits": 43,
-    "lean_rate": 0.494,
-    "keep": 0.0,
-    "keep_se": 0.33,
-    "buckets": []
-   },
-   "props_under_rush_yds": {
-    "n": 223,
-    "lean_hits": 122,
-    "lean_rate": 0.547,
-    "keep": 0.34,
+    "n": 199,
+    "lean_hits": 112,
+    "lean_rate": 0.563,
+    "keep": 0.24,
     "keep_se": 0.24,
     "buckets": []
    },
-   "props_under_pass_td": {
-    "n": 78,
-    "lean_hits": 40,
-    "lean_rate": 0.513,
+   "props_under_rec_yds": {
+    "n": 335,
+    "lean_hits": 175,
+    "lean_rate": 0.522,
+    "keep": 0.21,
+    "keep_se": 0.22,
+    "buckets": []
+   },
+   "props_over_rush_yds": {
+    "n": 92,
+    "lean_hits": 45,
+    "lean_rate": 0.489,
     "keep": 0.0,
-    "keep_se": 0.29,
+    "keep_se": 0.27,
+    "buckets": []
+   },
+   "props_under_rush_yds": {
+    "n": 250,
+    "lean_hits": 137,
+    "lean_rate": 0.548,
+    "keep": 0.3,
+    "keep_se": 0.23,
+    "buckets": []
+   },
+   "props_over_pass_td": {
+    "n": 42,
+    "lean_hits": 16,
+    "lean_rate": 0.381,
+    "keep": 0.0,
+    "keep_se": 0.28,
+    "buckets": []
+   },
+   "props_under_pass_td": {
+    "n": 87,
+    "lean_hits": 44,
+    "lean_rate": 0.506,
+    "keep": 0.0,
+    "keep_se": 0.32,
     "buckets": []
    }
   },
   "cfb": {
    "spread": {
-    "n": 562,
+    "n": 563,
     "lean_hits": 289,
-    "lean_rate": 0.514,
+    "lean_rate": 0.513,
     "keep": 0.0,
-    "keep_se": 0.28,
+    "keep_se": 0.27,
     "buckets": [
      {
       "from": 0.5,
@@ -184,9 +192,9 @@
      {
       "from": 0.55,
       "to": 0.6,
-      "n": 123,
+      "n": 124,
       "board": 0.57,
-      "actual": 0.472
+      "actual": 0.468
      },
      {
       "from": 0.6,
@@ -212,7 +220,7 @@
     ]
    },
    "total": {
-    "n": 576,
+    "n": 577,
     "lean_hits": 279,
     "lean_rate": 0.484,
     "keep": 0.28,
@@ -221,9 +229,9 @@
      {
       "from": 0.5,
       "to": 0.55,
-      "n": 465,
+      "n": 466,
       "board": 0.508,
-      "actual": 0.473
+      "actual": 0.472
      },
      {
       "from": 0.55,
@@ -256,9 +264,9 @@
     ]
    },
    "ml": {
-    "n": 556,
+    "n": 557,
     "lean_hits": 252,
-    "lean_rate": 0.453,
+    "lean_rate": 0.452,
     "keep": 0.0,
     "keep_se": 0.24,
     "buckets": []
@@ -267,29 +275,29 @@
  },
  "prop_lift": {
   "over": {
-   "n": 435,
-   "lean": 0.1152,
-   "lift": 0.0233,
-   "slope": 0.026,
+   "n": 479,
+   "lean": 0.1133,
+   "lift": 0.0176,
+   "slope": 0.034,
    "stats": {
-    "rec": 0.0268,
-    "rec_yds": 0.0438,
-    "rush_yds": 0.0187,
-    "pass_yds": 0.0265,
-    "pass_td": 0.0125
+    "rec": 0.022,
+    "rec_yds": 0.0346,
+    "rush_yds": 0.0126,
+    "pass_yds": 0.0212,
+    "pass_td": 0.004
    }
   },
   "under": {
-   "n": 956,
-   "lean": 0.1155,
-   "lift": 0.026,
-   "slope": 0.031,
+   "n": 1060,
+   "lean": 0.1145,
+   "lift": 0.0206,
+   "slope": 0.078,
    "stats": {
-    "rec": 0.0226,
-    "rec_yds": 0.034,
-    "rush_yds": 0.0399,
-    "pass_yds": 0.0215,
-    "pass_td": 0.0245
+    "rec": 0.021,
+    "rec_yds": 0.0202,
+    "rush_yds": 0.0358,
+    "pass_yds": 0.0163,
+    "pass_td": 0.0185
    }
   }
  },
@@ -297,37 +305,37 @@
   {
    "key": "under|rec",
    "name": "Reception unders",
-   "w": 225,
-   "l": 193,
-   "units": 4.67,
-   "p": 0.533,
+   "w": 239,
+   "l": 206,
+   "units": 4.24,
+   "p": 0.524,
    "on": false
   },
   {
    "key": "under|rush_yds",
    "name": "Rushing yard unders",
-   "w": 122,
-   "l": 101,
-   "units": 8.49,
-   "p": 0.624,
+   "w": 137,
+   "l": 113,
+   "units": 10.01,
+   "p": 0.651,
    "on": true
   },
   {
    "key": "under|rec_yds",
    "name": "Receiving yard unders",
-   "w": 156,
-   "l": 131,
-   "units": 8.8,
-   "p": 0.621,
-   "on": true
+   "w": 175,
+   "l": 160,
+   "units": -2.91,
+   "p": 0.391,
+   "on": false
   },
   {
    "key": "under|pass_td",
    "name": "Passing TD unders",
-   "w": 40,
-   "l": 38,
-   "units": 0.62,
-   "p": 0.433,
+   "w": 44,
+   "l": 43,
+   "units": -0.78,
+   "p": 0.401,
    "on": false
   },
   {
@@ -342,10 +350,10 @@
   {
    "key": "over|rec_yds",
    "name": "Receiving yard overs",
-   "w": 39,
-   "l": 16,
-   "units": 19.43,
-   "p": 0.921,
+   "w": 43,
+   "l": 22,
+   "units": 16.98,
+   "p": 0.876,
    "on": true
   },
   {
@@ -360,46 +368,46 @@
   {
    "key": "over|rush_yds",
    "name": "Rushing yard overs",
-   "w": 14,
-   "l": 9,
-   "units": 3.84,
-   "p": 0.537,
+   "w": 15,
+   "l": 10,
+   "units": 3.76,
+   "p": 0.533,
    "on": false
   },
   {
    "key": "td",
    "name": "Anytime touchdowns",
-   "w": 18,
+   "w": 20,
    "l": 7,
-   "units": 5.88,
-   "p": 0.621,
+   "units": 7.14,
+   "p": 0.663,
    "on": true
   },
   {
    "key": "teaser",
    "name": "6-point teasers",
-   "w": 4,
+   "w": 5,
    "l": 2,
-   "units": 1.33,
-   "p": 0.455,
+   "units": 2.17,
+   "p": 0.487,
    "on": false
   },
   {
    "key": "side_nfl",
    "name": "NFL spreads",
-   "w": 41,
-   "l": 38,
-   "units": 0.04,
-   "p": 0.421,
+   "w": 45,
+   "l": 46,
+   "units": -4.43,
+   "p": 0.31,
    "on": false
   },
   {
    "key": "side_cfb",
    "name": "College spreads",
    "w": 115,
-   "l": 106,
-   "units": -1.11,
-   "p": 0.414,
+   "l": 107,
+   "units": -2.11,
+   "p": 0.393,
    "on": false
   },
   {
