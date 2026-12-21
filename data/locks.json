@@ -594,7 +594,7 @@
    "total_play": false,
    "spread": 7,
    "total": 51.5,
-   "lockedAt": "2026-12-21T04:01:32.304Z",
+   "lockedAt": "2026-12-21T04:31:45.405Z",
    "provisional": true
   },
   "401932016": {
@@ -3880,7 +3880,7 @@
    }
   ]
  },
- "updated": "2026-12-21T04:01:32.304Z",
+ "updated": "2026-12-21T04:31:45.405Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11493,9 +11493,9 @@
    "ev": 0.082,
    "mev": -0.021,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "DET 27, MIN 24",
+   "units": -1
   },
   {
    "id": "401873138|tot|under",
@@ -11515,9 +11515,9 @@
    "ev": 0.0352,
    "mev": 0.0172,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "DET 27, MIN 24",
+   "units": -1
   },
   {
    "id": "401874409|sp|home",
@@ -18595,7 +18595,10 @@
    "ours": 2.8,
    "market": 3.5,
    "label": "DET +3.5",
-   "lockedAt": "2026-12-21T00:01:22.289Z"
+   "lockedAt": "2026-12-21T00:01:22.289Z",
+   "result": "HIT",
+   "units": 0.9524,
+   "final": "DET 27, MIN 24"
   }
  ],
  "q1": [
