@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 36.5,
-   "lockedAt": "2026-12-21T22:16:49.310Z",
+   "lockedAt": "2026-12-21T22:31:31.823Z",
    "provisional": true
   },
   "401874295": {
@@ -2694,33 +2694,33 @@
     "id": "401873139",
     "game": "NE @ KC",
     "kind": "Player prop",
-    "line": "Emmett Johnson under 15.5 rush yds",
-    "hitPct": 56,
-    "why": "We project Emmett Johnson for 14 rush yds against a line of 15.5. Our checked chance on the under is 56%; the books' own chance is 52%. At -118 (DraftKings) that is 3.1% better than the price. NE is middle of the pack here: 14th of 32 in rush yds allowed to RBs (92 a game; league average 93). The under hit in 4 of his last 8 games at this line.",
+    "line": "Tommy DeVito under 15.5 rush yds",
+    "hitPct": 54,
+    "why": "We project Tommy DeVito for 17 rush yds against a line of 15.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -107 (DraftKings) that is 5.1% better than the price. KC is middle of the pack here: 22nd of 32 in rush yds allowed to QBs (18 a game; league average 16). The under hit in 3 of his last 5 games at this line.",
     "label": "Monday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1,
+    "units": 1.25,
     "prop": {
-     "pid": "4832955",
-     "name": "Emmett Johnson",
+     "pid": "4240391",
+     "name": "Tommy DeVito",
      "stat": "rush_yds",
      "side": "under",
      "line": 15.5
     },
-    "price": -118,
+    "price": -107,
     "book": "DraftKings",
-    "ev": 0.031,
+    "ev": 0.051,
     "ours": "KC -10.7 · total 36.2",
     "score": "NE 12.8 – KC 23.4",
     "market": "KC -10.5 · total 36.5",
-    "lockedAt": "2026-12-21T22:16:49.342Z",
+    "lockedAt": "2026-12-21T22:31:31.859Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-22T01:15Z",
     "big": false,
-    "savedAt": 1797891409342
+    "savedAt": 1797892291859
    }
   ],
   "cfb": [
@@ -4045,7 +4045,7 @@
    }
   ]
  },
- "updated": "2026-12-21T22:16:49.310Z",
+ "updated": "2026-12-21T22:31:31.823Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5274,9 +5274,9 @@
    "size": 1,
    "american": -107,
    "dec": 1.9346,
-   "chance": 0.537,
+   "chance": 0.5462,
    "breakEven": 0.5169,
-   "ev": 0.0388,
+   "ev": 0.0567,
    "firstKick": "2026-12-22T01:15:00.000Z",
    "legs": [
     {
@@ -5289,11 +5289,11 @@
      "kick": "2026-12-22T01:15Z",
      "price": -107,
      "line": 15.5,
-     "win": 0.537,
-     "bookWin": 0.5,
-     "value": 0.0388,
+     "win": 0.5462,
+     "bookWin": 0.51,
+     "value": 0.0567,
      "cat": "prop",
-     "why": "We project 17 rush yds against 15.5; our checked chance on the under is 53%, the books' 50%. KC is middle of the pack here: 22nd of 32 in rush yds allowed to QBs (18 a game; league average 16).",
+     "why": "We project 17 rush yds against 15.5; our checked chance on the under is 54%, the books' 51%. KC is middle of the pack here: 22nd of 32 in rush yds allowed to QBs (18 a game; league average 16).",
      "alt": null,
      "prop": {
       "pid": "4240391",
@@ -5309,7 +5309,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T22:16:49.310Z"
+   "lockedAt": "2026-12-21T22:31:31.823Z"
   }
  ],
  "teasers": [
@@ -20221,22 +20221,22 @@
    "pid": "4569173",
    "stat": "rush_yds",
    "side": "under",
-   "line": 52.5,
-   "label": "Rhamondre Stevenson under 52.5 rush yds",
+   "line": 49.5,
+   "label": "Rhamondre Stevenson under 49.5 rush yds",
    "game": "NE @ KC",
    "opp": "KC",
    "kick": "2026-12-22T01:15Z",
-   "price": -113,
-   "book": "FanDuel",
-   "chance": 0.5548,
-   "books": 0.5125,
-   "ev": 0.0458,
+   "price": 105,
+   "book": "ESPN BET",
+   "chance": 0.5139,
+   "books": 0.4709,
+   "ev": 0.0534,
    "last": "5 of 8",
    "form": null,
    "mainLine": 52.5,
    "def": "KC is a tough defense here: it allows the 8th-fewest rush yds to RBs (81 a game; league average 93).",
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T22:16:49.310Z",
+   "lockedAt": "2026-12-21T22:31:31.823Z",
    "provisional": true
   },
   {
@@ -20256,7 +20256,7 @@
    "chance": 0.6003,
    "ev": 0.0005,
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T22:16:49.310Z",
+   "lockedAt": "2026-12-21T22:31:31.823Z",
    "provisional": true
   }
  ],
@@ -23870,18 +23870,18 @@
   {
    "key": "altl:2026-12-21",
    "day": "2026-12-21",
-   "n": 4,
+   "n": 3,
    "book": "FanDuel",
    "tier": "value",
    "stake": 1,
    "size": 1,
    "sgp": true,
    "sgpCut": 0.85,
-   "american": -103,
-   "dec": 1.9684,
-   "chance": 0.6117,
-   "breakEven": 0.508,
-   "ev": 0.204,
+   "american": -118,
+   "dec": 1.847,
+   "chance": 0.615,
+   "breakEven": 0.5414,
+   "ev": 0.136,
    "firstKick": "2026-12-22T01:15:00.000Z",
    "legs": [
     {
@@ -23894,8 +23894,8 @@
      "kick": "2026-12-22T01:15Z",
      "price": -400,
      "line": 4.5,
-     "win": 0.8966,
-     "bookWin": 0.8643,
+     "win": 0.8991,
+     "bookWin": 0.8669,
      "mean": 27.7,
      "hist": {
       "hits": 7,
@@ -23903,7 +23903,7 @@
      },
      "def": "NE is a soft defense here: it allows the 6th-most rec yds to WRs (166 a game; league average 148).",
      "alt": true,
-     "value": 0.1208,
+     "value": 0.1239,
      "cat": "prop",
      "prop": {
       "pid": "4912218",
@@ -23922,10 +23922,10 @@
      "game": "NE @ KC",
      "league": "nfl",
      "kick": "2026-12-22T01:15Z",
-     "price": -360,
+     "price": -400,
      "line": 4.5,
-     "win": 0.8761,
-     "bookWin": 0.8815,
+     "win": 0.8751,
+     "bookWin": 0.8805,
      "mean": 13.9,
      "hist": {
       "hits": 6,
@@ -23933,7 +23933,7 @@
      },
      "def": "NE is a soft defense here: it allows the 7th-most rec yds to RBs (37 a game; league average 32).",
      "alt": true,
-     "value": 0.1195,
+     "value": 0.0939,
      "cat": "prop",
      "prop": {
       "pid": "4832955",
@@ -23945,62 +23945,32 @@
      "result": null
     },
     {
-     "id": "401873139|pp|4569173|rec|over",
-     "label": "Rhamondre Stevenson 2+ receptions",
+     "id": "401873139|pp|4567048|rec|over",
+     "label": "Kenneth Walker III 2+ receptions",
      "kind": "pp",
      "game_id": "401873139",
      "game": "NE @ KC",
      "league": "nfl",
      "kick": "2026-12-22T01:15Z",
-     "price": -750,
+     "price": -360,
      "line": 1.5,
-     "win": 0.9016,
-     "bookWin": 0.8926,
-     "mean": 3.8,
+     "win": 0.7816,
+     "bookWin": 0.782,
+     "mean": 2.9,
      "hist": {
-      "hits": 6,
-      "n": 8
+      "hits": 5,
+      "n": 5
      },
-     "def": "KC is middle of the pack here: 15th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3).",
+     "def": "NE is middle of the pack here: 14th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3).",
      "alt": true,
-     "value": 0.0218,
+     "value": -0.0012,
      "cat": "prop",
      "prop": {
-      "pid": "4569173",
+      "pid": "4567048",
       "stat": "rec",
       "side": "over",
       "line": 1.5,
-      "name": "Rhamondre Stevenson"
-     },
-     "result": null
-    },
-    {
-     "id": "401873139|pp|3046439|rec_yds|over",
-     "label": "Hunter Henry 10+ rec yds",
-     "kind": "pp",
-     "game_id": "401873139",
-     "game": "NE @ KC",
-     "league": "nfl",
-     "kick": "2026-12-22T01:15Z",
-     "price": -550,
-     "line": 9.5,
-     "win": 0.8637,
-     "bookWin": 0.8657,
-     "mean": 29.4,
-     "hist": {
-      "hits": 8,
-      "n": 8
-     },
-     "def": "KC is middle of the pack here: 24th of 32 in rec yds allowed to TEs (61 a game; league average 53).",
-     "alt": true,
-     "value": 0.0207,
-     "cat": "prop",
-     "prop": {
-      "pid": "3046439",
-      "stat": "rec_yds",
-      "side": "over",
-      "line": 9.5,
-      "name": "Hunter Henry"
+      "name": "Kenneth Walker III"
      },
      "result": null
     }
@@ -24009,7 +23979,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T22:16:49.310Z"
+   "lockedAt": "2026-12-21T22:31:31.823Z"
   }
  ]
 }
