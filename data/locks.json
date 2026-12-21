@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 36.5,
-   "lockedAt": "2026-12-21T18:31:21.380Z",
+   "lockedAt": "2026-12-21T18:47:02.272Z",
    "provisional": true
   },
   "401874295": {
@@ -641,10 +641,10 @@
    "spread": -13.5,
    "total": 58.5,
    "lockedAt": "2026-12-21T18:01:47.270Z",
-   "close_spread": -13.5,
+   "close_spread": -14.5,
    "close_total": 58.5,
-   "closeAt": "2026-12-21T18:31:21.380Z",
-   "clv_side": 0.5,
+   "closeAt": "2026-12-21T18:47:02.272Z",
+   "clv_side": -0.5,
    "clv_total": null
   },
   "401932016": {
@@ -2715,12 +2715,12 @@
     "ours": "KC -10.7 · total 36.2",
     "score": "NE 12.8 – KC 23.4",
     "market": "KC -10.5 · total 36.5",
-    "lockedAt": "2026-12-21T18:31:21.403Z",
+    "lockedAt": "2026-12-21T18:47:02.301Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-22T01:15Z",
     "big": false,
-    "savedAt": 1797877881403
+    "savedAt": 1797878822301
    }
   ],
   "cfb": [
@@ -4045,7 +4045,7 @@
    }
   ]
  },
- "updated": "2026-12-21T18:31:21.380Z",
+ "updated": "2026-12-21T18:47:02.272Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5309,7 +5309,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T18:31:21.380Z"
+   "lockedAt": "2026-12-21T18:47:02.272Z"
   }
  ],
  "teasers": [
@@ -11837,6 +11837,28 @@
    "ev": 0.0399,
    "mev": 0.0203,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873154|sp|home",
+   "gid": "401873154",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "DAL +3.5",
+   "game": "JAX @ DAL",
+   "kick": "2026-12-28T01:20Z",
+   "line": 3.5,
+   "mainLine": 4.5,
+   "price": -105,
+   "book": "BetMGM",
+   "win": 0.5358,
+   "mwin": 0.4934,
+   "ev": 0.0462,
+   "mev": -0.0366,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -20123,7 +20145,7 @@
    "mainLine": 51.5,
    "def": "KC is a tough defense here: it allows the 8th-fewest rush yds to RBs (81 a game; league average 93).",
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T18:31:21.380Z",
+   "lockedAt": "2026-12-21T18:47:02.272Z",
    "provisional": true
   }
  ],
@@ -23876,7 +23898,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T18:31:21.380Z"
+   "lockedAt": "2026-12-21T18:47:02.272Z"
   }
  ]
 }
