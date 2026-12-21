@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 36.5,
-   "lockedAt": "2026-12-21T20:17:00.899Z",
+   "lockedAt": "2026-12-21T20:32:06.110Z",
    "provisional": true
   },
   "401874295": {
@@ -2715,12 +2715,12 @@
     "ours": "KC -10.7 · total 36.2",
     "score": "NE 12.8 – KC 23.4",
     "market": "KC -10.5 · total 36.5",
-    "lockedAt": "2026-12-21T20:17:00.928Z",
+    "lockedAt": "2026-12-21T20:32:06.141Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-22T01:15Z",
     "big": false,
-    "savedAt": 1797884220928
+    "savedAt": 1797885126141
    }
   ],
   "cfb": [
@@ -4045,7 +4045,7 @@
    }
   ]
  },
- "updated": "2026-12-21T20:17:00.899Z",
+ "updated": "2026-12-21T20:32:06.110Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5309,7 +5309,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T20:17:00.899Z"
+   "lockedAt": "2026-12-21T20:32:06.110Z"
   }
  ],
  "teasers": [
@@ -11770,6 +11770,28 @@
    "mwin": 0.3015,
    "ev": 0.1245,
    "mev": 0.1154,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874412|tot|over",
+   "gid": "401874412",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 57.5",
+   "game": "UL VS JXST",
+   "kick": "2026-12-23T19:00Z",
+   "line": 57.5,
+   "mainLine": 49.5,
+   "price": 230,
+   "book": "FanDuel",
+   "win": 0.3125,
+   "mwin": 0.3125,
+   "ev": 0.0313,
+   "mev": 0.0313,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -20170,7 +20192,7 @@
    "mainLine": 15.5,
    "def": "",
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T20:17:00.899Z",
+   "lockedAt": "2026-12-21T20:32:06.110Z",
    "provisional": true
   },
   {
@@ -20190,7 +20212,7 @@
    "chance": 0.6003,
    "ev": 0.0005,
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T20:17:00.899Z",
+   "lockedAt": "2026-12-21T20:32:06.110Z",
    "provisional": true
   }
  ],
@@ -23943,7 +23965,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T20:17:00.899Z"
+   "lockedAt": "2026-12-21T20:32:06.110Z"
   }
  ]
 }
