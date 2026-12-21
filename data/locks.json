@@ -394,8 +394,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 36.5,
-   "lockedAt": "2026-12-21T23:16:41.110Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  },
  "potd": {
@@ -2440,12 +2439,11 @@
     "ours": "KC -10.7 · total 36.2",
     "score": "NE 12.8 – KC 23.4",
     "market": "KC -10.5 · total 36.5",
-    "lockedAt": "2026-12-21T23:16:41.140Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-21T23:46:15.490Z",
+    "locked": true,
     "kick": "2026-12-22T01:15Z",
     "big": false,
-    "savedAt": 1797895001140
+    "savedAt": 1797896775490
    }
   ],
   "cfb": [
@@ -3770,7 +3768,7 @@
    }
   ]
  },
- "updated": "2026-12-21T23:16:41.110Z",
+ "updated": "2026-12-21T23:46:15.467Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5027,14 +5025,23 @@
       "line": 15.5,
       "name": "Tommy DeVito"
      },
-     "result": null
+     "result": null,
+     "close": {
+      "at": "2026-12-21T23:46:15.467Z",
+      "line": 15.5,
+      "price": -107,
+      "book": "DraftKings",
+      "fair": 0.51,
+      "push": 0,
+      "src": "books"
+     }
     }
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-21T23:16:41.110Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  ],
  "teasers": [
@@ -11645,9 +11652,9 @@
    "mainLine": -4.5,
    "price": 215,
    "book": "FanDuel",
-   "win": 0.3277,
+   "win": 0.3325,
    "mwin": 0.3374,
-   "ev": 0.0323,
+   "ev": 0.0473,
    "mev": 0.0627,
    "src": "mkt",
    "result": null,
@@ -11667,9 +11674,9 @@
    "mainLine": 3,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2757,
+   "win": 0.2796,
    "mwin": 0.2595,
-   "ev": 0.0475,
+   "ev": 0.0625,
    "mev": -0.0138,
    "src": "proj",
    "result": null,
@@ -18772,6 +18779,22 @@
    "result": "MISS",
    "units": -1,
    "final": "WMU 17, TXST 65"
+  },
+  {
+   "id": "401873139",
+   "league": "nfl",
+   "gid": "401873139",
+   "side": "home",
+   "team": "KC",
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "line": -10.5,
+   "price": -107,
+   "book": "BetRivers",
+   "ours": -10.7,
+   "market": -10.5,
+   "label": "KC -10.5",
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  ],
  "q1": [
@@ -19513,8 +19536,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-21T16:01:27.174Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  ],
  "system": [
@@ -19986,8 +20008,7 @@
    "mainLine": 52.5,
    "def": "KC is a tough defense here: it allows the 8th-fewest rush yds to RBs (81 a game; league average 93).",
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T23:16:41.110Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   },
   {
    "result": null,
@@ -20006,8 +20027,7 @@
    "chance": 0.6003,
    "ev": 0.0005,
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T23:16:41.110Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  ],
  "q1p": [
@@ -21836,8 +21856,7 @@
    "kick": "2026-12-22T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-21T18:16:25.298Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   },
   {
    "key": "401873139|3139477",
@@ -21858,8 +21877,7 @@
    "kick": "2026-12-22T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-21T18:16:25.298Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   },
   {
    "key": "401873139|4569173",
@@ -21880,8 +21898,7 @@
    "kick": "2026-12-22T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-21T18:16:25.298Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  ],
  "q1x": [
@@ -22965,9 +22982,8 @@
     }
    ],
    "kick": "2026-12-22T01:15Z",
-   "lockedAt": "2026-12-21T18:16:25.298Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z",
+   "result": null
   },
   {
    "key": "2026-12-21|three",
@@ -23010,9 +23026,8 @@
     }
    ],
    "kick": "2026-12-22T01:15Z",
-   "lockedAt": "2026-12-21T18:16:25.298Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z",
+   "result": null
   },
   {
    "key": "2026-12-21|big",
@@ -23066,9 +23081,8 @@
     }
    ],
    "kick": "2026-12-22T01:15Z",
-   "lockedAt": "2026-12-21T18:16:25.298Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-21T23:46:15.467Z",
+   "result": null
   }
  ],
  "altLadder": [
@@ -23727,9 +23741,9 @@
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-21T23:16:41.110Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  ]
 }
