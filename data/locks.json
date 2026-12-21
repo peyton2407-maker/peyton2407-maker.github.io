@@ -594,7 +594,7 @@
    "total_play": false,
    "spread": 7,
    "total": 51.5,
-   "lockedAt": "2026-12-21T08:16:58.852Z",
+   "lockedAt": "2026-12-21T08:47:03.201Z",
    "provisional": true
   },
   "401874408": {
@@ -615,7 +615,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 57.5,
-   "lockedAt": "2026-12-21T08:16:58.852Z",
+   "lockedAt": "2026-12-21T08:47:03.201Z",
    "provisional": true
   },
   "401932016": {
@@ -3902,7 +3902,7 @@
    }
   ]
  },
- "updated": "2026-12-21T08:16:58.852Z",
+ "updated": "2026-12-21T08:47:03.201Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11540,6 +11540,28 @@
    "result": "MISS",
    "final": "DET 27, MIN 24",
    "units": -1
+  },
+  {
+   "id": "401874408|tot|over",
+   "gid": "401874408",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 67.5",
+   "game": "WMU VS TXST",
+   "kick": "2026-12-21T19:30Z",
+   "line": 67.5,
+   "mainLine": 57.5,
+   "price": 285,
+   "book": "FanDuel",
+   "win": 0.2704,
+   "mwin": 0.2725,
+   "ev": 0.0409,
+   "mev": 0.0492,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401874409|sp|home",
