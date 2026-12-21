@@ -369,8 +369,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-12-20T22:22:42.944Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T00:01:22.289Z"
   },
   "401874295": {
    "id": "401874295",
@@ -2579,7 +2578,7 @@
     "kind": "Player prop",
     "line": "Sam LaPorta under 37.5 rec yds",
     "hitPct": 54,
-    "why": "We project Sam LaPorta for 42 rec yds against a line of 37.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -112 (DraftKings) that is 1.9% better than the price. MIN is middle of the pack here: 13th of 32 in rec yds allowed to TEs (47 a game; league average 53). The under hit in 6 of his last 8 games at this line.",
+    "why": "We project Sam LaPorta for 42 rec yds against a line of 37.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -112 (DraftKings) that is 1.8% better than the price. MIN is middle of the pack here: 12th of 32 in rec yds allowed to TEs (47 a game; league average 53). The under hit in 6 of his last 8 games at this line.",
     "label": "Sunday · next game",
     "result": null,
     "final": null,
@@ -2594,16 +2593,15 @@
     },
     "price": -112,
     "book": "DraftKings",
-    "ev": 0.019,
+    "ev": 0.018,
     "ours": "MIN -2.8 · total 45.6",
     "score": "DET 21.4 – MIN 24.2",
     "market": "MIN -3.5 · total 46.5",
-    "lockedAt": "2026-12-20T22:22:42.969Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-21T00:01:22.312Z",
+    "locked": true,
     "kick": "2026-12-21T01:20Z",
     "big": false,
-    "savedAt": 1797805362969
+    "savedAt": 1797811282312
    }
   ],
   "cfb": [
@@ -3850,7 +3848,7 @@
    }
   ]
  },
- "updated": "2026-12-20T22:22:42.944Z",
+ "updated": "2026-12-21T00:01:22.289Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11477,12 +11475,12 @@
    "game": "NE @ KC",
    "kick": "2026-12-22T01:15Z",
    "line": 29.5,
-   "mainLine": 36.5,
+   "mainLine": 37.5,
    "price": 290,
    "book": "ESPN BET",
-   "win": 0.2681,
+   "win": 0.2693,
    "mwin": 0.2664,
-   "ev": 0.0457,
+   "ev": 0.0502,
    "mev": 0.0391,
    "src": "mkt",
    "result": null,
@@ -12478,8 +12476,8 @@
    "books": 6,
    "ours": 0.5717,
    "mkt": 0.5634,
-   "win": 0.6481,
-   "ev": 0.0184,
+   "win": 0.6584,
+   "ev": 0.0346,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -18519,6 +18517,22 @@
    "market": -3.5,
    "label": "LAR -3.5",
    "lockedAt": "2026-12-20T20:01:53.056Z"
+  },
+  {
+   "id": "401873138",
+   "league": "nfl",
+   "gid": "401873138",
+   "side": "away",
+   "team": "DET",
+   "game": "DET @ MIN",
+   "kick": "2026-12-21T01:20Z",
+   "line": 3.5,
+   "price": -105,
+   "book": "FanDuel",
+   "ours": 2.8,
+   "market": 3.5,
+   "label": "DET +3.5",
+   "lockedAt": "2026-12-21T00:01:22.289Z"
   }
  ],
  "q1": [
@@ -19240,8 +19254,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-20T22:01:48.547Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T00:01:22.289Z"
   }
  ],
  "system": [
@@ -20799,8 +20812,8 @@
    "pos": "QB",
    "game": "MIA @ GB",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "59 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20820,8 +20833,8 @@
    "pos": "RB",
    "game": "MIA @ GB",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "5 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20841,8 +20854,8 @@
    "pos": "RB",
    "game": "IND @ TEN",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "5 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20862,8 +20875,8 @@
    "pos": "RB",
    "game": "IND @ TEN",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "46 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20883,8 +20896,8 @@
    "pos": "QB",
    "game": "IND @ TEN",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "167 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20904,8 +20917,8 @@
    "pos": "RB",
    "game": "CLE @ NYG",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "-4 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20925,8 +20938,8 @@
    "pos": "QB",
    "game": "CLE @ NYG",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "5 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20946,8 +20959,8 @@
    "pos": "WR",
    "game": "CLE @ NYG",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "0 catches",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20967,8 +20980,8 @@
    "pos": "RB",
    "game": "BAL @ PIT",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "2 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -20988,8 +21001,8 @@
    "pos": "RB",
    "game": "BAL @ PIT",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "5 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21009,8 +21022,8 @@
    "pos": "QB",
    "game": "BAL @ PIT",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "32 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21030,8 +21043,8 @@
    "pos": "QB",
    "game": "NO @ TB",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "37 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21051,8 +21064,8 @@
    "pos": "RB",
    "game": "NO @ TB",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "5 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21072,8 +21085,8 @@
    "pos": "RB",
    "game": "ATL @ WSH",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "13 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21093,8 +21106,8 @@
    "pos": "RB",
    "game": "ATL @ WSH",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "2 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21114,8 +21127,8 @@
    "pos": "QB",
    "game": "ATL @ WSH",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "29 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21135,8 +21148,8 @@
    "pos": "QB",
    "game": "CIN @ CAR",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "70 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21156,8 +21169,8 @@
    "pos": "QB",
    "game": "CIN @ CAR",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "131 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21177,8 +21190,8 @@
    "pos": "WR",
    "game": "CIN @ CAR",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "3 catches",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21198,8 +21211,8 @@
    "pos": "RB",
    "game": "JAX @ HOU",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "12 rushing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21219,8 +21232,8 @@
    "pos": "QB",
    "game": "JAX @ HOU",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "30 passing yards",
    "lockedAt": "2026-12-20T16:31:23.002Z"
   },
   {
@@ -21240,8 +21253,8 @@
    "pos": "WR",
    "game": "MIA @ GB",
    "kick": "2026-12-20T18:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "1 catches",
    "lockedAt": "2026-12-20T17:31:41.287Z"
   },
   {
@@ -21442,18 +21455,17 @@
    "opp": "MIN",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8815,
+   "p": 0.8824,
    "hits": 11,
    "n": 12,
-   "def": 17,
+   "def": 16,
    "defn": 32,
    "pos": "RB",
    "game": "DET @ MIN",
    "kick": "2026-12-21T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-20T20:31:19.364Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T00:01:22.289Z"
   },
   {
    "key": "401873138|14880",
@@ -21464,7 +21476,7 @@
    "opp": "DET",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8318,
+   "p": 0.8373,
    "hits": 13,
    "n": 14,
    "def": 31,
@@ -21474,8 +21486,7 @@
    "kick": "2026-12-21T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-20T20:31:19.364Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T00:01:22.289Z"
   },
   {
    "key": "401873138|3046779",
@@ -21486,7 +21497,7 @@
    "opp": "MIN",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8016,
+   "p": 0.8079,
    "hits": 11,
    "n": 13,
    "def": 2,
@@ -21496,8 +21507,7 @@
    "kick": "2026-12-21T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-20T20:31:19.364Z",
-   "provisional": true
+   "lockedAt": "2026-12-21T00:01:22.289Z"
   }
  ],
  "q1x": [
@@ -22427,7 +22437,9 @@
      "line": 25,
      "p": 0.8777,
      "game": "CIN @ CAR",
-     "kick": "2026-12-20T18:00Z"
+     "kick": "2026-12-20T18:00Z",
+     "result": "HIT",
+     "final": "70 passing yards"
     }
    ],
    "kick": "2026-12-20T18:00Z",
@@ -22449,7 +22461,9 @@
      "line": 10,
      "p": 0.7985,
      "game": "IND @ TEN",
-     "kick": "2026-12-20T18:00Z"
+     "kick": "2026-12-20T18:00Z",
+     "result": "HIT",
+     "final": "46 rushing yards"
     },
     {
      "gid": "401873136",
@@ -22493,7 +22507,9 @@
      "line": 5,
      "p": 0.6282,
      "game": "CIN @ CAR",
-     "kick": "2026-12-20T18:00Z"
+     "kick": "2026-12-20T18:00Z",
+     "result": "HIT",
+     "final": "48 receiving yards"
     },
     {
      "gid": "401873131",
@@ -22504,7 +22520,9 @@
      "line": 5,
      "p": 0.6256,
      "game": "IND @ TEN",
-     "kick": "2026-12-20T18:00Z"
+     "kick": "2026-12-20T18:00Z",
+     "result": "HIT",
+     "final": "21 receiving yards"
     },
     {
      "gid": "401873128",
@@ -22515,7 +22533,9 @@
      "line": 10,
      "p": 0.615,
      "game": "BAL @ PIT",
-     "kick": "2026-12-20T18:00Z"
+     "kick": "2026-12-20T18:00Z",
+     "result": "MISS",
+     "final": "5 rushing yards"
     },
     {
      "gid": "401873129",
@@ -22526,12 +22546,14 @@
      "line": 50,
      "p": 0.6095,
      "game": "CIN @ CAR",
-     "kick": "2026-12-20T18:00Z"
+     "kick": "2026-12-20T18:00Z",
+     "result": "HIT",
+     "final": "70 passing yards"
     }
    ],
    "kick": "2026-12-20T18:00Z",
    "lockedAt": "2026-12-20T16:31:23.002Z",
-   "result": null
+   "result": "MISS"
   }
  ],
  "altLadder": [
