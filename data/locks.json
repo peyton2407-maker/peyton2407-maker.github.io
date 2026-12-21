@@ -370,10 +370,10 @@
    "spread": -3.5,
    "total": 46.5,
    "lockedAt": "2026-12-21T00:01:22.289Z",
-   "close_spread": -3.5,
+   "close_spread": -4.5,
    "close_total": 46.5,
-   "closeAt": "2026-12-21T00:31:47.289Z",
-   "clv_side": 0,
+   "closeAt": "2026-12-21T00:46:40.867Z",
+   "clv_side": -1,
    "clv_total": 0
   },
   "401874295": {
@@ -3857,7 +3857,7 @@
    }
   ]
  },
- "updated": "2026-12-21T00:31:47.289Z",
+ "updated": "2026-12-21T00:46:40.867Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11451,28 +11451,6 @@
    "result": "MISS",
    "final": "DAL 23, LAR 30",
    "units": -1
-  },
-  {
-   "id": "401873138|sp|away",
-   "gid": "401873138",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "DET -3.5",
-   "game": "DET @ MIN",
-   "kick": "2026-12-21T01:20Z",
-   "line": -3.5,
-   "mainLine": 3.5,
-   "price": 285,
-   "book": "FanDuel",
-   "win": 0.2847,
-   "mwin": 0.2576,
-   "ev": 0.0963,
-   "mev": -0.0081,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
   },
   {
    "id": "401873139|tot|under",
