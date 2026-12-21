@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 37.5,
-   "lockedAt": "2026-12-21T14:46:32.255Z",
+   "lockedAt": "2026-12-21T15:02:05.343Z",
    "provisional": true
   },
   "401874295": {
@@ -615,7 +615,12 @@
    "total_play": false,
    "spread": 7,
    "total": 50.5,
-   "lockedAt": "2026-12-21T14:31:19.403Z"
+   "lockedAt": "2026-12-21T14:31:19.403Z",
+   "close_spread": 7,
+   "close_total": 50.5,
+   "closeAt": "2026-12-21T15:02:05.343Z",
+   "clv_side": 0,
+   "clv_total": null
   },
   "401874408": {
    "id": "401874408",
@@ -629,13 +634,13 @@
    "pick_line": "WMU +14.0",
    "total_pick": "NO PLAY",
    "side_play": true,
-   "our_margin": 10.17,
-   "our_total": 56.5,
+   "our_margin": 10.5,
+   "our_total": 57.8,
    "confidence": 51,
    "total_play": false,
-   "spread": -13.5,
-   "total": 56.5,
-   "lockedAt": "2026-12-21T14:46:32.255Z",
+   "spread": -14,
+   "total": 58.5,
+   "lockedAt": "2026-12-21T15:02:05.343Z",
    "provisional": true
   },
   "401932016": {
@@ -4000,7 +4005,7 @@
    }
   ]
  },
- "updated": "2026-12-21T14:46:32.255Z",
+ "updated": "2026-12-21T15:02:05.343Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11649,12 +11654,12 @@
    "game": "WMU VS TXST",
    "kick": "2026-12-21T19:30Z",
    "line": 67.5,
-   "mainLine": 56.5,
+   "mainLine": 58.5,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.2725,
+   "win": 0.2686,
    "mwin": 0.2725,
-   "ev": 0.0492,
+   "ev": 0.0343,
    "mev": 0.0492,
    "src": "mkt",
    "result": null,
@@ -20015,7 +20020,7 @@
    "mainLine": 19.5,
    "def": "",
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T14:46:32.255Z",
+   "lockedAt": "2026-12-21T15:02:05.343Z",
    "provisional": true
   },
   {
@@ -20035,7 +20040,7 @@
    "chance": 0.6119,
    "ev": 0.0067,
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T14:46:32.255Z",
+   "lockedAt": "2026-12-21T15:02:05.343Z",
    "provisional": true
   }
  ],
@@ -23788,7 +23793,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T14:46:32.255Z"
+   "lockedAt": "2026-12-21T15:02:05.343Z"
   }
  ]
 }
