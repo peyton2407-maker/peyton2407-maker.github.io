@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 36.5,
-   "lockedAt": "2026-12-21T19:16:39.713Z",
+   "lockedAt": "2026-12-21T20:17:00.899Z",
    "provisional": true
   },
   "401874295": {
@@ -2695,13 +2695,13 @@
     "game": "NE @ KC",
     "kind": "Player prop",
     "line": "Emmett Johnson under 15.5 rush yds",
-    "hitPct": 56,
-    "why": "We project Emmett Johnson for 14 rush yds against a line of 15.5. Our checked chance on the under is 56%; the books' own chance is 51%. At -115 (DraftKings) that is 3.8% better than the price. NE is middle of the pack here: 14th of 32 in rush yds allowed to RBs (92 a game; league average 93). The under hit in 4 of his last 8 games at this line.",
+    "hitPct": 55,
+    "why": "We project Emmett Johnson for 14 rush yds against a line of 15.5. Our checked chance on the under is 55%; the books' own chance is 51%. At -117 (DraftKings) that is 2.8% better than the price. NE is middle of the pack here: 14th of 32 in rush yds allowed to RBs (92 a game; league average 93). The under hit in 4 of his last 8 games at this line.",
     "label": "Monday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 1,
+    "units": 0.75,
     "prop": {
      "pid": "4832955",
      "name": "Emmett Johnson",
@@ -2709,18 +2709,18 @@
      "side": "under",
      "line": 15.5
     },
-    "price": -115,
+    "price": -117,
     "book": "DraftKings",
-    "ev": 0.038,
+    "ev": 0.028,
     "ours": "KC -10.7 · total 36.2",
     "score": "NE 12.8 – KC 23.4",
     "market": "KC -10.5 · total 36.5",
-    "lockedAt": "2026-12-21T19:16:39.740Z",
+    "lockedAt": "2026-12-21T20:17:00.928Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-22T01:15Z",
     "big": false,
-    "savedAt": 1797880599740
+    "savedAt": 1797884220928
    }
   ],
   "cfb": [
@@ -4045,7 +4045,7 @@
    }
   ]
  },
- "updated": "2026-12-21T19:16:39.713Z",
+ "updated": "2026-12-21T20:17:00.899Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5268,15 +5268,15 @@
    "key": "ladder:2026-12-21",
    "day": "2026-12-21",
    "n": 1,
-   "book": "FanDuel",
+   "book": "DraftKings",
    "tier": "value",
    "stake": 1,
    "size": 1,
-   "american": -113,
-   "dec": 1.885,
-   "chance": 0.5518,
-   "breakEven": 0.5305,
-   "ev": 0.0402,
+   "american": -107,
+   "dec": 1.9346,
+   "chance": 0.55,
+   "breakEven": 0.5169,
+   "ev": 0.0641,
    "firstKick": "2026-12-22T01:15:00.000Z",
    "legs": [
     {
@@ -5287,13 +5287,13 @@
      "game": "NE @ KC",
      "league": "nfl",
      "kick": "2026-12-22T01:15Z",
-     "price": -113,
+     "price": -107,
      "line": 15.5,
-     "win": 0.5518,
-     "bookWin": 0.5119,
-     "value": 0.0402,
+     "win": 0.55,
+     "bookWin": 0.51,
+     "value": 0.0641,
      "cat": "prop",
-     "why": "We project 17 rush yds against 14.5; our checked chance on the under is 53%, the books' 49%. KC is middle of the pack here: 22nd of 32 in rush yds allowed to QBs (18 a game; league average 16).",
+     "why": "We project 17 rush yds against 15.5; our checked chance on the under is 55%, the books' 51%. KC is middle of the pack here: 22nd of 32 in rush yds allowed to QBs (18 a game; league average 16).",
      "alt": null,
      "prop": {
       "pid": "4240391",
@@ -5309,7 +5309,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T19:16:39.713Z"
+   "lockedAt": "2026-12-21T20:17:00.899Z"
   }
  ],
  "teasers": [
@@ -12836,6 +12836,28 @@
    "result": "HIT",
    "final": "2 TDs",
    "units": 0.5405
+  },
+  {
+   "key": "401873139|4567048",
+   "gid": "401873139",
+   "pid": "4567048",
+   "name": "Kenneth Walker III",
+   "pos": "RB",
+   "team": "KC",
+   "opp": "NE",
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "price": -150,
+   "book": "BetMGM",
+   "books": 6,
+   "ours": 0.6529,
+   "mkt": 0.5733,
+   "win": 0.6003,
+   "ev": 0.0005,
+   "rule": "likely",
+   "result": null,
+   "final": null,
+   "units": null
   }
  ],
  "sides": [
@@ -20127,28 +20149,48 @@
    "result": null,
    "final": null,
    "units": null,
-   "key": "pp|401873139|4569173|rush_yds",
+   "key": "pp|401873139|4240391|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873139",
-   "pid": "4569173",
+   "pid": "4240391",
    "stat": "rush_yds",
    "side": "under",
-   "line": 52.5,
-   "label": "Rhamondre Stevenson under 52.5 rush yds",
+   "line": 15.5,
+   "label": "Tommy DeVito under 15.5 rush yds",
    "game": "NE @ KC",
    "opp": "KC",
    "kick": "2026-12-22T01:15Z",
-   "price": -113,
-   "book": "FanDuel",
-   "chance": 0.554,
-   "books": 0.5115,
-   "ev": 0.0443,
-   "last": "5 of 8",
+   "price": -107,
+   "book": "DraftKings",
+   "chance": 0.5488,
+   "books": 0.51,
+   "ev": 0.0617,
+   "last": "3 of 5",
    "form": null,
-   "mainLine": 51.5,
-   "def": "KC is a tough defense here: it allows the 8th-fewest rush yds to RBs (81 a game; league average 93).",
+   "mainLine": 15.5,
+   "def": "",
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T19:16:39.713Z",
+   "lockedAt": "2026-12-21T20:17:00.899Z",
+   "provisional": true
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "td|401873139|4567048",
+   "lane": "td",
+   "gid": "401873139",
+   "tp": "4567048",
+   "opp": "NE",
+   "label": "Kenneth Walker III anytime touchdown",
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "price": -150,
+   "book": "BetMGM",
+   "chance": 0.6003,
+   "ev": 0.0005,
+   "day": "2026-12-21",
+   "lockedAt": "2026-12-21T20:17:00.899Z",
    "provisional": true
   }
  ],
@@ -23769,11 +23811,11 @@
    "size": 1,
    "sgp": true,
    "sgpCut": 0.85,
-   "american": -123,
-   "dec": 1.8103,
-   "chance": 0.5883,
-   "breakEven": 0.5524,
-   "ev": 0.065,
+   "american": -103,
+   "dec": 1.9684,
+   "chance": 0.6068,
+   "breakEven": 0.508,
+   "ev": 0.1945,
    "firstKick": "2026-12-22T01:15:00.000Z",
    "legs": [
     {
@@ -23786,8 +23828,8 @@
      "kick": "2026-12-22T01:15Z",
      "price": -400,
      "line": 4.5,
-     "win": 0.9102,
-     "bookWin": 0.8683,
+     "win": 0.9063,
+     "bookWin": 0.8643,
      "mean": 27.7,
      "hist": {
       "hits": 7,
@@ -23795,7 +23837,7 @@
      },
      "def": "NE is a soft defense here: it allows the 6th-most rec yds to WRs (166 a game; league average 148).",
      "alt": true,
-     "value": 0.1377,
+     "value": 0.1329,
      "cat": "prop",
      "prop": {
       "pid": "4912218",
@@ -23803,6 +23845,36 @@
       "side": "over",
       "line": 4.5,
       "name": "Cyrus Allen"
+     },
+     "result": null
+    },
+    {
+     "id": "401873139|pp|4832955|rec_yds|over",
+     "label": "Emmett Johnson 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873139",
+     "game": "NE @ KC",
+     "league": "nfl",
+     "kick": "2026-12-22T01:15Z",
+     "price": -360,
+     "line": 4.5,
+     "win": 0.8815,
+     "bookWin": 0.8858,
+     "mean": 13.9,
+     "hist": {
+      "hits": 6,
+      "n": 8
+     },
+     "def": "NE is a soft defense here: it allows the 7th-most rec yds to RBs (37 a game; league average 32).",
+     "alt": true,
+     "value": 0.1264,
+     "cat": "prop",
+     "prop": {
+      "pid": "4832955",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Emmett Johnson"
      },
      "result": null
     },
@@ -23816,8 +23888,8 @@
      "kick": "2026-12-22T01:15Z",
      "price": -550,
      "line": 9.5,
-     "win": 0.8615,
-     "bookWin": 0.863,
+     "win": 0.8637,
+     "bookWin": 0.8652,
      "mean": 29.4,
      "hist": {
       "hits": 8,
@@ -23825,7 +23897,7 @@
      },
      "def": "KC is middle of the pack here: 24th of 32 in rec yds allowed to TEs (61 a game; league average 53).",
      "alt": true,
-     "value": 0.0182,
+     "value": 0.0207,
      "cat": "prop",
      "prop": {
       "pid": "3046439",
@@ -23846,8 +23918,8 @@
      "kick": "2026-12-22T01:15Z",
      "price": -750,
      "line": 1.5,
-     "win": 0.8747,
-     "bookWin": 0.8496,
+     "win": 0.8794,
+     "bookWin": 0.8543,
      "mean": 3.8,
      "hist": {
       "hits": 6,
@@ -23855,7 +23927,7 @@
      },
      "def": "KC is middle of the pack here: 15th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3).",
      "alt": true,
-     "value": -0.0086,
+     "value": -0.0034,
      "cat": "prop",
      "prop": {
       "pid": "4569173",
@@ -23865,43 +23937,13 @@
       "name": "Rhamondre Stevenson"
      },
      "result": null
-    },
-    {
-     "id": "401873139|pp|4567048|rec_yds|over",
-     "label": "Kenneth Walker III 5+ rec yds",
-     "kind": "pp",
-     "game_id": "401873139",
-     "game": "NE @ KC",
-     "league": "nfl",
-     "kick": "2026-12-22T01:15Z",
-     "price": -600,
-     "line": 4.5,
-     "win": 0.8577,
-     "bookWin": 0.8583,
-     "mean": 22.2,
-     "hist": {
-      "hits": 5,
-      "n": 5
-     },
-     "def": "NE is a soft defense here: it allows the 7th-most rec yds to RBs (37 a game; league average 32).",
-     "alt": true,
-     "value": 0.0006,
-     "cat": "prop",
-     "prop": {
-      "pid": "4567048",
-      "stat": "rec_yds",
-      "side": "over",
-      "line": 4.5,
-      "name": "Kenneth Walker III"
-     },
-     "result": null
     }
    ],
    "result": null,
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T19:16:39.713Z"
+   "lockedAt": "2026-12-21T20:17:00.899Z"
   }
  ]
 }
