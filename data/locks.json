@@ -376,6 +376,27 @@
    "clv_side": 0,
    "clv_total": -1
   },
+  "401873139": {
+   "id": "401873139",
+   "league": "nfl",
+   "week": 15,
+   "short": "NE @ KC",
+   "home": "KC",
+   "away": "NE",
+   "date": "2026-12-22T01:15Z",
+   "pick": "KC",
+   "pick_line": "KC -10.5",
+   "total_pick": "UNDER 37.5",
+   "side_play": false,
+   "our_margin": 10.68,
+   "our_total": 36.9,
+   "confidence": null,
+   "total_play": false,
+   "spread": -10.5,
+   "total": 37.5,
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "provisional": true
+  },
   "401874295": {
    "id": "401874295",
    "league": "cfb",
@@ -594,7 +615,7 @@
    "total_play": false,
    "spread": 7,
    "total": 49.5,
-   "lockedAt": "2026-12-21T13:01:29.840Z",
+   "lockedAt": "2026-12-21T13:16:18.941Z",
    "provisional": true
   },
   "401874408": {
@@ -615,7 +636,7 @@
    "total_play": false,
    "spread": -14,
    "total": 56.5,
-   "lockedAt": "2026-12-21T13:01:29.840Z",
+   "lockedAt": "2026-12-21T13:16:18.941Z",
    "provisional": true
   },
   "401932016": {
@@ -3980,7 +4001,7 @@
    }
   ]
  },
- "updated": "2026-12-21T13:01:29.840Z",
+ "updated": "2026-12-21T13:16:18.941Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -19509,6 +19530,27 @@
    "ouResult": "MISS",
    "final": "DET 3, MIN 7",
    "lockedAt": "2026-12-21T00:01:22.289Z"
+  },
+  {
+   "id": "401873139",
+   "league": "nfl",
+   "week": 15,
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "spread": -10.5,
+   "total": 37.5,
+   "side": "home",
+   "team": "KC",
+   "sideP": 0.6697,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5884,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -19954,6 +19996,54 @@
    "ev": 0.0447,
    "day": "2026-12-20",
    "lockedAt": "2026-12-20T20:01:53.056Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873139|4569173|rec_yds",
+   "lane": "under|rec_yds",
+   "gid": "401873139",
+   "pid": "4569173",
+   "stat": "rec_yds",
+   "side": "under",
+   "line": 19.5,
+   "label": "Rhamondre Stevenson under 19.5 rec yds",
+   "game": "NE @ KC",
+   "opp": "KC",
+   "kick": "2026-12-22T01:15Z",
+   "price": -108,
+   "book": "DraftKings",
+   "chance": 0.5516,
+   "books": 0.5205,
+   "ev": 0.0623,
+   "last": "4 of 8",
+   "form": null,
+   "mainLine": 19.5,
+   "def": "",
+   "day": "2026-12-21",
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "provisional": true
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "td|401873139|4567048",
+   "lane": "td",
+   "gid": "401873139",
+   "tp": "4567048",
+   "opp": "NE",
+   "label": "Kenneth Walker III anytime touchdown",
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "price": -155,
+   "book": "BetMGM",
+   "chance": 0.6119,
+   "ev": 0.0067,
+   "day": "2026-12-21",
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -21762,6 +21852,72 @@
    "result": "HIT",
    "final": "65 passing yards",
    "lockedAt": "2026-12-21T00:01:22.289Z"
+  },
+  {
+   "key": "401873139|4567048",
+   "gid": "401873139",
+   "pid": "4567048",
+   "name": "Kenneth Walker III",
+   "team": "KC",
+   "opp": "NE",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8846,
+   "hits": 10,
+   "n": 10,
+   "def": 14,
+   "defn": 32,
+   "pos": "RB",
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "provisional": true
+  },
+  {
+   "key": "401873139|3139477",
+   "gid": "401873139",
+   "pid": "3139477",
+   "name": "Patrick Mahomes",
+   "team": "KC",
+   "opp": "NE",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8101,
+   "hits": 10,
+   "n": 13,
+   "def": 26,
+   "defn": 32,
+   "pos": "QB",
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "provisional": true
+  },
+  {
+   "key": "401873139|4569173",
+   "gid": "401873139",
+   "pid": "4569173",
+   "name": "Rhamondre Stevenson",
+   "team": "NE",
+   "opp": "KC",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.7374,
+   "hits": 10,
+   "n": 13,
+   "def": 8,
+   "defn": 32,
+   "pos": "RB",
+   "game": "NE @ KC",
+   "kick": "2026-12-22T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -22814,6 +22970,141 @@
    "kick": "2026-12-20T18:00Z",
    "lockedAt": "2026-12-20T16:31:23.002Z",
    "result": "MISS"
+  },
+  {
+   "key": "2026-12-21|safe",
+   "day": "2026-12-21",
+   "kind": "safe",
+   "p": 0.7254,
+   "legs": [
+    {
+     "gid": "401873139",
+     "pid": "4567048",
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.8846,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    },
+    {
+     "gid": "401873139",
+     "pid": "3139477",
+     "name": "Patrick Mahomes",
+     "team": "KC",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8101,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    }
+   ],
+   "kick": "2026-12-22T01:15Z",
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-21|three",
+   "day": "2026-12-21",
+   "kind": "three",
+   "p": 0.436,
+   "legs": [
+    {
+     "gid": "401873139",
+     "pid": "3139477",
+     "name": "Patrick Mahomes",
+     "team": "KC",
+     "stat": "pass_yds",
+     "line": 30,
+     "p": 0.7813,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    },
+    {
+     "gid": "401873139",
+     "pid": "4567048",
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "stat": "rush_yds",
+     "line": 10,
+     "p": 0.7725,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    },
+    {
+     "gid": "401873139",
+     "pid": "15847",
+     "name": "Travis Kelce",
+     "team": "KC",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6511,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    }
+   ],
+   "kick": "2026-12-22T01:15Z",
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-21|big",
+   "day": "2026-12-21",
+   "kind": "big",
+   "p": 0.1682,
+   "legs": [
+    {
+     "gid": "401873139",
+     "pid": "15847",
+     "name": "Travis Kelce",
+     "team": "KC",
+     "stat": "rec_yds",
+     "line": 5,
+     "p": 0.6125,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    },
+    {
+     "gid": "401873139",
+     "pid": "4688813",
+     "name": "Josh Downs",
+     "team": "KC",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.5919,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    },
+    {
+     "gid": "401873139",
+     "pid": "4428331",
+     "name": "Rashee Rice",
+     "team": "KC",
+     "stat": "rec_yds",
+     "line": 5,
+     "p": 0.548,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    },
+    {
+     "gid": "401873139",
+     "pid": "3139477",
+     "name": "Patrick Mahomes",
+     "team": "KC",
+     "stat": "pass_yds",
+     "line": 50,
+     "p": 0.5478,
+     "game": "NE @ KC",
+     "kick": "2026-12-22T01:15Z"
+    }
+   ],
+   "kick": "2026-12-22T01:15Z",
+   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "result": null,
+   "provisional": true
   }
  ],
  "altLadder": [
@@ -23361,6 +23652,150 @@
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-20T16:31:23.002Z"
+  },
+  {
+   "key": "altl:2026-12-21",
+   "day": "2026-12-21",
+   "n": 4,
+   "book": "DraftKings",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "sgp": true,
+   "sgpCut": 0.85,
+   "american": -123,
+   "dec": 1.8123,
+   "chance": 0.6032,
+   "breakEven": 0.5518,
+   "ev": 0.0932,
+   "firstKick": "2026-12-22T01:15:00.000Z",
+   "legs": [
+    {
+     "id": "401873139|pp|4688813|rec_yds|over",
+     "label": "Josh Downs 15+ rec yds",
+     "kind": "pp",
+     "game_id": "401873139",
+     "game": "NE @ KC",
+     "league": "nfl",
+     "kick": "2026-12-22T01:15Z",
+     "price": -690,
+     "line": 14.5,
+     "win": 0.9384,
+     "bookWin": 0.9409,
+     "mean": 40.8,
+     "hist": {
+      "hits": 5,
+      "n": 6
+     },
+     "def": "NE is a soft defense here: it allows the 6th-most rec yds to WRs (166 a game; league average 148).",
+     "alt": true,
+     "value": 0.0744,
+     "cat": "prop",
+     "prop": {
+      "pid": "4688813",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 14.5,
+      "name": "Josh Downs"
+     },
+     "result": null
+    },
+    {
+     "id": "401873139|pp|4428331|rec_yds|over",
+     "label": "Rashee Rice 15+ rec yds",
+     "kind": "pp",
+     "game_id": "401873139",
+     "game": "NE @ KC",
+     "league": "nfl",
+     "kick": "2026-12-22T01:15Z",
+     "price": -490,
+     "line": 14.5,
+     "win": 0.8647,
+     "bookWin": 0.8419,
+     "mean": 41.7,
+     "hist": {
+      "hits": 7,
+      "n": 7
+     },
+     "def": "NE is a soft defense here: it allows the 6th-most rec yds to WRs (166 a game; league average 148).",
+     "alt": true,
+     "value": 0.0412,
+     "cat": "prop",
+     "prop": {
+      "pid": "4428331",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 14.5,
+      "name": "Rashee Rice"
+     },
+     "result": null
+    },
+    {
+     "id": "401873139|pp|3046439|rec_yds|over",
+     "label": "Hunter Henry 10+ rec yds",
+     "kind": "pp",
+     "game_id": "401873139",
+     "game": "NE @ KC",
+     "league": "nfl",
+     "kick": "2026-12-22T01:15Z",
+     "price": -500,
+     "line": 9.5,
+     "win": 0.858,
+     "bookWin": 0.8592,
+     "mean": 29.7,
+     "hist": {
+      "hits": 8,
+      "n": 8
+     },
+     "def": "KC is middle of the pack here: 24th of 32 in rec yds allowed to TEs (61 a game; league average 53).",
+     "alt": true,
+     "value": 0.0296,
+     "cat": "prop",
+     "prop": {
+      "pid": "3046439",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 9.5,
+      "name": "Hunter Henry"
+     },
+     "result": null
+    },
+    {
+     "id": "401873139|pp|4569173|rec|over",
+     "label": "Rhamondre Stevenson 2+ receptions",
+     "kind": "pp",
+     "game_id": "401873139",
+     "game": "NE @ KC",
+     "league": "nfl",
+     "kick": "2026-12-22T01:15Z",
+     "price": -549,
+     "line": 1.5,
+     "win": 0.8665,
+     "bookWin": 0.8411,
+     "mean": 3.8,
+     "hist": {
+      "hits": 6,
+      "n": 8
+     },
+     "def": "KC is middle of the pack here: 15th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3).",
+     "alt": true,
+     "value": 0.0243,
+     "cat": "prop",
+     "prop": {
+      "pid": "4569173",
+      "stat": "rec",
+      "side": "over",
+      "line": 1.5,
+      "name": "Rhamondre Stevenson"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2026-12-21T13:16:18.941Z"
   }
  ]
 }
