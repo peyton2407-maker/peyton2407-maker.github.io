@@ -386,15 +386,15 @@
    "date": "2026-12-22T01:15Z",
    "pick": "KC",
    "pick_line": "KC -10.5",
-   "total_pick": "UNDER 37.5",
+   "total_pick": "UNDER 36.5",
    "side_play": false,
    "our_margin": 10.68,
-   "our_total": 36.9,
+   "our_total": 36.2,
    "confidence": null,
    "total_play": false,
    "spread": -10.5,
-   "total": 37.5,
-   "lockedAt": "2026-12-21T15:16:39.175Z",
+   "total": 36.5,
+   "lockedAt": "2026-12-21T15:31:46.472Z",
    "provisional": true
   },
   "401874295": {
@@ -640,7 +640,7 @@
    "total_play": false,
    "spread": -14,
    "total": 58.5,
-   "lockedAt": "2026-12-21T15:16:39.175Z",
+   "lockedAt": "2026-12-21T15:31:46.472Z",
    "provisional": true
   },
   "401932016": {
@@ -2708,15 +2708,15 @@
     "price": -118,
     "book": "DraftKings",
     "ev": 0.063,
-    "ours": "KC -10.7 · total 36.9",
-    "score": "NE 13.1 – KC 23.8",
-    "market": "KC -10.5 · total 37.5",
-    "lockedAt": "2026-12-21T15:16:39.212Z",
+    "ours": "KC -10.7 · total 36.2",
+    "score": "NE 12.8 – KC 23.4",
+    "market": "KC -10.5 · total 36.5",
+    "lockedAt": "2026-12-21T15:31:46.511Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-22T01:15Z",
     "big": false,
-    "savedAt": 1797866199212
+    "savedAt": 1797867106511
    }
   ],
   "cfb": [
@@ -4041,7 +4041,7 @@
    }
   ]
  },
- "updated": "2026-12-21T15:16:39.175Z",
+ "updated": "2026-12-21T15:31:46.472Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5286,7 +5286,7 @@
      "price": -111,
      "line": 20.5,
      "win": 0.5655,
-     "bookWin": 0.5342,
+     "bookWin": 0.5341,
      "value": 0.075,
      "cat": "prop",
      "why": "We project 24 rec yds against 20.5; our checked chance on the under is 57%, the books' 53%. KC is middle of the pack here: 14th of 32 in rec yds allowed to RBs (31 a game; league average 32).",
@@ -5305,7 +5305,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T15:16:39.175Z"
+   "lockedAt": "2026-12-21T15:31:46.472Z"
   }
  ],
  "teasers": [
@@ -19597,18 +19597,18 @@
    "game": "NE @ KC",
    "kick": "2026-12-22T01:15Z",
    "spread": -10.5,
-   "total": 37.5,
+   "total": 36.5,
    "side": "home",
    "team": "KC",
    "sideP": 0.6697,
    "ou": "under",
    "ouLine": 9.5,
-   "ouP": 0.5884,
+   "ouP": 0.5945,
    "best": true,
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-21T13:16:18.941Z",
+   "lockedAt": "2026-12-21T15:31:46.472Z",
    "provisional": true
   }
  ],
@@ -20074,14 +20074,14 @@
    "price": -111,
    "book": "DraftKings",
    "chance": 0.5655,
-   "books": 0.5342,
+   "books": 0.5341,
    "ev": 0.075,
    "last": "4 of 8",
    "form": null,
    "mainLine": 20.5,
    "def": "",
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T15:16:39.175Z",
+   "lockedAt": "2026-12-21T15:31:46.472Z",
    "provisional": true
   },
   {
@@ -20101,7 +20101,7 @@
    "chance": 0.6119,
    "ev": 0.0067,
    "day": "2026-12-21",
-   "lockedAt": "2026-12-21T15:16:39.175Z",
+   "lockedAt": "2026-12-21T15:31:46.472Z",
    "provisional": true
   }
  ],
@@ -23724,9 +23724,9 @@
    "sgpCut": 0.85,
    "american": -123,
    "dec": 1.8123,
-   "chance": 0.6051,
+   "chance": 0.6022,
    "breakEven": 0.5518,
-   "ev": 0.0966,
+   "ev": 0.0913,
    "firstKick": "2026-12-22T01:15:00.000Z",
    "legs": [
     {
@@ -23739,16 +23739,16 @@
      "kick": "2026-12-22T01:15Z",
      "price": -690,
      "line": 14.5,
-     "win": 0.9443,
-     "bookWin": 0.947,
-     "mean": 40.8,
+     "win": 0.9452,
+     "bookWin": 0.9479,
+     "mean": 40.6,
      "hist": {
       "hits": 5,
       "n": 6
      },
      "def": "NE is a soft defense here: it allows the 6th-most rec yds to WRs (166 a game; league average 148).",
      "alt": true,
-     "value": 0.0812,
+     "value": 0.0821,
      "cat": "prop",
      "prop": {
       "pid": "4688813",
@@ -23756,36 +23756,6 @@
       "side": "over",
       "line": 14.5,
       "name": "Josh Downs"
-     },
-     "result": null
-    },
-    {
-     "id": "401873139|pp|4428331|rec_yds|over",
-     "label": "Rashee Rice 15+ rec yds",
-     "kind": "pp",
-     "game_id": "401873139",
-     "game": "NE @ KC",
-     "league": "nfl",
-     "kick": "2026-12-22T01:15Z",
-     "price": -490,
-     "line": 14.5,
-     "win": 0.8619,
-     "bookWin": 0.8445,
-     "mean": 41.7,
-     "hist": {
-      "hits": 7,
-      "n": 7
-     },
-     "def": "NE is a soft defense here: it allows the 6th-most rec yds to WRs (166 a game; league average 148).",
-     "alt": true,
-     "value": 0.0378,
-     "cat": "prop",
-     "prop": {
-      "pid": "4428331",
-      "stat": "rec_yds",
-      "side": "over",
-      "line": 14.5,
-      "name": "Rashee Rice"
      },
      "result": null
     },
@@ -23799,16 +23769,16 @@
      "kick": "2026-12-22T01:15Z",
      "price": -500,
      "line": 9.5,
-     "win": 0.858,
-     "bookWin": 0.8592,
-     "mean": 29.7,
+     "win": 0.8586,
+     "bookWin": 0.86,
+     "mean": 29.5,
      "hist": {
       "hits": 8,
       "n": 8
      },
      "def": "KC is middle of the pack here: 24th of 32 in rec yds allowed to TEs (61 a game; league average 53).",
      "alt": true,
-     "value": 0.0296,
+     "value": 0.0303,
      "cat": "prop",
      "prop": {
       "pid": "3046439",
@@ -23816,6 +23786,36 @@
       "side": "over",
       "line": 9.5,
       "name": "Hunter Henry"
+     },
+     "result": null
+    },
+    {
+     "id": "401873139|pp|4428331|rec_yds|over",
+     "label": "Rashee Rice 15+ rec yds",
+     "kind": "pp",
+     "game_id": "401873139",
+     "game": "NE @ KC",
+     "league": "nfl",
+     "kick": "2026-12-22T01:15Z",
+     "price": -490,
+     "line": 14.5,
+     "win": 0.8564,
+     "bookWin": 0.8457,
+     "mean": 41.4,
+     "hist": {
+      "hits": 7,
+      "n": 7
+     },
+     "def": "NE is a soft defense here: it allows the 6th-most rec yds to WRs (166 a game; league average 148).",
+     "alt": true,
+     "value": 0.0312,
+     "cat": "prop",
+     "prop": {
+      "pid": "4428331",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 14.5,
+      "name": "Rashee Rice"
      },
      "result": null
     },
@@ -23854,7 +23854,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-21T15:16:39.175Z"
+   "lockedAt": "2026-12-21T15:31:46.472Z"
   }
  ]
 }
