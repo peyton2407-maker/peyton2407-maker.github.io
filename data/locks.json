@@ -371,10 +371,10 @@
    "total": 46.5,
    "lockedAt": "2026-12-21T00:01:22.289Z",
    "close_spread": -3.5,
-   "close_total": 46.5,
-   "closeAt": "2026-12-21T01:01:38.684Z",
+   "close_total": 47.5,
+   "closeAt": "2026-12-21T01:16:22.577Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401874295": {
    "id": "401874295",
@@ -2507,9 +2507,9 @@
     "hitPct": 53,
     "why": "We project Garrett Wilson for 53 rec yds against a line of 58.5. Our checked chance on the under is 53%; the books' own chance is 50%. At -110 (DraftKings) that is 1.7% better than the price. ARI is middle of the pack here: 14th of 32 in rec yds allowed to WRs (147 a game; league average 149). The under hit in 4 of his last 7 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Garrett Wilson: 77 rec yds",
+    "resultWhy": "It missed. Garrett Wilson under 58.5 rec yds did not cash.",
     "units": 0.5,
     "prop": {
      "pid": "4569618",
@@ -2532,7 +2532,8 @@
     "close_line": 58.5,
     "closeAt": "2026-12-20T20:16:43.347Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "18.5 over 58.5"
    },
    {
     "key": "game:401873137",
@@ -2546,9 +2547,9 @@
     "hitPct": 57,
     "why": "We project Ashton Jeanty for 40 rush yds against a line of 46.5. Our checked chance on the under is 57%; the books' own chance is 53%. At -114 (DraftKings) that is 7.3% better than the price. DEN is middle of the pack here: 20th of 32 in rush yds allowed to RBs (98 a game; league average 93). The under hit in 6 of his last 8 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Ashton Jeanty: 39 rush yds",
+    "resultWhy": "It hit. Ashton Jeanty under 46.5 rush yds cashed.",
     "units": 2,
     "prop": {
      "pid": "4890973",
@@ -2571,7 +2572,8 @@
     "close_line": 46.5,
     "closeAt": "2026-12-20T21:31:27.189Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "7.5 under 46.5"
    },
    {
     "key": "game:401873138",
@@ -2607,10 +2609,10 @@
     "kick": "2026-12-21T01:20Z",
     "big": false,
     "savedAt": 1797811282312,
-    "close_line": 38.5,
-    "closeAt": "2026-12-21T00:31:47.289Z",
+    "close_line": 37.5,
+    "closeAt": "2026-12-21T01:16:22.577Z",
     "close_src": "board",
-    "clv": -1
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3857,7 +3859,7 @@
    }
   ]
  },
- "updated": "2026-12-21T01:01:38.684Z",
+ "updated": "2026-12-21T01:16:22.577Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11463,13 +11465,35 @@
    "kick": "2026-12-21T01:20Z",
    "line": -3.5,
    "mainLine": 3.5,
-   "price": 285,
+   "price": 280,
    "book": "FanDuel",
    "win": 0.2847,
    "mwin": 0.2576,
-   "ev": 0.0963,
-   "mev": -0.0081,
+   "ev": 0.082,
+   "mev": -0.021,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873138|tot|under",
+   "gid": "401873138",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 37.5",
+   "game": "DET @ MIN",
+   "kick": "2026-12-21T01:20Z",
+   "line": 37.5,
+   "mainLine": 47.5,
+   "price": 300,
+   "book": "ESPN BET",
+   "win": 0.2588,
+   "mwin": 0.2543,
+   "ev": 0.0352,
+   "mev": 0.0172,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -12480,13 +12504,13 @@
    "opp": "MIN",
    "game": "DET @ MIN",
    "kick": "2026-12-21T01:20Z",
-   "price": -180,
+   "price": -185,
    "book": "DraftKings",
    "books": 6,
-   "ours": 0.5717,
-   "mkt": 0.5574,
+   "ours": 0.5785,
+   "mkt": 0.5641,
    "win": 0.6584,
-   "ev": 0.0242,
+   "ev": 0.0143,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -23109,11 +23133,13 @@
       "line": 14.5,
       "name": "Jaylen Waddle"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 14,
+     "final": "Jaylen Waddle: 14 rec yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-20T16:31:23.002Z"
