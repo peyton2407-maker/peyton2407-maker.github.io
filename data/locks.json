@@ -594,7 +594,7 @@
    "total_play": false,
    "spread": 7,
    "total": 51.5,
-   "lockedAt": "2026-12-21T10:16:39.260Z",
+   "lockedAt": "2026-12-21T11:01:45.241Z",
    "provisional": true
   },
   "401874408": {
@@ -607,7 +607,7 @@
    "date": "2026-12-21T19:30Z",
    "pick": "WMU",
    "pick_line": "WMU +13.5",
-   "total_pick": "OVER 57.5",
+   "total_pick": "NO PLAY",
    "side_play": true,
    "our_margin": 10.3,
    "our_total": 57.1,
@@ -615,7 +615,7 @@
    "total_play": false,
    "spread": -13.5,
    "total": 57.5,
-   "lockedAt": "2026-12-21T10:16:39.260Z",
+   "lockedAt": "2026-12-21T11:01:45.241Z",
    "provisional": true
   },
   "401932016": {
@@ -3882,27 +3882,105 @@
   ]
  },
  "card": {
-  "weekKey": "nfl-15|cfb-16",
+  "weekKey": "nfl-15|cfb-17",
   "frozen": true,
-  "lockedAt": "2026-12-17T17:01:26.366Z",
+  "lockedAt": "2026-12-21T11:01:45.241Z",
   "title": "Double Gs weekly card",
   "legs": [
    {
-    "id": "401874408",
+    "id": "401874413",
     "league": "cfb",
-    "short": "WMU VS TXST",
-    "date": "2026-12-21T19:30Z",
-    "home": "TXST",
-    "away": "WMU",
-    "text": "WMU +13.5",
-    "pick": "WMU +13.5",
+    "short": "UTSA VS AFA",
+    "date": "2026-12-23T22:30Z",
+    "home": "AFA",
+    "away": "UTSA",
+    "text": "UTSA +10.0",
+    "pick": "UTSA +10.0",
     "total": "NO PLAY",
-    "proj": "WMU 23.1 – TXST 33.4",
-    "edge": -3.2
+    "proj": "UTSA 23.3 – AFA 30.4",
+    "edge": -2.9
+   },
+   {
+    "id": "401915245",
+    "league": "cfb",
+    "short": "STAN VS ORST",
+    "date": "2026-12-24T00:30Z",
+    "home": "ORST",
+    "away": "STAN",
+    "text": "ORST -1.5",
+    "pick": "ORST -1.5",
+    "total": "NO PLAY",
+    "proj": "STAN 30.1 – ORST 34.4",
+    "edge": 2.8
+   },
+   {
+    "id": "401874411",
+    "league": "cfb",
+    "short": "ASU VS WASH",
+    "date": "2026-12-23T01:30Z",
+    "home": "WASH",
+    "away": "ASU",
+    "text": "ASU +9.5 · UNDER 49.5",
+    "pick": "ASU +9.5",
+    "total": "UNDER 49.5",
+    "proj": "ASU 19.9 – WASH 27.6",
+    "edge": -1.8
+   },
+   {
+    "id": "401874410",
+    "league": "cfb",
+    "short": "TOL VS GASO",
+    "date": "2026-12-22T22:00Z",
+    "home": "GASO",
+    "away": "TOL",
+    "text": "TOL +10.5",
+    "pick": "TOL +10.5",
+    "total": "NO PLAY",
+    "proj": "TOL 22.6 – GASO 30.9",
+    "edge": -2.2
+   },
+   {
+    "id": "401874420",
+    "league": "cfb",
+    "short": "MRSH VS CMU",
+    "date": "2026-12-26T22:30Z",
+    "home": "CMU",
+    "away": "MRSH",
+    "text": "CMU +3.5",
+    "pick": "CMU +3.5",
+    "total": "NO PLAY",
+    "proj": "MRSH 24.5 – CMU 23",
+    "edge": 2
+   },
+   {
+    "id": "401874419",
+    "league": "cfb",
+    "short": "ILL VS UNC",
+    "date": "2026-12-26T20:30Z",
+    "home": "UNC",
+    "away": "ILL",
+    "text": "ILL +6.5",
+    "pick": "ILL +6.5",
+    "total": "NO PLAY",
+    "proj": "ILL 21.3 – UNC 26.2",
+    "edge": -1.6
+   },
+   {
+    "id": "401874423",
+    "league": "cfb",
+    "short": "ARMY VS VT",
+    "date": "2026-12-28T19:00Z",
+    "home": "VT",
+    "away": "ARMY",
+    "text": "UNDER 49.5",
+    "pick": "NO PLAY",
+    "total": "UNDER 49.5",
+    "proj": "ARMY 23 – VT 24.9",
+    "edge": -0.6
    }
   ]
  },
- "updated": "2026-12-21T10:16:39.260Z",
+ "updated": "2026-12-21T11:01:45.241Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
