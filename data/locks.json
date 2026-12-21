@@ -369,7 +369,12 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-12-21T00:01:22.289Z"
+   "lockedAt": "2026-12-21T00:01:22.289Z",
+   "close_spread": -3.5,
+   "close_total": 46.5,
+   "closeAt": "2026-12-21T00:31:47.289Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401874295": {
    "id": "401874295",
@@ -2601,7 +2606,11 @@
     "locked": true,
     "kick": "2026-12-21T01:20Z",
     "big": false,
-    "savedAt": 1797811282312
+    "savedAt": 1797811282312,
+    "close_line": 38.5,
+    "closeAt": "2026-12-21T00:31:47.289Z",
+    "close_src": "board",
+    "clv": -1
    }
   ],
   "cfb": [
@@ -3848,7 +3857,7 @@
    }
   ]
  },
- "updated": "2026-12-21T00:16:56.055Z",
+ "updated": "2026-12-21T00:31:47.289Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11417,9 +11426,9 @@
    "ev": 0.0972,
    "mev": 0.0258,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "DEN 31, LV 30",
+   "units": -1
   },
   {
    "id": "401873136|sp|home",
@@ -11439,9 +11448,9 @@
    "ev": 0.0301,
    "mev": 0.0301,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "DAL 23, LAR 30",
+   "units": -1
   },
   {
    "id": "401873138|sp|away",
@@ -18503,7 +18512,10 @@
    "ours": -7.1,
    "market": -6.5,
    "label": "DEN -6.5",
-   "lockedAt": "2026-12-20T20:01:53.056Z"
+   "lockedAt": "2026-12-20T20:01:53.056Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "DEN 31, LV 30"
   },
   {
    "id": "401873136",
@@ -18519,7 +18531,10 @@
    "ours": -4.1,
    "market": -3.5,
    "label": "LAR -3.5",
-   "lockedAt": "2026-12-20T20:01:53.056Z"
+   "lockedAt": "2026-12-20T20:01:53.056Z",
+   "result": "HIT",
+   "units": 0.885,
+   "final": "DAL 23, LAR 30"
   },
   {
    "id": "401873138",
