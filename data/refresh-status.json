@@ -1,10 +1,6 @@
 {
  "sources": [
   {
-   "feed": "nfl scoreboard week 14",
-   "events": 15
-  },
-  {
    "feed": "nfl scoreboard week 15",
    "events": 16
   },
@@ -13,12 +9,12 @@
    "events": 16
   },
   {
-   "feed": "https://site.web.api.espn.com/apis/fitt/v3/sports/football/nfl/powerindex?limit=50",
-   "teams": 32
+   "feed": "nfl scoreboard week 17",
+   "events": 16
   },
   {
-   "feed": "cfb scoreboard week 15",
-   "events": 1
+   "feed": "https://site.web.api.espn.com/apis/fitt/v3/sports/football/nfl/powerindex?limit=50",
+   "teams": 32
   },
   {
    "feed": "cfb scoreboard week 16",
@@ -34,11 +30,11 @@
    "teams": 32
   }
  ],
- "ran_at": "2026-12-22T15:41:25Z",
- "nfl_week": 15,
- "cfb_week": 16,
+ "ran_at": "2026-12-22T16:01:20Z",
+ "nfl_week": 16,
+ "cfb_week": 17,
  "changes": [
-  "0 new games, 49 updated, 0 new finals"
+  "16 new games, 4 updated, 0 new finals"
  ],
  "parse": {
   "cfb_efficiency_names": [
