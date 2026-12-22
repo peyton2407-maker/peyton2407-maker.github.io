@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 56.5,
-   "lockedAt": "2026-12-22T11:16:45.465Z",
+   "lockedAt": "2026-12-22T12:16:33.390Z",
    "provisional": true
   },
   "401874410": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 52.5,
-   "lockedAt": "2026-12-22T11:16:45.465Z",
+   "lockedAt": "2026-12-22T12:16:33.390Z",
    "provisional": true
   }
  },
@@ -3420,7 +3420,7 @@
    }
   ]
  },
- "updated": "2026-12-22T11:16:45.465Z",
+ "updated": "2026-12-22T12:16:33.390Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5592,8 +5592,8 @@
    "from": 1.5,
    "to": 7.5,
    "book": null,
-   "win": 0.749,
-   "bookWin": 0.7489,
+   "win": 0.7528,
+   "bookWin": 0.749,
    "total": 40.5,
    "result": null,
    "final": null
@@ -5608,7 +5608,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.7344,
+   "win": 0.7163,
    "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
@@ -5624,7 +5624,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetMGM",
-   "win": 0.7163,
+   "win": 0.7012,
    "bookWin": 0.7163,
    "total": 40.5,
    "result": null,
@@ -5640,7 +5640,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7012,
+   "win": 0.6964,
    "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
@@ -11529,9 +11529,9 @@
    "mainLine": -3,
    "price": 250,
    "book": "FanDuel",
-   "win": 0.306,
+   "win": 0.3108,
    "mwin": 0.2909,
-   "ev": 0.071,
+   "ev": 0.0878,
    "mev": 0.0182,
    "src": "mkt",
    "result": null,
@@ -11561,28 +11561,6 @@
    "units": null
   },
   {
-   "id": "401873144|sp|home",
-   "gid": "401873144",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "PIT -6.5",
-   "game": "CAR @ PIT",
-   "kick": "2026-12-27T18:00Z",
-   "line": -6.5,
-   "mainLine": 3,
-   "price": 280,
-   "book": "FanDuel",
-   "win": 0.2757,
-   "mwin": 0.2595,
-   "ev": 0.0475,
-   "mev": -0.0138,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873153|sp|home",
    "gid": "401873153",
    "league": "nfl",
@@ -11595,9 +11573,9 @@
    "mainLine": 3,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2808,
+   "win": 0.2809,
    "mwin": 0.2678,
-   "ev": 0.0672,
+   "ev": 0.0675,
    "mev": 0.0175,
    "src": "mkt",
    "result": null,
@@ -19935,9 +19913,9 @@
    "lockedAt": "2026-12-21T23:46:15.467Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "2 TDs",
+   "units": 0.6667,
    "key": "td|401873139|4567048",
    "lane": "td",
    "gid": "401873139",
@@ -21778,8 +21756,8 @@
    "pos": "RB",
    "game": "NE @ KC",
    "kick": "2026-12-22T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "18 rushing yards",
    "lockedAt": "2026-12-21T23:46:15.467Z"
   },
   {
@@ -21799,8 +21777,8 @@
    "pos": "QB",
    "game": "NE @ KC",
    "kick": "2026-12-22T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "19 passing yards",
    "lockedAt": "2026-12-21T23:46:15.467Z"
   },
   {
@@ -21820,8 +21798,8 @@
    "pos": "RB",
    "game": "NE @ KC",
    "kick": "2026-12-22T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "25 rushing yards",
    "lockedAt": "2026-12-21T23:46:15.467Z"
   }
  ],
@@ -22891,7 +22869,9 @@
      "line": 5,
      "p": 0.8838,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "HIT",
+     "final": "18 rushing yards"
     },
     {
      "gid": "401873139",
@@ -22902,12 +22882,14 @@
      "line": 25,
      "p": 0.8033,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "MISS",
+     "final": "19 passing yards"
     }
    ],
    "kick": "2026-12-22T01:15Z",
    "lockedAt": "2026-12-21T23:46:15.467Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-21|three",
@@ -22924,7 +22906,9 @@
      "line": 30,
      "p": 0.7758,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "MISS",
+     "final": "19 passing yards"
     },
     {
      "gid": "401873139",
@@ -22935,7 +22919,9 @@
      "line": 10,
      "p": 0.7725,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "HIT",
+     "final": "18 rushing yards"
     },
     {
      "gid": "401873139",
@@ -22946,12 +22932,14 @@
      "line": 1,
      "p": 0.6501,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "HIT",
+     "final": "2 catches"
     }
    ],
    "kick": "2026-12-22T01:15Z",
    "lockedAt": "2026-12-21T23:46:15.467Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-21|big",
@@ -22968,7 +22956,9 @@
      "line": 5,
      "p": 0.6115,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "HIT",
+     "final": "19 receiving yards"
     },
     {
      "gid": "401873139",
@@ -22979,7 +22969,9 @@
      "line": 1,
      "p": 0.5908,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "MISS",
+     "final": "0 catches"
     },
     {
      "gid": "401873139",
@@ -22990,7 +22982,9 @@
      "line": 5,
      "p": 0.5469,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "MISS",
+     "final": "0 receiving yards"
     },
     {
      "gid": "401873139",
@@ -23001,12 +22995,14 @@
      "line": 50,
      "p": 0.5392,
      "game": "NE @ KC",
-     "kick": "2026-12-22T01:15Z"
+     "kick": "2026-12-22T01:15Z",
+     "result": "MISS",
+     "final": "19 passing yards"
     }
    ],
    "kick": "2026-12-22T01:15Z",
    "lockedAt": "2026-12-21T23:46:15.467Z",
-   "result": null
+   "result": "MISS"
   }
  ],
  "altLadder": [
