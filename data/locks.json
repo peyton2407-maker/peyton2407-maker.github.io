@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 3,
    "total": 57.5,
-   "lockedAt": "2026-12-22T15:16:34.295Z",
+   "lockedAt": "2026-12-22T15:46:28.872Z",
    "provisional": true
   },
   "401874410": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 51.5,
-   "lockedAt": "2026-12-22T15:16:34.295Z",
+   "lockedAt": "2026-12-22T15:46:28.872Z",
    "provisional": true
   },
   "401874411": {
@@ -61,7 +61,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 48.5,
-   "lockedAt": "2026-12-22T15:16:34.295Z",
+   "lockedAt": "2026-12-22T15:46:28.872Z",
    "provisional": true
   }
  },
@@ -3109,6 +3109,36 @@
     "big": true,
     "savedAt": 1797721276505,
     "by": "Won by 2"
+   },
+   {
+    "key": "slate:2026-12-22",
+    "week": 17,
+    "day": "2026-12-22",
+    "league": "cfb",
+    "id": "401874411",
+    "game": "ASU VS WASH",
+    "kind": "Moneyline",
+    "line": "WASH ML -335",
+    "hitPct": 73,
+    "why": "Washington just has to win. Our model gives them 73% and has them winning by 9.2; on our team ratings alone they're 8.0 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Surest winner · Tuesday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -335,
+    "book": "BetRivers",
+    "bookPct": 75,
+    "ev": -0.048,
+    "ours": "WASH -7.7 · total 48.9",
+    "score": "ASU 20.6 – WASH 28.3",
+    "market": "WASH -9.5 · total 48.5",
+    "lockedAt": "2026-12-22T15:46:28.903Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-23T01:30Z",
+    "big": true,
+    "savedAt": 1797954388903
    }
   ],
   "cfbHit": [
@@ -3441,7 +3471,7 @@
    }
   ]
  },
- "updated": "2026-12-22T15:16:34.295Z",
+ "updated": "2026-12-22T15:46:28.872Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5584,6 +5614,22 @@
    "win": 0.6976,
    "bookWin": 0.7212,
    "total": 53.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873147|sp|home",
+   "gid": "401873147",
+   "team": "MIN",
+   "side": "home",
+   "game": "WSH @ MIN",
+   "kick": "2026-12-27T01:00Z",
+   "from": -7.5,
+   "to": -1.5,
+   "book": "BetRivers",
+   "win": 0.7212,
+   "bookWin": 0.7212,
+   "total": 42.5,
    "result": null,
    "final": null
   },
