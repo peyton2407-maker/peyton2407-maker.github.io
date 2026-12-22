@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 47.5,
-   "lockedAt": "2026-12-22T21:46:35.518Z",
+   "lockedAt": "2026-12-22T22:01:38.935Z",
    "provisional": true
   }
  },
@@ -3479,7 +3479,7 @@
    }
   ]
  },
- "updated": "2026-12-22T21:46:35.518Z",
+ "updated": "2026-12-22T22:01:38.935Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11351,9 +11351,9 @@
    "ev": 0.0554,
    "mev": 0.0217,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "DEL 9, M-OH 28",
+   "units": 2.6
   },
   {
    "id": "401874412|sp|away",
@@ -11581,18 +11581,18 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "IND -1.5",
+   "label": "IND +2.5",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "line": -1.5,
+   "line": 2.5,
    "mainLine": 7,
-   "price": 300,
-   "book": "DraftKings",
-   "win": 0.266,
-   "mwin": 0.2442,
-   "ev": 0.064,
-   "mev": -0.0231,
-   "src": "proj",
+   "price": 240,
+   "book": "FanDuel",
+   "win": 0.3301,
+   "mwin": 0.3058,
+   "ev": 0.1222,
+   "mev": 0.0399,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -12720,6 +12720,28 @@
    "mkt": 0.3935,
    "win": 0.535,
    "ev": 0.1235,
+   "rule": "likely",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "key": "401873142|4702555",
+   "gid": "401873142",
+   "pid": "4702555",
+   "name": "Jonah Coleman",
+   "pos": "RB",
+   "team": "DEN",
+   "opp": "BUF",
+   "game": "BUF @ DEN",
+   "kick": "2026-12-25T21:30Z",
+   "price": -118,
+   "book": "BetMGM",
+   "books": 6,
+   "ours": 0.5071,
+   "mkt": 0.4976,
+   "win": 0.5759,
+   "ev": 0.064,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -18859,7 +18881,10 @@
    "ours": 1.8,
    "market": 3.5,
    "label": "M-OH +3",
-   "lockedAt": "2026-12-22T17:01:38.419Z"
+   "lockedAt": "2026-12-22T17:01:38.419Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "DEL 9, M-OH 28"
   },
   {
    "id": "401874410",
