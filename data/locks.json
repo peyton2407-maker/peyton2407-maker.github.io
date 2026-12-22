@@ -2026,9 +2026,9 @@
     "hitPct": 54,
     "why": "We project Tommy DeVito for 17 rush yds against a line of 15.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -107 (DraftKings) that is 5.1% better than the price. KC is middle of the pack here: 22nd of 32 in rush yds allowed to QBs (18 a game; league average 16). The under hit in 3 of his last 5 games at this line.",
     "label": "Monday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Tommy DeVito: 2 rush yds",
+    "resultWhy": "It hit. Tommy DeVito under 15.5 rush yds cashed.",
     "units": 1.25,
     "prop": {
      "pid": "4240391",
@@ -2051,7 +2051,8 @@
     "close_line": 16.5,
     "closeAt": "2026-12-22T00:16:31.661Z",
     "close_src": "board",
-    "clv": -1
+    "clv": -1,
+    "by": "13.5 under 15.5"
    }
   ],
   "cfb": [
@@ -3376,7 +3377,7 @@
    }
   ]
  },
- "updated": "2026-12-22T05:01:26.576Z",
+ "updated": "2026-12-22T05:16:33.922Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -4633,7 +4634,7 @@
       "line": 15.5,
       "name": "Tommy DeVito"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-12-22T01:01:35.917Z",
       "line": 16.5,
@@ -4642,14 +4643,17 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 2,
+     "final": "Tommy DeVito: 2 rush yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.935,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-21T23:46:15.467Z"
+   "lockedAt": "2026-12-21T23:46:15.467Z",
+   "paidDec": 1.9346
   }
  ],
  "teasers": [
@@ -5516,22 +5520,6 @@
    "win": 0.7525,
    "bookWin": 0.7524,
    "total": 40.5,
-   "result": null,
-   "final": null
-  },
-  {
-   "id": "401873153|sp|home",
-   "gid": "401873153",
-   "team": "KC",
-   "side": "home",
-   "game": "SF @ KC",
-   "kick": "2026-12-27T21:25Z",
-   "from": 2.5,
-   "to": 8.5,
-   "book": null,
-   "win": 0.7608,
-   "bookWin": 0.7528,
-   "total": 47.5,
    "result": null,
    "final": null
   }
@@ -11487,12 +11475,12 @@
    "game": "SF @ KC",
    "kick": "2026-12-27T21:25Z",
    "line": -5.5,
-   "mainLine": 2.5,
+   "mainLine": 3,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2762,
+   "win": 0.2808,
    "mwin": 0.2678,
-   "ev": 0.0496,
+   "ev": 0.0672,
    "mev": 0.0175,
    "src": "mkt",
    "result": null,
@@ -19803,9 +19791,9 @@
    "lockedAt": "2026-12-20T20:01:53.056Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "MISS",
+   "final": "81 rush yds",
+   "units": -1,
    "key": "pp|401873139|4569173|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873139",
@@ -23495,7 +23483,9 @@
       "line": 4.5,
       "name": "Cyrus Allen"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 9,
+     "final": "Cyrus Allen: 9 rec yds"
     },
     {
      "id": "401873139|pp|4832955|rec_yds|over",
@@ -23525,7 +23515,9 @@
       "line": 4.5,
       "name": "Emmett Johnson"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 0,
+     "final": "Emmett Johnson: 0 rec yds"
     },
     {
      "id": "401873139|pp|4567048|rec|over",
@@ -23555,11 +23547,13 @@
       "line": 1.5,
       "name": "Kenneth Walker III"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 1,
+     "final": "Kenneth Walker III: 1 receptions"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-21T23:46:15.467Z"
