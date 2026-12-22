@@ -12,15 +12,14 @@
    "pick": "M-OH",
    "pick_line": "M-OH +2.5",
    "total_pick": "NO PLAY",
-   "side_play": false,
-   "our_margin": -1.43,
+   "side_play": true,
+   "our_margin": -1.75,
    "our_total": 57.5,
-   "confidence": null,
+   "confidence": 51,
    "total_play": false,
-   "spread": 3,
+   "spread": 3.5,
    "total": 57.5,
-   "lockedAt": "2026-12-22T16:47:33.993Z",
-   "provisional": true
+   "lockedAt": "2026-12-22T17:01:38.419Z"
   },
   "401874410": {
    "id": "401874410",
@@ -40,7 +39,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 51.5,
-   "lockedAt": "2026-12-22T16:47:33.993Z",
+   "lockedAt": "2026-12-22T17:01:38.419Z",
    "provisional": true
   },
   "401874411": {
@@ -61,7 +60,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 47.5,
-   "lockedAt": "2026-12-22T16:47:33.993Z",
+   "lockedAt": "2026-12-22T17:01:38.419Z",
    "provisional": true
   }
  },
@@ -3471,7 +3470,7 @@
    }
   ]
  },
- "updated": "2026-12-22T16:47:33.993Z",
+ "updated": "2026-12-22T17:01:38.419Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11319,12 +11318,12 @@
    "game": "DEL VS M-OH",
    "kick": "2026-12-22T18:30Z",
    "line": -6.5,
-   "mainLine": 3,
+   "mainLine": 3.5,
    "price": 300,
    "book": "BetRivers",
-   "win": 0.285,
+   "win": 0.2882,
    "mwin": 0.2793,
-   "ev": 0.14,
+   "ev": 0.1527,
    "mev": 0.1174,
    "src": "mkt",
    "result": null,
@@ -18754,6 +18753,22 @@
    "result": "MISS",
    "units": -1,
    "final": "NE 23, KC 20"
+  },
+  {
+   "id": "401874409",
+   "league": "cfb",
+   "gid": "401874409",
+   "side": "home",
+   "team": "M-OH",
+   "game": "DEL VS M-OH",
+   "kick": "2026-12-22T18:30Z",
+   "line": 3,
+   "price": -110,
+   "book": "DraftKings",
+   "ours": 1.8,
+   "market": 3.5,
+   "label": "M-OH +3",
+   "lockedAt": "2026-12-22T17:01:38.419Z"
   }
  ],
  "q1": [
