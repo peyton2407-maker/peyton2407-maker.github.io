@@ -3777,7 +3777,7 @@
    }
   ]
  },
- "updated": "2026-12-22T02:01:25.678Z",
+ "updated": "2026-12-22T02:16:28.083Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11825,6 +11825,28 @@
    "units": null
   },
   {
+   "id": "401873152|sp|away",
+   "gid": "401873152",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "TEN -4.5",
+   "game": "TEN @ LV",
+   "kick": "2026-12-27T21:05Z",
+   "line": -4.5,
+   "mainLine": 3,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2822,
+   "mwin": 0.2687,
+   "ev": 0.0724,
+   "mev": 0.0209,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401873153|sp|home",
    "gid": "401873153",
    "league": "nfl",
@@ -11842,6 +11864,28 @@
    "ev": 0.0496,
    "mev": 0.0175,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873154|sp|home",
+   "gid": "401873154",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "DAL -3.5",
+   "game": "JAX @ DAL",
+   "kick": "2026-12-28T01:20Z",
+   "line": -3.5,
+   "mainLine": 3.5,
+   "price": 285,
+   "book": "Caesars",
+   "win": 0.28,
+   "mwin": 0.2526,
+   "ev": 0.0779,
+   "mev": -0.0275,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
