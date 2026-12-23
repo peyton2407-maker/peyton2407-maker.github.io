@@ -3134,9 +3134,9 @@
     "hitPct": 73,
     "why": "Washington just has to win. Our model gives them 73% and has them winning by 9.2; on our team ratings alone they're 8.0 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Surest winner · Tuesday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "ASU 23 – WASH 41",
+    "resultWhy": "It hit. WASH ML -335 cashed. Final was ASU 23 – WASH 41.",
     "units": 1,
     "price": -335,
     "book": "BetRivers",
@@ -3147,11 +3147,11 @@
     "market": "WASH -9.5 · total 47.5",
     "lockedAt": "2026-12-22T16:24:04.131Z",
     "locked": true,
-    "provisional": false,
     "kick": "2026-12-23T01:30Z",
     "big": true,
     "savedAt": 1797956644131,
-    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
+    "by": "Won by 18"
    }
   ],
   "cfbHit": [
@@ -3484,7 +3484,7 @@
    }
   ]
  },
- "updated": "2026-12-23T05:03:12.019Z",
+ "updated": "2026-12-23T05:17:01.135Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -19122,7 +19122,10 @@
    "ours": 7.7,
    "market": 9.5,
    "label": "ASU +9.5",
-   "lockedAt": "2026-12-23T00:01:52.471Z"
+   "lockedAt": "2026-12-23T00:01:52.471Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "ASU 23, WASH 41"
   }
  ],
  "q1": [
