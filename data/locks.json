@@ -119,7 +119,12 @@
    "total_play": false,
    "spread": -9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-23T21:01:22.488Z"
+   "lockedAt": "2026-12-23T21:01:22.488Z",
+   "close_spread": -9.5,
+   "close_total": 52.5,
+   "closeAt": "2026-12-23T21:34:42.714Z",
+   "clv_side": 0,
+   "clv_total": 1
   },
   "401874414": {
    "id": "401874414",
@@ -139,7 +144,7 @@
    "total_play": false,
    "spread": 3,
    "total": 45.5,
-   "lockedAt": "2026-12-23T21:01:22.488Z",
+   "lockedAt": "2026-12-23T21:34:42.714Z",
    "provisional": true
   },
   "401915245": {
@@ -160,7 +165,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 64.5,
-   "lockedAt": "2026-12-23T21:01:22.488Z",
+   "lockedAt": "2026-12-23T21:34:42.714Z",
    "provisional": true
   }
  },
@@ -3571,7 +3576,7 @@
    }
   ]
  },
- "updated": "2026-12-23T21:01:22.488Z",
+ "updated": "2026-12-23T21:34:42.714Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11464,6 +11469,28 @@
    "mwin": 0.2771,
    "ev": 0.0528,
    "mev": 0.0528,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874413|tot|over",
+   "gid": "401874413",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 61.5",
+   "game": "UTSA VS AFA",
+   "kick": "2026-12-23T22:30Z",
+   "line": 61.5,
+   "mainLine": 52.5,
+   "price": 230,
+   "book": "FanDuel",
+   "win": 0.3147,
+   "mwin": 0.3125,
+   "ev": 0.0386,
+   "mev": 0.0313,
    "src": "mkt",
    "result": null,
    "final": null,
