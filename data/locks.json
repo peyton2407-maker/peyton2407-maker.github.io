@@ -86,15 +86,15 @@
    "date": "2026-12-23T19:00Z",
    "pick": "JXST",
    "pick_line": "JXST +3.5",
-   "total_pick": "UNDER 48.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": -2.63,
-   "our_total": 48.9,
+   "our_margin": -2.5,
+   "our_total": 48.5,
    "confidence": null,
    "total_play": false,
    "spread": 3.5,
    "total": 48.5,
-   "lockedAt": "2026-12-23T12:01:25.533Z",
+   "lockedAt": "2026-12-23T12:31:37.229Z",
    "provisional": true
   },
   "401874413": {
@@ -115,7 +115,28 @@
    "total_play": false,
    "spread": -10,
    "total": 54.5,
-   "lockedAt": "2026-12-23T12:01:25.533Z",
+   "lockedAt": "2026-12-23T12:31:37.229Z",
+   "provisional": true
+  },
+  "401915245": {
+   "id": "401915245",
+   "league": "cfb",
+   "week": 17,
+   "short": "STAN VS ORST",
+   "home": "ORST",
+   "away": "STAN",
+   "date": "2026-12-24T00:30Z",
+   "pick": "ORST",
+   "pick_line": "ORST -1.5",
+   "total_pick": "NO PLAY",
+   "side_play": true,
+   "our_margin": 4.5,
+   "our_total": 64.5,
+   "confidence": 51,
+   "total_play": false,
+   "spread": -1.5,
+   "total": 64.5,
+   "lockedAt": "2026-12-23T12:31:37.229Z",
    "provisional": true
   }
  },
@@ -3526,7 +3547,7 @@
    }
   ]
  },
- "updated": "2026-12-23T12:01:25.533Z",
+ "updated": "2026-12-23T12:31:37.229Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11415,9 +11436,9 @@
    "mainLine": 48.5,
    "price": 230,
    "book": "FanDuel",
-   "win": 0.3147,
+   "win": 0.3125,
    "mwin": 0.3125,
-   "ev": 0.0386,
+   "ev": 0.0313,
    "mev": 0.0313,
    "src": "mkt",
    "result": null,
