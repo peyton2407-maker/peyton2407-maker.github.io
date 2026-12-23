@@ -144,7 +144,7 @@
    "total_play": false,
    "spread": 3,
    "total": 45.5,
-   "lockedAt": "2026-12-23T23:16:48.019Z",
+   "lockedAt": "2026-12-23T23:31:51.297Z",
    "provisional": true
   },
   "401915245": {
@@ -165,7 +165,12 @@
    "total_play": false,
    "spread": -1.5,
    "total": 65.5,
-   "lockedAt": "2026-12-23T23:01:26.834Z"
+   "lockedAt": "2026-12-23T23:01:26.834Z",
+   "close_spread": -1.5,
+   "close_total": 65.5,
+   "closeAt": "2026-12-23T23:31:51.297Z",
+   "clv_side": 0,
+   "clv_total": 0
   }
  },
  "potd": {
@@ -3575,7 +3580,7 @@
    }
   ]
  },
- "updated": "2026-12-23T23:16:48.019Z",
+ "updated": "2026-12-23T23:31:51.297Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11857,12 +11862,12 @@
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
    "line": 50.5,
-   "mainLine": 54.5,
+   "mainLine": 55.5,
    "price": 175,
    "book": "ESPN BET",
-   "win": 0.3909,
+   "win": 0.3921,
    "mwin": 0.3832,
-   "ev": 0.0748,
+   "ev": 0.0781,
    "mev": 0.0537,
    "src": "mkt",
    "result": null,
