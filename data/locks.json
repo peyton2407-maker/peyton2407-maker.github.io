@@ -94,7 +94,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 48.5,
-   "lockedAt": "2026-12-23T13:16:23.106Z",
+   "lockedAt": "2026-12-23T14:02:03.139Z",
    "provisional": true
   },
   "401874413": {
@@ -115,7 +115,28 @@
    "total_play": false,
    "spread": -10,
    "total": 54.5,
-   "lockedAt": "2026-12-23T13:16:23.106Z",
+   "lockedAt": "2026-12-23T14:02:03.139Z",
+   "provisional": true
+  },
+  "401874414": {
+   "id": "401874414",
+   "league": "cfb",
+   "week": 17,
+   "short": "LIB VS UNM",
+   "home": "UNM",
+   "away": "LIB",
+   "date": "2026-12-24T02:00Z",
+   "pick": "UNM",
+   "pick_line": "UNM +3.5",
+   "total_pick": "OVER 45.5",
+   "side_play": true,
+   "our_margin": -1.7,
+   "our_total": 44.8,
+   "confidence": 51,
+   "total_play": false,
+   "spread": 3.5,
+   "total": 45.5,
+   "lockedAt": "2026-12-23T14:02:03.139Z",
    "provisional": true
   },
   "401915245": {
@@ -136,7 +157,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 64.5,
-   "lockedAt": "2026-12-23T13:16:23.106Z",
+   "lockedAt": "2026-12-23T14:02:03.139Z",
    "provisional": true
   }
  },
@@ -3547,7 +3568,7 @@
    }
   ]
  },
- "updated": "2026-12-23T13:16:23.106Z",
+ "updated": "2026-12-23T14:02:03.139Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11528,6 +11549,28 @@
    "mwin": 0.2603,
    "ev": 0.0385,
    "mev": 0.0385,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874414|tot|under",
+   "gid": "401874414",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 34.5",
+   "game": "LIB VS UNM",
+   "kick": "2026-12-24T02:00Z",
+   "line": 34.5,
+   "mainLine": 45.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2723,
+   "mwin": 0.2687,
+   "ev": 0.0347,
+   "mev": 0.0209,
    "src": "mkt",
    "result": null,
    "final": null,
