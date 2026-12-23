@@ -144,7 +144,7 @@
    "total_play": false,
    "spread": 3,
    "total": 45.5,
-   "lockedAt": "2026-12-23T22:16:22.956Z",
+   "lockedAt": "2026-12-23T22:31:22.406Z",
    "provisional": true
   },
   "401915245": {
@@ -165,7 +165,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 64.5,
-   "lockedAt": "2026-12-23T22:16:22.956Z",
+   "lockedAt": "2026-12-23T22:31:22.406Z",
    "provisional": true
   }
  },
@@ -3576,7 +3576,7 @@
    }
   ]
  },
- "updated": "2026-12-23T22:16:22.956Z",
+ "updated": "2026-12-23T22:31:22.406Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11470,9 +11470,9 @@
    "ev": 0.0528,
    "mev": 0.0528,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "UL 31, JXST 25",
+   "units": -1
   },
   {
    "id": "401915245|sp|home",
@@ -19101,7 +19101,10 @@
    "ours": 4.1,
    "market": 6,
    "label": "JXST +6",
-   "lockedAt": "2026-12-23T17:31:53.954Z"
+   "lockedAt": "2026-12-23T17:31:53.954Z",
+   "result": "PUSH",
+   "units": 0,
+   "final": "UL 31, JXST 25"
   },
   {
    "id": "401874413",
