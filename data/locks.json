@@ -3146,11 +3146,12 @@
     "score": "ASU 20.3 – WASH 28.0",
     "market": "WASH -9.5 · total 47.5",
     "lockedAt": "2026-12-22T16:24:04.131Z",
-    "locked": false,
-    "provisional": true,
+    "locked": true,
+    "provisional": false,
     "kick": "2026-12-23T01:30Z",
     "big": true,
-    "savedAt": 1797956644131
+    "savedAt": 1797956644131,
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
    }
   ],
   "cfbHit": [
@@ -3483,7 +3484,7 @@
    }
   ]
  },
- "updated": "2026-12-23T01:16:42.739Z",
+ "updated": "2026-12-23T01:32:10.141Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
