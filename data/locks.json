@@ -94,8 +94,7 @@
    "total_play": false,
    "spread": 6,
    "total": 48.5,
-   "lockedAt": "2026-12-23T17:16:26.348Z",
-   "provisional": true
+   "lockedAt": "2026-12-23T17:31:53.954Z"
   },
   "401874413": {
    "id": "401874413",
@@ -115,7 +114,7 @@
    "total_play": false,
    "spread": -9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-23T17:16:26.348Z",
+   "lockedAt": "2026-12-23T17:31:53.954Z",
    "provisional": true
   },
   "401874414": {
@@ -130,13 +129,13 @@
    "pick_line": "UNM +3.5",
    "total_pick": "OVER 45.5",
    "side_play": true,
-   "our_margin": -2.03,
+   "our_margin": -1.37,
    "our_total": 44.8,
-   "confidence": 51,
+   "confidence": 50,
    "total_play": false,
-   "spread": 4,
+   "spread": 3,
    "total": 45.5,
-   "lockedAt": "2026-12-23T17:16:26.348Z",
+   "lockedAt": "2026-12-23T17:31:53.954Z",
    "provisional": true
   },
   "401915245": {
@@ -157,7 +156,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 64.5,
-   "lockedAt": "2026-12-23T17:16:26.348Z",
+   "lockedAt": "2026-12-23T17:31:53.954Z",
    "provisional": true
   }
  },
@@ -3568,7 +3567,7 @@
    }
   ]
  },
- "updated": "2026-12-23T17:16:26.348Z",
+ "updated": "2026-12-23T17:31:53.954Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5771,9 +5770,9 @@
    "kick": "2026-12-27T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "bet365",
-   "win": 0.7012,
-   "bookWin": 0.7163,
+   "book": null,
+   "win": 0.7524,
+   "bookWin": 0.7524,
    "total": 40.5,
    "result": null,
    "final": null
@@ -11748,28 +11747,6 @@
    "ev": 0.0658,
    "mev": -0.0015,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873149|sp|home",
-   "gid": "401873149",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "BAL -7.5",
-   "game": "CLE @ BAL",
-   "kick": "2026-12-27T18:00Z",
-   "line": -7.5,
-   "mainLine": -3,
-   "price": 240,
-   "book": "FanDuel",
-   "win": 0.3171,
-   "mwin": 0.3016,
-   "ev": 0.0783,
-   "mev": 0.0256,
-   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -19122,6 +19099,22 @@
    "result": "MISS",
    "units": -1,
    "final": "ASU 23, WASH 41"
+  },
+  {
+   "id": "401874412",
+   "league": "cfb",
+   "gid": "401874412",
+   "side": "home",
+   "team": "JXST",
+   "game": "UL VS JXST",
+   "kick": "2026-12-23T19:00Z",
+   "line": 6,
+   "price": -109,
+   "book": "Caesars",
+   "ours": 4.1,
+   "market": 6,
+   "label": "JXST +6",
+   "lockedAt": "2026-12-23T17:31:53.954Z"
   }
  ],
  "q1": [
