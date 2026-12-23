@@ -106,15 +106,15 @@
    "date": "2026-12-23T22:30Z",
    "pick": "UTSA",
    "pick_line": "UTSA +10.0",
-   "total_pick": "UNDER 53.5",
+   "total_pick": "UNDER 52.5",
    "side_play": true,
    "our_margin": 6.77,
-   "our_total": 53.9,
+   "our_total": 53.2,
    "confidence": 51,
    "total_play": false,
    "spread": -9.5,
-   "total": 53.5,
-   "lockedAt": "2026-12-23T17:31:53.954Z",
+   "total": 52.5,
+   "lockedAt": "2026-12-23T17:45:05.867Z",
    "provisional": true
   },
   "401874414": {
@@ -135,7 +135,7 @@
    "total_play": false,
    "spread": 3,
    "total": 45.5,
-   "lockedAt": "2026-12-23T17:31:53.954Z",
+   "lockedAt": "2026-12-23T17:45:05.867Z",
    "provisional": true
   },
   "401915245": {
@@ -156,7 +156,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 64.5,
-   "lockedAt": "2026-12-23T17:31:53.954Z",
+   "lockedAt": "2026-12-23T17:45:05.867Z",
    "provisional": true
   }
  },
@@ -3567,7 +3567,7 @@
    }
   ]
  },
- "updated": "2026-12-23T17:31:53.954Z",
+ "updated": "2026-12-23T17:45:05.867Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5770,9 +5770,9 @@
    "kick": "2026-12-27T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": null,
-   "win": 0.7524,
-   "bookWin": 0.7524,
+   "book": "bet365",
+   "win": 0.7012,
+   "bookWin": 0.7163,
    "total": 40.5,
    "result": null,
    "final": null
@@ -11790,6 +11790,28 @@
    "mwin": 0.2597,
    "ev": 0.042,
    "mev": 0.0146,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873149|sp|home",
+   "gid": "401873149",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "BAL -7.5",
+   "game": "CLE @ BAL",
+   "kick": "2026-12-27T18:00Z",
+   "line": -7.5,
+   "mainLine": -3,
+   "price": 240,
+   "book": "FanDuel",
+   "win": 0.3171,
+   "mwin": 0.3016,
+   "ev": 0.0783,
+   "mev": 0.0256,
    "src": "mkt",
    "result": null,
    "final": null,
