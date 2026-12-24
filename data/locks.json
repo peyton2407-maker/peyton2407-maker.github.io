@@ -169,7 +169,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 45.5,
-   "lockedAt": "2026-12-24T12:02:13.620Z",
+   "lockedAt": "2026-12-24T12:16:16.067Z",
    "provisional": true
   },
   "401874416": {
@@ -190,7 +190,7 @@
    "total_play": false,
    "spread": -3,
    "total": 50.5,
-   "lockedAt": "2026-12-24T12:02:13.620Z",
+   "lockedAt": "2026-12-24T12:16:16.067Z",
    "provisional": true
   },
   "401915245": {
@@ -3626,7 +3626,7 @@
    }
   ]
  },
- "updated": "2026-12-24T12:02:13.620Z",
+ "updated": "2026-12-24T12:16:16.067Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11646,39 +11646,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "IND +2.5",
+   "label": "IND +1.5",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "line": 2.5,
+   "line": 1.5,
    "mainLine": 7.5,
-   "price": 240,
+   "price": 285,
    "book": "FanDuel",
-   "win": 0.3122,
-   "mwin": 0.2941,
-   "ev": 0.0614,
-   "mev": 0,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873145|tot|under",
-   "gid": "401873145",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 44.5",
-   "game": "CIN @ IND",
-   "kick": "2026-12-26T21:30Z",
-   "line": 44.5,
-   "mainLine": 53.5,
-   "price": 280,
-   "book": "FanDuel",
-   "win": 0.2727,
-   "mwin": 0.2673,
-   "ev": 0.0362,
-   "mev": 0.0159,
+   "win": 0.2861,
+   "mwin": 0.2687,
+   "ev": 0.1016,
+   "mev": 0.0343,
    "src": "mkt",
    "result": null,
    "final": null,
