@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 35.5,
-   "lockedAt": "2026-12-24T21:16:43.814Z",
+   "lockedAt": "2026-12-24T21:47:01.848Z",
    "provisional": true
   },
   "401874409": {
@@ -206,16 +206,16 @@
    "away": "SDSU",
    "date": "2026-12-25T00:00Z",
    "pick": "SDSU",
-   "pick_line": "SDSU +5.5",
+   "pick_line": "SDSU +6.0",
    "total_pick": "UNDER 50.5",
    "side_play": false,
-   "our_margin": 4.75,
+   "our_margin": 5.08,
    "our_total": 49.6,
    "confidence": null,
    "total_play": false,
-   "spread": -5.5,
+   "spread": -6,
    "total": 50.5,
-   "lockedAt": "2026-12-24T21:16:43.814Z",
+   "lockedAt": "2026-12-24T21:47:01.848Z",
    "provisional": true
   },
   "401915245": {
@@ -3586,7 +3586,7 @@
    }
   ]
  },
- "updated": "2026-12-24T21:16:43.814Z",
+ "updated": "2026-12-24T21:47:01.848Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11623,28 +11623,6 @@
    "units": null
   },
   {
-   "id": "401873143|sp|home",
-   "gid": "401873143",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "SEA -7.5",
-   "game": "LAR @ SEA",
-   "kick": "2026-12-26T01:15Z",
-   "line": -7.5,
-   "mainLine": -3.5,
-   "price": 195,
-   "book": "ESPN BET",
-   "win": 0.3498,
-   "mwin": 0.3498,
-   "ev": 0.032,
-   "mev": 0.032,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873143|tot|under",
    "gid": "401873143",
    "league": "nfl",
@@ -11661,6 +11639,28 @@
    "mwin": 0.336,
    "ev": 0.0388,
    "mev": 0.0415,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873143|sp|away",
+   "gid": "401873143",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "LAR -3.5",
+   "game": "LAR @ SEA",
+   "kick": "2026-12-26T01:15Z",
+   "line": -3.5,
+   "mainLine": 3.5,
+   "price": 300,
+   "book": "FanDuel",
+   "win": 0.2683,
+   "mwin": 0.255,
+   "ev": 0.0733,
+   "mev": 0.0201,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -20584,7 +20584,7 @@
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-24",
-   "lockedAt": "2026-12-24T21:16:43.814Z",
+   "lockedAt": "2026-12-24T21:47:01.848Z",
    "provisional": true
   }
  ],
@@ -24592,7 +24592,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-24T21:16:43.814Z"
+   "lockedAt": "2026-12-24T21:47:01.848Z"
   }
  ]
 }
