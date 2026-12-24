@@ -11,15 +11,15 @@
    "date": "2026-12-25T01:15Z",
    "pick": "PHI",
    "pick_line": "PHI +6.5",
-   "total_pick": "UNDER 35.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
    "our_margin": -5.01,
-   "our_total": 34.6,
+   "our_total": 35.5,
    "confidence": null,
    "total_play": false,
    "spread": 6.5,
    "total": 35.5,
-   "lockedAt": "2026-12-24T22:31:21.360Z",
+   "lockedAt": "2026-12-24T22:46:56.094Z",
    "provisional": true
   },
   "401874409": {
@@ -3585,7 +3585,7 @@
    }
   ]
  },
- "updated": "2026-12-24T22:31:21.360Z",
+ "updated": "2026-12-24T22:46:56.094Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11612,9 +11612,9 @@
    "mainLine": 35.5,
    "price": 280,
    "book": "Fanatics",
-   "win": 0.2709,
+   "win": 0.2673,
    "mwin": 0.2673,
-   "ev": 0.0552,
+   "ev": 0.0416,
    "mev": 0.0416,
    "src": "mkt",
    "result": null,
@@ -20643,7 +20643,7 @@
    "mainLine": 54.5,
    "def": "",
    "day": "2026-12-24",
-   "lockedAt": "2026-12-24T22:31:21.360Z",
+   "lockedAt": "2026-12-24T22:46:56.094Z",
    "provisional": true
   }
  ],
@@ -24508,150 +24508,6 @@
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-21T23:46:15.467Z"
-  },
-  {
-   "key": "altl:2026-12-24",
-   "day": "2026-12-24",
-   "n": 4,
-   "book": "DraftKings",
-   "tier": "value",
-   "stake": 1,
-   "size": 1,
-   "sgp": true,
-   "sgpCut": 0.85,
-   "american": -117,
-   "dec": 1.8548,
-   "chance": 0.5837,
-   "breakEven": 0.5392,
-   "ev": 0.0827,
-   "firstKick": "2026-12-25T01:15:00.000Z",
-   "legs": [
-    {
-     "id": "401873140|pp|4258173|rec_yds|over",
-     "label": "Nico Collins 20+ rec yds",
-     "kind": "pp",
-     "game_id": "401873140",
-     "game": "HOU @ PHI",
-     "league": "nfl",
-     "kick": "2026-12-25T01:15Z",
-     "price": -568,
-     "line": 19.5,
-     "win": 0.9248,
-     "bookWin": 0.9273,
-     "mean": 51.1,
-     "hist": {
-      "hits": 6,
-      "n": 8
-     },
-     "def": "PHI is a soft defense here: it allows the 2nd-most rec yds to WRs (178 a game; league average 148).",
-     "alt": true,
-     "value": 0.0876,
-     "cat": "prop",
-     "prop": {
-      "pid": "4258173",
-      "stat": "rec_yds",
-      "side": "over",
-      "line": 19.5,
-      "name": "Nico Collins"
-     },
-     "result": null
-    },
-    {
-     "id": "401873140|pp|4432708|rec_yds|over",
-     "label": "Marvin Harrison Jr. 10+ rec yds",
-     "kind": "pp",
-     "game_id": "401873140",
-     "game": "HOU @ PHI",
-     "league": "nfl",
-     "kick": "2026-12-25T01:15Z",
-     "price": -565,
-     "line": 9.5,
-     "win": 0.8906,
-     "bookWin": 0.8713,
-     "mean": 35.8,
-     "hist": {
-      "hits": 5,
-      "n": 6
-     },
-     "def": "PHI is a soft defense here: it allows the 2nd-most rec yds to WRs (178 a game; league average 148).",
-     "alt": true,
-     "value": 0.0482,
-     "cat": "prop",
-     "prop": {
-      "pid": "4432708",
-      "stat": "rec_yds",
-      "side": "over",
-      "line": 9.5,
-      "name": "Marvin Harrison Jr."
-     },
-     "result": null
-    },
-    {
-     "id": "401873140|pp|4686422|rec_yds|over",
-     "label": "Xavier Hutchinson 15+ rec yds",
-     "kind": "pp",
-     "game_id": "401873140",
-     "game": "HOU @ PHI",
-     "league": "nfl",
-     "kick": "2026-12-25T01:15Z",
-     "price": -380,
-     "line": 14.5,
-     "win": 0.8111,
-     "bookWin": 0.7782,
-     "mean": 41.8,
-     "hist": {
-      "hits": 6,
-      "n": 8
-     },
-     "def": "PHI is a soft defense here: it allows the 2nd-most rec yds to WRs (178 a game; league average 148).",
-     "alt": true,
-     "value": 0.0245,
-     "cat": "prop",
-     "prop": {
-      "pid": "4686422",
-      "stat": "rec_yds",
-      "side": "over",
-      "line": 14.5,
-      "name": "Xavier Hutchinson"
-     },
-     "result": null
-    },
-    {
-     "id": "401873140|pp|4870795|rec|over",
-     "label": "Makai Lemon 2+ receptions",
-     "kind": "pp",
-     "game_id": "401873140",
-     "game": "HOU @ PHI",
-     "league": "nfl",
-     "kick": "2026-12-25T01:15Z",
-     "price": -680,
-     "line": 1.5,
-     "win": 0.8738,
-     "bookWin": 0.8564,
-     "mean": 3.9,
-     "hist": {
-      "hits": 7,
-      "n": 8
-     },
-     "def": "HOU is middle of the pack here: 12th of 32 in receptions allowed to WRs (10 a game; league average 11).",
-     "alt": true,
-     "value": 0.0023,
-     "cat": "prop",
-     "prop": {
-      "pid": "4870795",
-      "stat": "rec",
-      "side": "over",
-      "line": 1.5,
-      "name": "Makai Lemon"
-     },
-     "result": null
-    }
-   ],
-   "result": null,
-   "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-24T22:31:21.360Z"
   }
  ]
 }
