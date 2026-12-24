@@ -3584,7 +3584,7 @@
    }
   ]
  },
- "updated": "2026-12-24T03:46:36.327Z",
+ "updated": "2026-12-24T04:16:34.719Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11500,9 +11500,9 @@
    "ev": 0.1459,
    "mev": 0.0961,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "STAN 50, ORST 35",
+   "units": -1
   },
   {
    "id": "401915245|tot|over",
@@ -11522,9 +11522,9 @@
    "ev": 0.0353,
    "mev": 0.0411,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "STAN 50, ORST 35",
+   "units": 3
   },
   {
    "id": "401874415|sp|away",
@@ -19125,7 +19125,10 @@
    "ours": -4.5,
    "market": -1.5,
    "label": "ORST -1",
-   "lockedAt": "2026-12-23T23:01:26.834Z"
+   "lockedAt": "2026-12-23T23:01:26.834Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "STAN 50, ORST 35"
   },
   {
    "id": "401874414",
