@@ -10,17 +10,16 @@
    "away": "HOU",
    "date": "2026-12-25T01:15Z",
    "pick": "PHI",
-   "pick_line": "PHI +6.5",
+   "pick_line": "PHI +6.0",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": -5.01,
+   "our_margin": -4.66,
    "our_total": 35.5,
    "confidence": null,
    "total_play": false,
-   "spread": 6.5,
+   "spread": 6,
    "total": 35.5,
-   "lockedAt": "2026-12-24T23:32:07.154Z",
-   "provisional": true
+   "lockedAt": "2026-12-24T23:46:22.437Z"
   },
   "401874409": {
    "id": "401874409",
@@ -216,10 +215,10 @@
    "spread": -6.5,
    "total": 50.5,
    "lockedAt": "2026-12-24T22:31:21.360Z",
-   "close_spread": -6.5,
+   "close_spread": -7,
    "close_total": 50.5,
-   "closeAt": "2026-12-24T23:01:25.839Z",
-   "clv_side": 0,
+   "closeAt": "2026-12-24T23:46:22.437Z",
+   "clv_side": -0.5,
    "clv_total": 0
   },
   "401915245": {
@@ -3590,7 +3589,7 @@
    }
   ]
  },
- "updated": "2026-12-24T23:32:07.154Z",
+ "updated": "2026-12-24T23:46:22.437Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11592,12 +11591,12 @@
    "game": "HOU @ PHI",
    "kick": "2026-12-25T01:15Z",
    "line": -1.5,
-   "mainLine": 6.5,
+   "mainLine": 6,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.281,
+   "win": 0.2785,
    "mwin": 0.263,
-   "ev": 0.082,
+   "ev": 0.0723,
    "mev": 0.0125,
    "src": "mkt",
    "result": null,
@@ -19393,6 +19392,22 @@
    "market": 6.5,
    "label": "SDSU +6.5",
    "lockedAt": "2026-12-24T22:31:21.360Z"
+  },
+  {
+   "id": "401873140",
+   "league": "nfl",
+   "gid": "401873140",
+   "side": "home",
+   "team": "PHI",
+   "game": "HOU @ PHI",
+   "kick": "2026-12-25T01:15Z",
+   "line": 6.5,
+   "price": -108,
+   "book": "BetRivers",
+   "ours": 4.7,
+   "market": 6,
+   "label": "PHI +6.5",
+   "lockedAt": "2026-12-24T23:46:22.437Z"
   }
  ],
  "q1": [
@@ -20142,20 +20157,19 @@
    "week": 16,
    "game": "HOU @ PHI",
    "kick": "2026-12-25T01:15Z",
-   "spread": 6.5,
+   "spread": 6,
    "total": 35.5,
    "side": "away",
    "team": "HOU",
-   "sideP": 0.6077,
+   "sideP": 0.5996,
    "ou": "under",
    "ouLine": 9.5,
    "ouP": 0.6005,
-   "best": true,
+   "best": false,
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-24T15:16:38.386Z",
-   "provisional": true
+   "lockedAt": "2026-12-24T23:46:22.437Z"
   }
  ],
  "system": [
@@ -20669,12 +20683,11 @@
    "books": 0.5084,
    "ev": 0.0235,
    "last": "3 of 5",
-   "form": 0.5663,
+   "form": 0.5669,
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-24",
-   "lockedAt": "2026-12-24T23:32:07.154Z",
-   "provisional": true
+   "lockedAt": "2026-12-24T23:46:22.437Z"
   }
  ],
  "q1p": [
@@ -22566,8 +22579,7 @@
    "kick": "2026-12-25T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-24T19:16:46.208Z",
-   "provisional": true
+   "lockedAt": "2026-12-24T23:46:22.437Z"
   }
  ],
  "q1x": [
@@ -23812,9 +23824,8 @@
     }
    ],
    "kick": "2026-12-25T01:15Z",
-   "lockedAt": "2026-12-24T19:16:46.208Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-24T23:46:22.437Z",
+   "result": null
   },
   {
    "key": "2026-12-24|big",
@@ -23868,9 +23879,8 @@
     }
    ],
    "kick": "2026-12-25T01:15Z",
-   "lockedAt": "2026-12-24T19:16:46.208Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-24T23:46:22.437Z",
+   "result": null
   }
  ],
  "altLadder": [
@@ -24551,9 +24561,9 @@
    "sgpCut": 0.85,
    "american": -117,
    "dec": 1.8548,
-   "chance": 0.5852,
+   "chance": 0.5853,
    "breakEven": 0.5392,
-   "ev": 0.0855,
+   "ev": 0.0857,
    "firstKick": "2026-12-25T01:15:00.000Z",
    "legs": [
     {
@@ -24566,16 +24576,16 @@
      "kick": "2026-12-25T01:15Z",
      "price": -568,
      "line": 19.5,
-     "win": 0.9242,
-     "bookWin": 0.9266,
-     "mean": 51.6,
+     "win": 0.9252,
+     "bookWin": 0.9277,
+     "mean": 51.4,
      "hist": {
       "hits": 6,
       "n": 8
      },
      "def": "PHI is a soft defense here: it allows the 2nd-most rec yds to WRs (178 a game; league average 148).",
      "alt": true,
-     "value": 0.087,
+     "value": 0.0881,
      "cat": "prop",
      "prop": {
       "pid": "4258173",
@@ -24596,16 +24606,16 @@
      "kick": "2026-12-25T01:15Z",
      "price": -565,
      "line": 9.5,
-     "win": 0.8985,
-     "bookWin": 0.8683,
-     "mean": 36.2,
+     "win": 0.8965,
+     "bookWin": 0.869,
+     "mean": 36.1,
      "hist": {
       "hits": 5,
       "n": 6
      },
      "def": "PHI is a soft defense here: it allows the 2nd-most rec yds to WRs (178 a game; league average 148).",
      "alt": true,
-     "value": 0.0575,
+     "value": 0.0552,
      "cat": "prop",
      "prop": {
       "pid": "4432708",
@@ -24626,16 +24636,16 @@
      "kick": "2026-12-25T01:15Z",
      "price": -380,
      "line": 14.5,
-     "win": 0.81,
-     "bookWin": 0.7769,
-     "mean": 42.2,
+     "win": 0.811,
+     "bookWin": 0.778,
+     "mean": 42,
      "hist": {
       "hits": 6,
       "n": 8
      },
      "def": "PHI is a soft defense here: it allows the 2nd-most rec yds to WRs (178 a game; league average 148).",
      "alt": true,
-     "value": 0.0231,
+     "value": 0.0244,
      "cat": "prop",
      "prop": {
       "pid": "4686422",
@@ -24679,9 +24689,9 @@
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-24T23:32:07.154Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-24T23:46:22.437Z"
   }
  ]
 }
