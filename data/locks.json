@@ -1,6 +1,27 @@
 {
  "v": 1,
  "plays": {
+  "401873140": {
+   "id": "401873140",
+   "league": "nfl",
+   "week": 16,
+   "short": "HOU @ PHI",
+   "home": "PHI",
+   "away": "HOU",
+   "date": "2026-12-25T01:15Z",
+   "pick": "PHI",
+   "pick_line": "PHI +7.0",
+   "total_pick": "UNDER 35.5",
+   "side_play": false,
+   "our_margin": -5.36,
+   "our_total": 34.6,
+   "confidence": null,
+   "total_play": false,
+   "spread": 7,
+   "total": 35.5,
+   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "provisional": true
+  },
   "401874409": {
    "id": "401874409",
    "league": "cfb",
@@ -169,7 +190,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 45.5,
-   "lockedAt": "2026-12-24T12:31:18.666Z",
+   "lockedAt": "2026-12-24T13:16:40.491Z",
    "provisional": true
   },
   "401874416": {
@@ -190,7 +211,7 @@
    "total_play": false,
    "spread": -3,
    "total": 50.5,
-   "lockedAt": "2026-12-24T12:31:18.666Z",
+   "lockedAt": "2026-12-24T13:16:40.491Z",
    "provisional": true
   },
   "401915245": {
@@ -3626,7 +3647,7 @@
    }
   ]
  },
- "updated": "2026-12-24T12:31:18.666Z",
+ "updated": "2026-12-24T13:16:40.491Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11602,39 +11623,39 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "PHI +2.5",
+   "label": "PHI +1.5",
    "game": "HOU @ PHI",
    "kick": "2026-12-25T01:15Z",
-   "line": 2.5,
+   "line": 1.5,
    "mainLine": 7,
-   "price": 230,
+   "price": 250,
    "book": "FanDuel",
-   "win": 0.3322,
-   "mwin": 0.3079,
-   "ev": 0.0962,
-   "mev": 0.0162,
+   "win": 0.312,
+   "mwin": 0.2884,
+   "ev": 0.092,
+   "mev": 0.0096,
    "src": "mkt",
    "result": null,
    "final": null,
    "units": null
   },
   {
-   "id": "401873140|tot|over",
+   "id": "401873140|tot|under",
    "gid": "401873140",
    "league": "nfl",
    "kind": "tot",
-   "side": "over",
-   "label": "Over 43",
+   "side": "under",
+   "label": "Under 27.5",
    "game": "HOU @ PHI",
    "kick": "2026-12-25T01:15Z",
-   "line": 43,
+   "line": 27.5,
    "mainLine": 35.5,
-   "price": 260,
-   "book": "Fanatics",
-   "win": 0.28,
-   "mwin": 0.2834,
-   "ev": 0.0336,
-   "mev": 0.0461,
+   "price": 300,
+   "book": "ESPN BET",
+   "win": 0.2611,
+   "mwin": 0.2575,
+   "ev": 0.0443,
+   "mev": 0.0301,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -19916,6 +19937,27 @@
    "ouResult": "MISS",
    "final": "NE 7, KC 7",
    "lockedAt": "2026-12-21T23:46:15.467Z"
+  },
+  {
+   "id": "401873140",
+   "league": "nfl",
+   "week": 16,
+   "game": "HOU @ PHI",
+   "kick": "2026-12-25T01:15Z",
+   "spread": 7,
+   "total": 35.5,
+   "side": "away",
+   "team": "HOU",
+   "sideP": 0.6156,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.6005,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -20407,6 +20449,34 @@
    "ev": 0.0005,
    "day": "2026-12-21",
    "lockedAt": "2026-12-21T23:46:15.467Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873140|4241478|rec_yds",
+   "lane": "over|rec_yds",
+   "gid": "401873140",
+   "pid": "4241478",
+   "stat": "rec_yds",
+   "side": "over",
+   "line": 54.5,
+   "label": "DeVonta Smith over 54.5 rec yds",
+   "game": "HOU @ PHI",
+   "opp": "HOU",
+   "kick": "2026-12-25T01:15Z",
+   "price": -114,
+   "book": "DraftKings",
+   "chance": 0.5487,
+   "books": 0.5093,
+   "ev": 0.03,
+   "last": "3 of 5",
+   "form": 0.5656,
+   "mainLine": 54.5,
+   "def": "",
+   "day": "2026-12-24",
+   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -22278,6 +22348,28 @@
    "result": "HIT",
    "final": "25 rushing yards",
    "lockedAt": "2026-12-21T23:46:15.467Z"
+  },
+  {
+   "key": "401873140|4432577",
+   "gid": "401873140",
+   "pid": "4432577",
+   "name": "C.J. Stroud",
+   "team": "HOU",
+   "opp": "PHI",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8127,
+   "hits": 12,
+   "n": 14,
+   "def": 22,
+   "defn": 32,
+   "pos": "QB",
+   "game": "HOU @ PHI",
+   "kick": "2026-12-25T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -23480,6 +23572,107 @@
    "kick": "2026-12-22T01:15Z",
    "lockedAt": "2026-12-21T23:46:15.467Z",
    "result": "MISS"
+  },
+  {
+   "key": "2026-12-24|three",
+   "day": "2026-12-24",
+   "kind": "three",
+   "p": 0.3349,
+   "legs": [
+    {
+     "gid": "401873140",
+     "pid": "4432577",
+     "name": "C.J. Stroud",
+     "team": "HOU",
+     "stat": "pass_yds",
+     "line": 30,
+     "p": 0.7876,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    },
+    {
+     "gid": "401873140",
+     "pid": "4258173",
+     "name": "Nico Collins",
+     "team": "HOU",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6728,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    },
+    {
+     "gid": "401873140",
+     "pid": "4241478",
+     "name": "DeVonta Smith",
+     "team": "PHI",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6264,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    }
+   ],
+   "kick": "2026-12-25T01:15Z",
+   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-24|big",
+   "day": "2026-12-24",
+   "kind": "big",
+   "p": 0.1663,
+   "legs": [
+    {
+     "gid": "401873140",
+     "pid": "4432577",
+     "name": "C.J. Stroud",
+     "team": "HOU",
+     "stat": "pass_yds",
+     "line": 40,
+     "p": 0.621,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    },
+    {
+     "gid": "401873140",
+     "pid": "4258173",
+     "name": "Nico Collins",
+     "team": "HOU",
+     "stat": "rec_yds",
+     "line": 5,
+     "p": 0.6062,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    },
+    {
+     "gid": "401873140",
+     "pid": "3117256",
+     "name": "Dalton Schultz",
+     "team": "HOU",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.5696,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    },
+    {
+     "gid": "401873140",
+     "pid": "4686422",
+     "name": "Xavier Hutchinson",
+     "team": "HOU",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.5337,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    }
+   ],
+   "kick": "2026-12-25T01:15Z",
+   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "result": null,
+   "provisional": true
   }
  ],
  "altLadder": [
