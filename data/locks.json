@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 35.5,
-   "lockedAt": "2026-12-24T18:47:00.225Z",
+   "lockedAt": "2026-12-24T19:16:46.208Z",
    "provisional": true
   },
   "401874409": {
@@ -206,16 +206,16 @@
    "away": "SDSU",
    "date": "2026-12-25T00:00Z",
    "pick": "SDSU",
-   "pick_line": "SDSU +4.5",
+   "pick_line": "SDSU +5.5",
    "total_pick": "UNDER 50.5",
    "side_play": false,
-   "our_margin": 4.1,
+   "our_margin": 4.75,
    "our_total": 49.6,
    "confidence": null,
    "total_play": false,
-   "spread": -4.5,
+   "spread": -5.5,
    "total": 50.5,
-   "lockedAt": "2026-12-24T18:47:00.225Z",
+   "lockedAt": "2026-12-24T19:16:46.208Z",
    "provisional": true
   },
   "401915245": {
@@ -3586,7 +3586,7 @@
    }
   ]
  },
- "updated": "2026-12-24T18:47:00.225Z",
+ "updated": "2026-12-24T19:16:46.208Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5757,7 +5757,7 @@
    "kick": "2026-12-27T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "bet365",
+   "book": "BetRivers",
    "win": 0.7163,
    "bookWin": 0.7163,
    "total": 42.5,
@@ -5805,7 +5805,7 @@
    "kick": "2026-12-27T21:05Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "bet365",
+   "book": "BetRivers",
    "win": 0.7303,
    "bookWin": 0.7163,
    "total": 51.5,
@@ -11727,6 +11727,28 @@
    "mwin": 0.2955,
    "ev": 0.1053,
    "mev": 0.1053,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874418|sp|away",
+   "gid": "401874418",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "JMU -15",
+   "game": "JMU VS PITT",
+   "kick": "2026-12-26T19:00Z",
+   "line": -15,
+   "mainLine": -5.5,
+   "price": 265,
+   "book": "Fanatics",
+   "win": 0.2794,
+   "mwin": 0.2794,
+   "ev": 0.0329,
+   "mev": 0.0329,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -20562,7 +20584,7 @@
    "mainLine": 54.5,
    "def": "",
    "day": "2026-12-24",
-   "lockedAt": "2026-12-24T18:47:00.225Z",
+   "lockedAt": "2026-12-24T19:16:46.208Z",
    "provisional": true
   }
  ],
@@ -22445,7 +22467,7 @@
    "opp": "PHI",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8127,
+   "p": 0.8099,
    "hits": 12,
    "n": 14,
    "def": 22,
@@ -22455,7 +22477,7 @@
    "kick": "2026-12-25T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "lockedAt": "2026-12-24T19:16:46.208Z",
    "provisional": true
   }
  ],
@@ -23664,7 +23686,7 @@
    "key": "2026-12-24|three",
    "day": "2026-12-24",
    "kind": "three",
-   "p": 0.3349,
+   "p": 0.3339,
    "legs": [
     {
      "gid": "401873140",
@@ -23673,7 +23695,7 @@
      "team": "HOU",
      "stat": "pass_yds",
      "line": 30,
-     "p": 0.7876,
+     "p": 0.7843,
      "game": "HOU @ PHI",
      "kick": "2026-12-25T01:15Z"
     },
@@ -23684,7 +23706,7 @@
      "team": "HOU",
      "stat": "rec",
      "line": 1,
-     "p": 0.6728,
+     "p": 0.6718,
      "game": "HOU @ PHI",
      "kick": "2026-12-25T01:15Z"
     },
@@ -23695,13 +23717,13 @@
      "team": "PHI",
      "stat": "rec",
      "line": 1,
-     "p": 0.6264,
+     "p": 0.6276,
      "game": "HOU @ PHI",
      "kick": "2026-12-25T01:15Z"
     }
    ],
    "kick": "2026-12-25T01:15Z",
-   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "lockedAt": "2026-12-24T19:16:46.208Z",
    "result": null,
    "provisional": true
   },
@@ -23709,7 +23731,7 @@
    "key": "2026-12-24|big",
    "day": "2026-12-24",
    "kind": "big",
-   "p": 0.1663,
+   "p": 0.1696,
    "legs": [
     {
      "gid": "401873140",
@@ -23718,7 +23740,7 @@
      "team": "HOU",
      "stat": "pass_yds",
      "line": 40,
-     "p": 0.621,
+     "p": 0.6167,
      "game": "HOU @ PHI",
      "kick": "2026-12-25T01:15Z"
     },
@@ -23729,7 +23751,18 @@
      "team": "HOU",
      "stat": "rec_yds",
      "line": 5,
-     "p": 0.6062,
+     "p": 0.6052,
+     "game": "HOU @ PHI",
+     "kick": "2026-12-25T01:15Z"
+    },
+    {
+     "gid": "401873140",
+     "pid": "4429059",
+     "name": "Woody Marks",
+     "team": "HOU",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.5798,
      "game": "HOU @ PHI",
      "kick": "2026-12-25T01:15Z"
     },
@@ -23740,24 +23773,13 @@
      "team": "HOU",
      "stat": "rec",
      "line": 1,
-     "p": 0.5696,
-     "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
-    },
-    {
-     "gid": "401873140",
-     "pid": "4686422",
-     "name": "Xavier Hutchinson",
-     "team": "HOU",
-     "stat": "rec",
-     "line": 1,
-     "p": 0.5337,
+     "p": 0.5684,
      "game": "HOU @ PHI",
      "kick": "2026-12-25T01:15Z"
     }
    ],
    "kick": "2026-12-25T01:15Z",
-   "lockedAt": "2026-12-24T13:16:40.491Z",
+   "lockedAt": "2026-12-24T19:16:46.208Z",
    "result": null,
    "provisional": true
   }
@@ -24570,7 +24592,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-24T18:47:00.225Z"
+   "lockedAt": "2026-12-24T19:16:46.208Z"
   }
  ]
 }
