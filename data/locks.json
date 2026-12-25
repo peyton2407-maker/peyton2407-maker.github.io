@@ -3594,7 +3594,7 @@
    }
   ]
  },
- "updated": "2026-12-25T04:31:18.880Z",
+ "updated": "2026-12-25T05:01:46.757Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -24605,7 +24605,9 @@
       "line": 19.5,
       "name": "Nico Collins"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 8,
+     "final": "Nico Collins: 8 rec yds"
     },
     {
      "id": "401873140|pp|4432708|rec_yds|over",
@@ -24635,7 +24637,9 @@
       "line": 9.5,
       "name": "Marvin Harrison Jr."
      },
-     "result": null
+     "result": "HIT",
+     "actual": 66,
+     "final": "Marvin Harrison Jr.: 66 rec yds"
     },
     {
      "id": "401873140|pp|4686422|rec_yds|over",
@@ -24665,7 +24669,9 @@
       "line": 14.5,
       "name": "Xavier Hutchinson"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 5,
+     "final": "Xavier Hutchinson: 5 rec yds"
     },
     {
      "id": "401873140|pp|4870795|rec|over",
@@ -24695,11 +24701,13 @@
       "line": 1.5,
       "name": "Makai Lemon"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 4,
+     "final": "Makai Lemon: 4 receptions"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-24T23:46:22.437Z"
