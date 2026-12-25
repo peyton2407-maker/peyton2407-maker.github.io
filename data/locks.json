@@ -44,7 +44,12 @@
    "total_play": false,
    "spread": -3.5,
    "total": 47.5,
-   "lockedAt": "2026-12-25T16:31:56.024Z"
+   "lockedAt": "2026-12-25T16:31:56.024Z",
+   "close_spread": -3.5,
+   "close_total": 47.5,
+   "closeAt": "2026-12-25T17:01:41.985Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873142": {
    "id": "401873142",
@@ -56,15 +61,15 @@
    "date": "2026-12-25T21:30Z",
    "pick": "DEN",
    "pick_line": "DEN +3.0",
-   "total_pick": "UNDER 52.5",
+   "total_pick": "UNDER 53.5",
    "side_play": false,
    "our_margin": -2.62,
-   "our_total": 51.9,
+   "our_total": 52.5,
    "confidence": null,
    "total_play": false,
    "spread": 3,
-   "total": 52.5,
-   "lockedAt": "2026-12-25T16:31:56.024Z",
+   "total": 53.5,
+   "lockedAt": "2026-12-25T17:01:41.985Z",
    "provisional": true
   },
   "401873143": {
@@ -85,7 +90,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-25T16:31:56.024Z",
+   "lockedAt": "2026-12-25T17:01:41.985Z",
    "provisional": true
   },
   "401874409": {
@@ -2400,7 +2405,11 @@
     "locked": true,
     "kick": "2026-12-25T18:00Z",
     "big": false,
-    "savedAt": 1798216316050
+    "savedAt": 1798216316050,
+    "close_line": 21.5,
+    "closeAt": "2026-12-25T17:01:41.985Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3691,7 +3700,7 @@
    }
   ]
  },
- "updated": "2026-12-25T16:31:56.024Z",
+ "updated": "2026-12-25T17:01:41.985Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11756,10 +11765,32 @@
    "mainLine": 47.5,
    "price": 250,
    "book": "ESPN BET",
-   "win": 0.2961,
+   "win": 0.2991,
    "mwin": 0.2924,
-   "ev": 0.0365,
+   "ev": 0.0469,
    "mev": 0.0235,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873142|tot|under",
+   "gid": "401873142",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 44.5",
+   "game": "BUF @ DEN",
+   "kick": "2026-12-25T21:30Z",
+   "line": 44.5,
+   "mainLine": 53.5,
+   "price": 260,
+   "book": "ESPN BET",
+   "win": 0.2869,
+   "mwin": 0.2831,
+   "ev": 0.0327,
+   "mev": 0.0191,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12127,12 +12158,12 @@
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
    "line": 46,
-   "mainLine": 54.5,
+   "mainLine": 55.5,
    "price": 270,
    "book": "Fanatics",
-   "win": 0.2761,
-   "mwin": 0.2696,
-   "ev": 0.0465,
+   "win": 0.2773,
+   "mwin": 0.2699,
+   "ev": 0.0497,
    "mev": 0.022,
    "src": "mkt",
    "result": null,
@@ -20360,18 +20391,18 @@
    "game": "BUF @ DEN",
    "kick": "2026-12-25T21:30Z",
    "spread": 3,
-   "total": 52.5,
+   "total": 53.5,
    "side": "away",
    "team": "BUF",
    "sideP": 0.5503,
    "ou": "over",
    "ouLine": 9.5,
-   "ouP": 0.5044,
+   "ouP": 0.5106,
    "best": false,
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-25T09:31:35.051Z",
+   "lockedAt": "2026-12-25T17:01:41.985Z",
    "provisional": true
   },
   {
@@ -20984,7 +21015,7 @@
    "mainLine": 11.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T16:31:56.024Z",
+   "lockedAt": "2026-12-25T17:01:41.985Z",
    "provisional": true
   }
  ],
@@ -25482,7 +25513,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-25T16:31:56.024Z"
+   "lockedAt": "2026-12-25T17:01:41.985Z"
   }
  ]
 }
