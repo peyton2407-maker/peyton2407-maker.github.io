@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 47.5,
-   "lockedAt": "2026-12-25T10:01:38.750Z",
+   "lockedAt": "2026-12-25T10:16:19.224Z",
    "provisional": true
   },
   "401873142": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": 3,
    "total": 52.5,
-   "lockedAt": "2026-12-25T10:01:38.750Z",
+   "lockedAt": "2026-12-25T10:16:19.224Z",
    "provisional": true
   },
   "401874409": {
@@ -3636,7 +3636,7 @@
    }
   ]
  },
- "updated": "2026-12-25T10:01:38.750Z",
+ "updated": "2026-12-25T10:16:19.224Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13030,13 +13030,13 @@
    "opp": "GB",
    "game": "GB @ CHI",
    "kick": "2026-12-25T18:00Z",
-   "price": 106,
+   "price": 105,
    "book": "BetRivers",
    "books": 6,
-   "ours": 0.4624,
-   "mkt": 0.4209,
+   "ours": 0.4821,
+   "mkt": 0.4199,
    "win": 0.5202,
-   "ev": 0.0716,
+   "ev": 0.0664,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -20774,12 +20774,12 @@
    "label": "D'Andre Swift anytime touchdown",
    "game": "GB @ CHI",
    "kick": "2026-12-25T18:00Z",
-   "price": 106,
+   "price": 105,
    "book": "BetRivers",
    "chance": 0.5202,
-   "ev": 0.0716,
+   "ev": 0.0664,
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T10:01:38.750Z",
+   "lockedAt": "2026-12-25T10:16:19.224Z",
    "provisional": true
   },
   {
@@ -20807,7 +20807,7 @@
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T10:01:38.750Z",
+   "lockedAt": "2026-12-25T10:16:19.224Z",
    "provisional": true
   },
   {
@@ -20835,7 +20835,7 @@
    "mainLine": 10.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T10:01:38.750Z",
+   "lockedAt": "2026-12-25T10:16:19.224Z",
    "provisional": true
   }
  ],
@@ -25134,20 +25134,50 @@
   {
    "key": "altl:2026-12-25",
    "day": "2026-12-25",
-   "n": 3,
+   "n": 4,
    "book": "FanDuel",
    "tier": "value",
    "stake": 1,
    "size": 1,
-   "sgp": false,
-   "sgpCut": null,
-   "american": -109,
-   "dec": 1.9205,
-   "chance": 0.6274,
-   "breakEven": 0.5207,
-   "ev": 0.2049,
+   "sgp": true,
+   "sgpCut": 0.85,
+   "american": -122,
+   "dec": 1.8181,
+   "chance": 0.6048,
+   "breakEven": 0.55,
+   "ev": 0.0995,
    "firstKick": "2026-12-25T18:00:00.000Z",
    "legs": [
+    {
+     "id": "401873141|pp|4431487|rec_yds|over",
+     "label": "Savion Williams 10+ rec yds",
+     "kind": "pp",
+     "game_id": "401873141",
+     "game": "GB @ CHI",
+     "league": "nfl",
+     "kick": "2026-12-25T18:00Z",
+     "price": -800,
+     "line": 9.5,
+     "win": 0.9523,
+     "bookWin": 0.9541,
+     "mean": 38.4,
+     "hist": {
+      "hits": 6,
+      "n": 8
+     },
+     "def": "CHI is a soft defense here: it allows the 7th-most rec yds to WRs (164 a game; league average 148).",
+     "alt": true,
+     "value": 0.0713,
+     "cat": "prop",
+     "prop": {
+      "pid": "4431487",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 9.5,
+      "name": "Savion Williams"
+     },
+     "result": null
+    },
     {
      "id": "401873141|pp|3149687|rec_yds|over",
      "label": "Chris Brooks 5+ rec yds",
@@ -25156,7 +25186,7 @@
      "game": "GB @ CHI",
      "league": "nfl",
      "kick": "2026-12-25T18:00Z",
-     "price": -225,
+     "price": -310,
      "line": 4.5,
      "win": 0.7921,
      "bookWin": 0.7955,
@@ -25167,7 +25197,7 @@
      },
      "def": "CHI is a soft defense here: it allows the 8th-most rec yds to RBs (36 a game; league average 32).",
      "alt": true,
-     "value": 0.1442,
+     "value": 0.0476,
      "cat": "prop",
      "prop": {
       "pid": "3149687",
@@ -25175,6 +25205,36 @@
       "side": "over",
       "line": 4.5,
       "name": "Chris Brooks"
+     },
+     "result": null
+    },
+    {
+     "id": "401873142|pp|4702555|rec|over",
+     "label": "Jonah Coleman 1+ receptions",
+     "kind": "pp",
+     "game_id": "401873142",
+     "game": "BUF @ DEN",
+     "league": "nfl",
+     "kick": "2026-12-25T21:30Z",
+     "price": -580,
+     "line": 0.5,
+     "win": 0.8773,
+     "bookWin": 0.8781,
+     "mean": 1.9,
+     "hist": {
+      "hits": 8,
+      "n": 8
+     },
+     "def": "BUF is a soft defense here: it allows the 4th-most receptions to RBs (5.0 a game; league average 4.3).",
+     "alt": true,
+     "value": 0.0285,
+     "cat": "prop",
+     "prop": {
+      "pid": "4702555",
+      "stat": "rec",
+      "side": "over",
+      "line": 0.5,
+      "name": "Jonah Coleman"
      },
      "result": null
     },
@@ -25207,43 +25267,13 @@
       "name": "Ty Johnson"
      },
      "result": null
-    },
-    {
-     "id": "401873143|pp|4429096|rec|over",
-     "label": "Blake Corum 1+ receptions",
-     "kind": "pp",
-     "game_id": "401873143",
-     "game": "LAR @ SEA",
-     "league": "nfl",
-     "kick": "2026-12-26T01:15Z",
-     "price": -550,
-     "line": 0.5,
-     "win": 0.8667,
-     "bookWin": 0.8632,
-     "mean": 2,
-     "hist": {
-      "hits": 6,
-      "n": 8
-     },
-     "def": "SEA is middle of the pack here: 18th of 32 in receptions allowed to RBs (4.3 a game; league average 4.3).",
-     "alt": true,
-     "value": 0.0243,
-     "cat": "prop",
-     "prop": {
-      "pid": "4429096",
-      "stat": "rec",
-      "side": "over",
-      "line": 0.5,
-      "name": "Blake Corum"
-     },
-     "result": null
     }
    ],
    "result": null,
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-25T10:01:38.750Z"
+   "lockedAt": "2026-12-25T10:16:19.224Z"
   }
  ]
 }
