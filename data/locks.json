@@ -69,7 +69,12 @@
    "total_play": false,
    "spread": 3,
    "total": 53.5,
-   "lockedAt": "2026-12-25T20:01:35.733Z"
+   "lockedAt": "2026-12-25T20:01:35.733Z",
+   "close_spread": 3,
+   "close_total": 53.5,
+   "closeAt": "2026-12-25T20:31:51.734Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873143": {
    "id": "401873143",
@@ -89,7 +94,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-25T20:16:32.233Z",
+   "lockedAt": "2026-12-25T20:31:51.734Z",
    "provisional": true
   },
   "401874409": {
@@ -3699,7 +3704,7 @@
    }
   ]
  },
- "updated": "2026-12-25T20:16:32.233Z",
+ "updated": "2026-12-25T20:31:51.734Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5935,7 +5940,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7303,
+   "win": 0.7304,
    "bookWin": 0.7163,
    "total": 51.5,
    "result": null,
