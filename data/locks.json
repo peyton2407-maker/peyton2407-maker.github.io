@@ -35,16 +35,16 @@
    "away": "GB",
    "date": "2026-12-25T18:00Z",
    "pick": "CHI",
-   "pick_line": "CHI -3.0",
+   "pick_line": "CHI -3.5",
    "total_pick": "UNDER 47.5",
    "side_play": false,
-   "our_margin": 3.32,
+   "our_margin": 3.67,
    "our_total": 46.6,
    "confidence": null,
    "total_play": false,
-   "spread": -3,
+   "spread": -3.5,
    "total": 47.5,
-   "lockedAt": "2026-12-25T09:00:22.335Z",
+   "lockedAt": "2026-12-25T09:16:21.953Z",
    "provisional": true
   },
   "401874409": {
@@ -3615,7 +3615,7 @@
    }
   ]
  },
- "updated": "2026-12-25T09:00:22.335Z",
+ "updated": "2026-12-25T09:16:21.953Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11652,22 +11652,22 @@
    "units": -1
   },
   {
-   "id": "401873141|sp|home",
-   "gid": "401873141",
+   "id": "401873142|sp|home",
+   "gid": "401873142",
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "CHI -8.5",
-   "game": "GB @ CHI",
-   "kick": "2026-12-25T18:00Z",
-   "line": -8.5,
-   "mainLine": -3,
-   "price": 215,
-   "book": "FanDuel",
-   "win": 0.3275,
-   "mwin": 0.3125,
-   "ev": 0.0315,
-   "mev": -0.0156,
+   "label": "DEN -4",
+   "game": "BUF @ DEN",
+   "kick": "2026-12-25T21:30Z",
+   "line": -4,
+   "mainLine": 3,
+   "price": 290,
+   "book": "BetMGM",
+   "win": 0.2653,
+   "mwin": 0.2517,
+   "ev": 0.0585,
+   "mev": 0.0046,
    "src": "proj",
    "result": null,
    "final": null,
@@ -20187,11 +20187,11 @@
    "week": 16,
    "game": "GB @ CHI",
    "kick": "2026-12-25T18:00Z",
-   "spread": -3,
+   "spread": -3.5,
    "total": 47.5,
    "side": "home",
    "team": "CHI",
-   "sideP": 0.5503,
+   "sideP": 0.5586,
    "ou": "under",
    "ouLine": 9.5,
    "ouP": 0.5268,
@@ -20199,7 +20199,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-25T09:00:22.335Z",
+   "lockedAt": "2026-12-25T09:16:21.953Z",
    "provisional": true
   }
  ],
@@ -20737,7 +20737,7 @@
    "chance": 0.5202,
    "ev": 0.0716,
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T09:00:22.335Z",
+   "lockedAt": "2026-12-25T09:16:21.953Z",
    "provisional": true
   },
   {
@@ -20765,7 +20765,7 @@
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T09:00:22.335Z",
+   "lockedAt": "2026-12-25T09:16:21.953Z",
    "provisional": true
   }
  ],
@@ -25107,7 +25107,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-25T09:00:22.335Z"
+   "lockedAt": "2026-12-25T09:16:21.953Z"
   }
  ]
 }
