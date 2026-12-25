@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 47.5,
-   "lockedAt": "2026-12-25T12:16:33.262Z",
+   "lockedAt": "2026-12-25T13:16:34.929Z",
    "provisional": true
   },
   "401873142": {
@@ -65,7 +65,28 @@
    "total_play": false,
    "spread": 3,
    "total": 52.5,
-   "lockedAt": "2026-12-25T12:16:33.262Z",
+   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "provisional": true
+  },
+  "401873143": {
+   "id": "401873143",
+   "league": "nfl",
+   "week": 16,
+   "short": "LAR @ SEA",
+   "home": "SEA",
+   "away": "LAR",
+   "date": "2026-12-26T01:15Z",
+   "pick": "LAR",
+   "pick_line": "LAR +3.5",
+   "total_pick": "OVER 38.5",
+   "side_play": false,
+   "our_margin": 2.96,
+   "our_total": 39.6,
+   "confidence": null,
+   "total_play": false,
+   "spread": -3.5,
+   "total": 38.5,
+   "lockedAt": "2026-12-25T13:16:34.929Z",
    "provisional": true
   },
   "401874409": {
@@ -2376,12 +2397,12 @@
     "ours": "CHI -3.7 · total 46.6",
     "score": "GB 21.5 – CHI 25.1",
     "market": "CHI -3.5 · total 47.5",
-    "lockedAt": "2026-12-25T12:16:33.294Z",
+    "lockedAt": "2026-12-25T13:16:34.960Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-25T18:00Z",
     "big": false,
-    "savedAt": 1798200993294
+    "savedAt": 1798204594960
    }
   ],
   "cfb": [
@@ -3672,7 +3693,7 @@
    }
   ]
  },
- "updated": "2026-12-25T12:16:33.262Z",
+ "updated": "2026-12-25T13:16:34.929Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5809,10 +5830,10 @@
    "side": "away",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "from": -7.5,
-   "to": -1.5,
+   "from": -8.5,
+   "to": -2.5,
    "book": null,
-   "win": 0.7253,
+   "win": 0.7256,
    "bookWin": 0.7428,
    "total": 53.5,
    "result": null,
@@ -11828,12 +11849,12 @@
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
    "line": 1.5,
-   "mainLine": 7.5,
+   "mainLine": 8.5,
    "price": 265,
    "book": "FanDuel",
-   "win": 0.2861,
+   "win": 0.2851,
    "mwin": 0.2687,
-   "ev": 0.0443,
+   "ev": 0.0408,
    "mev": -0.0194,
    "src": "proj",
    "result": null,
@@ -12070,12 +12091,12 @@
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
    "line": 46,
-   "mainLine": 55.5,
+   "mainLine": 54.5,
    "price": 270,
    "book": "Fanatics",
-   "win": 0.2773,
-   "mwin": 0.2699,
-   "ev": 0.0497,
+   "win": 0.2761,
+   "mwin": 0.2696,
+   "ev": 0.0465,
    "mev": 0.022,
    "src": "mkt",
    "result": null,
@@ -20301,6 +20322,27 @@
    "final": null,
    "lockedAt": "2026-12-25T09:31:35.051Z",
    "provisional": true
+  },
+  {
+   "id": "401873143",
+   "league": "nfl",
+   "week": 16,
+   "game": "LAR @ SEA",
+   "kick": "2026-12-26T01:15Z",
+   "spread": -3.5,
+   "total": 38.5,
+   "side": "home",
+   "team": "SEA",
+   "sideP": 0.5586,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5824,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -20837,7 +20879,7 @@
    "chance": 0.5202,
    "ev": 0.0664,
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T12:16:33.262Z",
+   "lockedAt": "2026-12-25T13:16:34.929Z",
    "provisional": true
   },
   {
@@ -20865,7 +20907,7 @@
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T12:16:33.262Z",
+   "lockedAt": "2026-12-25T13:16:34.929Z",
    "provisional": true
   },
   {
@@ -20893,7 +20935,7 @@
    "mainLine": 10.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T12:16:33.262Z",
+   "lockedAt": "2026-12-25T13:16:34.929Z",
    "provisional": true
   }
  ],
@@ -22918,6 +22960,72 @@
    "result": null,
    "final": null,
    "lockedAt": "2026-12-25T09:31:35.051Z",
+   "provisional": true
+  },
+  {
+   "key": "401873143|4429096",
+   "gid": "401873143",
+   "pid": "4429096",
+   "name": "Blake Corum",
+   "team": "LAR",
+   "opp": "SEA",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8372,
+   "hits": 11,
+   "n": 14,
+   "def": 2,
+   "defn": 32,
+   "pos": "RB",
+   "game": "LAR @ SEA",
+   "kick": "2026-12-26T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "provisional": true
+  },
+  {
+   "key": "401873143|4430878",
+   "gid": "401873143",
+   "pid": "4430878",
+   "name": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "opp": "LAR",
+   "stat": "rec",
+   "line": 1,
+   "p": 0.7393,
+   "hits": 13,
+   "n": 14,
+   "def": 4,
+   "defn": 32,
+   "pos": "WR",
+   "game": "LAR @ SEA",
+   "kick": "2026-12-26T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "provisional": true
+  },
+  {
+   "key": "401873143|3912547",
+   "gid": "401873143",
+   "pid": "3912547",
+   "name": "Sam Darnold",
+   "team": "SEA",
+   "opp": "LAR",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.7146,
+   "hits": 9,
+   "n": 11,
+   "def": 4,
+   "defn": 32,
+   "pos": "QB",
+   "game": "LAR @ SEA",
+   "kick": "2026-12-26T01:15Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-25T13:16:34.929Z",
    "provisional": true
   }
  ],
@@ -25201,9 +25309,9 @@
    "sgpCut": null,
    "american": -120,
    "dec": 1.8325,
-   "chance": 0.6023,
+   "chance": 0.6029,
    "breakEven": 0.5457,
-   "ev": 0.1037,
+   "ev": 0.1048,
    "firstKick": "2026-12-25T18:00:00.000Z",
    "legs": [
     {
@@ -25276,8 +25384,8 @@
      "kick": "2026-12-26T01:15Z",
      "price": -550,
      "line": 0.5,
-     "win": 0.8667,
-     "bookWin": 0.8632,
+     "win": 0.8675,
+     "bookWin": 0.867,
      "mean": 2,
      "hist": {
       "hits": 6,
@@ -25285,7 +25393,7 @@
      },
      "def": "SEA is middle of the pack here: 18th of 32 in receptions allowed to RBs (4.3 a game; league average 4.3).",
      "alt": true,
-     "value": 0.0243,
+     "value": 0.0253,
      "cat": "prop",
      "prop": {
       "pid": "4429096",
@@ -25301,7 +25409,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-25T12:16:33.262Z"
+   "lockedAt": "2026-12-25T13:16:34.929Z"
   }
  ]
 }
