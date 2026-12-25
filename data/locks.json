@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": 3,
    "total": 53.5,
-   "lockedAt": "2026-12-25T18:01:26.715Z",
+   "lockedAt": "2026-12-25T18:16:49.011Z",
    "provisional": true
   },
   "401873143": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-25T18:01:26.715Z",
+   "lockedAt": "2026-12-25T18:16:49.011Z",
    "provisional": true
   },
   "401874409": {
@@ -3700,7 +3700,7 @@
    }
   ]
  },
- "updated": "2026-12-25T18:01:26.715Z",
+ "updated": "2026-12-25T18:16:49.011Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12088,18 +12088,18 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "DAL -1",
+   "label": "DAL -2.5",
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
-   "line": -1,
+   "line": -2.5,
    "mainLine": 3.5,
-   "price": 200,
+   "price": 225,
    "book": "BetRivers",
-   "win": 0.361,
-   "mwin": 0.3297,
-   "ev": 0.1064,
-   "mev": 0.0118,
-   "src": "mkt",
+   "win": 0.335,
+   "mwin": 0.3045,
+   "ev": 0.0887,
+   "mev": -0.0104,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -12110,17 +12110,17 @@
    "league": "nfl",
    "kind": "tot",
    "side": "under",
-   "label": "Under 46",
+   "label": "Under 50.5",
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
-   "line": 46,
+   "line": 50.5,
    "mainLine": 55.5,
-   "price": 270,
-   "book": "Fanatics",
-   "win": 0.2773,
-   "mwin": 0.2699,
-   "ev": 0.0497,
-   "mev": 0.022,
+   "price": 175,
+   "book": "ESPN BET",
+   "win": 0.3801,
+   "mwin": 0.3712,
+   "ev": 0.0453,
+   "mev": 0.0209,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -20971,7 +20971,7 @@
    "mainLine": 11.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T18:01:26.715Z",
+   "lockedAt": "2026-12-25T18:16:49.011Z",
    "provisional": true
   }
  ],
