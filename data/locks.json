@@ -44,8 +44,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 47.5,
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   "401873142": {
    "id": "401873142",
@@ -65,7 +64,7 @@
    "total_play": false,
    "spread": 3,
    "total": 52.5,
-   "lockedAt": "2026-12-25T16:01:24.865Z",
+   "lockedAt": "2026-12-25T16:31:56.024Z",
    "provisional": true
   },
   "401873143": {
@@ -86,7 +85,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-25T16:01:24.865Z",
+   "lockedAt": "2026-12-25T16:31:56.024Z",
    "provisional": true
   },
   "401874409": {
@@ -2397,12 +2396,11 @@
     "ours": "CHI -3.7 · total 46.6",
     "score": "GB 21.5 – CHI 25.1",
     "market": "CHI -3.5 · total 47.5",
-    "lockedAt": "2026-12-25T16:01:24.902Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-25T16:31:56.050Z",
+    "locked": true,
     "kick": "2026-12-25T18:00Z",
     "big": false,
-    "savedAt": 1798214484902
+    "savedAt": 1798216316050
    }
   ],
   "cfb": [
@@ -3693,7 +3691,7 @@
    }
   ]
  },
- "updated": "2026-12-25T16:01:24.865Z",
+ "updated": "2026-12-25T16:31:56.024Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -19556,6 +19554,22 @@
    "result": "HIT",
    "units": 0.9259,
    "final": "HOU 17, PHI 13"
+  },
+  {
+   "id": "401873141",
+   "league": "nfl",
+   "gid": "401873141",
+   "side": "home",
+   "team": "CHI",
+   "game": "GB @ CHI",
+   "kick": "2026-12-25T18:00Z",
+   "line": -3,
+   "price": -118,
+   "book": "BetMGM",
+   "ours": -3.7,
+   "market": -3.5,
+   "label": "CHI -3",
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   }
  ],
  "q1": [
@@ -20337,8 +20351,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-25T09:16:21.953Z",
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
    "id": "401873142",
@@ -20917,8 +20930,7 @@
    "chance": 0.5251,
    "ev": 0.0765,
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
    "result": null,
@@ -20945,8 +20957,7 @@
    "mainLine": 21.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
    "result": null,
@@ -20973,7 +20984,7 @@
    "mainLine": 11.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T16:01:24.865Z",
+   "lockedAt": "2026-12-25T16:31:56.024Z",
    "provisional": true
   }
  ],
@@ -22887,8 +22898,7 @@
    "kick": "2026-12-25T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
    "key": "401873141|4259545",
@@ -22909,8 +22919,7 @@
    "kick": "2026-12-25T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
    "key": "401873141|4047365",
@@ -22931,8 +22940,7 @@
    "kick": "2026-12-25T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
    "key": "401873142|3918298",
@@ -24411,9 +24419,8 @@
     }
    ],
    "kick": "2026-12-25T18:00Z",
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z",
+   "result": null
   },
   {
    "key": "2026-12-25|three",
@@ -24456,9 +24463,8 @@
     }
    ],
    "kick": "2026-12-25T18:00Z",
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z",
+   "result": null
   },
   {
    "key": "2026-12-25|big",
@@ -24512,9 +24518,8 @@
     }
    ],
    "kick": "2026-12-25T18:00Z",
-   "lockedAt": "2026-12-25T16:01:24.865Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-25T16:31:56.024Z",
+   "result": null
   }
  ],
  "altLadder": [
@@ -25477,7 +25482,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-25T16:01:24.865Z"
+   "lockedAt": "2026-12-25T16:31:56.024Z"
   }
  ]
 }
