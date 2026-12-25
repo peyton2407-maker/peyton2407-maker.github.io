@@ -94,7 +94,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 38.5,
-   "lockedAt": "2026-12-25T21:16:58.784Z",
+   "lockedAt": "2026-12-25T22:16:28.347Z",
    "provisional": true
   },
   "401874409": {
@@ -2388,9 +2388,9 @@
     "hitPct": 53,
     "why": "We project Caleb Williams for 25 rush yds against a line of 21.5. Our checked chance on the under is 53%; the books' own chance is 51%. At -110 (Caesars) that is 1.9% better than the price. GB is middle of the pack here: 18th of 32 in rush yds allowed to QBs (17 a game; league average 16). The under hit in 7 of his last 8 games at this line.",
     "label": "Friday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Caleb Williams: 6 rush yds",
+    "resultWhy": "It hit. Caleb Williams under 21.5 rush yds cashed.",
     "units": 0.5,
     "prop": {
      "pid": "4431611",
@@ -2413,7 +2413,8 @@
     "close_line": 21.5,
     "closeAt": "2026-12-25T17:01:41.985Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "15.5 under 21.5"
    }
   ],
   "cfb": [
@@ -3704,7 +3705,7 @@
    }
   ]
  },
- "updated": "2026-12-25T21:16:58.784Z",
+ "updated": "2026-12-25T22:16:28.347Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5892,7 +5893,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7012,
+   "win": 0.7011,
    "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
@@ -5923,8 +5924,8 @@
    "kick": "2026-12-27T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "bet365",
-   "win": 0.7014,
+   "book": "BetRivers",
+   "win": 0.7011,
    "bookWin": 0.7163,
    "total": 41.5,
    "result": null,
@@ -11923,9 +11924,9 @@
    "mainLine": -3,
    "price": 215,
    "book": "FanDuel",
-   "win": 0.3278,
+   "win": 0.328,
    "mwin": 0.3125,
-   "ev": 0.0324,
+   "ev": 0.0333,
    "mev": -0.0156,
    "src": "proj",
    "result": null,
@@ -13202,13 +13203,13 @@
    "opp": "IND",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "price": -130,
+   "price": -135,
    "book": "FanDuel",
    "books": 6,
-   "ours": 0.3265,
-   "mkt": 0.4546,
+   "ours": 0.3292,
+   "mkt": 0.4603,
    "win": 0.5819,
-   "ev": 0.0295,
+   "ev": 0.0129,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -20400,9 +20401,9 @@
    "ouLine": 9.5,
    "ouP": 0.5106,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "PUSH",
+   "ouResult": "MISS",
+   "final": "BUF 3, DEN 3",
    "lockedAt": "2026-12-25T20:01:35.733Z"
   },
   {
@@ -20964,9 +20965,9 @@
    "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "6 rush yds",
+   "units": 1,
    "key": "pp|401873141|4431611|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873141",
@@ -25404,7 +25405,9 @@
       "line": 0.5,
       "name": "Chris Brooks"
      },
-     "result": null
+     "result": "MISS",
+     "actual": 0,
+     "final": "Chris Brooks: 0 receptions"
     },
     {
      "id": "401873142|pp|4702555|rec|over",
@@ -25497,8 +25500,8 @@
      "result": null
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-25T17:16:42.965Z"
