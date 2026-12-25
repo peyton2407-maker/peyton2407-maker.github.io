@@ -26,6 +26,27 @@
    "clv_side": 0,
    "clv_total": null
   },
+  "401873141": {
+   "id": "401873141",
+   "league": "nfl",
+   "week": 16,
+   "short": "GB @ CHI",
+   "home": "CHI",
+   "away": "GB",
+   "date": "2026-12-25T18:00Z",
+   "pick": "CHI",
+   "pick_line": "CHI -3.0",
+   "total_pick": "UNDER 47.5",
+   "side_play": false,
+   "our_margin": 3.32,
+   "our_total": 46.6,
+   "confidence": null,
+   "total_play": false,
+   "spread": -3,
+   "total": 47.5,
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "provisional": true
+  },
   "401874409": {
    "id": "401874409",
    "league": "cfb",
@@ -3594,7 +3615,7 @@
    }
   ]
  },
- "updated": "2026-12-25T05:16:34.293Z",
+ "updated": "2026-12-25T06:01:49.276Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -20181,6 +20202,27 @@
    "ouResult": "HIT",
    "final": "HOU 7, PHI 0",
    "lockedAt": "2026-12-24T23:46:22.437Z"
+  },
+  {
+   "id": "401873141",
+   "league": "nfl",
+   "week": 16,
+   "game": "GB @ CHI",
+   "kick": "2026-12-25T18:00Z",
+   "spread": -3,
+   "total": 47.5,
+   "side": "home",
+   "team": "CHI",
+   "sideP": 0.5503,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5268,
+   "best": false,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -20699,6 +20741,54 @@
    "def": "",
    "day": "2026-12-24",
    "lockedAt": "2026-12-24T23:46:22.437Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "td|401873141|4259545",
+   "lane": "td",
+   "gid": "401873141",
+   "tp": "4259545",
+   "opp": "GB",
+   "label": "D'Andre Swift anytime touchdown",
+   "game": "GB @ CHI",
+   "kick": "2026-12-25T18:00Z",
+   "price": 115,
+   "book": "BetMGM",
+   "chance": 0.535,
+   "ev": 0.1502,
+   "day": "2026-12-25",
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "provisional": true
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873141|4047365|rush_yds",
+   "lane": "under|rush_yds",
+   "gid": "401873141",
+   "pid": "4047365",
+   "stat": "rush_yds",
+   "side": "under",
+   "line": 58.5,
+   "label": "Josh Jacobs under 58.5 rush yds",
+   "game": "GB @ CHI",
+   "opp": "CHI",
+   "kick": "2026-12-25T18:00Z",
+   "price": -115,
+   "book": "BetMGM",
+   "chance": 0.5678,
+   "books": 0.5325,
+   "ev": 0.0615,
+   "last": "3 of 6",
+   "form": null,
+   "mainLine": 55.5,
+   "def": "",
+   "day": "2026-12-25",
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -22591,6 +22681,72 @@
    "result": null,
    "final": null,
    "lockedAt": "2026-12-24T23:46:22.437Z"
+  },
+  {
+   "key": "401873141|4431611",
+   "gid": "401873141",
+   "pid": "4431611",
+   "name": "Caleb Williams",
+   "team": "CHI",
+   "opp": "GB",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8412,
+   "hits": 9,
+   "n": 11,
+   "def": 5,
+   "defn": 32,
+   "pos": "QB",
+   "game": "GB @ CHI",
+   "kick": "2026-12-25T18:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "provisional": true
+  },
+  {
+   "key": "401873141|4259545",
+   "gid": "401873141",
+   "pid": "4259545",
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "opp": "GB",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.805,
+   "hits": 11,
+   "n": 13,
+   "def": 29,
+   "defn": 32,
+   "pos": "RB",
+   "game": "GB @ CHI",
+   "kick": "2026-12-25T18:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "provisional": true
+  },
+  {
+   "key": "401873141|4047365",
+   "gid": "401873141",
+   "pid": "4047365",
+   "name": "Josh Jacobs",
+   "team": "GB",
+   "opp": "CHI",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.7931,
+   "hits": 6,
+   "n": 6,
+   "def": 12,
+   "defn": 32,
+   "pos": "RB",
+   "game": "GB @ CHI",
+   "kick": "2026-12-25T18:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -23892,6 +24048,141 @@
    "kick": "2026-12-25T01:15Z",
    "lockedAt": "2026-12-24T23:46:22.437Z",
    "result": null
+  },
+  {
+   "key": "2026-12-25|safe",
+   "day": "2026-12-25",
+   "kind": "safe",
+   "p": 0.7043,
+   "legs": [
+    {
+     "gid": "401873141",
+     "pid": "4431611",
+     "name": "Caleb Williams",
+     "team": "CHI",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8412,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
+    },
+    {
+     "gid": "401873143",
+     "pid": "4429096",
+     "name": "Blake Corum",
+     "team": "LAR",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.8373,
+     "game": "LAR @ SEA",
+     "kick": "2026-12-26T01:15Z"
+    }
+   ],
+   "kick": "2026-12-25T18:00Z",
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-25|three",
+   "day": "2026-12-25",
+   "kind": "three",
+   "p": 0.4965,
+   "legs": [
+    {
+     "gid": "401873141",
+     "pid": "4047365",
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.7931,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
+    },
+    {
+     "gid": "401873141",
+     "pid": "4036378",
+     "name": "Jordan Love",
+     "team": "GB",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.7843,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
+    },
+    {
+     "gid": "401873142",
+     "pid": "4379399",
+     "name": "James Cook",
+     "team": "BUF",
+     "stat": "rush_yds",
+     "line": 10,
+     "p": 0.7835,
+     "game": "BUF @ DEN",
+     "kick": "2026-12-25T21:30Z"
+    }
+   ],
+   "kick": "2026-12-25T18:00Z",
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-25|big",
+   "day": "2026-12-25",
+   "kind": "big",
+   "p": 0.1685,
+   "legs": [
+    {
+     "gid": "401873142",
+     "pid": "3918298",
+     "name": "Josh Allen",
+     "team": "BUF",
+     "stat": "pass_yds",
+     "line": 40,
+     "p": 0.6297,
+     "game": "BUF @ DEN",
+     "kick": "2026-12-25T21:30Z"
+    },
+    {
+     "gid": "401873142",
+     "pid": "4373678",
+     "name": "Khalil Shakir",
+     "team": "BUF",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6013,
+     "game": "BUF @ DEN",
+     "kick": "2026-12-25T21:30Z"
+    },
+    {
+     "gid": "401873141",
+     "pid": "4701936",
+     "name": "Matthew Golden",
+     "team": "GB",
+     "stat": "rec_yds",
+     "line": 5,
+     "p": 0.5843,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
+    },
+    {
+     "gid": "401873141",
+     "pid": "4036378",
+     "name": "Jordan Love",
+     "team": "GB",
+     "stat": "pass_yds",
+     "line": 40,
+     "p": 0.5813,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
+    }
+   ],
+   "kick": "2026-12-25T18:00Z",
+   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "result": null,
+   "provisional": true
   }
  ],
  "altLadder": [
@@ -24711,6 +25002,120 @@
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-24T23:46:22.437Z"
+  },
+  {
+   "key": "altl:2026-12-25",
+   "day": "2026-12-25",
+   "n": 3,
+   "book": "FanDuel",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "sgp": false,
+   "sgpCut": null,
+   "american": -114,
+   "dec": 1.875,
+   "chance": 0.6322,
+   "breakEven": 0.5333,
+   "ev": 0.1853,
+   "firstKick": "2026-12-25T18:00:00.000Z",
+   "legs": [
+    {
+     "id": "401873141|pp|3149687|rec_yds|over",
+     "label": "Chris Brooks 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873141",
+     "game": "GB @ CHI",
+     "league": "nfl",
+     "kick": "2026-12-25T18:00Z",
+     "price": -225,
+     "line": 4.5,
+     "win": 0.7895,
+     "bookWin": 0.7928,
+     "mean": 12.9,
+     "hist": {
+      "hits": 4,
+      "n": 5
+     },
+     "def": "CHI is a soft defense here: it allows the 8th-most rec yds to RBs (36 a game; league average 32).",
+     "alt": true,
+     "value": 0.1404,
+     "cat": "prop",
+     "prop": {
+      "pid": "3149687",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Chris Brooks"
+     },
+     "result": null
+    },
+    {
+     "id": "401873142|pp|3915411|rec|over",
+     "label": "Ty Johnson 1+ receptions",
+     "kind": "pp",
+     "game_id": "401873142",
+     "game": "BUF @ DEN",
+     "league": "nfl",
+     "kick": "2026-12-25T21:30Z",
+     "price": -800,
+     "line": 0.5,
+     "win": 0.9139,
+     "bookWin": 0.8974,
+     "mean": 2.4,
+     "hist": {
+      "hits": 8,
+      "n": 8
+     },
+     "def": "DEN is middle of the pack here: 23rd of 32 in receptions allowed to RBs (4.6 a game; league average 4.3).",
+     "alt": true,
+     "value": 0.0281,
+     "cat": "prop",
+     "prop": {
+      "pid": "3915411",
+      "stat": "rec",
+      "side": "over",
+      "line": 0.5,
+      "name": "Ty Johnson"
+     },
+     "result": null
+    },
+    {
+     "id": "401873143|pp|2573401|rec_yds|over",
+     "label": "Tyler Higbee 10+ rec yds",
+     "kind": "pp",
+     "game_id": "401873143",
+     "game": "LAR @ SEA",
+     "league": "nfl",
+     "kick": "2026-12-26T01:15Z",
+     "price": -650,
+     "line": 9.5,
+     "win": 0.8762,
+     "bookWin": 0.8779,
+     "mean": 31.2,
+     "hist": {
+      "hits": 7,
+      "n": 8
+     },
+     "def": "SEA is middle of the pack here: 9th of 32 in rec yds allowed to TEs (46 a game; league average 53).",
+     "alt": true,
+     "value": 0.011,
+     "cat": "prop",
+     "prop": {
+      "pid": "2573401",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 9.5,
+      "name": "Tyler Higbee"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2026-12-25T06:01:49.276Z"
   }
  ]
 }
