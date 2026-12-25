@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 47.5,
-   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "lockedAt": "2026-12-25T13:46:56.363Z",
    "provisional": true
   },
   "401873142": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": 3,
    "total": 52.5,
-   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "lockedAt": "2026-12-25T13:46:56.363Z",
    "provisional": true
   },
   "401873143": {
@@ -86,7 +86,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 38.5,
-   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "lockedAt": "2026-12-25T13:46:56.363Z",
    "provisional": true
   },
   "401874409": {
@@ -2397,12 +2397,12 @@
     "ours": "CHI -3.7 · total 46.6",
     "score": "GB 21.5 – CHI 25.1",
     "market": "CHI -3.5 · total 47.5",
-    "lockedAt": "2026-12-25T13:16:34.960Z",
+    "lockedAt": "2026-12-25T13:46:56.392Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-25T18:00Z",
     "big": false,
-    "savedAt": 1798204594960
+    "savedAt": 1798206416392
    }
   ],
   "cfb": [
@@ -3693,7 +3693,7 @@
    }
   ]
  },
- "updated": "2026-12-25T13:16:34.929Z",
+ "updated": "2026-12-25T13:46:56.363Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11850,13 +11850,35 @@
    "kick": "2026-12-26T21:30Z",
    "line": 1.5,
    "mainLine": 8.5,
-   "price": 265,
+   "price": 285,
    "book": "FanDuel",
-   "win": 0.2851,
-   "mwin": 0.2687,
-   "ev": 0.0408,
-   "mev": -0.0194,
-   "src": "proj",
+   "win": 0.2821,
+   "mwin": 0.2656,
+   "ev": 0.0861,
+   "mev": 0.0227,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873145|tot|under",
+   "gid": "401873145",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 46.5",
+   "game": "CIN @ IND",
+   "kick": "2026-12-26T21:30Z",
+   "line": 46.5,
+   "mainLine": 53.5,
+   "price": 235,
+   "book": "FanDuel",
+   "win": 0.3084,
+   "mwin": 0.303,
+   "ev": 0.033,
+   "mev": 0.0149,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -13109,13 +13131,13 @@
    "opp": "GB",
    "game": "GB @ CHI",
    "kick": "2026-12-25T18:00Z",
-   "price": 105,
-   "book": "BetRivers",
+   "price": 100,
+   "book": "BetMGM",
    "books": 6,
    "ours": 0.4821,
-   "mkt": 0.4199,
+   "mkt": 0.4266,
    "win": 0.5202,
-   "ev": 0.0664,
+   "ev": 0.0404,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -20874,12 +20896,12 @@
    "label": "D'Andre Swift anytime touchdown",
    "game": "GB @ CHI",
    "kick": "2026-12-25T18:00Z",
-   "price": 105,
-   "book": "BetRivers",
+   "price": 100,
+   "book": "BetMGM",
    "chance": 0.5202,
-   "ev": 0.0664,
+   "ev": 0.0404,
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "lockedAt": "2026-12-25T13:46:56.363Z",
    "provisional": true
   },
   {
@@ -20892,22 +20914,22 @@
    "pid": "4047365",
    "stat": "rush_yds",
    "side": "under",
-   "line": 57.5,
-   "label": "Josh Jacobs under 57.5 rush yds",
+   "line": 56.5,
+   "label": "Josh Jacobs under 56.5 rush yds",
    "game": "GB @ CHI",
    "opp": "CHI",
    "kick": "2026-12-25T18:00Z",
    "price": -115,
    "book": "BetMGM",
-   "chance": 0.5579,
-   "books": 0.5228,
-   "ev": 0.0431,
+   "chance": 0.5469,
+   "books": 0.5118,
+   "ev": 0.0225,
    "last": "3 of 6",
    "form": null,
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "lockedAt": "2026-12-25T13:46:56.363Z",
    "provisional": true
   },
   {
@@ -20935,7 +20957,7 @@
    "mainLine": 10.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T13:16:34.929Z",
+   "lockedAt": "2026-12-25T13:46:56.363Z",
    "provisional": true
   }
  ],
@@ -25409,7 +25431,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-25T13:16:34.929Z"
+   "lockedAt": "2026-12-25T13:46:56.363Z"
   }
  ]
 }
