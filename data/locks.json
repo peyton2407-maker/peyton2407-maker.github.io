@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -3,
    "total": 47.5,
-   "lockedAt": "2026-12-25T06:16:23.743Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "provisional": true
   },
   "401874409": {
@@ -3615,7 +3615,7 @@
    }
   ]
  },
- "updated": "2026-12-25T06:16:23.743Z",
+ "updated": "2026-12-25T07:01:44.957Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13034,10 +13034,10 @@
    "price": 115,
    "book": "BetMGM",
    "books": 6,
-   "ours": 0.4664,
-   "mkt": 0.4192,
-   "win": 0.535,
-   "ev": 0.1502,
+   "ours": 0.4624,
+   "mkt": 0.4124,
+   "win": 0.5202,
+   "ev": 0.1184,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -20756,10 +20756,10 @@
    "kick": "2026-12-25T18:00Z",
    "price": 115,
    "book": "BetMGM",
-   "chance": 0.535,
-   "ev": 0.1502,
+   "chance": 0.5202,
+   "ev": 0.1184,
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T06:16:23.743Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "provisional": true
   },
   {
@@ -20787,7 +20787,7 @@
    "mainLine": 55.5,
    "def": "",
    "day": "2026-12-25",
-   "lockedAt": "2026-12-25T06:16:23.743Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "provisional": true
   }
  ],
@@ -22678,8 +22678,8 @@
    "pos": "QB",
    "game": "HOU @ PHI",
    "kick": "2026-12-25T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "30 passing yards",
    "lockedAt": "2026-12-24T23:46:22.437Z"
   },
   {
@@ -22691,7 +22691,7 @@
    "opp": "GB",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8412,
+   "p": 0.8327,
    "hits": 9,
    "n": 11,
    "def": 5,
@@ -22701,7 +22701,7 @@
    "kick": "2026-12-25T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "provisional": true
   },
   {
@@ -22713,7 +22713,7 @@
    "opp": "GB",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.805,
+   "p": 0.8036,
    "hits": 11,
    "n": 13,
    "def": 29,
@@ -22723,7 +22723,7 @@
    "kick": "2026-12-25T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "provisional": true
   },
   {
@@ -22735,7 +22735,7 @@
    "opp": "CHI",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.7931,
+   "p": 0.7919,
    "hits": 6,
    "n": 6,
    "def": 12,
@@ -22745,7 +22745,7 @@
    "kick": "2026-12-25T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "provisional": true
   }
  ],
@@ -23965,7 +23965,9 @@
      "line": 30,
      "p": 0.7843,
      "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
+     "kick": "2026-12-25T01:15Z",
+     "result": "HIT",
+     "final": "30 passing yards"
     },
     {
      "gid": "401873140",
@@ -23976,7 +23978,9 @@
      "line": 1,
      "p": 0.6718,
      "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
+     "kick": "2026-12-25T01:15Z",
+     "result": "HIT",
+     "final": "1 catches"
     },
     {
      "gid": "401873140",
@@ -23987,12 +23991,14 @@
      "line": 1,
      "p": 0.6276,
      "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
+     "kick": "2026-12-25T01:15Z",
+     "result": "MISS",
+     "final": "0 catches"
     }
    ],
    "kick": "2026-12-25T01:15Z",
    "lockedAt": "2026-12-24T23:46:22.437Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-24|big",
@@ -24009,7 +24015,9 @@
      "line": 40,
      "p": 0.6167,
      "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
+     "kick": "2026-12-25T01:15Z",
+     "result": "MISS",
+     "final": "30 passing yards"
     },
     {
      "gid": "401873140",
@@ -24020,7 +24028,9 @@
      "line": 5,
      "p": 0.6052,
      "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
+     "kick": "2026-12-25T01:15Z",
+     "result": "MISS",
+     "final": "3 receiving yards"
     },
     {
      "gid": "401873140",
@@ -24031,7 +24041,9 @@
      "line": 5,
      "p": 0.5798,
      "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
+     "kick": "2026-12-25T01:15Z",
+     "result": "HIT",
+     "final": "33 rushing yards"
     },
     {
      "gid": "401873140",
@@ -24042,30 +24054,21 @@
      "line": 1,
      "p": 0.5684,
      "game": "HOU @ PHI",
-     "kick": "2026-12-25T01:15Z"
+     "kick": "2026-12-25T01:15Z",
+     "result": "MISS",
+     "final": "0 catches"
     }
    ],
    "kick": "2026-12-25T01:15Z",
    "lockedAt": "2026-12-24T23:46:22.437Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-25|safe",
    "day": "2026-12-25",
    "kind": "safe",
-   "p": 0.7043,
+   "p": 0.6971,
    "legs": [
-    {
-     "gid": "401873141",
-     "pid": "4431611",
-     "name": "Caleb Williams",
-     "team": "CHI",
-     "stat": "pass_yds",
-     "line": 25,
-     "p": 0.8412,
-     "game": "GB @ CHI",
-     "kick": "2026-12-25T18:00Z"
-    },
     {
      "gid": "401873143",
      "pid": "4429096",
@@ -24073,13 +24076,24 @@
      "team": "LAR",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.8373,
+     "p": 0.8372,
      "game": "LAR @ SEA",
      "kick": "2026-12-26T01:15Z"
+    },
+    {
+     "gid": "401873141",
+     "pid": "4431611",
+     "name": "Caleb Williams",
+     "team": "CHI",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8327,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
     }
    ],
    "kick": "2026-12-25T18:00Z",
-   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "result": null,
    "provisional": true
   },
@@ -24087,7 +24101,7 @@
    "key": "2026-12-25|three",
    "day": "2026-12-25",
    "kind": "three",
-   "p": 0.4965,
+   "p": 0.4931,
    "legs": [
     {
      "gid": "401873141",
@@ -24096,18 +24110,7 @@
      "team": "GB",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.7931,
-     "game": "GB @ CHI",
-     "kick": "2026-12-25T18:00Z"
-    },
-    {
-     "gid": "401873141",
-     "pid": "4036378",
-     "name": "Jordan Love",
-     "team": "GB",
-     "stat": "pass_yds",
-     "line": 25,
-     "p": 0.7843,
+     "p": 0.7919,
      "game": "GB @ CHI",
      "kick": "2026-12-25T18:00Z"
     },
@@ -24118,13 +24121,24 @@
      "team": "BUF",
      "stat": "rush_yds",
      "line": 10,
-     "p": 0.7835,
+     "p": 0.7834,
      "game": "BUF @ DEN",
      "kick": "2026-12-25T21:30Z"
+    },
+    {
+     "gid": "401873141",
+     "pid": "4036378",
+     "name": "Jordan Love",
+     "team": "GB",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.78,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
     }
    ],
    "kick": "2026-12-25T18:00Z",
-   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "result": null,
    "provisional": true
   },
@@ -24132,7 +24146,7 @@
    "key": "2026-12-25|big",
    "day": "2026-12-25",
    "kind": "big",
-   "p": 0.1685,
+   "p": 0.1692,
    "legs": [
     {
      "gid": "401873142",
@@ -24144,6 +24158,17 @@
      "p": 0.6297,
      "game": "BUF @ DEN",
      "kick": "2026-12-25T21:30Z"
+    },
+    {
+     "gid": "401873141",
+     "pid": "4701936",
+     "name": "Matthew Golden",
+     "team": "GB",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6086,
+     "game": "GB @ CHI",
+     "kick": "2026-12-25T18:00Z"
     },
     {
      "gid": "401873142",
@@ -24158,29 +24183,18 @@
     },
     {
      "gid": "401873141",
-     "pid": "4701936",
-     "name": "Matthew Golden",
-     "team": "GB",
-     "stat": "rec_yds",
-     "line": 5,
-     "p": 0.5843,
-     "game": "GB @ CHI",
-     "kick": "2026-12-25T18:00Z"
-    },
-    {
-     "gid": "401873141",
      "pid": "4036378",
      "name": "Jordan Love",
      "team": "GB",
      "stat": "pass_yds",
      "line": 40,
-     "p": 0.5813,
+     "p": 0.5755,
      "game": "GB @ CHI",
      "kick": "2026-12-25T18:00Z"
     }
    ],
    "kick": "2026-12-25T18:00Z",
-   "lockedAt": "2026-12-25T06:01:49.276Z",
+   "lockedAt": "2026-12-25T07:01:44.957Z",
    "result": null,
    "provisional": true
   }
@@ -25115,7 +25129,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-25T06:16:23.743Z"
+   "lockedAt": "2026-12-25T07:01:44.957Z"
   }
  ]
 }
