@@ -3594,7 +3594,7 @@
    }
   ]
  },
- "updated": "2026-12-25T04:16:23.670Z",
+ "updated": "2026-12-25T04:31:18.880Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11604,9 +11604,9 @@
    "ev": 0.0723,
    "mev": 0.0125,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "HOU 17, PHI 13",
+   "units": -1
   },
   {
    "id": "401873140|tot|under",
@@ -11626,9 +11626,9 @@
    "ev": 0.0626,
    "mev": 0.0489,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "HOU 17, PHI 13",
+   "units": -1
   },
   {
    "id": "401873141|sp|home",
@@ -19415,7 +19415,10 @@
    "ours": 4.7,
    "market": 6,
    "label": "PHI +6.5",
-   "lockedAt": "2026-12-24T23:46:22.437Z"
+   "lockedAt": "2026-12-24T23:46:22.437Z",
+   "result": "HIT",
+   "units": 0.9259,
+   "final": "HOU 17, PHI 13"
   }
  ],
  "q1": [
