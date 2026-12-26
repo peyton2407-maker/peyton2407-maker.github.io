@@ -110,16 +110,16 @@
    "away": "CIN",
    "date": "2026-12-26T21:30Z",
    "pick": "IND",
-   "pick_line": "IND +8.5",
+   "pick_line": "IND +9.5",
    "total_pick": "UNDER 53.5",
    "side_play": false,
-   "our_margin": -6.97,
+   "our_margin": -7.7,
    "our_total": 52.2,
    "confidence": null,
    "total_play": false,
-   "spread": 8.5,
+   "spread": 9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-26T11:47:05.012Z",
+   "lockedAt": "2026-12-26T12:01:50.561Z",
    "provisional": true
   },
   "401874409": {
@@ -340,7 +340,7 @@
    "total_play": false,
    "spread": -3,
    "total": 43.5,
-   "lockedAt": "2026-12-26T11:47:05.012Z",
+   "lockedAt": "2026-12-26T12:01:50.561Z",
    "provisional": true
   },
   "401874418": {
@@ -361,7 +361,7 @@
    "total_play": false,
    "spread": 7,
    "total": 50.5,
-   "lockedAt": "2026-12-26T11:47:05.012Z",
+   "lockedAt": "2026-12-26T12:01:50.561Z",
    "provisional": true
   },
   "401874419": {
@@ -382,7 +382,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 46.5,
-   "lockedAt": "2026-12-26T11:47:05.012Z",
+   "lockedAt": "2026-12-26T12:01:50.561Z",
    "provisional": true
   },
   "401874420": {
@@ -403,7 +403,7 @@
    "total_play": false,
    "spread": 4,
    "total": 43.5,
-   "lockedAt": "2026-12-26T11:47:05.012Z",
+   "lockedAt": "2026-12-26T12:01:50.561Z",
    "provisional": true
   },
   "401915245": {
@@ -3571,12 +3571,12 @@
     "ours": "UNC -5.7 · total 46.5",
     "score": "ILL 20.4 – UNC 26.1",
     "market": "UNC -7.5 · total 46.5",
-    "lockedAt": "2026-12-26T11:47:05.042Z",
+    "lockedAt": "2026-12-26T12:01:50.657Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-26T20:30Z",
     "big": true,
-    "savedAt": 1798285625043
+    "savedAt": 1798286510657
    }
   ],
   "cfbHit": [
@@ -3844,7 +3844,7 @@
    }
   ]
  },
- "updated": "2026-12-26T11:47:05.012Z",
+ "updated": "2026-12-26T12:01:50.561Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5459,6 +5459,54 @@
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-20T16:31:23.002Z"
+  },
+  {
+   "key": "teaser:nfl-16|cfb-17",
+   "week": "nfl-16|cfb-17",
+   "n": 2,
+   "price": -120,
+   "chance": 0.576,
+   "ev": 0.056,
+   "firstKick": "2026-12-26T21:30:00.000Z",
+   "legs": [
+    {
+     "id": "401873145|sp|away",
+     "gid": "401873145",
+     "team": "CIN",
+     "side": "away",
+     "game": "CIN @ IND",
+     "kick": "2026-12-26T21:30Z",
+     "from": -7.5,
+     "to": -1.5,
+     "book": "FanDuel",
+     "win": 0.761,
+     "bookWin": 0.7725,
+     "total": 53.5,
+     "result": null,
+     "final": null
+    },
+    {
+     "id": "401873153|sp|home",
+     "gid": "401873153",
+     "team": "KC",
+     "side": "home",
+     "game": "SF @ KC",
+     "kick": "2026-12-27T21:25Z",
+     "from": 2.5,
+     "to": 8.5,
+     "book": null,
+     "win": 0.7569,
+     "bookWin": 0.7528,
+     "total": 46.5,
+     "result": null,
+     "final": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2026-12-26T12:01:50.561Z"
   }
  ],
  "teaserLegs": [
@@ -5981,11 +6029,11 @@
    "side": "away",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "from": -8.5,
-   "to": -2.5,
-   "book": null,
-   "win": 0.7256,
-   "bookWin": 0.7428,
+   "from": -7.5,
+   "to": -1.5,
+   "book": "FanDuel",
+   "win": 0.761,
+   "bookWin": 0.7725,
    "total": 53.5,
    "result": null,
    "final": null
@@ -6032,7 +6080,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7163,
+   "win": 0.7012,
    "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
@@ -6048,7 +6096,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.7163,
+   "win": 0.7012,
    "bookWin": 0.7163,
    "total": 41.5,
    "result": null,
@@ -6064,7 +6112,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.6963,
+   "win": 0.7014,
    "bookWin": 0.7163,
    "total": 41.5,
    "result": null,
@@ -12054,12 +12102,12 @@
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
    "line": 2.5,
-   "mainLine": 8.5,
+   "mainLine": 9.5,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2859,
+   "win": 0.2807,
    "mwin": 0.2687,
-   "ev": 0.0863,
+   "ev": 0.0667,
    "mev": 0.0209,
    "src": "mkt",
    "result": null,
@@ -12145,9 +12193,9 @@
    "mainLine": -3,
    "price": 280,
    "book": "Fanatics",
-   "win": 0.2819,
+   "win": 0.277,
    "mwin": 0.263,
-   "ev": 0.0712,
+   "ev": 0.0527,
    "mev": -0.0007,
    "src": "proj",
    "result": null,
@@ -12216,6 +12264,50 @@
    "ev": 0.0421,
    "mev": 0.0313,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873144|sp|away",
+   "gid": "401873144",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "CAR -9.5",
+   "game": "CAR @ PIT",
+   "kick": "2026-12-27T18:00Z",
+   "line": -9.5,
+   "mainLine": -3,
+   "price": 265,
+   "book": "Fanatics",
+   "win": 0.2876,
+   "mwin": 0.2728,
+   "ev": 0.0499,
+   "mev": -0.0043,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873149|sp|home",
+   "gid": "401873149",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "BAL -9.5",
+   "game": "CLE @ BAL",
+   "kick": "2026-12-27T18:00Z",
+   "line": -9.5,
+   "mainLine": -3,
+   "price": 250,
+   "book": "FanDuel",
+   "win": 0.2986,
+   "mwin": 0.2838,
+   "ev": 0.0452,
+   "mev": -0.0067,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -20653,11 +20745,11 @@
    "week": 16,
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "spread": 8.5,
+   "spread": 9.5,
    "total": 53.5,
    "side": "away",
    "team": "CIN",
-   "sideP": 0.6392,
+   "sideP": 0.6546,
    "ou": "over",
    "ouLine": 9.5,
    "ouP": 0.5106,
@@ -20665,7 +20757,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "lockedAt": "2026-12-26T12:01:50.561Z",
    "provisional": true
   }
  ],
@@ -21268,7 +21360,7 @@
    "chance": 0.5819,
    "ev": 0.0295,
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T11:47:05.012Z",
+   "lockedAt": "2026-12-26T12:01:50.561Z",
    "provisional": true
   }
  ],
@@ -25977,9 +26069,9 @@
    "sgpCut": 0.85,
    "american": -122,
    "dec": 1.8225,
-   "chance": 0.658,
+   "chance": 0.6578,
    "breakEven": 0.5487,
-   "ev": 0.1992,
+   "ev": 0.1988,
    "firstKick": "2026-12-26T21:30:00.000Z",
    "legs": [
     {
@@ -25992,16 +26084,16 @@
      "kick": "2026-12-26T21:30Z",
      "price": -670,
      "line": 4.5,
-     "win": 0.9538,
-     "bookWin": 0.957,
-     "mean": 23.5,
+     "win": 0.9535,
+     "bookWin": 0.9566,
+     "mean": 23.6,
      "hist": {
       "hits": 7,
       "n": 8
      },
      "def": "IND is middle of the pack here: 10th of 32 in rec yds allowed to TEs (46 a game; league average 53).",
      "alt": true,
-     "value": 0.0961,
+     "value": 0.0958,
      "cat": "prop",
      "prop": {
       "pid": "3116164",
@@ -26107,7 +26199,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-26T11:47:05.012Z"
+   "lockedAt": "2026-12-26T12:01:50.561Z"
   }
  ]
 }
