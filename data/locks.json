@@ -119,7 +119,12 @@
    "total_play": false,
    "spread": 9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-26T20:01:18.995Z"
+   "lockedAt": "2026-12-26T20:01:18.995Z",
+   "close_spread": 9.5,
+   "close_total": 53.5,
+   "closeAt": "2026-12-26T20:31:57.991Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873147": {
    "id": "401873147",
@@ -139,7 +144,7 @@
    "total_play": false,
    "spread": -7,
    "total": 41.5,
-   "lockedAt": "2026-12-26T20:16:25.627Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "provisional": true
   },
   "401874409": {
@@ -429,13 +434,13 @@
    "pick_line": "CMU +4.5",
    "total_pick": "UNDER 42.5",
    "side_play": true,
-   "our_margin": -3.6,
+   "our_margin": -3.93,
    "our_total": 42.9,
    "confidence": 51,
    "total_play": false,
-   "spread": 6.5,
+   "spread": 7,
    "total": 42.5,
-   "lockedAt": "2026-12-26T20:16:25.627Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "provisional": true
   },
   "401874422": {
@@ -456,7 +461,7 @@
    "total_play": false,
    "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-26T20:16:25.627Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "provisional": true
   },
   "401915245": {
@@ -2611,7 +2616,11 @@
     "locked": true,
     "kick": "2026-12-26T21:30Z",
     "big": false,
-    "savedAt": 1798315279022
+    "savedAt": 1798315279022,
+    "close_line": 56.5,
+    "closeAt": "2026-12-26T20:31:57.991Z",
+    "close_src": "board",
+    "clv": 0
    }
   ],
   "cfb": [
@@ -3931,7 +3940,7 @@
    }
   ]
  },
- "updated": "2026-12-26T20:16:25.627Z",
+ "updated": "2026-12-26T20:31:57.991Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5249,7 +5258,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-26T20:16:25.627Z",
+      "at": "2026-12-26T20:31:57.991Z",
       "line": 56.5,
       "price": -110,
       "book": "DraftKings",
@@ -12165,9 +12174,9 @@
    "ev": 0.0782,
    "mev": 0.0856,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "UVA 14, NU 20",
+   "units": -1
   },
   {
    "id": "401874417|sp|home",
@@ -12187,9 +12196,9 @@
    "ev": 0.0762,
    "mev": 0.0693,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "UVA 14, NU 20",
+   "units": -1
   },
   {
    "id": "401874418|sp|home",
@@ -13552,10 +13561,10 @@
    "price": -125,
    "book": "DraftKings",
    "books": 6,
-   "ours": 0.3319,
+   "ours": 0,
    "mkt": 0.4539,
-   "win": 0.6004,
-   "ev": 0.0807,
+   "win": 0.5912,
+   "ev": 0.0642,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -20008,7 +20017,10 @@
    "ours": -2.1,
    "market": -1.5,
    "label": "NU -2",
-   "lockedAt": "2026-12-26T15:31:36.557Z"
+   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "UVA 14, NU 20"
   },
   {
    "id": "401874418",
@@ -21575,7 +21587,7 @@
    "mainLine": 48.5,
    "def": "",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T20:16:25.627Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "provisional": true
   }
  ],
@@ -23731,7 +23743,7 @@
    "opp": "WSH",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8531,
+   "p": 0.8476,
    "hits": 14,
    "n": 15,
    "def": 30,
@@ -23741,7 +23753,7 @@
    "kick": "2026-12-27T01:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "provisional": true
   },
   {
@@ -23753,7 +23765,7 @@
    "opp": "WSH",
    "stat": "rec",
    "line": 1,
-   "p": 0.7801,
+   "p": 0.7793,
    "hits": 11,
    "n": 13,
    "def": 27,
@@ -23763,7 +23775,7 @@
    "kick": "2026-12-27T01:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "provisional": true
   },
   {
@@ -23775,7 +23787,7 @@
    "opp": "MIN",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.7743,
+   "p": 0.773,
    "hits": 9,
    "n": 10,
    "def": 19,
@@ -23785,7 +23797,7 @@
    "kick": "2026-12-27T01:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "provisional": true
   }
  ],
@@ -25334,7 +25346,7 @@
    "key": "2026-12-26|big",
    "day": "2026-12-26",
    "kind": "big",
-   "p": 0.1694,
+   "p": 0.1672,
    "legs": [
     {
      "gid": "401873147",
@@ -25343,18 +25355,7 @@
      "team": "MIN",
      "stat": "rec_yds",
      "line": 10,
-     "p": 0.6015,
-     "game": "WSH @ MIN",
-     "kick": "2026-12-27T01:00Z"
-    },
-    {
-     "gid": "401873147",
-     "pid": "14880",
-     "name": "Kirk Cousins",
-     "team": "MIN",
-     "stat": "pass_yds",
-     "line": 50,
-     "p": 0.5734,
+     "p": 0.6009,
      "game": "WSH @ MIN",
      "kick": "2026-12-27T01:00Z"
     },
@@ -25365,7 +25366,7 @@
      "team": "MIN",
      "stat": "rec",
      "line": 1,
-     "p": 0.57,
+     "p": 0.5689,
      "game": "WSH @ MIN",
      "kick": "2026-12-27T01:00Z"
     },
@@ -25376,13 +25377,24 @@
      "team": "MIN",
      "stat": "rec_yds",
      "line": 5,
-     "p": 0.5665,
+     "p": 0.5654,
+     "game": "WSH @ MIN",
+     "kick": "2026-12-27T01:00Z"
+    },
+    {
+     "gid": "401873147",
+     "pid": "14880",
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "stat": "pass_yds",
+     "line": 50,
+     "p": 0.5649,
      "game": "WSH @ MIN",
      "kick": "2026-12-27T01:00Z"
     }
    ],
    "kick": "2026-12-27T01:00Z",
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T20:31:57.991Z",
    "result": null,
    "provisional": true
   }
