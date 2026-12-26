@@ -3709,7 +3709,7 @@
    }
   ]
  },
- "updated": "2026-12-26T00:46:33.078Z",
+ "updated": "2026-12-26T01:01:53.839Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11795,9 +11795,9 @@
    "ev": 0.0438,
    "mev": -0.0097,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "BUF 24, DEN 20",
+   "units": -1
   },
   {
    "id": "401873143|sp|home",
@@ -19666,7 +19666,10 @@
    "ours": 2.6,
    "market": 3,
    "label": "DEN +3",
-   "lockedAt": "2026-12-25T20:01:35.733Z"
+   "lockedAt": "2026-12-25T20:01:35.733Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "BUF 24, DEN 20"
   },
   {
    "id": "401873143",
