@@ -319,7 +319,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 42.5,
-   "lockedAt": "2026-12-26T05:31:35.484Z",
+   "lockedAt": "2026-12-26T05:46:47.631Z",
    "provisional": true
   },
   "401915245": {
@@ -3730,7 +3730,7 @@
    }
   ]
  },
- "updated": "2026-12-26T05:31:35.484Z",
+ "updated": "2026-12-26T05:46:47.631Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11903,6 +11903,28 @@
    "mwin": 0.2662,
    "ev": 0.0687,
    "mev": 0.0687,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874419|tot|under",
+   "gid": "401874419",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 38.5",
+   "game": "ILL VS UNC",
+   "kick": "2026-12-26T20:30Z",
+   "line": 38.5,
+   "mainLine": 47.5,
+   "price": 240,
+   "book": "FanDuel",
+   "win": 0.3035,
+   "mwin": 0.3035,
+   "ev": 0.0319,
+   "mev": 0.0319,
    "src": "mkt",
    "result": null,
    "final": null,
