@@ -3664,9 +3664,9 @@
     "hitPct": 71,
     "why": "North Carolina just has to win. Our model gives them 71% and has them winning by 7.8; on our team ratings alone they're 9.1 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Surest winner · Saturday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "ILL 35 – UNC 14",
+    "resultWhy": "It missed. UNC ML -295 did not cash. Final was ILL 35 – UNC 14.",
     "units": 1,
     "price": -295,
     "book": "Caesars",
@@ -3679,7 +3679,8 @@
     "locked": true,
     "kick": "2026-12-26T20:30Z",
     "big": true,
-    "savedAt": 1798311784588
+    "savedAt": 1798311784588,
+    "by": "Lost by 21"
    }
   ],
   "cfbHit": [
@@ -3947,7 +3948,7 @@
    }
   ]
  },
- "updated": "2026-12-26T23:31:44.586Z",
+ "updated": "2026-12-26T23:46:08.921Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6240,7 +6241,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.7018,
+   "win": 0.7163,
    "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
@@ -12248,9 +12249,9 @@
    "ev": 0.072,
    "mev": 0.0469,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "ILL 35, UNC 14",
+   "units": 2.35
   },
   {
    "id": "401873145|sp|home",
@@ -12424,28 +12425,6 @@
    "ev": 0.0334,
    "mev": 0.0097,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873144|sp|away",
-   "gid": "401873144",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "CAR -8.5",
-   "game": "CAR @ PIT",
-   "kick": "2026-12-27T18:00Z",
-   "line": -8.5,
-   "mainLine": -3,
-   "price": 250,
-   "book": "FanDuel",
-   "win": 0.2952,
-   "mwin": 0.2808,
-   "ev": 0.0331,
-   "mev": -0.0173,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -20085,7 +20064,10 @@
    "ours": 5.7,
    "market": 7.5,
    "label": "ILL +8.5",
-   "lockedAt": "2026-12-26T19:01:46.119Z"
+   "lockedAt": "2026-12-26T19:01:46.119Z",
+   "result": "HIT",
+   "units": 0.8696,
+   "final": "ILL 35, UNC 14"
   },
   {
    "id": "401873145",
