@@ -144,7 +144,7 @@
    "total_play": false,
    "spread": -7,
    "total": 41.5,
-   "lockedAt": "2026-12-26T22:16:58.090Z",
+   "lockedAt": "2026-12-26T22:46:59.613Z",
    "provisional": true
   },
   "401874409": {
@@ -465,7 +465,7 @@
    "total_play": false,
    "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-26T22:16:58.090Z",
+   "lockedAt": "2026-12-26T22:46:59.613Z",
    "provisional": true
   },
   "401915245": {
@@ -3944,7 +3944,7 @@
    }
   ]
  },
- "updated": "2026-12-26T22:16:58.090Z",
+ "updated": "2026-12-26T22:46:59.613Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12223,9 +12223,9 @@
    "ev": 0.0539,
    "mev": 0.0402,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "JMU 31, PITT 17",
+   "units": -1
   },
   {
    "id": "401874419|sp|away",
@@ -19997,7 +19997,10 @@
    "ours": 8.4,
    "market": 10,
    "label": "PITT +9.5",
-   "lockedAt": "2026-12-26T17:32:32.485Z"
+   "lockedAt": "2026-12-26T17:32:32.485Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "JMU 31, PITT 17"
   },
   {
    "id": "401874419",
@@ -21564,7 +21567,7 @@
    "mainLine": 26.5,
    "def": "MIN is a tough defense here: it allows the 2nd-fewest rush yds to QBs (8.0 a game; league average 16).",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T22:16:58.090Z",
+   "lockedAt": "2026-12-26T22:46:59.613Z",
    "provisional": true
   }
  ],
