@@ -119,7 +119,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 54.5,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T15:31:36.557Z",
    "provisional": true
   },
   "401873147": {
@@ -140,7 +140,7 @@
    "total_play": false,
    "spread": -7,
    "total": 42.5,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T15:31:36.557Z",
    "provisional": true
   },
   "401874409": {
@@ -361,8 +361,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 44.5,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T15:31:36.557Z"
   },
   "401874418": {
    "id": "401874418",
@@ -382,7 +381,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 49.5,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T15:31:36.557Z",
    "provisional": true
   },
   "401874419": {
@@ -403,7 +402,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 46.5,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T15:31:36.557Z",
    "provisional": true
   },
   "401874420": {
@@ -424,7 +423,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 43.5,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T15:31:36.557Z",
    "provisional": true
   },
   "401874422": {
@@ -445,7 +444,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 41.5,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T15:31:36.557Z",
    "provisional": true
   },
   "401915245": {
@@ -3613,12 +3612,12 @@
     "ours": "UNC -5.7 · total 46.5",
     "score": "ILL 20.4 – UNC 26.1",
     "market": "UNC -7.5 · total 46.5",
-    "lockedAt": "2026-12-26T15:16:38.291Z",
+    "lockedAt": "2026-12-26T15:31:36.623Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-26T20:30Z",
     "big": true,
-    "savedAt": 1798298198291
+    "savedAt": 1798299096623
    }
   ],
   "cfbHit": [
@@ -3886,7 +3885,7 @@
    }
   ]
  },
- "updated": "2026-12-26T15:16:38.194Z",
+ "updated": "2026-12-26T15:31:36.557Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6105,10 +6104,10 @@
    "kick": "2026-12-27T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "FanDuel",
-   "win": 0.7345,
-   "bookWin": 0.7163,
-   "total": 41.5,
+   "book": null,
+   "win": 0.7607,
+   "bookWin": 0.7528,
+   "total": 40.5,
    "result": null,
    "final": null
   },
@@ -12246,28 +12245,6 @@
    "ev": 0.0582,
    "mev": 0.0577,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873151|sp|away",
-   "gid": "401873151",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "NE -6",
-   "game": "NE @ NYJ",
-   "kick": "2026-12-27T18:00Z",
-   "line": -6,
-   "mainLine": 3,
-   "price": 300,
-   "book": "ESPN BET",
-   "win": 0.2522,
-   "mwin": 0.236,
-   "ev": 0.0429,
-   "mev": -0.0231,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -19876,6 +19853,22 @@
    "result": "MISS",
    "units": -1,
    "final": "LAR 13, SEA 20"
+  },
+  {
+   "id": "401874417",
+   "league": "cfb",
+   "gid": "401874417",
+   "side": "home",
+   "team": "NU",
+   "game": "UVA VS NU",
+   "kick": "2026-12-26T17:00Z",
+   "line": -2,
+   "price": -110,
+   "book": "BetRivers",
+   "ours": -2.1,
+   "market": -1.5,
+   "label": "NU -2",
+   "lockedAt": "2026-12-26T15:31:36.557Z"
   }
  ],
  "q1": [
@@ -21341,7 +21334,7 @@
    "chance": 0.6004,
    "ev": 0.0622,
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "lockedAt": "2026-12-26T15:31:36.557Z",
    "provisional": true
   }
  ],
@@ -26264,7 +26257,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-26T15:16:38.194Z"
+   "lockedAt": "2026-12-26T15:31:36.557Z"
   }
  ]
 }
