@@ -119,7 +119,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-26T19:16:36.454Z",
+   "lockedAt": "2026-12-26T19:31:41.951Z",
    "provisional": true
   },
   "401873147": {
@@ -140,7 +140,7 @@
    "total_play": false,
    "spread": -7,
    "total": 41.5,
-   "lockedAt": "2026-12-26T19:16:36.454Z",
+   "lockedAt": "2026-12-26T19:31:41.951Z",
    "provisional": true
   },
   "401874409": {
@@ -411,7 +411,12 @@
    "total_play": false,
    "spread": -7.5,
    "total": 45.5,
-   "lockedAt": "2026-12-26T19:01:46.119Z"
+   "lockedAt": "2026-12-26T19:01:46.119Z",
+   "close_spread": -8.5,
+   "close_total": 45.5,
+   "closeAt": "2026-12-26T19:31:41.951Z",
+   "clv_side": -1,
+   "clv_total": 0
   },
   "401874420": {
    "id": "401874420",
@@ -431,7 +436,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 42.5,
-   "lockedAt": "2026-12-26T19:16:36.454Z",
+   "lockedAt": "2026-12-26T19:31:41.951Z",
    "provisional": true
   },
   "401874422": {
@@ -452,7 +457,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 41.5,
-   "lockedAt": "2026-12-26T19:16:36.454Z",
+   "lockedAt": "2026-12-26T19:31:41.951Z",
    "provisional": true
   },
   "401915245": {
@@ -2603,12 +2608,12 @@
     "ours": "CIN -7.7 · total 52.2",
     "score": "CIN 29.9 – IND 22.3",
     "market": "CIN -9.5 · total 53.5",
-    "lockedAt": "2026-12-26T19:16:36.497Z",
+    "lockedAt": "2026-12-26T19:31:41.992Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-26T21:30Z",
     "big": false,
-    "savedAt": 1798312596497
+    "savedAt": 1798313501992
    }
   ],
   "cfb": [
@@ -3928,7 +3933,7 @@
    }
   ]
  },
- "updated": "2026-12-26T19:16:36.454Z",
+ "updated": "2026-12-26T19:31:41.951Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5251,7 +5256,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-26T19:16:36.454Z"
+   "lockedAt": "2026-12-26T19:31:41.951Z"
   }
  ],
  "teasers": [
@@ -21538,7 +21543,7 @@
    "chance": 0.6004,
    "ev": 0.0807,
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T19:16:36.454Z",
+   "lockedAt": "2026-12-26T19:31:41.951Z",
    "provisional": true
   },
   {
@@ -21566,7 +21571,7 @@
    "mainLine": 56.5,
    "def": "",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T19:16:36.454Z",
+   "lockedAt": "2026-12-26T19:31:41.951Z",
    "provisional": true
   },
   {
@@ -21594,7 +21599,7 @@
    "mainLine": 48.5,
    "def": "",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T19:16:36.454Z",
+   "lockedAt": "2026-12-26T19:31:41.951Z",
    "provisional": true
   }
  ],
@@ -26517,7 +26522,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-26T19:16:36.454Z"
+   "lockedAt": "2026-12-26T19:31:41.951Z"
   }
  ]
 }
