@@ -144,7 +144,7 @@
    "total_play": false,
    "spread": -7,
    "total": 41.5,
-   "lockedAt": "2026-12-26T21:16:47.319Z",
+   "lockedAt": "2026-12-26T21:31:20.084Z",
    "provisional": true
   },
   "401874409": {
@@ -440,7 +440,12 @@
    "total_play": false,
    "spread": 7,
    "total": 42.5,
-   "lockedAt": "2026-12-26T21:01:48.103Z"
+   "lockedAt": "2026-12-26T21:01:48.103Z",
+   "close_spread": 7,
+   "close_total": 42.5,
+   "closeAt": "2026-12-26T21:31:20.084Z",
+   "clv_side": -2.5,
+   "clv_total": 0
   },
   "401874422": {
    "id": "401874422",
@@ -460,7 +465,7 @@
    "total_play": false,
    "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-26T21:16:47.319Z",
+   "lockedAt": "2026-12-26T21:31:20.084Z",
    "provisional": true
   },
   "401915245": {
@@ -3939,7 +3944,7 @@
    }
   ]
  },
- "updated": "2026-12-26T21:16:47.319Z",
+ "updated": "2026-12-26T21:31:20.084Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5655,9 +5660,10 @@
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-26T15:16:38.194Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-26T15:16:38.194Z",
+   "note": "No lock run landed in the 90 minutes before the first leg; this is the last ticket saved before kickoff."
   }
  ],
  "teaserLegs": [
@@ -21536,7 +21542,7 @@
    "mainLine": 26.5,
    "def": "MIN is a tough defense here: it allows the 2nd-fewest rush yds to QBs (8.0 a game; league average 16).",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T21:16:47.319Z",
+   "lockedAt": "2026-12-26T21:31:20.084Z",
    "provisional": true
   }
  ],
