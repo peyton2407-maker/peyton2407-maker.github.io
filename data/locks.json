@@ -3709,7 +3709,7 @@
    }
   ]
  },
- "updated": "2026-12-26T04:16:30.258Z",
+ "updated": "2026-12-26T04:31:51.409Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -11817,9 +11817,9 @@
    "ev": 0.0343,
    "mev": 0.0343,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "LAR 13, SEA 20",
+   "units": -1
   },
   {
    "id": "401874417|sp|away",
@@ -19707,7 +19707,10 @@
    "ours": 3,
    "market": 3.5,
    "label": "LAR +4",
-   "lockedAt": "2026-12-25T23:46:23.089Z"
+   "lockedAt": "2026-12-25T23:46:23.089Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "LAR 13, SEA 20"
   }
  ],
  "q1": [
