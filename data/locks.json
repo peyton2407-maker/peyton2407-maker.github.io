@@ -119,7 +119,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 54.5,
-   "lockedAt": "2026-12-26T17:01:40.910Z",
+   "lockedAt": "2026-12-26T17:16:47.163Z",
    "provisional": true
   },
   "401873147": {
@@ -140,7 +140,7 @@
    "total_play": false,
    "spread": -7,
    "total": 42.5,
-   "lockedAt": "2026-12-26T17:01:40.910Z",
+   "lockedAt": "2026-12-26T17:16:47.163Z",
    "provisional": true
   },
   "401874409": {
@@ -386,7 +386,7 @@
    "total_play": false,
    "spread": 10,
    "total": 48.5,
-   "lockedAt": "2026-12-26T17:01:40.910Z",
+   "lockedAt": "2026-12-26T17:16:47.163Z",
    "provisional": true
   },
   "401874419": {
@@ -407,7 +407,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 46.5,
-   "lockedAt": "2026-12-26T17:01:40.910Z",
+   "lockedAt": "2026-12-26T17:16:47.163Z",
    "provisional": true
   },
   "401874420": {
@@ -428,7 +428,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-26T17:01:40.910Z",
+   "lockedAt": "2026-12-26T17:16:47.163Z",
    "provisional": true
   },
   "401874422": {
@@ -449,7 +449,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 41.5,
-   "lockedAt": "2026-12-26T17:01:40.910Z",
+   "lockedAt": "2026-12-26T17:16:47.163Z",
    "provisional": true
   },
   "401915245": {
@@ -3890,7 +3890,7 @@
    }
   ]
  },
- "updated": "2026-12-26T17:01:40.910Z",
+ "updated": "2026-12-26T17:16:47.163Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6093,7 +6093,7 @@
    "kick": "2026-12-27T01:00Z",
    "from": -7.5,
    "to": -1.5,
-   "book": "BetRivers",
+   "book": "bet365",
    "win": 0.7212,
    "bookWin": 0.7212,
    "total": 42.5,
@@ -12104,13 +12104,57 @@
    "game": "JMU VS PITT",
    "kick": "2026-12-26T19:00Z",
    "line": -7,
-   "mainLine": -8.5,
-   "price": -114,
+   "mainLine": -10,
+   "price": -125,
    "book": "BetRivers",
-   "win": 0.5186,
-   "mwin": 0.5208,
-   "ev": 0.0339,
-   "mev": 0.0378,
+   "win": 0.5407,
+   "mwin": 0.5434,
+   "ev": 0.0325,
+   "mev": 0.0374,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874418|sp|home",
+   "gid": "401874418",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "PITT +1.5",
+   "game": "JMU VS PITT",
+   "kick": "2026-12-26T19:00Z",
+   "line": 1.5,
+   "mainLine": 10,
+   "price": 285,
+   "book": "FanDuel",
+   "win": 0.2724,
+   "mwin": 0.2702,
+   "ev": 0.0487,
+   "mev": 0.0402,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874419|sp|away",
+   "gid": "401874419",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "ILL +1.5",
+   "game": "ILL VS UNC",
+   "kick": "2026-12-26T20:30Z",
+   "line": 1.5,
+   "mainLine": 7.5,
+   "price": 245,
+   "book": "ESPN BET",
+   "win": 0.308,
+   "mwin": 0.3001,
+   "ev": 0.0626,
+   "mev": 0.0355,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -21355,7 +21399,7 @@
    "chance": 0.6004,
    "ev": 0.0622,
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T17:01:40.910Z",
+   "lockedAt": "2026-12-26T17:16:47.163Z",
    "provisional": true
   }
  ],
@@ -26146,11 +26190,11 @@
    "size": 1,
    "sgp": true,
    "sgpCut": 0.85,
-   "american": -124,
-   "dec": 1.8086,
-   "chance": 0.6626,
-   "breakEven": 0.5529,
-   "ev": 0.1983,
+   "american": -122,
+   "dec": 1.8174,
+   "chance": 0.6827,
+   "breakEven": 0.5502,
+   "ev": 0.2407,
    "firstKick": "2026-12-26T21:30:00.000Z",
    "legs": [
     {
@@ -26163,8 +26207,8 @@
      "kick": "2026-12-26T21:30Z",
      "price": -670,
      "line": 4.5,
-     "win": 0.9567,
-     "bookWin": 0.9599,
+     "win": 0.9577,
+     "bookWin": 0.9609,
      "mean": 23.7,
      "hist": {
       "hits": 7,
@@ -26172,7 +26216,7 @@
      },
      "def": "IND is middle of the pack here: 9th of 32 in rec yds allowed to TEs (46 a game; league average 53).",
      "alt": true,
-     "value": 0.0995,
+     "value": 0.1007,
      "cat": "prop",
      "prop": {
       "pid": "3116164",
@@ -26184,36 +26228,6 @@
      "result": null
     },
     {
-     "id": "401873145|pp|4242335|rec|over",
-     "label": "Jonathan Taylor 2+ receptions",
-     "kind": "pp",
-     "game_id": "401873145",
-     "game": "CIN @ IND",
-     "league": "nfl",
-     "kick": "2026-12-26T21:30Z",
-     "price": -750,
-     "line": 1.5,
-     "win": 0.9109,
-     "bookWin": 0.9135,
-     "mean": 3.3,
-     "hist": {
-      "hits": 8,
-      "n": 8
-     },
-     "def": "CIN is middle of the pack here: 21st of 32 in receptions allowed to RBs (4.4 a game; league average 4.3).",
-     "alt": true,
-     "value": 0.0324,
-     "cat": "prop",
-     "prop": {
-      "pid": "4242335",
-      "stat": "rec",
-      "side": "over",
-      "line": 1.5,
-      "name": "Jonathan Taylor"
-     },
-     "result": null
-    },
-    {
      "id": "401873147|pp|4430656|rec_yds|over",
      "label": "Myles Price 5+ rec yds",
      "kind": "pp",
@@ -26221,10 +26235,10 @@
      "game": "WSH @ MIN",
      "league": "nfl",
      "kick": "2026-12-27T01:00Z",
-     "price": -360,
+     "price": -340,
      "line": 4.5,
-     "win": 0.8425,
-     "bookWin": 0.8477,
+     "win": 0.8493,
+     "bookWin": 0.8547,
      "mean": 11.7,
      "hist": {
       "hits": 4,
@@ -26232,7 +26246,7 @@
      },
      "def": "WSH is middle of the pack here: 21st of 32 in rec yds allowed to WRs (153 a game; league average 148).",
      "alt": true,
-     "value": 0.0765,
+     "value": 0.0992,
      "cat": "prop",
      "prop": {
       "pid": "4430656",
@@ -26240,6 +26254,36 @@
       "side": "over",
       "line": 4.5,
       "name": "Myles Price"
+     },
+     "result": null
+    },
+    {
+     "id": "401873147|pp|4429205|rec_yds|over",
+     "label": "Jordan Addison 20+ rec yds",
+     "kind": "pp",
+     "game_id": "401873147",
+     "game": "WSH @ MIN",
+     "league": "nfl",
+     "kick": "2026-12-27T01:00Z",
+     "price": -800,
+     "line": 19.5,
+     "win": 0.9301,
+     "bookWin": 0.9324,
+     "mean": 50.7,
+     "hist": {
+      "hits": 5,
+      "n": 5
+     },
+     "def": "WSH is middle of the pack here: 21st of 32 in rec yds allowed to WRs (153 a game; league average 148).",
+     "alt": true,
+     "value": 0.0463,
+     "cat": "prop",
+     "prop": {
+      "pid": "4429205",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 19.5,
+      "name": "Jordan Addison"
      },
      "result": null
     },
@@ -26278,7 +26322,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-26T17:01:40.910Z"
+   "lockedAt": "2026-12-26T17:16:47.163Z"
   }
  ]
 }
