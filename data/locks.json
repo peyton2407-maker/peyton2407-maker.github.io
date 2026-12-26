@@ -319,7 +319,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 42.5,
-   "lockedAt": "2026-12-26T06:16:56.519Z",
+   "lockedAt": "2026-12-26T06:46:56.981Z",
    "provisional": true
   },
   "401915245": {
@@ -3730,7 +3730,7 @@
    }
   ]
  },
- "updated": "2026-12-26T06:16:56.519Z",
+ "updated": "2026-12-26T06:46:56.981Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13230,9 +13230,9 @@
    "win": 0.5251,
    "ev": 0.1132,
    "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "2 TDs",
+   "units": 1.12
   },
   {
    "key": "401873142|4702555",
@@ -13252,9 +13252,9 @@
    "win": 0.5759,
    "ev": 0.064,
    "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "No TD",
+   "units": -1
   },
   {
    "key": "401873145|4362238",
@@ -13279,28 +13279,6 @@
    "units": null
   },
   {
-   "key": "401873144|4241416",
-   "gid": "401873144",
-   "pid": "4241416",
-   "name": "Chuba Hubbard",
-   "pos": "RB",
-   "team": "CAR",
-   "opp": "PIT",
-   "game": "CAR @ PIT",
-   "kick": "2026-12-27T18:00Z",
-   "price": -165,
-   "book": "BetMGM",
-   "books": 6,
-   "ours": 0.6263,
-   "mkt": 0.5577,
-   "win": 0.6281,
-   "ev": 0.0088,
-   "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "key": "401873153|3117251",
    "gid": "401873153",
    "pid": "3117251",
@@ -13313,10 +13291,10 @@
    "price": -165,
    "book": "BetMGM",
    "books": 6,
-   "ours": 0.531,
-   "mkt": 0.4992,
-   "win": 0.6599,
-   "ev": 0.0598,
+   "ours": 0.5076,
+   "mkt": 0.5273,
+   "win": 0.6464,
+   "ev": 0.0382,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -21052,9 +21030,9 @@
    "lockedAt": "2026-12-24T23:46:22.437Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "2 TDs",
+   "units": 1.05,
    "key": "td|401873141|4259545",
    "lane": "td",
    "gid": "401873141",
@@ -21098,9 +21076,9 @@
    "lockedAt": "2026-12-25T16:31:56.024Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "MISS",
+   "final": "No TD",
+   "units": -1,
    "key": "td|401873142|4702555",
    "lane": "td",
    "gid": "401873142",
