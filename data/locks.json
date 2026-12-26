@@ -119,7 +119,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 54.5,
-   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "lockedAt": "2026-12-26T16:01:15.129Z",
    "provisional": true
   },
   "401873147": {
@@ -140,7 +140,7 @@
    "total_play": false,
    "spread": -7,
    "total": 42.5,
-   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "lockedAt": "2026-12-26T16:01:15.129Z",
    "provisional": true
   },
   "401874409": {
@@ -361,7 +361,12 @@
    "total_play": false,
    "spread": -1.5,
    "total": 44.5,
-   "lockedAt": "2026-12-26T15:31:36.557Z"
+   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "close_spread": -1.5,
+   "close_total": 44.5,
+   "closeAt": "2026-12-26T16:01:15.129Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401874418": {
    "id": "401874418",
@@ -381,7 +386,7 @@
    "total_play": false,
    "spread": 8.5,
    "total": 49.5,
-   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "lockedAt": "2026-12-26T16:01:15.129Z",
    "provisional": true
   },
   "401874419": {
@@ -402,7 +407,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 46.5,
-   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "lockedAt": "2026-12-26T16:01:15.129Z",
    "provisional": true
   },
   "401874420": {
@@ -423,7 +428,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 43.5,
-   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "lockedAt": "2026-12-26T16:01:15.129Z",
    "provisional": true
   },
   "401874422": {
@@ -444,7 +449,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 41.5,
-   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "lockedAt": "2026-12-26T16:01:15.129Z",
    "provisional": true
   },
   "401915245": {
@@ -3607,17 +3612,17 @@
     "units": 1,
     "price": -275,
     "book": "BetRivers",
-    "bookPct": 71,
+    "bookPct": 72,
     "ev": -0.037,
     "ours": "UNC -5.7 · total 46.5",
     "score": "ILL 20.4 – UNC 26.1",
     "market": "UNC -7.5 · total 46.5",
-    "lockedAt": "2026-12-26T15:31:36.623Z",
+    "lockedAt": "2026-12-26T16:01:15.197Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-26T20:30Z",
     "big": true,
-    "savedAt": 1798299096623
+    "savedAt": 1798300875197
    }
   ],
   "cfbHit": [
@@ -3885,7 +3890,7 @@
    }
   ]
  },
- "updated": "2026-12-26T15:31:36.557Z",
+ "updated": "2026-12-26T16:01:15.129Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -21334,7 +21339,7 @@
    "chance": 0.6004,
    "ev": 0.0622,
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T15:31:36.557Z",
+   "lockedAt": "2026-12-26T16:01:15.129Z",
    "provisional": true
   }
  ],
@@ -26257,7 +26262,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-26T15:31:36.557Z"
+   "lockedAt": "2026-12-26T16:01:15.129Z"
   }
  ]
 }
