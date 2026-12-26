@@ -144,7 +144,7 @@
    "total_play": false,
    "spread": -7,
    "total": 41.5,
-   "lockedAt": "2026-12-26T22:01:27.997Z",
+   "lockedAt": "2026-12-26T22:16:58.090Z",
    "provisional": true
   },
   "401874409": {
@@ -442,10 +442,10 @@
    "total": 42.5,
    "lockedAt": "2026-12-26T21:01:48.103Z",
    "close_spread": 7,
-   "close_total": 42.5,
-   "closeAt": "2026-12-26T22:01:27.997Z",
+   "close_total": 43.5,
+   "closeAt": "2026-12-26T22:16:58.090Z",
    "clv_side": -2.5,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401874422": {
    "id": "401874422",
@@ -465,7 +465,7 @@
    "total_play": false,
    "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-26T22:01:27.997Z",
+   "lockedAt": "2026-12-26T22:16:58.090Z",
    "provisional": true
   },
   "401915245": {
@@ -3944,7 +3944,7 @@
    }
   ]
  },
- "updated": "2026-12-26T22:01:27.997Z",
+ "updated": "2026-12-26T22:16:58.090Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6204,7 +6204,7 @@
    "kick": "2026-12-27T01:00Z",
    "from": -7.5,
    "to": -1.5,
-   "book": "bet365",
+   "book": "BetRivers",
    "win": 0.7212,
    "bookWin": 0.7212,
    "total": 41.5,
@@ -12288,6 +12288,28 @@
    "mwin": 0.2917,
    "ev": 0.0501,
    "mev": 0.0209,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873147|tot|under",
+   "gid": "401873147",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 34.5",
+   "game": "WSH @ MIN",
+   "kick": "2026-12-27T01:00Z",
+   "line": 34.5,
+   "mainLine": 41.5,
+   "price": 260,
+   "book": "ESPN BET",
+   "win": 0.2869,
+   "mwin": 0.2831,
+   "ev": 0.0327,
+   "mev": 0.0191,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -20862,9 +20884,9 @@
    "ouLine": 9.5,
    "ouP": 0.5106,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "HIT",
+   "final": "CIN 7, IND 6",
    "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
@@ -21542,7 +21564,7 @@
    "mainLine": 26.5,
    "def": "MIN is a tough defense here: it allows the 2nd-fewest rush yds to QBs (8.0 a game; league average 16).",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T22:01:27.997Z",
+   "lockedAt": "2026-12-26T22:16:58.090Z",
    "provisional": true
   }
  ],
