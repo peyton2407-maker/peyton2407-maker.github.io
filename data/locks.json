@@ -119,8 +119,7 @@
    "total_play": false,
    "spread": 9.5,
    "total": 53.5,
-   "lockedAt": "2026-12-26T19:46:41.889Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   "401873147": {
    "id": "401873147",
@@ -140,7 +139,7 @@
    "total_play": false,
    "spread": -7,
    "total": 41.5,
-   "lockedAt": "2026-12-26T19:46:41.889Z",
+   "lockedAt": "2026-12-26T20:01:18.995Z",
    "provisional": true
   },
   "401874409": {
@@ -413,10 +412,10 @@
    "total": 45.5,
    "lockedAt": "2026-12-26T19:01:46.119Z",
    "close_spread": -8.5,
-   "close_total": 45.5,
-   "closeAt": "2026-12-26T19:31:41.951Z",
+   "close_total": 46.5,
+   "closeAt": "2026-12-26T20:01:18.995Z",
    "clv_side": -1,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401874420": {
    "id": "401874420",
@@ -436,7 +435,7 @@
    "total_play": false,
    "spread": 6.5,
    "total": 42.5,
-   "lockedAt": "2026-12-26T19:46:41.889Z",
+   "lockedAt": "2026-12-26T20:01:18.995Z",
    "provisional": true
   },
   "401874422": {
@@ -448,16 +447,16 @@
    "away": "MINN",
    "date": "2026-12-27T00:30Z",
    "pick": "MINN",
-   "pick_line": "MINN +3.5",
+   "pick_line": "MINN +3.0",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": 3.1,
+   "our_margin": 2.77,
    "our_total": 41.5,
    "confidence": null,
    "total_play": false,
-   "spread": -3.5,
+   "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-26T19:46:41.889Z",
+   "lockedAt": "2026-12-26T20:01:18.995Z",
    "provisional": true
   },
   "401915245": {
@@ -2608,12 +2607,11 @@
     "ours": "CIN -7.7 · total 52.2",
     "score": "CIN 29.9 – IND 22.3",
     "market": "CIN -9.5 · total 53.5",
-    "lockedAt": "2026-12-26T19:46:41.921Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-26T20:01:19.022Z",
+    "locked": true,
     "kick": "2026-12-26T21:30Z",
     "big": false,
-    "savedAt": 1798314401921
+    "savedAt": 1798315279022
    }
   ],
   "cfb": [
@@ -3933,7 +3931,7 @@
    }
   ]
  },
- "updated": "2026-12-26T19:46:41.889Z",
+ "updated": "2026-12-26T20:01:18.995Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5249,14 +5247,23 @@
       "line": 56.5,
       "name": "Jonathan Taylor"
      },
-     "result": null
+     "result": null,
+     "close": {
+      "at": "2026-12-26T20:01:18.995Z",
+      "line": 56.5,
+      "price": -110,
+      "book": "DraftKings",
+      "fair": 0.5045,
+      "push": 0,
+      "src": "books"
+     }
     }
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-26T19:46:41.889Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   }
  ],
  "teasers": [
@@ -6216,7 +6223,7 @@
    "from": 2.5,
    "to": 8.5,
    "book": "bet365",
-   "win": 0.7163,
+   "win": 0.7019,
    "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
@@ -6248,8 +6255,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.668,
-   "bookWin": 0.6774,
+   "win": 0.6971,
+   "bookWin": 0.7163,
    "total": 41.5,
    "result": null,
    "final": null
@@ -12348,13 +12355,13 @@
    "game": "MINN VS UCF",
    "kick": "2026-12-27T00:30Z",
    "line": -4,
-   "mainLine": 3.5,
+   "mainLine": 3,
    "price": 280,
    "book": "BetRivers",
-   "win": 0.2714,
-   "mwin": 0.2714,
-   "ev": 0.0518,
-   "mev": 0.0518,
+   "win": 0.2744,
+   "mwin": 0.2711,
+   "ev": 0.064,
+   "mev": 0.0517,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12370,12 +12377,12 @@
    "game": "MINN VS UCF",
    "kick": "2026-12-27T00:30Z",
    "line": -13.5,
-   "mainLine": -3.5,
+   "mainLine": -3,
    "price": 295,
    "book": "DraftKings",
-   "win": 0.2659,
+   "win": 0.263,
    "mwin": 0.2659,
-   "ev": 0.0502,
+   "ev": 0.0388,
    "mev": 0.0502,
    "src": "mkt",
    "result": null,
@@ -12400,6 +12407,50 @@
    "ev": 0.0582,
    "mev": 0.0577,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873146|sp|away",
+   "gid": "401873146",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "TB -8.5",
+   "game": "TB @ ATL",
+   "kick": "2026-12-27T18:00Z",
+   "line": -8.5,
+   "mainLine": -3,
+   "price": 230,
+   "book": "FanDuel",
+   "win": 0.3208,
+   "mwin": 0.3016,
+   "ev": 0.0586,
+   "mev": -0.0046,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873144|sp|away",
+   "gid": "401873144",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "CAR -8.5",
+   "game": "CAR @ PIT",
+   "kick": "2026-12-27T18:00Z",
+   "line": -8.5,
+   "mainLine": -3,
+   "price": 250,
+   "book": "FanDuel",
+   "win": 0.2982,
+   "mwin": 0.2838,
+   "ev": 0.0437,
+   "mev": -0.0067,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -20056,6 +20107,22 @@
    "market": 7.5,
    "label": "ILL +8.5",
    "lockedAt": "2026-12-26T19:01:46.119Z"
+  },
+  {
+   "id": "401873145",
+   "league": "nfl",
+   "gid": "401873145",
+   "side": "home",
+   "team": "IND",
+   "game": "CIN @ IND",
+   "kick": "2026-12-26T21:30Z",
+   "line": 9.5,
+   "price": -105,
+   "book": "FanDuel",
+   "ours": 7.7,
+   "market": 9.5,
+   "label": "IND +9.5",
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   }
  ],
  "q1": [
@@ -20897,8 +20964,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-26T17:35:20.917Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
    "id": "401873147",
@@ -21521,8 +21587,7 @@
    "chance": 0.6004,
    "ev": 0.0807,
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T19:46:41.889Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
    "result": null,
@@ -21549,8 +21614,7 @@
    "mainLine": 56.5,
    "def": "",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T19:46:41.889Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
    "result": null,
@@ -21577,7 +21641,7 @@
    "mainLine": 48.5,
    "def": "",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T19:46:41.889Z",
+   "lockedAt": "2026-12-26T20:01:18.995Z",
    "provisional": true
   }
  ],
@@ -23680,8 +23744,7 @@
    "kick": "2026-12-26T21:30Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
    "key": "401873145|4242335",
@@ -23702,8 +23765,7 @@
    "kick": "2026-12-26T21:30Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
    "key": "401873145|4362628",
@@ -23724,8 +23786,7 @@
    "kick": "2026-12-26T21:30Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-26T15:16:38.194Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
    "key": "401873147|14880",
@@ -25288,9 +25349,8 @@
     }
    ],
    "kick": "2026-12-26T21:30Z",
-   "lockedAt": "2026-12-26T15:16:38.194Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z",
+   "result": null
   },
   {
    "key": "2026-12-26|three",
@@ -25333,9 +25393,8 @@
     }
    ],
    "kick": "2026-12-26T21:30Z",
-   "lockedAt": "2026-12-26T15:16:38.194Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-26T20:01:18.995Z",
+   "result": null
   },
   {
    "key": "2026-12-26|big",
@@ -26498,9 +26557,9 @@
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-26T19:46:41.889Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-26T20:01:18.995Z"
   }
  ]
 }
