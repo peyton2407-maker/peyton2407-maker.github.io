@@ -101,6 +101,27 @@
    "clv_side": 0,
    "clv_total": 0
   },
+  "401873145": {
+   "id": "401873145",
+   "league": "nfl",
+   "week": 16,
+   "short": "CIN @ IND",
+   "home": "IND",
+   "away": "CIN",
+   "date": "2026-12-26T21:30Z",
+   "pick": "IND",
+   "pick_line": "IND +8.5",
+   "total_pick": "UNDER 53.5",
+   "side_play": false,
+   "our_margin": -7,
+   "our_total": 52.2,
+   "confidence": null,
+   "total_play": false,
+   "spread": 8.5,
+   "total": 53.5,
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "provisional": true
+  },
   "401874409": {
    "id": "401874409",
    "league": "cfb",
@@ -340,7 +361,7 @@
    "total_play": false,
    "spread": 7,
    "total": 50.5,
-   "lockedAt": "2026-12-26T08:31:46.864Z",
+   "lockedAt": "2026-12-26T09:31:44.784Z",
    "provisional": true
   },
   "401874419": {
@@ -361,7 +382,7 @@
    "total_play": false,
    "spread": -7.5,
    "total": 47.5,
-   "lockedAt": "2026-12-26T08:31:46.864Z",
+   "lockedAt": "2026-12-26T09:31:44.784Z",
    "provisional": true
   },
   "401915245": {
@@ -3523,18 +3544,18 @@
     "resultWhy": "",
     "units": 1,
     "price": -265,
-    "book": "Caesars",
+    "book": "FanDuel",
     "bookPct": 71,
     "ev": -0.034,
     "ours": "UNC -5.7 · total 47.5",
     "score": "ILL 20.9 – UNC 26.6",
     "market": "UNC -7.5 · total 47.5",
-    "lockedAt": "2026-12-26T08:31:46.896Z",
+    "lockedAt": "2026-12-26T09:31:44.821Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-26T20:30Z",
     "big": true,
-    "savedAt": 1798273906896
+    "savedAt": 1798277504821
    }
   ],
   "cfbHit": [
@@ -3802,7 +3823,7 @@
    }
   ]
  },
- "updated": "2026-12-26T08:31:46.864Z",
+ "updated": "2026-12-26T09:31:44.784Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -20626,6 +20647,27 @@
    "ouResult": "MISS",
    "final": "LAR 7, SEA 3",
    "lockedAt": "2026-12-25T23:46:23.089Z"
+  },
+  {
+   "id": "401873145",
+   "league": "nfl",
+   "week": 16,
+   "game": "CIN @ IND",
+   "kick": "2026-12-26T21:30Z",
+   "spread": 8.5,
+   "total": 53.5,
+   "side": "away",
+   "team": "CIN",
+   "sideP": 0.6392,
+   "ou": "over",
+   "ouLine": 9.5,
+   "ouP": 0.5106,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -21209,6 +21251,26 @@
    "ev": 0.064,
    "day": "2026-12-25",
    "lockedAt": "2026-12-25T20:01:35.733Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "td|401873145|4362238",
+   "lane": "td",
+   "gid": "401873145",
+   "tp": "4362238",
+   "opp": "IND",
+   "label": "Chase Brown anytime touchdown",
+   "game": "CIN @ IND",
+   "kick": "2026-12-26T21:30Z",
+   "price": -130,
+   "book": "FanDuel",
+   "chance": 0.5819,
+   "ev": 0.0295,
+   "day": "2026-12-26",
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -23290,6 +23352,72 @@
    "result": null,
    "final": null,
    "lockedAt": "2026-12-25T23:46:23.089Z"
+  },
+  {
+   "key": "401873145|3915511",
+   "gid": "401873145",
+   "pid": "3915511",
+   "name": "Joe Burrow",
+   "team": "CIN",
+   "opp": "IND",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8972,
+   "hits": 12,
+   "n": 14,
+   "def": 11,
+   "defn": 32,
+   "pos": "QB",
+   "game": "CIN @ IND",
+   "kick": "2026-12-26T21:30Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "provisional": true
+  },
+  {
+   "key": "401873145|4242335",
+   "gid": "401873145",
+   "pid": "4242335",
+   "name": "Jonathan Taylor",
+   "team": "IND",
+   "opp": "CIN",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.863,
+   "hits": 14,
+   "n": 14,
+   "def": 13,
+   "defn": 32,
+   "pos": "RB",
+   "game": "CIN @ IND",
+   "kick": "2026-12-26T21:30Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "provisional": true
+  },
+  {
+   "key": "401873145|4362628",
+   "gid": "401873145",
+   "pid": "4362628",
+   "name": "Ja'Marr Chase",
+   "team": "CIN",
+   "opp": "IND",
+   "stat": "rec",
+   "line": 1,
+   "p": 0.8255,
+   "hits": 12,
+   "n": 14,
+   "def": 9,
+   "defn": 32,
+   "pos": "WR",
+   "game": "CIN @ IND",
+   "kick": "2026-12-26T21:30Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -24737,6 +24865,141 @@
    "kick": "2026-12-25T18:00Z",
    "lockedAt": "2026-12-25T16:31:56.024Z",
    "result": null
+  },
+  {
+   "key": "2026-12-26|safe",
+   "day": "2026-12-26",
+   "kind": "safe",
+   "p": 0.7654,
+   "legs": [
+    {
+     "gid": "401873145",
+     "pid": "3915511",
+     "name": "Joe Burrow",
+     "team": "CIN",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8972,
+     "game": "CIN @ IND",
+     "kick": "2026-12-26T21:30Z"
+    },
+    {
+     "gid": "401873147",
+     "pid": "14880",
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "stat": "pass_yds",
+     "line": 25,
+     "p": 0.8531,
+     "game": "WSH @ MIN",
+     "kick": "2026-12-27T01:00Z"
+    }
+   ],
+   "kick": "2026-12-26T21:30Z",
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-26|three",
+   "day": "2026-12-26",
+   "kind": "three",
+   "p": 0.5075,
+   "legs": [
+    {
+     "gid": "401873145",
+     "pid": "4362628",
+     "name": "Ja'Marr Chase",
+     "team": "CIN",
+     "stat": "rec_yds",
+     "line": 5,
+     "p": 0.7853,
+     "game": "CIN @ IND",
+     "kick": "2026-12-26T21:30Z"
+    },
+    {
+     "gid": "401873147",
+     "pid": "4262921",
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.78,
+     "game": "WSH @ MIN",
+     "kick": "2026-12-27T01:00Z"
+    },
+    {
+     "gid": "401873145",
+     "pid": "3915511",
+     "name": "Joe Burrow",
+     "team": "CIN",
+     "stat": "pass_yds",
+     "line": 40,
+     "p": 0.7738,
+     "game": "CIN @ IND",
+     "kick": "2026-12-26T21:30Z"
+    }
+   ],
+   "kick": "2026-12-26T21:30Z",
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2026-12-26|big",
+   "day": "2026-12-26",
+   "kind": "big",
+   "p": 0.1694,
+   "legs": [
+    {
+     "gid": "401873147",
+     "pid": "4262921",
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "stat": "rec_yds",
+     "line": 10,
+     "p": 0.6014,
+     "game": "WSH @ MIN",
+     "kick": "2026-12-27T01:00Z"
+    },
+    {
+     "gid": "401873147",
+     "pid": "14880",
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "stat": "pass_yds",
+     "line": 50,
+     "p": 0.5732,
+     "game": "WSH @ MIN",
+     "kick": "2026-12-27T01:00Z"
+    },
+    {
+     "gid": "401873147",
+     "pid": "4429205",
+     "name": "Jordan Addison",
+     "team": "MIN",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.5699,
+     "game": "WSH @ MIN",
+     "kick": "2026-12-27T01:00Z"
+    },
+    {
+     "gid": "401873147",
+     "pid": "4036133",
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "stat": "rec_yds",
+     "line": 5,
+     "p": 0.5666,
+     "game": "WSH @ MIN",
+     "kick": "2026-12-27T01:00Z"
+    }
+   ],
+   "kick": "2026-12-27T01:00Z",
+   "lockedAt": "2026-12-26T09:31:44.784Z",
+   "result": null,
+   "provisional": true
   }
  ],
  "altLadder": [
@@ -25702,6 +25965,150 @@
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-25T17:16:42.965Z"
+  },
+  {
+   "key": "altl:2026-12-26",
+   "day": "2026-12-26",
+   "n": 4,
+   "book": "FanDuel",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "sgp": true,
+   "sgpCut": 0.85,
+   "american": -122,
+   "dec": 1.8225,
+   "chance": 0.6619,
+   "breakEven": 0.5487,
+   "ev": 0.2063,
+   "firstKick": "2026-12-26T21:30:00.000Z",
+   "legs": [
+    {
+     "id": "401873145|pp|3116164|rec_yds|over",
+     "label": "Mike Gesicki 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873145",
+     "game": "CIN @ IND",
+     "league": "nfl",
+     "kick": "2026-12-26T21:30Z",
+     "price": -670,
+     "line": 4.5,
+     "win": 0.9538,
+     "bookWin": 0.957,
+     "mean": 23.5,
+     "hist": {
+      "hits": 7,
+      "n": 8
+     },
+     "def": "IND is middle of the pack here: 10th of 32 in rec yds allowed to TEs (46 a game; league average 53).",
+     "alt": true,
+     "value": 0.0961,
+     "cat": "prop",
+     "prop": {
+      "pid": "3116164",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Mike Gesicki"
+     },
+     "result": null
+    },
+    {
+     "id": "401873145|pp|4242335|rec|over",
+     "label": "Jonathan Taylor 2+ receptions",
+     "kind": "pp",
+     "game_id": "401873145",
+     "game": "CIN @ IND",
+     "league": "nfl",
+     "kick": "2026-12-26T21:30Z",
+     "price": -700,
+     "line": 1.5,
+     "win": 0.9121,
+     "bookWin": 0.9148,
+     "mean": 3.3,
+     "hist": {
+      "hits": 8,
+      "n": 8
+     },
+     "def": "CIN is middle of the pack here: 22nd of 32 in receptions allowed to RBs (4.4 a game; league average 4.3).",
+     "alt": true,
+     "value": 0.0424,
+     "cat": "prop",
+     "prop": {
+      "pid": "4242335",
+      "stat": "rec",
+      "side": "over",
+      "line": 1.5,
+      "name": "Jonathan Taylor"
+     },
+     "result": null
+    },
+    {
+     "id": "401873147|pp|4430656|rec_yds|over",
+     "label": "Myles Price 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873147",
+     "game": "WSH @ MIN",
+     "league": "nfl",
+     "kick": "2026-12-27T01:00Z",
+     "price": -360,
+     "line": 4.5,
+     "win": 0.8516,
+     "bookWin": 0.857,
+     "mean": 11.7,
+     "hist": {
+      "hits": 4,
+      "n": 5
+     },
+     "def": "WSH is middle of the pack here: 22nd of 32 in rec yds allowed to WRs (153 a game; league average 148).",
+     "alt": true,
+     "value": 0.0881,
+     "cat": "prop",
+     "prop": {
+      "pid": "4430656",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Myles Price"
+     },
+     "result": null
+    },
+    {
+     "id": "401873147|pp|3042519|rec_yds|over",
+     "label": "Aaron Jones Sr. 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873147",
+     "game": "WSH @ MIN",
+     "league": "nfl",
+     "kick": "2026-12-27T01:00Z",
+     "price": -580,
+     "line": 4.5,
+     "win": 0.8935,
+     "bookWin": 0.8984,
+     "mean": 15,
+     "hist": {
+      "hits": 8,
+      "n": 8
+     },
+     "def": "WSH is a soft defense here: it allows the 7th-most rec yds to RBs (36 a game; league average 32).",
+     "alt": true,
+     "value": 0.0475,
+     "cat": "prop",
+     "prop": {
+      "pid": "3042519",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Aaron Jones Sr."
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2026-12-26T09:31:44.784Z"
   }
  ]
 }
