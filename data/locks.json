@@ -144,7 +144,7 @@
    "total_play": false,
    "spread": -7,
    "total": 41.5,
-   "lockedAt": "2026-12-26T20:46:40.664Z",
+   "lockedAt": "2026-12-26T21:01:48.103Z",
    "provisional": true
   },
   "401874409": {
@@ -440,8 +440,7 @@
    "total_play": false,
    "spread": 7,
    "total": 42.5,
-   "lockedAt": "2026-12-26T20:46:40.664Z",
-   "provisional": true
+   "lockedAt": "2026-12-26T21:01:48.103Z"
   },
   "401874422": {
    "id": "401874422",
@@ -455,13 +454,13 @@
    "pick_line": "MINN +3.0",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": 2.77,
+   "our_margin": 2.9,
    "our_total": 41.5,
    "confidence": null,
    "total_play": false,
    "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-26T20:46:40.664Z",
+   "lockedAt": "2026-12-26T21:01:48.103Z",
    "provisional": true
   },
   "401915245": {
@@ -3940,7 +3939,7 @@
    }
   ]
  },
- "updated": "2026-12-26T20:46:40.664Z",
+ "updated": "2026-12-26T21:01:48.103Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5258,7 +5257,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-26T20:46:40.664Z",
+      "at": "2026-12-26T21:01:48.103Z",
       "line": 56.5,
       "price": -110,
       "book": "DraftKings",
@@ -6264,8 +6263,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.6971,
-   "bookWin": 0.7163,
+   "win": 0.668,
+   "bookWin": 0.6774,
    "total": 41.5,
    "result": null,
    "final": null
@@ -12372,28 +12371,6 @@
    "ev": 0.0582,
    "mev": 0.0577,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873146|sp|away",
-   "gid": "401873146",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "TB -8.5",
-   "game": "TB @ ATL",
-   "kick": "2026-12-27T18:00Z",
-   "line": -8.5,
-   "mainLine": -3,
-   "price": 230,
-   "book": "FanDuel",
-   "win": 0.3208,
-   "mwin": 0.3016,
-   "ev": 0.0586,
-   "mev": -0.0046,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -20047,6 +20024,22 @@
    "market": 9.5,
    "label": "IND +9.5",
    "lockedAt": "2026-12-26T20:01:18.995Z"
+  },
+  {
+   "id": "401874420",
+   "league": "cfb",
+   "gid": "401874420",
+   "side": "home",
+   "team": "CMU",
+   "game": "MRSH VS CMU",
+   "kick": "2026-12-26T22:30Z",
+   "line": 6.5,
+   "price": -102,
+   "book": "DraftKings",
+   "ours": 3.9,
+   "market": 7,
+   "label": "CMU +6.5",
+   "lockedAt": "2026-12-26T21:01:48.103Z"
   }
  ],
  "q1": [
@@ -21565,7 +21558,7 @@
    "mainLine": 48.5,
    "def": "",
    "day": "2026-12-26",
-   "lockedAt": "2026-12-26T20:46:40.664Z",
+   "lockedAt": "2026-12-26T21:01:48.103Z",
    "provisional": true
   }
  ],
