@@ -3953,7 +3953,7 @@
    }
   ]
  },
- "updated": "2026-12-27T00:31:36.455Z",
+ "updated": "2026-12-27T00:46:35.941Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5663,8 +5663,8 @@
      "win": 0.7398,
      "bookWin": 0.7518,
      "total": 54.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "CIN 41, IND 23"
     }
    ],
    "result": null,
@@ -6201,8 +6201,8 @@
    "win": 0.7403,
    "bookWin": 0.7518,
    "total": 53.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "CIN 41, IND 23"
   },
   {
    "id": "401873147|sp|home",
@@ -12276,9 +12276,9 @@
    "ev": 0.0768,
    "mev": 0.0305,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CIN 41, IND 23",
+   "units": -1
   },
   {
    "id": "401874420|sp|home",
@@ -20110,7 +20110,10 @@
    "ours": 7.7,
    "market": 9.5,
    "label": "IND +9.5",
-   "lockedAt": "2026-12-26T20:01:18.995Z"
+   "lockedAt": "2026-12-26T20:01:18.995Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "CIN 41, IND 23"
   },
   {
    "id": "401874420",
