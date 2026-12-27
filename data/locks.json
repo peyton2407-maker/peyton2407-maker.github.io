@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T21:31:23.679Z",
+   "lockedAt": "2026-12-27T21:46:16.824Z",
    "provisional": true
   },
   "401874409": {
@@ -4290,7 +4290,7 @@
    }
   ]
  },
- "updated": "2026-12-27T21:31:23.679Z",
+ "updated": "2026-12-27T21:46:16.824Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6660,8 +6660,8 @@
    "win": 0.7298,
    "bookWin": 0.7163,
    "total": 42.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "CLE 20, BAL 23"
   },
   {
    "id": "401873152|sp|away",
@@ -12809,9 +12809,9 @@
    "ev": 0.0354,
    "mev": 0.0126,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "CLE 20, BAL 23",
+   "units": -1
   },
   {
    "id": "401873146|sp|away",
@@ -20660,7 +20660,10 @@
    "ours": 2.5,
    "market": 3,
    "label": "CLE +3.5",
-   "lockedAt": "2026-12-27T16:31:49.862Z"
+   "lockedAt": "2026-12-27T16:31:49.862Z",
+   "result": "HIT",
+   "units": 0.8065,
+   "final": "CLE 20, BAL 23"
   },
   {
    "id": "401873152",
@@ -21691,9 +21694,9 @@
    "ouLine": 9.5,
    "ouP": 0.5044,
    "best": false,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "MISS",
+   "final": "TEN 0, LV 3",
    "lockedAt": "2026-12-27T19:46:51.423Z"
   },
   {
@@ -22564,7 +22567,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T21:31:23.679Z",
+   "lockedAt": "2026-12-27T21:46:16.824Z",
    "provisional": true
   }
  ],
