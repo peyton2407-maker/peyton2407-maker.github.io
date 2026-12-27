@@ -3954,7 +3954,7 @@
    }
   ]
  },
- "updated": "2026-12-27T01:31:39.380Z",
+ "updated": "2026-12-27T01:46:25.621Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12422,28 +12422,6 @@
    "units": null
   },
   {
-   "id": "401873146|sp|away",
-   "gid": "401873146",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "TB -8.5",
-   "game": "TB @ ATL",
-   "kick": "2026-12-27T18:00Z",
-   "line": -8.5,
-   "mainLine": -3,
-   "price": 230,
-   "book": "FanDuel",
-   "win": 0.3208,
-   "mwin": 0.3016,
-   "ev": 0.0586,
-   "mev": -0.0046,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873152|tot|under",
    "gid": "401873152",
    "league": "nfl",
@@ -12497,12 +12475,12 @@
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
    "line": 50.5,
-   "mainLine": 55.5,
+   "mainLine": 54.5,
    "price": 175,
    "book": "ESPN BET",
-   "win": 0.3803,
+   "win": 0.3791,
    "mwin": 0.3712,
-   "ev": 0.0458,
+   "ev": 0.0424,
    "mev": 0.0209,
    "src": "mkt",
    "result": null,
@@ -20963,9 +20941,9 @@
    "ouLine": 9.5,
    "ouP": 0.564,
    "best": true,
-   "sideResult": null,
-   "ouResult": null,
-   "final": null,
+   "sideResult": "HIT",
+   "ouResult": "HIT",
+   "final": "WSH 0, MIN 7",
    "lockedAt": "2026-12-26T23:31:44.586Z"
   }
  ],
