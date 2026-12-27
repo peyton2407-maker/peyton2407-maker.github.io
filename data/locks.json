@@ -345,10 +345,10 @@
    "spread": 2.5,
    "total": 47.5,
    "lockedAt": "2026-12-27T20:01:23.485Z",
-   "close_spread": 2.5,
+   "close_spread": 1.5,
    "close_total": 47.5,
-   "closeAt": "2026-12-27T20:31:24.317Z",
-   "clv_side": 0,
+   "closeAt": "2026-12-27T21:02:05.664Z",
+   "clv_side": 1,
    "clv_total": 0
   },
   "401873154": {
@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T20:47:36.426Z",
+   "lockedAt": "2026-12-27T21:02:05.664Z",
    "provisional": true
   },
   "401874409": {
@@ -4286,7 +4286,7 @@
    }
   ]
  },
- "updated": "2026-12-27T20:47:36.426Z",
+ "updated": "2026-12-27T21:02:05.664Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5662,7 +5662,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-27T20:47:36.426Z",
+      "at": "2026-12-27T21:02:05.664Z",
       "line": 13.5,
       "price": -118,
       "book": "DraftKings",
@@ -6624,8 +6624,8 @@
    "win": 0.7527,
    "bookWin": 0.7528,
    "total": 40.5,
-   "result": null,
-   "final": null
+   "result": "MISS",
+   "final": "NE 0, NYJ 34"
   },
   {
    "id": "401873148|sp|home",
@@ -6682,11 +6682,11 @@
    "side": "home",
    "game": "SF @ KC",
    "kick": "2026-12-27T21:25Z",
-   "from": 2.5,
-   "to": 8.5,
+   "from": 1.5,
+   "to": 7.5,
    "book": null,
-   "win": 0.7566,
-   "bookWin": 0.7528,
+   "win": 0.7491,
+   "bookWin": 0.7489,
    "total": 47.5,
    "result": null,
    "final": null
@@ -12849,9 +12849,9 @@
    "ev": 0.0349,
    "mev": 0.0343,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "NE 0, NYJ 34",
+   "units": 2.85
   },
   {
    "id": "401873144|tot|under",
@@ -12898,28 +12898,6 @@
    "units": null
   },
   {
-   "id": "401873153|sp|home",
-   "gid": "401873153",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "KC -5",
-   "game": "SF @ KC",
-   "kick": "2026-12-27T21:25Z",
-   "line": -5,
-   "mainLine": 2.5,
-   "price": 260,
-   "book": "BetMGM",
-   "win": 0.2835,
-   "mwin": 0.2796,
-   "ev": 0.0435,
-   "mev": 0.0293,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873153|sp|away",
    "gid": "401873153",
    "league": "nfl",
@@ -12929,12 +12907,12 @@
    "game": "SF @ KC",
    "kick": "2026-12-27T21:25Z",
    "line": -7.5,
-   "mainLine": -2.5,
+   "mainLine": -1.5,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.2688,
+   "win": 0.2727,
    "mwin": 0.2728,
-   "ev": 0.035,
+   "ev": 0.0497,
    "mev": 0.0502,
    "src": "mkt",
    "result": null,
@@ -20631,7 +20609,10 @@
    "ours": 2.1,
    "market": 2.5,
    "label": "NE +2.5",
-   "lockedAt": "2026-12-27T16:31:49.862Z"
+   "lockedAt": "2026-12-27T16:31:49.862Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "NE 0, NYJ 34"
   },
   {
    "id": "401873144",
@@ -22567,7 +22548,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T20:47:36.426Z",
+   "lockedAt": "2026-12-27T21:02:05.664Z",
    "provisional": true
   }
  ],
@@ -25227,7 +25208,7 @@
    "opp": "DAL",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.877,
+   "p": 0.8778,
    "hits": 12,
    "n": 12,
    "def": 32,
@@ -25237,7 +25218,7 @@
    "kick": "2026-12-28T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T15:46:16.474Z",
+   "lockedAt": "2026-12-27T21:02:05.664Z",
    "provisional": true
   },
   {
@@ -25249,7 +25230,7 @@
    "opp": "JAX",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8645,
+   "p": 0.8653,
    "hits": 14,
    "n": 14,
    "def": 1,
@@ -25259,7 +25240,7 @@
    "kick": "2026-12-28T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T15:46:16.474Z",
+   "lockedAt": "2026-12-27T21:02:05.664Z",
    "provisional": true
   },
   {
@@ -25271,7 +25252,7 @@
    "opp": "JAX",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.796,
+   "p": 0.8029,
    "hits": 13,
    "n": 14,
    "def": 13,
@@ -25281,7 +25262,7 @@
    "kick": "2026-12-28T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T15:46:16.474Z",
+   "lockedAt": "2026-12-27T21:02:05.664Z",
    "provisional": true
   }
  ],
