@@ -3953,7 +3953,7 @@
    }
   ]
  },
- "updated": "2026-12-27T00:16:26.623Z",
+ "updated": "2026-12-27T00:31:36.455Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6278,8 +6278,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.668,
-   "bookWin": 0.6774,
+   "win": 0.6971,
+   "bookWin": 0.7163,
    "total": 41.5,
    "result": null,
    "final": null
@@ -12430,6 +12430,28 @@
    "ev": 0.0334,
    "mev": 0.0097,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873146|sp|away",
+   "gid": "401873146",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "TB -8.5",
+   "game": "TB @ ATL",
+   "kick": "2026-12-27T18:00Z",
+   "line": -8.5,
+   "mainLine": -3,
+   "price": 230,
+   "book": "FanDuel",
+   "win": 0.3208,
+   "mwin": 0.3016,
+   "ev": 0.0586,
+   "mev": -0.0046,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
