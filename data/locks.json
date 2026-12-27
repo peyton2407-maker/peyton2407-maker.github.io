@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T21:02:05.664Z",
+   "lockedAt": "2026-12-27T21:16:50.512Z",
    "provisional": true
   },
   "401874409": {
@@ -2901,13 +2901,13 @@
     "game": "SF @ KC",
     "kind": "Player prop",
     "line": "Patrick Mahomes under 13.5 rush yds",
-    "hitPct": 59,
-    "why": "We project Patrick Mahomes for 13 rush yds against a line of 13.5. Our checked chance on the under is 59%; the books' own chance is 56%. At -118 (DraftKings) that is 9.4% better than the price. SF is a tough defense here: it allows the 1st-fewest rush yds to QBs (6.2 a game; league average 16). The under hit in 4 of his last 8 games at this line.",
+    "hitPct": 57,
+    "why": "We project Patrick Mahomes for 13 rush yds against a line of 13.5. Our checked chance on the under is 57%; the books' own chance is 54%. At -118 (DraftKings) that is 5.7% better than the price. SF is a tough defense here: it allows the 1st-fewest rush yds to QBs (6.2 a game; league average 16). The under hit in 4 of his last 8 games at this line.",
     "label": "Sunday · next game",
     "result": null,
     "final": null,
     "resultWhy": "",
-    "units": 2,
+    "units": 1.75,
     "prop": {
      "pid": "3139477",
      "name": "Patrick Mahomes",
@@ -2917,16 +2917,15 @@
     },
     "price": -118,
     "book": "DraftKings",
-    "ev": 0.094,
-    "ours": "SF -2.0 · total 48.8",
-    "score": "SF 25.4 – KC 23.4",
-    "market": "SF -2.5 · total 47.5",
-    "lockedAt": "2026-12-27T18:01:50.600Z",
-    "locked": false,
-    "provisional": true,
+    "ev": 0.057,
+    "ours": "SF -1.3 · total 48.8",
+    "score": "SF 25.0 – KC 23.8",
+    "market": "SF -1.5 · total 47.5",
+    "lockedAt": "2026-12-27T21:16:50.543Z",
+    "locked": true,
     "kick": "2026-12-27T21:25Z",
     "big": false,
-    "savedAt": 1798394510600
+    "savedAt": 1798406210543
    },
    {
     "key": "game:401873152",
@@ -4286,7 +4285,7 @@
    }
   ]
  },
- "updated": "2026-12-27T21:02:05.664Z",
+ "updated": "2026-12-27T21:16:50.512Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5662,7 +5661,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-27T21:02:05.664Z",
+      "at": "2026-12-27T21:16:50.512Z",
       "line": 13.5,
       "price": -118,
       "book": "DraftKings",
@@ -6640,8 +6639,8 @@
    "win": 0.7428,
    "bookWin": 0.7427,
    "total": 44.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "ARI 16, NO 41"
   },
   {
    "id": "401873149|sp|away",
@@ -12761,9 +12760,9 @@
    "ev": 0.0345,
    "mev": 0.0226,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "LAC 22, MIA 20",
+   "units": -1
   },
   {
    "id": "401873144|sp|away",
@@ -12783,9 +12782,9 @@
    "ev": 0.0551,
    "mev": 0.0093,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "CAR 16, PIT 6",
+   "units": 2.1
   },
   {
    "id": "401873149|tot|under",
@@ -12827,9 +12826,9 @@
    "ev": 0.0786,
    "mev": -0.0099,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "TB 26, ATL 9",
+   "units": 3
   },
   {
    "id": "401873151|sp|home",
@@ -12871,9 +12870,9 @@
    "ev": 0.0308,
    "mev": 0.0262,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "CAR 16, PIT 6",
+   "units": 2.8
   },
   {
    "id": "401873152|tot|under",
@@ -20561,7 +20560,10 @@
    "ours": -4.3,
    "market": -3,
    "label": "TB -3.5",
-   "lockedAt": "2026-12-27T16:31:49.862Z"
+   "lockedAt": "2026-12-27T16:31:49.862Z",
+   "result": "HIT",
+   "units": 1,
+   "final": "TB 26, ATL 9"
   },
   {
    "id": "401873150",
@@ -20577,7 +20579,10 @@
    "ours": 3.6,
    "market": 4.5,
    "label": "MIA +4.5",
-   "lockedAt": "2026-12-27T16:31:49.862Z"
+   "lockedAt": "2026-12-27T16:31:49.862Z",
+   "result": "HIT",
+   "units": 0.9259,
+   "final": "LAC 22, MIA 20"
   },
   {
    "id": "401873148",
@@ -20593,7 +20598,10 @@
    "ours": -7.6,
    "market": -7.5,
    "label": "NO -7",
-   "lockedAt": "2026-12-27T16:31:49.862Z"
+   "lockedAt": "2026-12-27T16:31:49.862Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "ARI 16, NO 41"
   },
   {
    "id": "401873151",
@@ -20628,7 +20636,10 @@
    "ours": -3.1,
    "market": -3,
    "label": "CAR -3",
-   "lockedAt": "2026-12-27T16:31:49.862Z"
+   "lockedAt": "2026-12-27T16:31:49.862Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "CAR 16, PIT 6"
   },
   {
    "id": "401873149",
@@ -22548,7 +22559,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T21:02:05.664Z",
+   "lockedAt": "2026-12-27T21:16:50.512Z",
    "provisional": true
   }
  ],
