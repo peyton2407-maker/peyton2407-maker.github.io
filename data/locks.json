@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T22:31:38.418Z",
+   "lockedAt": "2026-12-27T23:16:35.381Z",
    "provisional": true
   },
   "401874409": {
@@ -4290,7 +4290,7 @@
    }
   ]
  },
- "updated": "2026-12-27T22:31:38.418Z",
+ "updated": "2026-12-27T23:16:35.381Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12984,6 +12984,50 @@
    "mwin": 0.2986,
    "ev": 0.0422,
    "mev": 0.0151,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874425|sp|away",
+   "gid": "401874425",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "OKST -6.5",
+   "game": "OKST VS CLEM",
+   "kick": "2026-12-29T22:30Z",
+   "line": -6.5,
+   "mainLine": 2.5,
+   "price": 270,
+   "book": "BetRivers",
+   "win": 0.2968,
+   "mwin": 0.293,
+   "ev": 0.0983,
+   "mev": 0.084,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874425|sp|home",
+   "gid": "401874425",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "CLEM -4.5",
+   "game": "OKST VS CLEM",
+   "kick": "2026-12-29T22:30Z",
+   "line": -4.5,
+   "mainLine": -2.5,
+   "price": 155,
+   "book": "BetRivers",
+   "win": 0.4051,
+   "mwin": 0.4093,
+   "ev": 0.0331,
+   "mev": 0.0438,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -22589,7 +22633,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T22:31:38.418Z",
+   "lockedAt": "2026-12-27T23:16:35.381Z",
    "provisional": true
   }
  ],
