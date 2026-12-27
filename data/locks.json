@@ -3954,7 +3954,7 @@
    }
   ]
  },
- "updated": "2026-12-27T04:16:39.079Z",
+ "updated": "2026-12-27T05:05:45.319Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13575,13 +13575,13 @@
    "opp": "KC",
    "game": "SF @ KC",
    "kick": "2026-12-27T21:25Z",
-   "price": -165,
+   "price": -160,
    "book": "BetMGM",
    "books": 6,
    "ours": 0.5076,
-   "mkt": 0.5273,
+   "mkt": 0.5321,
    "win": 0.6464,
-   "ev": 0.0382,
+   "ev": 0.0504,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -26473,7 +26473,9 @@
       "line": 4.5,
       "name": "Myles Price"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 23,
+     "final": "Myles Price: 23 rec yds"
     },
     {
      "id": "401873147|pp|3042519|rec_yds|over",
@@ -26503,7 +26505,9 @@
       "line": 4.5,
       "name": "Aaron Jones Sr."
      },
-     "result": null
+     "result": "HIT",
+     "actual": 24,
+     "final": "Aaron Jones Sr.: 24 rec yds"
     },
     {
      "id": "401873147|pp|4429205|rec_yds|over",
@@ -26533,14 +26537,17 @@
       "line": 19.5,
       "name": "Jordan Addison"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 24,
+     "final": "Jordan Addison: 24 rec yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.817,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-26T20:01:18.995Z"
+   "lockedAt": "2026-12-26T20:01:18.995Z",
+   "paidDec": 1.8174
   }
  ]
 }
