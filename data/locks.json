@@ -319,7 +319,7 @@
    "total_play": false,
    "spread": -3,
    "total": 52.5,
-   "lockedAt": "2026-12-27T17:46:35.852Z",
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   },
   "401873153": {
@@ -340,7 +340,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 47.5,
-   "lockedAt": "2026-12-27T17:46:35.852Z",
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   },
   "401873154": {
@@ -353,15 +353,15 @@
    "date": "2026-12-28T01:20Z",
    "pick": "DAL",
    "pick_line": "DAL +3.0",
-   "total_pick": "UNDER 55.5",
+   "total_pick": "UNDER 56.5",
    "side_play": false,
    "our_margin": -2.88,
-   "our_total": 54.4,
+   "our_total": 55.1,
    "confidence": null,
    "total_play": false,
    "spread": 3,
-   "total": 55.5,
-   "lockedAt": "2026-12-27T17:46:35.852Z",
+   "total": 56.5,
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   },
   "401874409": {
@@ -2883,6 +2883,42 @@
     "kick": "2026-12-27T21:25Z",
     "big": true,
     "savedAt": 1798393595901
+   },
+   {
+    "key": "game:401873153",
+    "week": 16,
+    "day": "2026-12-27",
+    "league": "nfl",
+    "id": "401873153",
+    "game": "SF @ KC",
+    "kind": "Player prop",
+    "line": "Patrick Mahomes under 13.5 rush yds",
+    "hitPct": 59,
+    "why": "We project Patrick Mahomes for 13 rush yds against a line of 13.5. Our checked chance on the under is 59%; the books' own chance is 56%. At -118 (DraftKings) that is 9.4% better than the price. SF is a tough defense here: it allows the 1st-fewest rush yds to QBs (6.2 a game; league average 16). The under hit in 4 of his last 8 games at this line.",
+    "label": "Sunday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 2,
+    "prop": {
+     "pid": "3139477",
+     "name": "Patrick Mahomes",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 13.5
+    },
+    "price": -118,
+    "book": "DraftKings",
+    "ev": 0.094,
+    "ours": "SF -2.0 · total 48.8",
+    "score": "SF 25.4 – KC 23.4",
+    "market": "SF -2.5 · total 47.5",
+    "lockedAt": "2026-12-27T18:01:50.600Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-27T21:25Z",
+    "big": false,
+    "savedAt": 1798394510600
    }
   ],
   "cfb": [
@@ -4203,7 +4239,7 @@
    }
   ]
  },
- "updated": "2026-12-27T17:46:35.852Z",
+ "updated": "2026-12-27T18:01:50.538Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5584,7 +5620,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-27T17:46:35.852Z"
+   "lockedAt": "2026-12-27T18:01:50.538Z"
   }
  ],
  "teasers": [
@@ -12823,6 +12859,28 @@
    "ev": 0.0435,
    "mev": -0.0075,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873154|tot|under",
+   "gid": "401873154",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 53.5",
+   "game": "JAX @ DAL",
+   "kick": "2026-12-28T01:20Z",
+   "line": 53.5,
+   "mainLine": 56.5,
+   "price": 130,
+   "book": "ESPN BET",
+   "win": 0.4492,
+   "mwin": 0.4426,
+   "ev": 0.0331,
+   "mev": 0.0181,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -21582,18 +21640,18 @@
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
    "spread": 3,
-   "total": 55.5,
+   "total": 56.5,
    "side": "away",
    "team": "JAX",
    "sideP": 0.5503,
    "ou": "over",
    "ouLine": 9.5,
-   "ouP": 0.5231,
+   "ouP": 0.5293,
    "best": false,
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-27T13:31:47.223Z",
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   }
  ],
@@ -22350,7 +22408,7 @@
    "mainLine": 37.5,
    "def": "TEN is a soft defense here: it allows the 1st-most rec yds to WRs (191 a game; league average 148).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T17:46:35.852Z",
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   },
   {
@@ -22378,7 +22436,7 @@
    "mainLine": 13.5,
    "def": "SF is a tough defense here: it allows the 1st-fewest rush yds to QBs (6.2 a game; league average 16).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T17:46:35.852Z",
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   },
   {
@@ -22398,7 +22456,7 @@
    "chance": 0.6554,
    "ev": 0.065,
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T17:46:35.852Z",
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   },
   {
@@ -22418,15 +22476,15 @@
    "kick": "2026-12-28T01:20Z",
    "price": -121,
    "book": "BetRivers",
-   "chance": 0.5829,
+   "chance": 0.5827,
    "books": 0.5506,
-   "ev": 0.0646,
+   "ev": 0.0642,
    "last": "4 of 8",
    "form": null,
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T17:46:35.852Z",
+   "lockedAt": "2026-12-27T18:01:50.538Z",
    "provisional": true
   }
  ],
