@@ -2607,9 +2607,9 @@
     "hitPct": 53,
     "why": "We project Jonathan Taylor for 58 rush yds against a line of 56.5. Our checked chance on the under is 53%; the books' own chance is 50%. At -110 (DraftKings) that is 2.1% better than the price. CIN is middle of the pack here: 13th of 32 in rush yds allowed to RBs (90 a game; league average 93). The under hit in 4 of his last 8 games at this line.",
     "label": "Saturday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Jonathan Taylor: 62 rush yds",
+    "resultWhy": "It missed. Jonathan Taylor under 56.5 rush yds did not cash.",
     "units": 0.5,
     "prop": {
      "pid": "4242335",
@@ -2632,7 +2632,8 @@
     "close_line": 57.5,
     "closeAt": "2026-12-26T21:16:47.319Z",
     "close_src": "board",
-    "clv": -1
+    "clv": -1,
+    "by": "5.5 over 56.5"
    }
   ],
   "cfb": [
@@ -3953,7 +3954,7 @@
    }
   ]
  },
- "updated": "2026-12-27T00:46:35.941Z",
+ "updated": "2026-12-27T01:17:07.768Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5269,7 +5270,7 @@
       "line": 56.5,
       "name": "Jonathan Taylor"
      },
-     "result": null,
+     "result": "MISS",
      "close": {
       "at": "2026-12-26T21:16:47.319Z",
       "line": 57.5,
@@ -5278,11 +5279,13 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 62,
+     "final": "Jonathan Taylor: 62 rush yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "MISS",
+   "units": -1,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-26T20:01:18.995Z"
@@ -12418,17 +12421,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "away",
-   "label": "NE -2.5",
+   "label": "NE -6",
    "game": "NE @ NYJ",
    "kick": "2026-12-27T18:00Z",
-   "line": -2.5,
+   "line": -6,
    "mainLine": 2.5,
-   "price": 160,
+   "price": 300,
    "book": "ESPN BET",
-   "win": 0.3975,
-   "mwin": 0.3883,
-   "ev": 0.0334,
-   "mev": 0.0097,
+   "win": 0.2511,
+   "mwin": 0.2437,
+   "ev": 0.0401,
+   "mev": 0.0099,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12479,50 +12482,6 @@
    "units": null
   },
   {
-   "id": "401873152|sp|away",
-   "gid": "401873152",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "TEN -3.5",
-   "game": "TEN @ LV",
-   "kick": "2026-12-27T21:05Z",
-   "line": -3.5,
-   "mainLine": 3,
-   "price": 235,
-   "book": "Fanatics",
-   "win": 0.312,
-   "mwin": 0.2983,
-   "ev": 0.0453,
-   "mev": -0.0008,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873153|tot|over",
-   "gid": "401873153",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "over",
-   "label": "Over 54",
-   "game": "SF @ KC",
-   "kick": "2026-12-27T21:25Z",
-   "line": 54,
-   "mainLine": 47.5,
-   "price": 215,
-   "book": "Fanatics",
-   "win": 0.3227,
-   "mwin": 0.3169,
-   "ev": 0.0434,
-   "mev": 0.0249,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873154|sp|home",
    "gid": "401873154",
    "league": "nfl",
@@ -12535,10 +12494,10 @@
    "mainLine": 3.5,
    "price": 235,
    "book": "BetRivers",
-   "win": 0.335,
-   "mwin": 0.3044,
-   "ev": 0.1224,
-   "mev": 0.0198,
+   "win": 0.3353,
+   "mwin": 0.306,
+   "ev": 0.1234,
+   "mev": 0.0251,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12557,10 +12516,10 @@
    "mainLine": 55.5,
    "price": 175,
    "book": "ESPN BET",
-   "win": 0.381,
-   "mwin": 0.3722,
-   "ev": 0.0479,
-   "mev": 0.0234,
+   "win": 0.3803,
+   "mwin": 0.3712,
+   "ev": 0.0458,
+   "mev": 0.0209,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -26495,7 +26454,9 @@
       "line": 4.5,
       "name": "Mike Gesicki"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 11,
+     "final": "Mike Gesicki: 11 rec yds"
     },
     {
      "id": "401873147|pp|4430656|rec_yds|over",
