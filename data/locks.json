@@ -3954,7 +3954,7 @@
    }
   ]
  },
- "updated": "2026-12-27T01:46:25.621Z",
+ "updated": "2026-12-27T02:01:37.430Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12285,9 +12285,9 @@
    "ev": 0.0501,
    "mev": 0.0209,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "MRSH 41, CMU 24",
+   "units": -1
   },
   {
    "id": "401874422|tot|under",
@@ -12365,13 +12365,13 @@
    "game": "ARI @ NO",
    "kick": "2026-12-27T18:00Z",
    "line": 1.5,
-   "mainLine": 6.5,
+   "mainLine": 7,
    "price": 225,
    "book": "ESPN BET",
-   "win": 0.3256,
-   "mwin": 0.3254,
-   "ev": 0.0582,
-   "mev": 0.0577,
+   "win": 0.3176,
+   "mwin": 0.3256,
+   "ev": 0.0322,
+   "mev": 0.0581,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12417,6 +12417,28 @@
    "ev": 0.0401,
    "mev": 0.0099,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873148|sp|home",
+   "gid": "401873148",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "NO -15.5",
+   "game": "ARI @ NO",
+   "kick": "2026-12-27T18:00Z",
+   "line": -15.5,
+   "mainLine": -7,
+   "price": 300,
+   "book": "BetMGM",
+   "win": 0.26,
+   "mwin": 0.251,
+   "ev": 0.0402,
+   "mev": 0.0038,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -20050,7 +20072,10 @@
    "ours": 3.9,
    "market": 7,
    "label": "CMU +6.5",
-   "lockedAt": "2026-12-26T21:01:48.103Z"
+   "lockedAt": "2026-12-26T21:01:48.103Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "MRSH 41, CMU 24"
   },
   {
    "id": "401874422",
