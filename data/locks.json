@@ -119,7 +119,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 42.5,
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   "401873145": {
@@ -165,7 +165,7 @@
    "total_play": false,
    "spread": 3,
    "total": 40.5,
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   "401873147": {
@@ -211,7 +211,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   "401873149": {
@@ -232,7 +232,7 @@
    "total_play": false,
    "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   "401873150": {
@@ -253,7 +253,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   "401873151": {
@@ -274,7 +274,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 40.5,
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   "401874409": {
@@ -2790,12 +2790,12 @@
     "ours": "TB -4.0 · total 39.5",
     "score": "TB 21.7 – ATL 17.8",
     "market": "TB -3.0 · total 40.5",
-    "lockedAt": "2026-12-27T07:02:03.347Z",
+    "lockedAt": "2026-12-27T07:16:43.088Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-27T18:00Z",
     "big": true,
-    "savedAt": 1798354923347
+    "savedAt": 1798355803088
    }
   ],
   "cfb": [
@@ -4116,7 +4116,7 @@
    }
   ]
  },
- "updated": "2026-12-27T07:02:03.293Z",
+ "updated": "2026-12-27T07:16:43.007Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5522,7 +5522,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-27T07:02:03.293Z"
+   "lockedAt": "2026-12-27T07:16:43.007Z"
   }
  ],
  "teasers": [
@@ -12606,44 +12606,44 @@
    "units": 2.6
   },
   {
-   "id": "401873151|sp|away",
-   "gid": "401873151",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "away",
-   "label": "NE -6",
-   "game": "NE @ NYJ",
-   "kick": "2026-12-27T18:00Z",
-   "line": -6,
-   "mainLine": 2.5,
-   "price": 300,
-   "book": "ESPN BET",
-   "win": 0.2547,
-   "mwin": 0.2473,
-   "ev": 0.0546,
-   "mev": 0.0244,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873146|sp|away",
    "gid": "401873146",
    "league": "nfl",
    "kind": "sp",
    "side": "away",
-   "label": "TB -4",
+   "label": "TB -7.5",
    "game": "TB @ ATL",
    "kick": "2026-12-27T18:00Z",
-   "line": -4,
+   "line": -7.5,
    "mainLine": -3,
-   "price": 115,
-   "book": "BetRivers",
-   "win": 0.4778,
-   "mwin": 0.457,
-   "ev": 0.0543,
-   "mev": 0.0096,
+   "price": 195,
+   "book": "ESPN BET",
+   "win": 0.353,
+   "mwin": 0.3333,
+   "ev": 0.0412,
+   "mev": -0.0167,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873148|sp|home",
+   "gid": "401873148",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "NO -16",
+   "game": "ARI @ NO",
+   "kick": "2026-12-27T18:00Z",
+   "line": -16,
+   "mainLine": -7,
+   "price": 275,
+   "book": "BetMGM",
+   "win": 0.2718,
+   "mwin": 0.263,
+   "ev": 0.0406,
+   "mev": 0.0073,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12655,17 +12655,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "away",
-   "label": "TEN -4.5",
+   "label": "TEN -5.5",
    "game": "TEN @ LV",
    "kick": "2026-12-27T21:05Z",
-   "line": -4.5,
+   "line": -5.5,
    "mainLine": 3,
-   "price": 265,
+   "price": 290,
    "book": "Fanatics",
-   "win": 0.286,
-   "mwin": 0.2728,
-   "ev": 0.044,
-   "mev": -0.0043,
+   "win": 0.2693,
+   "mwin": 0.2566,
+   "ev": 0.0502,
+   "mev": 0.0007,
    "src": "proj",
    "result": null,
    "final": null,
@@ -12677,17 +12677,17 @@
    "league": "nfl",
    "kind": "tot",
    "side": "over",
-   "label": "Over 57",
+   "label": "Over 54",
    "game": "SF @ KC",
    "kick": "2026-12-27T21:25Z",
-   "line": 57,
+   "line": 54,
    "mainLine": 46.5,
-   "price": 290,
+   "price": 215,
    "book": "Fanatics",
-   "win": 0.2602,
-   "mwin": 0.2545,
-   "ev": 0.037,
-   "mev": 0.0147,
+   "win": 0.3238,
+   "mwin": 0.3172,
+   "ev": 0.0458,
+   "mev": 0.0249,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12716,23 +12716,45 @@
    "units": null
   },
   {
-   "id": "401873154|tot|under",
-   "gid": "401873154",
-   "league": "nfl",
+   "id": "401874423|sp|home",
+   "gid": "401874423",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "VT -8.5",
+   "game": "ARMY VS VT",
+   "kick": "2026-12-28T19:00Z",
+   "line": -8.5,
+   "mainLine": -1.5,
+   "price": 265,
+   "book": "Fanatics",
+   "win": 0.2877,
+   "mwin": 0.2877,
+   "ev": 0.05,
+   "mev": 0.05,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874423|tot|under",
+   "gid": "401874423",
+   "league": "cfb",
    "kind": "tot",
    "side": "under",
-   "label": "Under 46",
-   "game": "JAX @ DAL",
-   "kick": "2026-12-28T01:20Z",
-   "line": 46,
-   "mainLine": 54.5,
-   "price": 270,
-   "book": "Fanatics",
-   "win": 0.2721,
-   "mwin": 0.2654,
-   "ev": 0.0317,
-   "mev": 0.0067,
-   "src": "mkt",
+   "label": "Under 35.5",
+   "game": "ARMY VS VT",
+   "kick": "2026-12-28T19:00Z",
+   "line": 35.5,
+   "mainLine": 45.5,
+   "price": 293,
+   "book": "DraftKings",
+   "win": 0.2623,
+   "mwin": 0.2478,
+   "ev": 0.0307,
+   "mev": -0.0262,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -22012,7 +22034,7 @@
    "mainLine": 70.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   {
@@ -22040,7 +22062,7 @@
    "mainLine": 16.5,
    "def": "ATL is a tough defense here: it allows the 3rd-fewest rush yds to QBs (8.6 a game; league average 16).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   {
@@ -22068,7 +22090,7 @@
    "mainLine": 28.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   {
@@ -22096,7 +22118,7 @@
    "mainLine": 17.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   },
   {
@@ -22116,7 +22138,7 @@
    "chance": 0.6281,
    "ev": 0.0231,
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T07:02:03.293Z",
+   "lockedAt": "2026-12-27T07:16:43.007Z",
    "provisional": true
   }
  ],
@@ -27536,9 +27558,9 @@
    "sgpCut": null,
    "american": -118,
    "dec": 1.8499,
-   "chance": 0.7701,
+   "chance": 0.767,
    "breakEven": 0.5406,
-   "ev": 0.4246,
+   "ev": 0.4189,
    "firstKick": "2026-12-27T18:00:00.000Z",
    "legs": [
     {
@@ -27602,32 +27624,32 @@
      "result": null
     },
     {
-     "id": "401873153|pp|3040151|rec_yds|over",
-     "label": "George Kittle 30+ rec yds",
+     "id": "401873153|pp|3117251|rec_yds|over",
+     "label": "Christian McCaffrey 15+ rec yds",
      "kind": "pp",
      "game_id": "401873153",
      "game": "SF @ KC",
      "league": "nfl",
      "kick": "2026-12-27T21:25Z",
      "price": -700,
-     "line": 29.5,
-     "win": 0.9441,
-     "bookWin": 0.9501,
-     "mean": 59.3,
+     "line": 14.5,
+     "win": 0.9403,
+     "bookWin": 0.9445,
+     "mean": 40.2,
      "hist": {
       "hits": 7,
       "n": 8
      },
-     "def": "KC is a soft defense here: it allows the 5th-most rec yds to TEs (65 a game; league average 53).",
+     "def": "KC is middle of the pack here: 15th of 32 in rec yds allowed to RBs (32 a game; league average 32).",
      "alt": true,
-     "value": 0.079,
+     "value": 0.0747,
      "cat": "prop",
      "prop": {
-      "pid": "3040151",
+      "pid": "3117251",
       "stat": "rec_yds",
       "side": "over",
-      "line": 29.5,
-      "name": "George Kittle"
+      "line": 14.5,
+      "name": "Christian McCaffrey"
      },
      "result": null
     },
@@ -27666,7 +27688,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-27T07:02:03.293Z"
+   "lockedAt": "2026-12-27T07:16:43.007Z"
   }
  ]
 }
