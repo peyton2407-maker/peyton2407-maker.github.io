@@ -3954,7 +3954,7 @@
    }
   ]
  },
- "updated": "2026-12-27T03:31:38.372Z",
+ "updated": "2026-12-27T04:01:25.208Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12307,9 +12307,9 @@
    "ev": 0.0411,
    "mev": 0.0411,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "MINN 3, UCF 24",
+   "units": 3
   },
   {
    "id": "401874422|sp|home",
@@ -12329,9 +12329,9 @@
    "ev": 0.045,
    "mev": 0.045,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "MINN 3, UCF 24",
+   "units": 2.91
   },
   {
    "id": "401873147|tot|under",
@@ -20091,7 +20091,10 @@
    "ours": 2.9,
    "market": 3,
    "label": "MINN +3",
-   "lockedAt": "2026-12-26T23:01:39.533Z"
+   "lockedAt": "2026-12-26T23:01:39.533Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "MINN 3, UCF 24"
   },
   {
    "id": "401873147",
