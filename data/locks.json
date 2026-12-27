@@ -110,16 +110,16 @@
    "away": "CAR",
    "date": "2026-12-27T18:00Z",
    "pick": "CAR",
-   "pick_line": "CAR -2.5",
+   "pick_line": "CAR -3.0",
    "total_pick": "UNDER 42.5",
    "side_play": false,
-   "our_margin": -2.71,
+   "our_margin": -3.06,
    "our_total": 42.2,
    "confidence": null,
    "total_play": false,
-   "spread": 2.5,
+   "spread": 3,
    "total": 42.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873145": {
@@ -165,7 +165,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 40.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873147": {
@@ -211,7 +211,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873149": {
@@ -232,7 +232,7 @@
    "total_play": false,
    "spread": -3,
    "total": 42.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873150": {
@@ -253,7 +253,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873151": {
@@ -274,7 +274,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 40.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873152": {
@@ -295,7 +295,7 @@
    "total_play": false,
    "spread": -3,
    "total": 51.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873153": {
@@ -316,7 +316,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 47.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401873154": {
@@ -337,7 +337,7 @@
    "total_play": false,
    "spread": 3,
    "total": 55.5,
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   "401874409": {
@@ -2853,12 +2853,12 @@
     "ours": "TB -4.3 · total 39.5",
     "score": "TB 21.9 – ATL 17.6",
     "market": "TB -3.5 · total 40.5",
-    "lockedAt": "2026-12-27T13:46:25.148Z",
+    "lockedAt": "2026-12-27T14:01:21.752Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-27T18:00Z",
     "big": true,
-    "savedAt": 1798379185148
+    "savedAt": 1798380081752
    }
   ],
   "cfb": [
@@ -4179,7 +4179,7 @@
    }
   ]
  },
- "updated": "2026-12-27T13:46:25.076Z",
+ "updated": "2026-12-27T14:01:21.701Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5585,7 +5585,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-27T13:46:25.076Z"
+   "lockedAt": "2026-12-27T14:01:21.701Z"
   }
  ],
  "teasers": [
@@ -6545,9 +6545,9 @@
    "kick": "2026-12-27T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": null,
-   "win": 0.7528,
-   "bookWin": 0.7528,
+   "book": "DraftKings",
+   "win": 0.7018,
+   "bookWin": 0.7163,
    "total": 42.5,
    "result": null,
    "final": null
@@ -12684,12 +12684,12 @@
    "game": "CAR @ PIT",
    "kick": "2026-12-27T18:00Z",
    "line": -9.5,
-   "mainLine": -2.5,
+   "mainLine": -3,
    "price": 280,
    "book": "Fanatics",
-   "win": 0.2728,
+   "win": 0.287,
    "mwin": 0.2728,
-   "ev": 0.0366,
+   "ev": 0.0907,
    "mev": 0.0366,
    "src": "mkt",
    "result": null,
@@ -21364,11 +21364,11 @@
    "week": 16,
    "game": "CAR @ PIT",
    "kick": "2026-12-27T18:00Z",
-   "spread": 2.5,
+   "spread": 3,
    "total": 42.5,
    "side": "away",
    "team": "CAR",
-   "sideP": 0.542,
+   "sideP": 0.5503,
    "ou": "under",
    "ouLine": 9.5,
    "ouP": 0.5579,
@@ -21376,7 +21376,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:32:04.714Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   {
@@ -22144,7 +22144,7 @@
    "mainLine": 16.5,
    "def": "ATL is a tough defense here: it allows the 3rd-fewest rush yds to QBs (8.6 a game; league average 16).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   {
@@ -22172,7 +22172,7 @@
    "mainLine": 23.5,
    "def": "NYJ is a soft defense here: it allows the 8th-most rec yds to TEs (63 a game; league average 53).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   {
@@ -22192,7 +22192,7 @@
    "chance": 0.6281,
    "ev": 0.0413,
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   {
@@ -22220,7 +22220,7 @@
    "mainLine": 37.5,
    "def": "TEN is a soft defense here: it allows the 1st-most rec yds to WRs (191 a game; league average 148).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   {
@@ -22248,7 +22248,7 @@
    "mainLine": 12.5,
    "def": "SF is a tough defense here: it allows the 1st-fewest rush yds to QBs (6.2 a game; league average 16).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   {
@@ -22268,7 +22268,7 @@
    "chance": 0.6464,
    "ev": 0.0504,
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   },
   {
@@ -22296,7 +22296,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T13:46:25.076Z",
+   "lockedAt": "2026-12-27T14:01:21.701Z",
    "provisional": true
   }
  ],
@@ -28044,7 +28044,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-27T13:46:25.076Z"
+   "lockedAt": "2026-12-27T14:01:21.701Z"
   }
  ]
 }
