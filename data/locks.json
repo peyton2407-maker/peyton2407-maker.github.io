@@ -320,10 +320,10 @@
    "spread": -3,
    "total": 52.5,
    "lockedAt": "2026-12-27T19:46:51.423Z",
-   "close_spread": -3,
+   "close_spread": -2.5,
    "close_total": 51.5,
-   "closeAt": "2026-12-27T20:16:25.292Z",
-   "clv_side": 0,
+   "closeAt": "2026-12-27T20:21:39.093Z",
+   "clv_side": 0.5,
    "clv_total": 1
   },
   "401873153": {
@@ -364,7 +364,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T20:16:25.292Z",
+   "lockedAt": "2026-12-27T20:21:39.093Z",
    "provisional": true
   },
   "401874409": {
@@ -4281,7 +4281,7 @@
    }
   ]
  },
- "updated": "2026-12-27T20:16:25.292Z",
+ "updated": "2026-12-27T20:21:39.093Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5657,7 +5657,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-27T20:16:25.292Z",
+      "at": "2026-12-27T20:21:39.093Z",
       "line": 13.5,
       "price": -118,
       "book": "DraftKings",
@@ -6663,9 +6663,9 @@
    "kick": "2026-12-27T21:05Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "FanDuel",
-   "win": 0.7295,
-   "bookWin": 0.7163,
+   "book": null,
+   "win": 0.7524,
+   "bookWin": 0.7524,
    "total": 51.5,
    "result": null,
    "final": null
@@ -22518,7 +22518,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T20:16:25.292Z",
+   "lockedAt": "2026-12-27T20:21:39.093Z",
    "provisional": true
   }
  ],
