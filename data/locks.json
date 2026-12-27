@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T21:16:50.512Z",
+   "lockedAt": "2026-12-27T21:31:23.679Z",
    "provisional": true
   },
   "401874409": {
@@ -2886,11 +2886,12 @@
     "score": "SF 25.4 – KC 23.4",
     "market": "SF -2.5 · total 47.5",
     "lockedAt": "2026-12-27T17:46:35.901Z",
-    "locked": false,
-    "provisional": true,
+    "locked": true,
+    "provisional": false,
     "kick": "2026-12-27T21:25Z",
     "big": true,
-    "savedAt": 1798393595901
+    "savedAt": 1798393595901,
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
    },
    {
     "key": "game:401873153",
@@ -2925,7 +2926,11 @@
     "locked": true,
     "kick": "2026-12-27T21:25Z",
     "big": false,
-    "savedAt": 1798406210543
+    "savedAt": 1798406210543,
+    "close_line": 13.5,
+    "closeAt": "2026-12-27T21:31:23.679Z",
+    "close_src": "board",
+    "clv": 0
    },
    {
     "key": "game:401873152",
@@ -4285,7 +4290,7 @@
    }
   ]
  },
- "updated": "2026-12-27T21:16:50.512Z",
+ "updated": "2026-12-27T21:31:23.679Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -22559,7 +22564,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T21:16:50.512Z",
+   "lockedAt": "2026-12-27T21:31:23.679Z",
    "provisional": true
   }
  ],
