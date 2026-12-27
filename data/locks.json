@@ -319,7 +319,12 @@
    "total_play": false,
    "spread": -3,
    "total": 52.5,
-   "lockedAt": "2026-12-27T19:46:51.423Z"
+   "lockedAt": "2026-12-27T19:46:51.423Z",
+   "close_spread": -3,
+   "close_total": 51.5,
+   "closeAt": "2026-12-27T20:16:25.292Z",
+   "clv_side": 0,
+   "clv_total": 1
   },
   "401873153": {
    "id": "401873153",
@@ -359,7 +364,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T20:01:23.485Z",
+   "lockedAt": "2026-12-27T20:16:25.292Z",
    "provisional": true
   },
   "401874409": {
@@ -2951,7 +2956,11 @@
     "locked": true,
     "kick": "2026-12-27T21:05Z",
     "big": false,
-    "savedAt": 1798400811455
+    "savedAt": 1798400811455,
+    "close_line": 48.5,
+    "closeAt": "2026-12-27T20:16:25.292Z",
+    "close_src": "board",
+    "clv": 1
    }
   ],
   "cfb": [
@@ -4272,7 +4281,7 @@
    }
   ]
  },
- "updated": "2026-12-27T20:01:23.485Z",
+ "updated": "2026-12-27T20:16:25.292Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5648,11 +5657,11 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-27T20:01:23.485Z",
-      "line": 12.5,
-      "price": -108,
+      "at": "2026-12-27T20:16:25.292Z",
+      "line": 13.5,
+      "price": -118,
       "book": "DraftKings",
-      "fair": 0.52,
+      "fair": null,
       "push": 0,
       "src": "books"
      }
@@ -6654,10 +6663,10 @@
    "kick": "2026-12-27T21:05Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "bet365",
+   "book": "FanDuel",
    "win": 0.7295,
    "bookWin": 0.7163,
-   "total": 52.5,
+   "total": 51.5,
    "result": null,
    "final": null
   },
@@ -12901,28 +12910,6 @@
    "ev": 0.0421,
    "mev": -0.0075,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873154|tot|under",
-   "gid": "401873154",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 53.5",
-   "game": "JAX @ DAL",
-   "kick": "2026-12-28T01:20Z",
-   "line": 53.5,
-   "mainLine": 56.5,
-   "price": 130,
-   "book": "ESPN BET",
-   "win": 0.4492,
-   "mwin": 0.4426,
-   "ev": 0.0331,
-   "mev": 0.0181,
-   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -22516,22 +22503,22 @@
    "pid": "2577417",
    "stat": "rush_yds",
    "side": "under",
-   "line": 15.5,
-   "label": "Dak Prescott under 15.5 rush yds",
+   "line": 13.5,
+   "label": "Dak Prescott under 13.5 rush yds",
    "game": "JAX @ DAL",
    "opp": "JAX",
    "kick": "2026-12-28T01:20Z",
-   "price": -112,
-   "book": "BetRivers",
-   "chance": 0.5893,
-   "books": 0.5581,
-   "ev": 0.1155,
+   "price": -109,
+   "book": "DraftKings",
+   "chance": 0.5411,
+   "books": 0.5101,
+   "ev": 0.0376,
    "last": "4 of 8",
    "form": null,
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T20:01:23.485Z",
+   "lockedAt": "2026-12-27T20:16:25.292Z",
    "provisional": true
   }
  ],
