@@ -344,7 +344,12 @@
    "total_play": false,
    "spread": 2.5,
    "total": 47.5,
-   "lockedAt": "2026-12-27T20:01:23.485Z"
+   "lockedAt": "2026-12-27T20:01:23.485Z",
+   "close_spread": 2.5,
+   "close_total": 47.5,
+   "closeAt": "2026-12-27T20:31:24.317Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401873154": {
    "id": "401873154",
@@ -364,7 +369,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T20:21:39.093Z",
+   "lockedAt": "2026-12-27T20:31:24.317Z",
    "provisional": true
   },
   "401874409": {
@@ -4281,7 +4286,7 @@
    }
   ]
  },
- "updated": "2026-12-27T20:21:39.093Z",
+ "updated": "2026-12-27T20:31:24.317Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5657,7 +5662,7 @@
      },
      "result": null,
      "close": {
-      "at": "2026-12-27T20:21:39.093Z",
+      "at": "2026-12-27T20:31:24.317Z",
       "line": 13.5,
       "price": -118,
       "book": "DraftKings",
@@ -22518,7 +22523,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T20:21:39.093Z",
+   "lockedAt": "2026-12-27T20:31:24.317Z",
    "provisional": true
   }
  ],
