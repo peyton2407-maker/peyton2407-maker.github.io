@@ -369,7 +369,7 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T22:01:24.651Z",
+   "lockedAt": "2026-12-27T22:16:51.803Z",
    "provisional": true
   },
   "401874409": {
@@ -4290,7 +4290,7 @@
    }
   ]
  },
- "updated": "2026-12-27T22:01:24.651Z",
+ "updated": "2026-12-27T22:16:51.803Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12962,6 +12962,28 @@
    "mwin": 0.2803,
    "ev": 0.1222,
    "mev": 0.0653,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401915453|sp|away",
+   "gid": "401915453",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "DUKE +2.5",
+   "game": "DUKE VS ARIZ",
+   "kick": "2026-12-28T22:00Z",
+   "line": 2.5,
+   "mainLine": 9.5,
+   "price": 240,
+   "book": "FanDuel",
+   "win": 0.3065,
+   "mwin": 0.2986,
+   "ev": 0.0422,
+   "mev": 0.0151,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -22567,7 +22589,7 @@
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T22:01:24.651Z",
+   "lockedAt": "2026-12-27T22:16:51.803Z",
    "provisional": true
   }
  ],
@@ -28194,7 +28216,9 @@
       "line": 9.5,
       "name": "Ja'Kobi Lane"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 78,
+     "final": "Ja'Kobi Lane: 78 rec yds"
     },
     {
      "id": "401873148|pp|4699354|rec_yds|over",
@@ -28224,7 +28248,9 @@
       "line": 19.5,
       "name": "Harrison Wallace III"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 42,
+     "final": "Harrison Wallace III: 42 rec yds"
     },
     {
      "id": "401873150|pp|4429025|rec_yds|over",
@@ -28254,7 +28280,9 @@
       "line": 14.5,
       "name": "Quentin Johnston"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 34,
+     "final": "Quentin Johnston: 34 rec yds"
     },
     {
      "id": "401873154|pp|3916433|rec_yds|over",
