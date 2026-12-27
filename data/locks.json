@@ -109,17 +109,17 @@
    "home": "PIT",
    "away": "CAR",
    "date": "2026-12-27T18:00Z",
-   "pick": "NO PLAY",
-   "pick_line": null,
+   "pick": "CAR",
+   "pick_line": "CAR -2.5",
    "total_pick": "UNDER 42.5",
    "side_play": false,
-   "our_margin": -3.04,
+   "our_margin": -2.69,
    "our_total": 42.3,
    "confidence": null,
    "total_play": false,
-   "spread": 3,
+   "spread": 2.5,
    "total": 42.5,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   "401873145": {
@@ -165,7 +165,7 @@
    "total_play": false,
    "spread": 3,
    "total": 40.5,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   "401873147": {
@@ -211,7 +211,7 @@
    "total_play": false,
    "spread": -7,
    "total": 44.5,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   "401873149": {
@@ -232,7 +232,7 @@
    "total_play": false,
    "spread": -3,
    "total": 41.5,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   "401873150": {
@@ -253,7 +253,7 @@
    "total_play": false,
    "spread": 4.5,
    "total": 42.5,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   "401873151": {
@@ -274,7 +274,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 40.5,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   "401874409": {
@@ -2790,12 +2790,12 @@
     "ours": "TB -4.0 · total 39.5",
     "score": "TB 21.7 – ATL 17.8",
     "market": "TB -3.0 · total 40.5",
-    "lockedAt": "2026-12-27T06:01:42.589Z",
+    "lockedAt": "2026-12-27T06:32:04.773Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-27T18:00Z",
     "big": true,
-    "savedAt": 1798351302589
+    "savedAt": 1798353124773
    }
   ],
   "cfb": [
@@ -4116,7 +4116,7 @@
    }
   ]
  },
- "updated": "2026-12-27T06:01:42.537Z",
+ "updated": "2026-12-27T06:32:04.714Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5481,7 +5481,7 @@
      "bookWin": 0.5287,
      "value": 0.0795,
      "cat": "prop",
-     "why": "We project 61 rush yds against 70.5; our checked chance on the under is 57%, the books' 53%. NYJ is middle of the pack here: 23rd of 32 in rush yds allowed to RBs (105 a game; league average 93).",
+     "why": "We project 61 rush yds against 70.5; our checked chance on the under is 57%, the books' 53%. NYJ is middle of the pack here: 23rd of 32 in rush yds allowed to RBs (105 a game; league average 94).",
      "alt": null,
      "prop": {
       "pid": "4569173",
@@ -5522,7 +5522,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-27T06:01:42.537Z"
+   "lockedAt": "2026-12-27T06:32:04.714Z"
   }
  ],
  "teasers": [
@@ -6482,9 +6482,9 @@
    "kick": "2026-12-27T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "BetRivers",
-   "win": 0.7163,
-   "bookWin": 0.7163,
+   "book": null,
+   "win": 0.7528,
+   "bookWin": 0.7528,
    "total": 42.5,
    "result": null,
    "final": null
@@ -21295,11 +21295,11 @@
    "week": 16,
    "game": "CAR @ PIT",
    "kick": "2026-12-27T18:00Z",
-   "spread": 3,
+   "spread": 2.5,
    "total": 42.5,
    "side": "away",
    "team": "CAR",
-   "sideP": 0.5503,
+   "sideP": 0.542,
    "ou": "under",
    "ouLine": 9.5,
    "ouP": 0.5579,
@@ -21307,7 +21307,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -22004,15 +22004,15 @@
    "kick": "2026-12-27T18:00Z",
    "price": -111,
    "book": "DraftKings",
-   "chance": 0.5669,
-   "books": 0.53,
-   "ev": 0.0776,
+   "chance": 0.5668,
+   "books": 0.5301,
+   "ev": 0.0775,
    "last": "4 of 8",
    "form": null,
    "mainLine": 70.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -22034,13 +22034,13 @@
    "book": "DraftKings",
    "chance": 0.5713,
    "books": 0.5405,
-   "ev": 0.0769,
+   "ev": 0.0768,
    "last": "4 of 8",
    "form": null,
    "mainLine": 16.5,
    "def": "ATL is a tough defense here: it allows the 3rd-fewest rush yds to QBs (8.6 a game; league average 16).",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -22068,7 +22068,7 @@
    "mainLine": 28.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -22088,15 +22088,15 @@
    "kick": "2026-12-27T18:00Z",
    "price": -125,
    "book": "Fanatics",
-   "chance": 0.5786,
-   "books": 0.5453,
-   "ev": 0.0415,
+   "chance": 0.5785,
+   "books": 0.5454,
+   "ev": 0.0414,
    "last": "4 of 8",
-   "form": 0.608,
+   "form": 0.6085,
    "mainLine": 17.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -22116,7 +22116,7 @@
    "chance": 0.6281,
    "ev": 0.0231,
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   }
  ],
@@ -24217,8 +24217,8 @@
    "pos": "QB",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "47 passing yards",
    "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
@@ -24238,8 +24238,8 @@
    "pos": "RB",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "21 rushing yards",
    "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
@@ -24259,8 +24259,8 @@
    "pos": "WR",
    "game": "CIN @ IND",
    "kick": "2026-12-26T21:30Z",
-   "result": null,
-   "final": null,
+   "result": "MISS",
+   "final": "0 catches",
    "lockedAt": "2026-12-26T20:01:18.995Z"
   },
   {
@@ -24280,8 +24280,8 @@
    "pos": "QB",
    "game": "WSH @ MIN",
    "kick": "2026-12-27T01:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "40 passing yards",
    "lockedAt": "2026-12-26T23:31:44.586Z"
   },
   {
@@ -24301,8 +24301,8 @@
    "pos": "WR",
    "game": "WSH @ MIN",
    "kick": "2026-12-27T01:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "1 catches",
    "lockedAt": "2026-12-26T23:31:44.586Z"
   },
   {
@@ -24322,8 +24322,8 @@
    "pos": "RB",
    "game": "WSH @ MIN",
    "kick": "2026-12-27T01:00Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "8 rushing yards",
    "lockedAt": "2026-12-26T23:31:44.586Z"
   },
   {
@@ -24335,7 +24335,7 @@
    "opp": "ATL",
    "stat": "pass_yds",
    "line": 25,
-   "p": 0.8103,
+   "p": 0.8006,
    "hits": 8,
    "n": 11,
    "def": 22,
@@ -24345,7 +24345,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24357,17 +24357,17 @@
    "opp": "MIA",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8343,
+   "p": 0.8339,
    "hits": 13,
    "n": 14,
-   "def": 26,
+   "def": 25,
    "defn": 32,
    "pos": "RB",
    "game": "LAC @ MIA",
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24382,14 +24382,14 @@
    "p": 0.8124,
    "hits": 11,
    "n": 13,
-   "def": 10,
+   "def": 11,
    "defn": 32,
    "pos": "QB",
    "game": "LAC @ MIA",
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24401,7 +24401,7 @@
    "opp": "NO",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8401,
+   "p": 0.8386,
    "hits": 8,
    "n": 14,
    "def": 30,
@@ -24411,7 +24411,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24423,7 +24423,7 @@
    "opp": "NO",
    "stat": "rec",
    "line": 1,
-   "p": 0.7726,
+   "p": 0.771,
    "hits": 11,
    "n": 14,
    "def": 19,
@@ -24433,7 +24433,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24445,17 +24445,17 @@
    "opp": "ARI",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.769,
+   "p": 0.7673,
    "hits": 5,
    "n": 9,
-   "def": 27,
+   "def": 26,
    "defn": 32,
    "pos": "RB",
    "game": "ARI @ NO",
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24467,7 +24467,7 @@
    "opp": "NYJ",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8215,
+   "p": 0.8211,
    "hits": 11,
    "n": 14,
    "def": 23,
@@ -24477,7 +24477,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24489,7 +24489,7 @@
    "opp": "NE",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8047,
+   "p": 0.8043,
    "hits": 8,
    "n": 9,
    "def": 15,
@@ -24499,7 +24499,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24511,7 +24511,7 @@
    "opp": "NE",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.7969,
+   "p": 0.7964,
    "hits": 7,
    "n": 14,
    "def": 15,
@@ -24521,7 +24521,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24533,7 +24533,7 @@
    "opp": "PIT",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8809,
+   "p": 0.8806,
    "hits": 14,
    "n": 14,
    "def": 5,
@@ -24543,7 +24543,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24555,7 +24555,7 @@
    "opp": "CAR",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.839,
+   "p": 0.8386,
    "hits": 10,
    "n": 14,
    "def": 22,
@@ -24565,7 +24565,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24587,7 +24587,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24599,7 +24599,7 @@
    "opp": "CLE",
    "stat": "rush_yds",
    "line": 5,
-   "p": 0.8513,
+   "p": 0.8509,
    "hits": 13,
    "n": 14,
    "def": 20,
@@ -24609,7 +24609,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24631,7 +24631,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   },
   {
@@ -24643,7 +24643,7 @@
    "opp": "CLE",
    "stat": "rec",
    "line": 1,
-   "p": 0.7234,
+   "p": 0.7235,
    "hits": 11,
    "n": 13,
    "def": 17,
@@ -24653,7 +24653,7 @@
    "kick": "2026-12-27T18:00Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "provisional": true
   }
  ],
@@ -26136,7 +26136,9 @@
      "line": 30,
      "p": 0.8667,
      "game": "CIN @ IND",
-     "kick": "2026-12-26T21:30Z"
+     "kick": "2026-12-26T21:30Z",
+     "result": "HIT",
+     "final": "47 passing yards"
     },
     {
      "gid": "401873145",
@@ -26147,12 +26149,14 @@
      "line": 1,
      "p": 0.8276,
      "game": "CIN @ IND",
-     "kick": "2026-12-26T21:30Z"
+     "kick": "2026-12-26T21:30Z",
+     "result": "MISS",
+     "final": "0 catches"
     }
    ],
    "kick": "2026-12-26T21:30Z",
    "lockedAt": "2026-12-26T20:01:18.995Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-26|three",
@@ -26169,7 +26173,9 @@
      "line": 5,
      "p": 0.7877,
      "game": "CIN @ IND",
-     "kick": "2026-12-26T21:30Z"
+     "kick": "2026-12-26T21:30Z",
+     "result": "MISS",
+     "final": "0 receiving yards"
     },
     {
      "gid": "401873145",
@@ -26180,7 +26186,9 @@
      "line": 40,
      "p": 0.7874,
      "game": "CIN @ IND",
-     "kick": "2026-12-26T21:30Z"
+     "kick": "2026-12-26T21:30Z",
+     "result": "HIT",
+     "final": "47 passing yards"
     },
     {
      "gid": "401873147",
@@ -26191,12 +26199,14 @@
      "line": 1,
      "p": 0.7801,
      "game": "WSH @ MIN",
-     "kick": "2026-12-27T01:00Z"
+     "kick": "2026-12-27T01:00Z",
+     "result": "HIT",
+     "final": "1 catches"
     }
    ],
    "kick": "2026-12-26T21:30Z",
    "lockedAt": "2026-12-26T20:01:18.995Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-26|big",
@@ -26213,7 +26223,9 @@
      "line": 10,
      "p": 0.6009,
      "game": "WSH @ MIN",
-     "kick": "2026-12-27T01:00Z"
+     "kick": "2026-12-27T01:00Z",
+     "result": "HIT",
+     "final": "13 receiving yards"
     },
     {
      "gid": "401873147",
@@ -26224,7 +26236,9 @@
      "line": 1,
      "p": 0.5689,
      "game": "WSH @ MIN",
-     "kick": "2026-12-27T01:00Z"
+     "kick": "2026-12-27T01:00Z",
+     "result": "MISS",
+     "final": "0 catches"
     },
     {
      "gid": "401873147",
@@ -26235,7 +26249,9 @@
      "line": 5,
      "p": 0.5654,
      "game": "WSH @ MIN",
-     "kick": "2026-12-27T01:00Z"
+     "kick": "2026-12-27T01:00Z",
+     "result": "MISS",
+     "final": "0 receiving yards"
     },
     {
      "gid": "401873147",
@@ -26246,18 +26262,20 @@
      "line": 50,
      "p": 0.5649,
      "game": "WSH @ MIN",
-     "kick": "2026-12-27T01:00Z"
+     "kick": "2026-12-27T01:00Z",
+     "result": "MISS",
+     "final": "40 passing yards"
     }
    ],
    "kick": "2026-12-27T01:00Z",
    "lockedAt": "2026-12-26T23:31:44.586Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-27|safe",
    "day": "2026-12-27",
    "kind": "safe",
-   "p": 0.784,
+   "p": 0.7835,
    "legs": [
     {
      "gid": "401873153",
@@ -26266,7 +26284,7 @@
      "team": "KC",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.89,
+     "p": 0.8897,
      "game": "SF @ KC",
      "kick": "2026-12-27T21:25Z"
     },
@@ -26277,13 +26295,13 @@
      "team": "CAR",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.8809,
+     "p": 0.8806,
      "game": "CAR @ PIT",
      "kick": "2026-12-27T18:00Z"
     }
    ],
    "kick": "2026-12-27T18:00Z",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "result": null,
    "provisional": true
   },
@@ -26291,7 +26309,7 @@
    "key": "2026-12-27|three",
    "day": "2026-12-27",
    "kind": "three",
-   "p": 0.5043,
+   "p": 0.5037,
    "legs": [
     {
      "gid": "401873151",
@@ -26300,7 +26318,7 @@
      "team": "NYJ",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.7969,
+     "p": 0.7964,
      "game": "NE @ NYJ",
      "kick": "2026-12-27T18:00Z"
     },
@@ -26322,13 +26340,13 @@
      "team": "LV",
      "stat": "rush_yds",
      "line": 5,
-     "p": 0.7823,
+     "p": 0.7818,
      "game": "TEN @ LV",
      "kick": "2026-12-27T21:05Z"
     }
    ],
    "kick": "2026-12-27T18:00Z",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "result": null,
    "provisional": true
   },
@@ -26336,55 +26354,55 @@
    "key": "2026-12-27|big",
    "day": "2026-12-27",
    "kind": "big",
-   "p": 0.1683,
+   "p": 0.1696,
    "legs": [
     {
-     "gid": "401873150",
-     "pid": "4038941",
-     "name": "Justin Herbert",
-     "team": "LAC",
-     "stat": "pass_yds",
-     "line": 40,
-     "p": 0.6283,
-     "game": "LAC @ MIA",
-     "kick": "2026-12-27T18:00Z"
-    },
-    {
-     "gid": "401873151",
-     "pid": "4569618",
-     "name": "Garrett Wilson",
-     "team": "NYJ",
+     "gid": "401873153",
+     "pid": "15847",
+     "name": "Travis Kelce",
+     "team": "KC",
      "stat": "rec_yds",
      "line": 5,
-     "p": 0.6273,
-     "game": "NE @ NYJ",
-     "kick": "2026-12-27T18:00Z"
+     "p": 0.624,
+     "game": "SF @ KC",
+     "kick": "2026-12-27T21:25Z"
     },
     {
-     "gid": "401873151",
-     "pid": "4427366",
-     "name": "Breece Hall",
-     "team": "NYJ",
+     "gid": "401873153",
+     "pid": "4567048",
+     "name": "Kenneth Walker III",
+     "team": "KC",
      "stat": "rush_yds",
-     "line": 10,
-     "p": 0.6261,
-     "game": "NE @ NYJ",
-     "kick": "2026-12-27T18:00Z"
+     "line": 15,
+     "p": 0.6176,
+     "game": "SF @ KC",
+     "kick": "2026-12-27T21:25Z"
     },
     {
-     "gid": "401873150",
-     "pid": "4612826",
-     "name": "Ladd McConkey",
-     "team": "LAC",
+     "gid": "401873148",
+     "pid": "4699354",
+     "name": "Harrison Wallace III",
+     "team": "ARI",
      "stat": "rec",
      "line": 1,
-     "p": 0.5957,
-     "game": "LAC @ MIA",
+     "p": 0.6127,
+     "game": "ARI @ NO",
      "kick": "2026-12-27T18:00Z"
+    },
+    {
+     "gid": "401873153",
+     "pid": "3139477",
+     "name": "Patrick Mahomes",
+     "team": "KC",
+     "stat": "pass_yds",
+     "line": 40,
+     "p": 0.5883,
+     "game": "SF @ KC",
+     "kick": "2026-12-27T21:25Z"
     }
    ],
    "kick": "2026-12-27T18:00Z",
-   "lockedAt": "2026-12-27T06:01:42.537Z",
+   "lockedAt": "2026-12-27T06:32:04.714Z",
    "result": null,
    "provisional": true
   }
@@ -27518,9 +27536,9 @@
    "sgpCut": null,
    "american": -118,
    "dec": 1.8499,
-   "chance": 0.7699,
+   "chance": 0.7696,
    "breakEven": 0.5406,
-   "ev": 0.4242,
+   "ev": 0.4237,
    "firstKick": "2026-12-27T18:00:00.000Z",
    "legs": [
     {
@@ -27540,7 +27558,7 @@
       "hits": 4,
       "n": 5
      },
-     "def": "CLE is middle of the pack here: 10th of 32 in rec yds allowed to WRs (143 a game; league average 148).",
+     "def": "CLE is middle of the pack here: 11th of 32 in rec yds allowed to WRs (143 a game; league average 148).",
      "alt": true,
      "value": 0.1545,
      "cat": "prop",
@@ -27563,16 +27581,16 @@
      "kick": "2026-12-27T18:00Z",
      "price": -750,
      "line": 19.5,
-     "win": 0.917,
-     "bookWin": 0.9183,
-     "mean": 54.9,
+     "win": 0.9166,
+     "bookWin": 0.9178,
+     "mean": 55,
      "hist": {
       "hits": 4,
       "n": 5
      },
-     "def": "NO is middle of the pack here: 11th of 32 in rec yds allowed to WRs (144 a game; league average 148).",
+     "def": "NO is middle of the pack here: 13th of 32 in rec yds allowed to WRs (144 a game; league average 148).",
      "alt": true,
-     "value": 0.0393,
+     "value": 0.0389,
      "cat": "prop",
      "prop": {
       "pid": "4699354",
@@ -27625,7 +27643,7 @@
      "line": 29.5,
      "win": 0.9757,
      "bookWin": 0.98,
-     "mean": 69.8,
+     "mean": 69.9,
      "hist": {
       "hits": 4,
       "n": 5
@@ -27648,7 +27666,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-27T06:01:42.537Z"
+   "lockedAt": "2026-12-27T06:32:04.714Z"
   }
  ]
 }
