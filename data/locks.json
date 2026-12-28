@@ -371,10 +371,10 @@
    "total": 56.5,
    "lockedAt": "2026-12-28T00:06:56.854Z",
    "close_spread": 3,
-   "close_total": 56.5,
-   "closeAt": "2026-12-28T00:31:26.920Z",
+   "close_total": 57.5,
+   "closeAt": "2026-12-28T01:16:31.507Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": -1
   },
   "401874409": {
    "id": "401874409",
@@ -2872,9 +2872,9 @@
     "hitPct": 59,
     "why": "We project Patrick Mahomes for 13 rush yds against a line of 13.5. Our checked chance on the under is 59%; the books' own chance is 56%. At -118 (DraftKings) that is 9.4% better than the price. SF is a tough defense here: it allows the 1st-fewest rush yds to QBs (6.2 a game; league average 16). The under hit in 4 of his last 8 games at this line.",
     "label": "Best of Sunday's 8 games",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Patrick Mahomes: 0 rush yds",
+    "resultWhy": "It hit. Patrick Mahomes under 13.5 rush yds cashed.",
     "units": 2,
     "prop": {
      "pid": "3139477",
@@ -2891,11 +2891,11 @@
     "market": "SF -2.5 · total 47.5",
     "lockedAt": "2026-12-27T17:46:35.901Z",
     "locked": true,
-    "provisional": false,
     "kick": "2026-12-27T21:25Z",
     "big": true,
     "savedAt": 1798393595901,
-    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
+    "by": "13.5 under 13.5"
    },
    {
     "key": "game:401873153",
@@ -2909,9 +2909,9 @@
     "hitPct": 57,
     "why": "We project Patrick Mahomes for 13 rush yds against a line of 13.5. Our checked chance on the under is 57%; the books' own chance is 54%. At -118 (DraftKings) that is 5.7% better than the price. SF is a tough defense here: it allows the 1st-fewest rush yds to QBs (6.2 a game; league average 16). The under hit in 4 of his last 8 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "Patrick Mahomes: 0 rush yds",
+    "resultWhy": "It hit. Patrick Mahomes under 13.5 rush yds cashed.",
     "units": 1.75,
     "prop": {
      "pid": "3139477",
@@ -2934,7 +2934,8 @@
     "close_line": 13.5,
     "closeAt": "2026-12-27T21:31:23.679Z",
     "close_src": "board",
-    "clv": 0
+    "clv": 0,
+    "by": "13.5 under 13.5"
    },
    {
     "key": "game:401873152",
@@ -2948,9 +2949,9 @@
     "hitPct": 54,
     "why": "We project Ashton Jeanty for 49 rush yds against a line of 49.5. Our checked chance on the under is 54%; the books' own chance is 51%. At -114 (DraftKings) that is 2% better than the price. TEN is middle of the pack here: 14th of 32 in rush yds allowed to RBs (92 a game; league average 94). The under hit in 6 of his last 8 games at this line.",
     "label": "Sunday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Ashton Jeanty: 101 rush yds",
+    "resultWhy": "It missed. Ashton Jeanty under 49.5 rush yds did not cash.",
     "units": 0.5,
     "prop": {
      "pid": "4890973",
@@ -2973,7 +2974,8 @@
     "close_line": 48.5,
     "closeAt": "2026-12-27T20:16:25.292Z",
     "close_src": "board",
-    "clv": 1
+    "clv": 1,
+    "by": "51.5 over 49.5"
    }
   ],
   "cfb": [
@@ -4294,7 +4296,7 @@
    }
   ]
  },
- "updated": "2026-12-28T01:01:28.866Z",
+ "updated": "2026-12-28T01:16:31.507Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5668,7 +5670,7 @@
       "line": 12.5,
       "name": "Patrick Mahomes"
      },
-     "result": null,
+     "result": "HIT",
      "close": {
       "at": "2026-12-27T21:16:50.512Z",
       "line": 13.5,
@@ -5677,14 +5679,17 @@
       "fair": null,
       "push": 0,
       "src": "books"
-     }
+     },
+     "actual": 0,
+     "final": "Patrick Mahomes: 0 rush yds"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.926,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-27T20:01:23.485Z"
+   "lockedAt": "2026-12-27T20:01:23.485Z",
+   "paidDec": 1.9259
   }
  ],
  "teasers": [
@@ -12981,12 +12986,12 @@
    "game": "ARMY VS VT",
    "kick": "2026-12-28T19:00Z",
    "line": 35.5,
-   "mainLine": 44.5,
+   "mainLine": 43.5,
    "price": 280,
    "book": "FanDuel",
-   "win": 0.2953,
+   "win": 0.2781,
    "mwin": 0.2803,
-   "ev": 0.1222,
+   "ev": 0.0567,
    "mev": 0.0653,
    "src": "mkt",
    "result": null,
@@ -22605,9 +22610,9 @@
    "lockedAt": "2026-12-27T16:31:49.862Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "28 rush yds",
+   "units": 0.9009,
    "key": "pp|401873152|4686658|rush_yds",
    "lane": "under|rush_yds",
    "gid": "401873152",
