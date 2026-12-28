@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -7,
    "total": 50.5,
-   "lockedAt": "2026-12-28T17:07:43.491Z",
+   "lockedAt": "2026-12-28T17:31:21.172Z",
    "provisional": true
   },
   "401874409": {
@@ -734,14 +734,13 @@
    "pick_line": null,
    "total_pick": "UNDER 43.5",
    "side_play": false,
-   "our_margin": -3.2,
-   "our_total": 40.9,
-   "confidence": 52,
+   "our_margin": -3.53,
+   "our_total": 41.5,
+   "confidence": 51,
    "total_play": true,
-   "spread": 5.5,
-   "total": 43.5,
-   "lockedAt": "2026-12-28T16:31:31.531Z",
-   "provisional": true
+   "spread": 6,
+   "total": 40.5,
+   "lockedAt": "2026-12-28T17:31:21.172Z"
   },
   "401915245": {
    "id": "401915245",
@@ -786,7 +785,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 50.5,
-   "lockedAt": "2026-12-28T17:07:43.491Z",
+   "lockedAt": "2026-12-28T17:31:21.172Z",
    "provisional": true
   }
  },
@@ -4398,7 +4397,7 @@
    }
   ]
  },
- "updated": "2026-12-28T17:07:43.491Z",
+ "updated": "2026-12-28T17:31:21.172Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13088,12 +13087,12 @@
    "game": "ARMY VS VT",
    "kick": "2026-12-28T19:00Z",
    "line": 32.5,
-   "mainLine": 41.5,
+   "mainLine": 40.5,
    "price": 300,
    "book": "FanDuel",
-   "win": 0.2624,
+   "win": 0.2606,
    "mwin": 0.2662,
-   "ev": 0.0495,
+   "ev": 0.0423,
    "mev": 0.0647,
    "src": "mkt",
    "result": null,
@@ -20920,6 +20919,22 @@
    "result": "MISS",
    "units": -1,
    "final": "JAX 30, DAL 24"
+  },
+  {
+   "id": "401874423",
+   "league": "cfb",
+   "gid": "401874423",
+   "side": "home",
+   "team": "VT",
+   "game": "ARMY VS VT",
+   "kick": "2026-12-28T19:00Z",
+   "line": 6,
+   "price": -109,
+   "book": "Caesars",
+   "ours": 3.5,
+   "market": 6,
+   "label": "VT +6",
+   "lockedAt": "2026-12-28T17:31:21.172Z"
   }
  ],
  "q1": [
