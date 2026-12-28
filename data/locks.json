@@ -4296,7 +4296,7 @@
    }
   ]
  },
- "updated": "2026-12-28T02:31:16.889Z",
+ "updated": "2026-12-28T03:01:32.352Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12972,6 +12972,28 @@
    "ev": 0.0377,
    "mev": 0.0235,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874423|tot|under",
+   "gid": "401874423",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 35.5",
+   "game": "ARMY VS VT",
+   "kick": "2026-12-28T19:00Z",
+   "line": 35.5,
+   "mainLine": 43.5,
+   "price": 250,
+   "book": "FanDuel",
+   "win": 0.3017,
+   "mwin": 0.2864,
+   "ev": 0.0561,
+   "mev": 0.0022,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
