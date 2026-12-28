@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -7,
    "total": 50.5,
-   "lockedAt": "2026-12-28T21:16:52.537Z",
+   "lockedAt": "2026-12-28T21:31:21.642Z",
    "provisional": true
   },
   "401874409": {
@@ -791,10 +791,10 @@
    "spread": -12.5,
    "total": 50.5,
    "lockedAt": "2026-12-28T20:31:47.362Z",
-   "close_spread": -13.5,
+   "close_spread": -12.5,
    "close_total": 50.5,
-   "closeAt": "2026-12-28T21:01:47.631Z",
-   "clv_side": -3.5,
+   "closeAt": "2026-12-28T21:31:21.642Z",
+   "clv_side": -2.5,
    "clv_total": null
   }
  },
@@ -4406,7 +4406,7 @@
    }
   ]
  },
- "updated": "2026-12-28T21:16:52.537Z",
+ "updated": "2026-12-28T21:31:21.642Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13136,17 +13136,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "DET -14.5",
+   "label": "DET -16.5",
    "game": "NYG @ DET",
    "kick": "2026-12-29T01:15Z",
-   "line": -14.5,
+   "line": -16.5,
    "mainLine": -7,
-   "price": 255,
+   "price": 300,
    "book": "BetRivers",
-   "win": 0.2929,
-   "mwin": 0.2838,
-   "ev": 0.0398,
-   "mev": 0.0075,
+   "win": 0.2663,
+   "mwin": 0.2576,
+   "ev": 0.065,
+   "mev": 0.0305,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -28943,13 +28943,43 @@
    "size": 1,
    "sgp": true,
    "sgpCut": 0.85,
-   "american": -124,
-   "dec": 1.8064,
-   "chance": 0.591,
-   "breakEven": 0.5536,
-   "ev": 0.0676,
+   "american": -118,
+   "dec": 1.8508,
+   "chance": 0.6322,
+   "breakEven": 0.5403,
+   "ev": 0.1701,
    "firstKick": "2026-12-29T01:15:00.000Z",
    "legs": [
+    {
+     "id": "401873155|pp|4430027|rec_yds|over",
+     "label": "Sam LaPorta 20+ rec yds",
+     "kind": "pp",
+     "game_id": "401873155",
+     "game": "NYG @ DET",
+     "league": "nfl",
+     "kick": "2026-12-29T01:15Z",
+     "price": -511,
+     "line": 19.5,
+     "win": 0.9082,
+     "bookWin": 0.9154,
+     "mean": 40.8,
+     "hist": {
+      "hits": 6,
+      "n": 8
+     },
+     "def": "NYG is middle of the pack here: 16th of 32 in rec yds allowed to TEs (51 a game; league average 53).",
+     "alt": true,
+     "value": 0.086,
+     "cat": "prop",
+     "prop": {
+      "pid": "4430027",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 19.5,
+      "name": "Sam LaPorta"
+     },
+     "result": null
+    },
     {
      "id": "401873155|pp|4682648|rec_yds|over",
      "label": "Malachi Fields 10+ rec yds",
@@ -28981,36 +29011,6 @@
      "result": null
     },
     {
-     "id": "401873155|pp|4595348|rec|over",
-     "label": "Malik Nabers 4+ receptions",
-     "kind": "pp",
-     "game_id": "401873155",
-     "game": "NYG @ DET",
-     "league": "nfl",
-     "kick": "2026-12-29T01:15Z",
-     "price": -740,
-     "line": 3.5,
-     "win": 0.9191,
-     "bookWin": 0.9274,
-     "mean": 5.2,
-     "hist": {
-      "hits": 7,
-      "n": 8
-     },
-     "def": "DET is a soft defense here: it allows the 3rd-most receptions to WRs (13 a game; league average 11).",
-     "alt": true,
-     "value": 0.0433,
-     "cat": "prop",
-     "prop": {
-      "pid": "4595348",
-      "stat": "rec",
-      "side": "over",
-      "line": 3.5,
-      "name": "Malik Nabers"
-     },
-     "result": null
-    },
-    {
      "id": "401873155|pp|4361050|rec_yds|over",
      "label": "Isaiah Likely 30+ rec yds",
      "kind": "pp",
@@ -29020,8 +29020,8 @@
      "kick": "2026-12-29T01:15Z",
      "price": -392,
      "line": 29.5,
-     "win": 0.8303,
-     "bookWin": 0.7958,
+     "win": 0.8343,
+     "bookWin": 0.8,
      "mean": 63.5,
      "hist": {
       "hits": 6,
@@ -29029,7 +29029,7 @@
      },
      "def": "DET is a soft defense here: it allows the 3rd-most rec yds to TEs (70 a game; league average 53).",
      "alt": true,
-     "value": 0.0421,
+     "value": 0.0471,
      "cat": "prop",
      "prop": {
       "pid": "4361050",
@@ -29041,32 +29041,32 @@
      "result": null
     },
     {
-     "id": "401873155|pp|4426388|rec|over",
-     "label": "Jameson Williams 3+ receptions",
+     "id": "401873155|pp|4595348|rec_yds|over",
+     "label": "Malik Nabers 40+ rec yds",
      "kind": "pp",
      "game_id": "401873155",
      "game": "NYG @ DET",
      "league": "nfl",
      "kick": "2026-12-29T01:15Z",
-     "price": -467,
-     "line": 2.5,
-     "win": 0.8167,
-     "bookWin": 0.8185,
-     "mean": 4.2,
+     "price": -545,
+     "line": 39.5,
+     "win": 0.8799,
+     "bookWin": 0.8852,
+     "mean": 70.1,
      "hist": {
-      "hits": 6,
+      "hits": 7,
       "n": 8
      },
-     "def": "NYG is middle of the pack here: 11th of 32 in receptions allowed to WRs (10 a game; league average 11).",
+     "def": "DET is middle of the pack here: 21st of 32 in rec yds allowed to WRs (152 a game; league average 147).",
      "alt": true,
-     "value": -0.0085,
+     "value": 0.0413,
      "cat": "prop",
      "prop": {
-      "pid": "4426388",
-      "stat": "rec",
+      "pid": "4595348",
+      "stat": "rec_yds",
       "side": "over",
-      "line": 2.5,
-      "name": "Jameson Williams"
+      "line": 39.5,
+      "name": "Malik Nabers"
      },
      "result": null
     }
@@ -29075,7 +29075,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-28T21:16:52.537Z"
+   "lockedAt": "2026-12-28T21:31:21.642Z"
   }
  ]
 }
