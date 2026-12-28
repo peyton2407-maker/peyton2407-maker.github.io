@@ -4296,7 +4296,7 @@
    }
   ]
  },
- "updated": "2026-12-28T04:07:05.444Z",
+ "updated": "2026-12-28T04:47:05.188Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12950,9 +12950,9 @@
    "ev": 0.0412,
    "mev": -0.0099,
    "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "JAX 30, DAL 24",
+   "units": -1
   },
   {
    "id": "401873154|tot|under",
@@ -12972,9 +12972,9 @@
    "ev": 0.0377,
    "mev": 0.0235,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "JAX 30, DAL 24",
+   "units": 1.14
   },
   {
    "id": "401874423|tot|under",
@@ -20814,7 +20814,10 @@
    "ours": 2.3,
    "market": 3,
    "label": "DAL +3",
-   "lockedAt": "2026-12-28T00:06:56.854Z"
+   "lockedAt": "2026-12-28T00:06:56.854Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "JAX 30, DAL 24"
   }
  ],
  "q1": [
