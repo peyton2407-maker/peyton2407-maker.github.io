@@ -363,14 +363,13 @@
    "pick_line": "DAL +3.0",
    "total_pick": "UNDER 56.5",
    "side_play": false,
-   "our_margin": -2.88,
+   "our_margin": -2.25,
    "our_total": 55.1,
    "confidence": null,
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-27T23:16:35.381Z",
-   "provisional": true
+   "lockedAt": "2026-12-28T00:06:56.854Z"
   },
   "401874409": {
    "id": "401874409",
@@ -4290,7 +4289,7 @@
    }
   ]
  },
- "updated": "2026-12-27T23:16:35.381Z",
+ "updated": "2026-12-28T00:06:56.854Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6676,8 +6675,8 @@
    "win": 0.7524,
    "bookWin": 0.7524,
    "total": 51.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "TEN 10, LV 16"
   },
   {
    "id": "401873153|sp|home",
@@ -12897,9 +12896,9 @@
    "ev": 0.0803,
    "mev": 0.0381,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "TEN 10, LV 16",
+   "units": 2.9
   },
   {
    "id": "401873153|sp|away",
@@ -12929,18 +12928,40 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "DAL -3.5",
+   "label": "DAL -4.5",
    "game": "JAX @ DAL",
    "kick": "2026-12-28T01:20Z",
-   "line": -3.5,
+   "line": -4.5,
    "mainLine": 3,
-   "price": 275,
+   "price": 300,
    "book": "ESPN BET",
-   "win": 0.2791,
-   "mwin": 0.2659,
-   "ev": 0.0468,
-   "mev": -0.003,
+   "win": 0.2603,
+   "mwin": 0.2475,
+   "ev": 0.0412,
+   "mev": -0.0099,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873154|tot|under",
+   "gid": "401873154",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 55.5",
+   "game": "JAX @ DAL",
+   "kick": "2026-12-28T01:20Z",
+   "line": 55.5,
+   "mainLine": 56.5,
+   "price": 114,
+   "book": "ESPN BET",
+   "win": 0.4849,
+   "mwin": 0.4783,
+   "ev": 0.0377,
+   "mev": 0.0235,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -20745,7 +20766,10 @@
    "ours": 2.5,
    "market": 3,
    "label": "TEN +3",
-   "lockedAt": "2026-12-27T19:46:51.423Z"
+   "lockedAt": "2026-12-27T19:46:51.423Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "TEN 10, LV 16"
   },
   {
    "id": "401873153",
@@ -20762,6 +20786,22 @@
    "market": 2.5,
    "label": "KC +2.5",
    "lockedAt": "2026-12-27T20:01:23.485Z"
+  },
+  {
+   "id": "401873154",
+   "league": "nfl",
+   "gid": "401873154",
+   "side": "home",
+   "team": "DAL",
+   "game": "JAX @ DAL",
+   "kick": "2026-12-28T01:20Z",
+   "line": 3,
+   "price": 100,
+   "book": "BetMGM",
+   "ours": 2.3,
+   "market": 3,
+   "label": "DAL +3",
+   "lockedAt": "2026-12-28T00:06:56.854Z"
   }
  ],
  "q1": [
@@ -21803,8 +21843,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-27T18:01:50.538Z",
-   "provisional": true
+   "lockedAt": "2026-12-28T00:06:56.854Z"
   }
  ],
  "system": [
@@ -22625,16 +22664,15 @@
    "kick": "2026-12-28T01:20Z",
    "price": -109,
    "book": "DraftKings",
-   "chance": 0.5411,
+   "chance": 0.5404,
    "books": 0.5101,
-   "ev": 0.0376,
+   "ev": 0.0362,
    "last": "4 of 8",
    "form": null,
    "mainLine": 13.5,
    "def": "",
    "day": "2026-12-27",
-   "lockedAt": "2026-12-27T23:16:35.381Z",
-   "provisional": true
+   "lockedAt": "2026-12-28T00:06:56.854Z"
   }
  ],
  "q1p": [
@@ -25303,8 +25341,7 @@
    "kick": "2026-12-28T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T21:02:05.664Z",
-   "provisional": true
+   "lockedAt": "2026-12-28T00:06:56.854Z"
   },
   {
    "key": "401873154|4361579",
@@ -25325,8 +25362,7 @@
    "kick": "2026-12-28T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T21:02:05.664Z",
-   "provisional": true
+   "lockedAt": "2026-12-28T00:06:56.854Z"
   },
   {
    "key": "401873154|2577417",
@@ -25347,8 +25383,7 @@
    "kick": "2026-12-28T01:20Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-27T21:02:05.664Z",
-   "provisional": true
+   "lockedAt": "2026-12-28T00:06:56.854Z"
   }
  ],
  "q1x": [
