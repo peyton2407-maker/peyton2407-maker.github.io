@@ -369,7 +369,12 @@
    "total_play": false,
    "spread": 3,
    "total": 56.5,
-   "lockedAt": "2026-12-28T00:06:56.854Z"
+   "lockedAt": "2026-12-28T00:06:56.854Z",
+   "close_spread": 3,
+   "close_total": 56.5,
+   "closeAt": "2026-12-28T00:31:26.920Z",
+   "clv_side": 0,
+   "clv_total": 0
   },
   "401874409": {
    "id": "401874409",
@@ -4289,7 +4294,7 @@
    }
   ]
  },
- "updated": "2026-12-28T00:06:56.854Z",
+ "updated": "2026-12-28T00:31:26.920Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6041,8 +6046,8 @@
      "win": 0.7569,
      "bookWin": 0.7528,
      "total": 46.5,
-     "result": null,
-     "final": null
+     "result": "HIT",
+     "final": "SF 9, KC 20"
     },
     {
      "id": "401873145|sp|away",
@@ -6061,8 +6066,8 @@
      "final": "CIN 41, IND 23"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.8333,
    "locked": true,
    "provisional": false,
    "lockedAt": "2026-12-26T15:16:38.194Z",
@@ -6691,8 +6696,8 @@
    "win": 0.7491,
    "bookWin": 0.7489,
    "total": 47.5,
-   "result": null,
-   "final": null
+   "result": "HIT",
+   "final": "SF 9, KC 20"
   }
  ],
  "altLines": [
@@ -12918,9 +12923,9 @@
    "ev": 0.0497,
    "mev": 0.0502,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "SF 9, KC 20",
+   "units": -1
   },
   {
    "id": "401873154|sp|home",
@@ -20785,7 +20790,10 @@
    "ours": 2,
    "market": 2.5,
    "label": "KC +2.5",
-   "lockedAt": "2026-12-27T20:01:23.485Z"
+   "lockedAt": "2026-12-27T20:01:23.485Z",
+   "result": "HIT",
+   "units": 0.9615,
+   "final": "SF 9, KC 20"
   },
   {
    "id": "401873154",
