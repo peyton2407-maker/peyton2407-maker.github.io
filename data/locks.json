@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -7,
    "total": 50.5,
-   "lockedAt": "2026-12-28T22:16:34.005Z",
+   "lockedAt": "2026-12-28T23:02:12.010Z",
    "provisional": true
   },
   "401874409": {
@@ -3047,6 +3047,42 @@
     "close_src": "board",
     "clv": 1,
     "by": "51.5 over 49.5"
+   },
+   {
+    "key": "game:401873155",
+    "week": 16,
+    "day": "2026-12-28",
+    "league": "nfl",
+    "id": "401873155",
+    "game": "NYG @ DET",
+    "kind": "Player prop",
+    "line": "Amon-Ra St. Brown under 6.5 receptions",
+    "hitPct": 59,
+    "why": "We project Amon-Ra St. Brown for 5.7 receptions against a line of 6.5. Our checked chance on the under is 59%; the books' own chance is 57%. At -141 (DraftKings) that is 1.3% better than the price. NYG is middle of the pack here: 11th of 32 in receptions allowed to WRs (10 a game; league average 11). The under hit in 4 of his last 8 games at this line.",
+    "label": "Monday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 0.5,
+    "prop": {
+     "pid": "4374302",
+     "name": "Amon-Ra St. Brown",
+     "stat": "rec",
+     "side": "under",
+     "line": 6.5
+    },
+    "price": -141,
+    "book": "DraftKings",
+    "ev": 0.013,
+    "ours": "DET -7.1 · total 50.5",
+    "score": "NYG 21.7 – DET 28.8",
+    "market": "DET -7.0 · total 50.5",
+    "lockedAt": "2026-12-28T23:02:12.036Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-29T01:15Z",
+    "big": false,
+    "savedAt": 1798498932036
    }
   ],
   "cfb": [
@@ -4406,7 +4442,7 @@
    }
   ]
  },
- "updated": "2026-12-28T22:16:34.005Z",
+ "updated": "2026-12-28T23:02:12.010Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13209,9 +13245,9 @@
    "mainLine": -2.5,
    "price": 280,
    "book": "Fanatics",
-   "win": 0.2768,
+   "win": 0.2775,
    "mwin": 0.25,
-   "ev": 0.0518,
+   "ev": 0.0546,
    "mev": -0.05,
    "src": "proj",
    "result": null,
@@ -13231,9 +13267,9 @@
    "mainLine": 3.5,
    "price": 250,
    "book": "Fanatics",
-   "win": 0.2778,
+   "win": 0.2786,
    "mwin": 0.2522,
-   "ev": 0.0464,
+   "ev": 0.049,
    "mev": -0.0461,
    "src": "proj",
    "result": null,
@@ -22965,6 +23001,34 @@
    "def": "",
    "day": "2026-12-27",
    "lockedAt": "2026-12-28T00:06:56.854Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873155|4374302|rec",
+   "lane": "under|rec",
+   "gid": "401873155",
+   "pid": "4374302",
+   "stat": "rec",
+   "side": "under",
+   "line": 6.5,
+   "label": "Amon-Ra St. Brown under 6.5 catches",
+   "game": "NYG @ DET",
+   "opp": "NYG",
+   "kick": "2026-12-29T01:15Z",
+   "price": -141,
+   "book": "DraftKings",
+   "chance": 0.5929,
+   "books": 0.5676,
+   "ev": 0.0134,
+   "last": "4 of 8",
+   "form": null,
+   "mainLine": 6.5,
+   "def": "",
+   "day": "2026-12-28",
+   "lockedAt": "2026-12-28T23:02:12.010Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -28926,9 +28990,9 @@
    "sgpCut": 0.85,
    "american": -118,
    "dec": 1.8508,
-   "chance": 0.6322,
+   "chance": 0.6151,
    "breakEven": 0.5403,
-   "ev": 0.1701,
+   "ev": 0.1384,
    "firstKick": "2026-12-29T01:15:00.000Z",
    "legs": [
     {
@@ -28941,7 +29005,7 @@
      "kick": "2026-12-29T01:15Z",
      "price": -511,
      "line": 19.5,
-     "win": 0.9082,
+     "win": 0.9034,
      "bookWin": 0.9154,
      "mean": 40.8,
      "hist": {
@@ -28950,7 +29014,7 @@
      },
      "def": "NYG is middle of the pack here: 16th of 32 in rec yds allowed to TEs (51 a game; league average 53).",
      "alt": true,
-     "value": 0.086,
+     "value": 0.0802,
      "cat": "prop",
      "prop": {
       "pid": "4430027",
@@ -28971,7 +29035,7 @@
      "kick": "2026-12-29T01:15Z",
      "price": -790,
      "line": 9.5,
-     "win": 0.9483,
+     "win": 0.9441,
      "bookWin": 0.9368,
      "mean": 44.5,
      "hist": {
@@ -28980,7 +29044,7 @@
      },
      "def": "DET is middle of the pack here: 21st of 32 in rec yds allowed to WRs (152 a game; league average 147).",
      "alt": true,
-     "value": 0.0684,
+     "value": 0.0637,
      "cat": "prop",
      "prop": {
       "pid": "4682648",
@@ -28988,36 +29052,6 @@
       "side": "over",
       "line": 9.5,
       "name": "Malachi Fields"
-     },
-     "result": null
-    },
-    {
-     "id": "401873155|pp|4361050|rec_yds|over",
-     "label": "Isaiah Likely 30+ rec yds",
-     "kind": "pp",
-     "game_id": "401873155",
-     "game": "NYG @ DET",
-     "league": "nfl",
-     "kick": "2026-12-29T01:15Z",
-     "price": -392,
-     "line": 29.5,
-     "win": 0.8343,
-     "bookWin": 0.8,
-     "mean": 63.5,
-     "hist": {
-      "hits": 6,
-      "n": 8
-     },
-     "def": "DET is a soft defense here: it allows the 3rd-most rec yds to TEs (70 a game; league average 53).",
-     "alt": true,
-     "value": 0.0471,
-     "cat": "prop",
-     "prop": {
-      "pid": "4361050",
-      "stat": "rec_yds",
-      "side": "over",
-      "line": 29.5,
-      "name": "Isaiah Likely"
      },
      "result": null
     },
@@ -29031,7 +29065,7 @@
      "kick": "2026-12-29T01:15Z",
      "price": -545,
      "line": 39.5,
-     "win": 0.8799,
+     "win": 0.8763,
      "bookWin": 0.8852,
      "mean": 70.1,
      "hist": {
@@ -29040,7 +29074,7 @@
      },
      "def": "DET is middle of the pack here: 21st of 32 in rec yds allowed to WRs (152 a game; league average 147).",
      "alt": true,
-     "value": 0.0413,
+     "value": 0.0371,
      "cat": "prop",
      "prop": {
       "pid": "4595348",
@@ -29050,13 +29084,43 @@
       "name": "Malik Nabers"
      },
      "result": null
+    },
+    {
+     "id": "401873155|pp|4361050|rec_yds|over",
+     "label": "Isaiah Likely 30+ rec yds",
+     "kind": "pp",
+     "game_id": "401873155",
+     "game": "NYG @ DET",
+     "league": "nfl",
+     "kick": "2026-12-29T01:15Z",
+     "price": -392,
+     "line": 29.5,
+     "win": 0.8229,
+     "bookWin": 0.8,
+     "mean": 63.5,
+     "hist": {
+      "hits": 6,
+      "n": 8
+     },
+     "def": "DET is a soft defense here: it allows the 3rd-most rec yds to TEs (70 a game; league average 53).",
+     "alt": true,
+     "value": 0.0329,
+     "cat": "prop",
+     "prop": {
+      "pid": "4361050",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 29.5,
+      "name": "Isaiah Likely"
+     },
+     "result": null
     }
    ],
    "result": null,
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-28T22:16:34.005Z"
+   "lockedAt": "2026-12-28T23:02:12.010Z"
   }
  ]
 }
