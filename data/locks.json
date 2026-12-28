@@ -394,7 +394,7 @@
    "total_play": false,
    "spread": -7,
    "total": 50.5,
-   "lockedAt": "2026-12-28T18:46:46.337Z",
+   "lockedAt": "2026-12-28T19:02:19.161Z",
    "provisional": true
   },
   "401874409": {
@@ -790,7 +790,7 @@
    "total_play": false,
    "spread": -12.5,
    "total": 50.5,
-   "lockedAt": "2026-12-28T18:46:46.337Z",
+   "lockedAt": "2026-12-28T19:02:19.161Z",
    "provisional": true
   }
  },
@@ -4402,7 +4402,7 @@
    }
   ]
  },
- "updated": "2026-12-28T18:46:46.337Z",
+ "updated": "2026-12-28T19:02:19.161Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13210,6 +13210,94 @@
    "ev": 0.0303,
    "mev": -0.0008,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873165|sp|home",
+   "gid": "401873165",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "DAL -9.5",
+   "game": "NYG @ DAL",
+   "kick": "2027-01-03T18:00Z",
+   "line": -9.5,
+   "mainLine": -2.5,
+   "price": 280,
+   "book": "Fanatics",
+   "win": 0.2768,
+   "mwin": 0.25,
+   "ev": 0.0518,
+   "mev": -0.05,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873159|sp|home",
+   "gid": "401873159",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "TB -3",
+   "game": "LAR @ TB",
+   "kick": "2027-01-03T18:00Z",
+   "line": -3,
+   "mainLine": 3.5,
+   "price": 250,
+   "book": "Fanatics",
+   "win": 0.2778,
+   "mwin": 0.2522,
+   "ev": 0.0464,
+   "mev": -0.0461,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873161|sp|home",
+   "gid": "401873161",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "MIA +8.5",
+   "game": "BUF @ MIA",
+   "kick": "2027-01-03T18:00Z",
+   "line": 8.5,
+   "mainLine": 15.5,
+   "price": 240,
+   "book": "BetMGM",
+   "win": 0.3068,
+   "mwin": 0.3017,
+   "ev": 0.0431,
+   "mev": 0.0257,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873167|tot|over",
+   "gid": "401873167",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 52.5",
+   "game": "SEA @ CAR",
+   "kick": "2027-01-03T18:00Z",
+   "line": 52.5,
+   "mainLine": 45.5,
+   "price": 230,
+   "book": "FanDuel",
+   "win": 0.3129,
+   "mwin": 0.3125,
+   "ev": 0.0326,
+   "mev": 0.0313,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -28967,7 +29055,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-28T18:46:46.337Z"
+   "lockedAt": "2026-12-28T19:02:19.161Z"
   }
  ]
 }
