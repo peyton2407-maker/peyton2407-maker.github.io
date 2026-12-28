@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T01:00:41Z",
+ "checked_at": "2026-12-28T01:38:59Z",
  "errors": [],
  "console": [],
  "failed_requests": {},
@@ -7,38 +7,38 @@
  "screens": {
   "home": {
    "visible": true,
-   "count": 30,
+   "count": 23,
    "summary": [],
    "empty": [],
-   "chars": 2272,
-   "images": 66,
+   "chars": 1687,
+   "images": 52,
    "broken_images": []
   },
   "nfl": {
    "visible": true,
-   "count": 11,
+   "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 3692,
-   "images": 36,
+   "chars": 1492,
+   "images": 18,
    "broken_images": []
   },
   "cfb": {
    "visible": true,
-   "count": 21,
+   "count": 19,
    "summary": [],
    "empty": [],
-   "chars": 4605,
-   "images": 54,
+   "chars": 4321,
+   "images": 50,
    "broken_images": []
   },
   "builder": {
    "visible": true,
-   "count": 25,
+   "count": 17,
    "summary": [],
    "empty": [],
-   "chars": 2476,
-   "images": 49,
+   "chars": 2538,
+   "images": 26,
    "broken_images": []
   },
   "season": {
@@ -46,7 +46,7 @@
    "count": 42,
    "summary": [],
    "empty": [],
-   "chars": 3256,
+   "chars": 3240,
    "images": 42,
    "broken_images": []
   },
@@ -55,7 +55,7 @@
    "count": 643,
    "summary": [],
    "empty": [],
-   "chars": 41897,
+   "chars": 41900,
    "images": 0,
    "broken_images": []
   },
@@ -64,7 +64,7 @@
    "count": 35,
    "summary": [],
    "empty": [],
-   "chars": 3330,
+   "chars": 3386,
    "images": 35,
    "broken_images": []
   },
@@ -73,7 +73,7 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 490,
+   "chars": 486,
    "images": 4,
    "broken_images": []
   },
@@ -81,9 +81,11 @@
    "visible": true,
    "count": 80,
    "summary": [],
-   "empty": [],
-   "chars": 5993,
-   "images": 9,
+   "empty": [
+    "No prop clears the bar right now. Lines post about a day before each game."
+   ],
+   "chars": 6811,
+   "images": 12,
    "broken_images": []
   },
   "tds": {
@@ -91,34 +93,36 @@
    "count": 1,
    "summary": [],
    "empty": [],
-   "chars": 3956,
-   "images": 28,
+   "chars": 2370,
+   "images": 14,
    "broken_images": []
   },
   "charts": {
    "visible": true,
-   "count": 27,
+   "count": 18,
    "summary": [],
    "empty": [],
-   "chars": 3852,
+   "chars": 3957,
    "images": 4,
    "broken_images": []
   },
   "value": {
    "visible": true,
-   "count": 51,
+   "count": 5,
    "summary": [],
    "empty": [],
-   "chars": 3479,
-   "images": 23,
+   "chars": 1212,
+   "images": 4,
    "broken_images": []
   },
   "parlay": {
    "visible": true,
-   "count": 5,
+   "count": 0,
    "summary": [],
-   "empty": [],
-   "chars": 3504,
+   "empty": [
+    "No NFL parlay this week. No two plays are far enough off the number to make a ticket priced fair or better."
+   ],
+   "chars": 489,
    "images": 0,
    "broken_images": []
   },
@@ -127,8 +131,8 @@
    "count": 2,
    "summary": [],
    "empty": [],
-   "chars": 1263,
-   "images": 4,
+   "chars": 1000,
+   "images": 2,
    "broken_images": []
   },
   "nflinj": {
@@ -136,13 +140,13 @@
    "count": 61,
    "summary": [
     "555 listed THU \u00b7 11:35 PM ET 530 listed FRI \u00b7 11:30 PM ET 522 listed S",
-    "539 listed SUN Not posted HOU @ PHI 42 listed GB @ CHI 38 listed BUF @",
+    "542 listed SUN \u00b7 8:31 PM ET 623 listed HOU @ PHI 42 listed GB @ CHI 38",
     "26 listed LAR @ SEA 44 listed CIN @ IND 27 listed WSH @ MIN 37 listed",
-    "539 listed 0 probable \u00b7 75% 53 questionable / GTD \u00b7 50% 2 doubtful \u00b7 2"
+    "29 listed LAC @ MIA 39 listed ARI @ NO 40 listed NE @ NYJ 29 listed C"
    ],
    "empty": [],
-   "chars": 4786,
-   "images": 6,
+   "chars": 4750,
+   "images": 9,
    "broken_images": []
   },
   "nflwx": {
@@ -150,7 +154,7 @@
    "count": 16,
    "summary": [],
    "empty": [],
-   "chars": 4265,
+   "chars": 4169,
    "images": 32,
    "broken_images": []
   },
@@ -159,8 +163,8 @@
    "count": 4,
    "summary": [],
    "empty": [],
-   "chars": 6064,
-   "images": 2,
+   "chars": 5452,
+   "images": 0,
    "broken_images": []
   },
   "cfp": {
@@ -175,7 +179,7 @@
     "Winner, Fiesta Bowl",
     "Winner, Cotton Bowl"
    ],
-   "chars": 7310,
+   "chars": 7306,
    "images": 66,
    "broken_images": []
   },
@@ -184,17 +188,17 @@
    "count": 14,
    "summary": [],
    "empty": [],
-   "chars": 10635,
-   "images": 197,
+   "chars": 9096,
+   "images": 169,
    "broken_images": []
   },
   "cfbpicks": {
    "visible": true,
-   "count": 24,
+   "count": 22,
    "summary": [],
    "empty": [],
-   "chars": 3579,
-   "images": 60,
+   "chars": 3379,
+   "images": 56,
    "broken_images": []
   }
  },
@@ -202,7 +206,7 @@
   "open": true,
   "hero": true,
   "shown_twice": false,
-  "logos_ok": 16
+  "logos_ok": 15
  },
  "split": {
   "games": 18,
@@ -211,6 +215,6 @@
   "errors": []
  },
  "dk_lines_loaded": null,
- "games_with_props": 27,
- "nfl_games_upcoming": 27
+ "games_with_props": 18,
+ "nfl_games_upcoming": 18
 }
