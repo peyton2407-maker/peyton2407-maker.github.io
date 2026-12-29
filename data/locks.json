@@ -61,15 +61,15 @@
    "date": "2026-12-30T02:00Z",
    "pick": "HOU",
    "pick_line": "HOU +6.0",
-   "total_pick": "UNDER 59.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": 5.68,
-   "our_total": 59.9,
+   "our_margin": 5.7,
+   "our_total": 59.5,
    "confidence": null,
    "total_play": false,
    "spread": -6,
    "total": 59.5,
-   "lockedAt": "2026-12-29T22:31:55.372Z",
+   "lockedAt": "2026-12-29T22:46:40.815Z",
    "provisional": true
   }
  },
@@ -3425,9 +3425,9 @@
     "hitPct": 81,
     "why": "South Carolina just has to win. Our model gives them 81% and has them winning by 13.6; on our team ratings alone they're 11.8 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Surest winner · Tuesday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "ECU 27 – SC 35",
+    "resultWhy": "It hit. SC ML -560 cashed. Final was ECU 27 – SC 35.",
     "units": 1,
     "price": -560,
     "book": "Caesars",
@@ -3440,7 +3440,8 @@
     "locked": true,
     "kick": "2026-12-29T19:00Z",
     "big": true,
-    "savedAt": 1798565507892
+    "savedAt": 1798565507892,
+    "by": "Won by 8"
    }
   ],
   "cfbHit": [
@@ -3692,15 +3693,15 @@
     "book": "Caesars",
     "bookPct": 67,
     "ev": -0.013,
-    "ours": "ORE -5.7 · total 59.9",
-    "score": "HOU 27.1 – ORE 32.8",
+    "ours": "ORE -5.7 · total 59.5",
+    "score": "HOU 26.9 – ORE 32.6",
     "market": "ORE -6.0 · total 59.5",
-    "lockedAt": "2026-12-29T22:31:55.407Z",
+    "lockedAt": "2026-12-29T22:46:40.861Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-30T02:00Z",
     "big": true,
-    "savedAt": 1798583515407
+    "savedAt": 1798584400861
    }
   ]
  },
@@ -3777,7 +3778,7 @@
    }
   ]
  },
- "updated": "2026-12-29T22:31:55.372Z",
+ "updated": "2026-12-29T22:46:40.815Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6242,9 +6243,9 @@
    "kick": "2027-01-04T01:20Z",
    "from": 2.5,
    "to": 8.5,
-   "book": null,
-   "win": 0.7528,
-   "bookWin": 0.7528,
+   "book": "bet365",
+   "win": 0.7297,
+   "bookWin": 0.7163,
    "total": 38.5,
    "result": null,
    "final": null
@@ -12627,9 +12628,9 @@
    "ev": 0.0756,
    "mev": 0.0577,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "ECU 27, SC 35",
+   "units": -1
   },
   {
    "id": "401874425|sp|away",
@@ -12676,6 +12677,28 @@
    "units": null
   },
   {
+   "id": "401874427|tot|over",
+   "gid": "401874427",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 60.5",
+   "game": "LOU VS AUB",
+   "kick": "2026-12-30T16:30Z",
+   "line": 60.5,
+   "mainLine": 50.5,
+   "price": 299,
+   "book": "DraftKings",
+   "win": 0.2582,
+   "mwin": 0.2582,
+   "ev": 0.0301,
+   "mev": 0.0301,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401874428|tot|over",
    "gid": "401874428",
    "league": "cfb",
@@ -12685,12 +12708,12 @@
    "game": "PSU VS UK",
    "kick": "2026-12-30T20:00Z",
    "line": 54.5,
-   "mainLine": 42.5,
+   "mainLine": 43.5,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.2722,
+   "win": 0.2687,
    "mwin": 0.2687,
-   "ev": 0.0479,
+   "ev": 0.0343,
    "mev": 0.0343,
    "src": "mkt",
    "result": null,
@@ -12776,9 +12799,9 @@
    "mainLine": 3.5,
    "price": 255,
    "book": "ESPN BET",
-   "win": 0.2841,
+   "win": 0.284,
    "mwin": 0.2577,
-   "ev": 0.0826,
+   "ev": 0.0822,
    "mev": -0.0141,
    "src": "proj",
    "result": null,
@@ -12891,6 +12914,28 @@
    "ev": 0.0303,
    "mev": 0.0305,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873157|sp|home",
+   "gid": "401873157",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "NE -4.5",
+   "game": "DEN @ NE",
+   "kick": "2027-01-04T01:20Z",
+   "line": -4.5,
+   "mainLine": 3,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2729,
+   "mwin": 0.2597,
+   "ev": 0.0369,
+   "mev": -0.013,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -20743,7 +20788,10 @@
    "ours": 12.3,
    "market": 14,
    "label": "ECU +14.5",
-   "lockedAt": "2026-12-29T17:31:47.859Z"
+   "lockedAt": "2026-12-29T17:31:47.859Z",
+   "result": "HIT",
+   "units": 0.8696,
+   "final": "ECU 27, SC 35"
   },
   {
    "id": "401874425",
