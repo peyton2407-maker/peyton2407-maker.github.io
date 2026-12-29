@@ -44,7 +44,12 @@
    "total_play": false,
    "spread": -5.5,
    "total": 49.5,
-   "lockedAt": "2026-12-29T21:01:48.103Z"
+   "lockedAt": "2026-12-29T21:01:48.103Z",
+   "close_spread": -5.5,
+   "close_total": 48.5,
+   "closeAt": "2026-12-29T21:31:34.504Z",
+   "clv_side": -1,
+   "clv_total": null
   },
   "401874426": {
    "id": "401874426",
@@ -64,7 +69,7 @@
    "total_play": false,
    "spread": -6,
    "total": 59.5,
-   "lockedAt": "2026-12-29T21:16:38.946Z",
+   "lockedAt": "2026-12-29T21:31:34.504Z",
    "provisional": true
   }
  },
@@ -3690,12 +3695,12 @@
     "ours": "ORE -5.7 · total 59.9",
     "score": "HOU 27.1 – ORE 32.8",
     "market": "ORE -6.0 · total 59.5",
-    "lockedAt": "2026-12-29T21:16:38.994Z",
+    "lockedAt": "2026-12-29T21:31:34.550Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-30T02:00Z",
     "big": true,
-    "savedAt": 1798578998994
+    "savedAt": 1798579894550
    }
   ]
  },
@@ -3772,7 +3777,7 @@
    }
   ]
  },
- "updated": "2026-12-29T21:16:38.946Z",
+ "updated": "2026-12-29T21:31:34.504Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6190,8 +6195,8 @@
    "from": -8.5,
    "to": -2.5,
    "book": "BetRivers",
-   "win": 0.7565,
-   "bookWin": 0.7518,
+   "win": 0.7767,
+   "bookWin": 0.7766,
    "total": 51.5,
    "result": null,
    "final": null
