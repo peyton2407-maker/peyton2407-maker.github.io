@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 49.5,
-   "lockedAt": "2026-12-29T18:31:56.724Z",
+   "lockedAt": "2026-12-29T18:46:41.388Z",
    "provisional": true
   },
   "401874426": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 60.5,
-   "lockedAt": "2026-12-29T18:31:56.724Z",
+   "lockedAt": "2026-12-29T18:46:41.388Z",
    "provisional": true
   }
  },
@@ -3691,12 +3691,12 @@
     "ours": "ORE -4.8 · total 60.5",
     "score": "HOU 27.9 – ORE 32.6",
     "market": "ORE -4.5 · total 60.5",
-    "lockedAt": "2026-12-29T18:31:56.756Z",
+    "lockedAt": "2026-12-29T18:46:41.425Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-30T02:00Z",
     "big": true,
-    "savedAt": 1798569116756
+    "savedAt": 1798570001425
    }
   ]
  },
@@ -3773,7 +3773,7 @@
    }
   ]
  },
- "updated": "2026-12-29T18:31:56.724Z",
+ "updated": "2026-12-29T18:46:41.388Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6255,9 +6255,25 @@
    "from": 2.5,
    "to": 8.5,
    "book": "BetRivers",
-   "win": 0.668,
+   "win": 0.6728,
    "bookWin": 0.6776,
    "total": 53.5,
+   "result": null,
+   "final": null
+  },
+  {
+   "id": "401873157|sp|home",
+   "gid": "401873157",
+   "team": "NE",
+   "side": "home",
+   "game": "DEN @ NE",
+   "kick": "2027-01-04T01:20Z",
+   "from": 2.5,
+   "to": 8.5,
+   "book": "BetRivers",
+   "win": 0.7297,
+   "bookWin": 0.7163,
+   "total": 38.5,
    "result": null,
    "final": null
   }
