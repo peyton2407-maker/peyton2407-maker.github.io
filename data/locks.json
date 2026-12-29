@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 59.5,
-   "lockedAt": "2026-12-29T23:16:24.925Z",
+   "lockedAt": "2026-12-29T23:46:39.934Z",
    "provisional": true
   }
  },
@@ -3696,12 +3696,12 @@
     "ours": "ORE -6.0 · total 59.5",
     "score": "HOU 26.7 – ORE 32.8",
     "market": "ORE -6.5 · total 59.5",
-    "lockedAt": "2026-12-29T23:16:24.975Z",
+    "lockedAt": "2026-12-29T23:46:39.982Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-30T02:00Z",
     "big": true,
-    "savedAt": 1798586184975
+    "savedAt": 1798587999982
    }
   ]
  },
@@ -3778,7 +3778,7 @@
    }
   ]
  },
- "updated": "2026-12-29T23:16:24.925Z",
+ "updated": "2026-12-29T23:46:39.934Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12869,6 +12869,28 @@
    "mwin": 0.2974,
    "ev": 0.0427,
    "mev": 0.0203,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873163|tot|under",
+   "gid": "401873163",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 31.5",
+   "game": "MIN @ NYJ",
+   "kick": "2027-01-03T18:00Z",
+   "line": 31.5,
+   "mainLine": 37.5,
+   "price": 230,
+   "book": "ESPN BET",
+   "win": 0.3123,
+   "mwin": 0.3095,
+   "ev": 0.0305,
+   "mev": 0.0214,
    "src": "mkt",
    "result": null,
    "final": null,
