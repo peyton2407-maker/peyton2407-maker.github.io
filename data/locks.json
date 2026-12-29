@@ -19,8 +19,7 @@
    "total_play": false,
    "spread": -14,
    "total": 46.5,
-   "lockedAt": "2026-12-29T17:16:27.859Z",
-   "provisional": true
+   "lockedAt": "2026-12-29T17:31:47.859Z"
   },
   "401874425": {
    "id": "401874425",
@@ -40,7 +39,7 @@
    "total_play": false,
    "spread": -3,
    "total": 50.5,
-   "lockedAt": "2026-12-29T17:16:27.859Z",
+   "lockedAt": "2026-12-29T17:31:47.859Z",
    "provisional": true
   },
   "401874426": {
@@ -61,7 +60,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 60.5,
-   "lockedAt": "2026-12-29T17:16:27.859Z",
+   "lockedAt": "2026-12-29T17:31:47.859Z",
    "provisional": true
   }
  },
@@ -3428,12 +3427,11 @@
     "ours": "SC -12.3 · total 46.9",
     "score": "ECU 17.3 – SC 29.6",
     "market": "SC -14.0 · total 46.5",
-    "lockedAt": "2026-12-29T17:16:27.906Z",
-    "locked": false,
-    "provisional": true,
+    "lockedAt": "2026-12-29T17:31:47.892Z",
+    "locked": true,
     "kick": "2026-12-29T19:00Z",
     "big": true,
-    "savedAt": 1798564587906
+    "savedAt": 1798565507892
    }
   ],
   "cfbHit": [
@@ -3688,12 +3686,12 @@
     "ours": "ORE -4.8 · total 60.5",
     "score": "HOU 27.9 – ORE 32.6",
     "market": "ORE -4.5 · total 60.5",
-    "lockedAt": "2026-12-29T17:16:27.909Z",
+    "lockedAt": "2026-12-29T17:31:47.897Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-30T02:00Z",
     "big": true,
-    "savedAt": 1798564587909
+    "savedAt": 1798565507897
    }
   ]
  },
@@ -3770,7 +3768,7 @@
    }
   ]
  },
- "updated": "2026-12-29T17:16:27.859Z",
+ "updated": "2026-12-29T17:31:47.859Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6203,9 +6201,9 @@
    "kick": "2027-01-03T01:00Z",
    "from": -7.5,
    "to": -1.5,
-   "book": "BetRivers",
-   "win": 0.7124,
-   "bookWin": 0.7212,
+   "book": null,
+   "win": 0.7427,
+   "bookWin": 0.7427,
    "total": 43.5,
    "result": null,
    "final": null
@@ -12716,35 +12714,13 @@
    "game": "WSH @ JAX",
    "kick": "2027-01-02T21:30Z",
    "line": -16.5,
-   "mainLine": -6.5,
+   "mainLine": -6,
    "price": 300,
    "book": "BetMGM",
-   "win": 0.2752,
+   "win": 0.2816,
    "mwin": 0.2575,
-   "ev": 0.1008,
+   "ev": 0.1265,
    "mev": 0.0301,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873158|sp|home",
-   "gid": "401873158",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "LAC +2.5",
-   "game": "KC @ LAC",
-   "kick": "2027-01-03T01:00Z",
-   "line": 2.5,
-   "mainLine": 7,
-   "price": 230,
-   "book": "FanDuel",
-   "win": 0.3171,
-   "mwin": 0.308,
-   "ev": 0.0463,
-   "mev": 0.0163,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -20693,6 +20669,22 @@
    "result": "PUSH",
    "units": 0,
    "final": "NYG 10, DET 17"
+  },
+  {
+   "id": "401874424",
+   "league": "cfb",
+   "gid": "401874424",
+   "side": "away",
+   "team": "ECU",
+   "game": "ECU VS SC",
+   "kick": "2026-12-29T19:00Z",
+   "line": 14.5,
+   "price": -115,
+   "book": "Caesars",
+   "ours": 12.3,
+   "market": 14,
+   "label": "ECU +14.5",
+   "lockedAt": "2026-12-29T17:31:47.859Z"
   }
  ],
  "q1": [
