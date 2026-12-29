@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -14,
    "total": 46.5,
-   "lockedAt": "2026-12-29T17:01:22.919Z",
+   "lockedAt": "2026-12-29T17:16:27.859Z",
    "provisional": true
   },
   "401874425": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -3,
    "total": 50.5,
-   "lockedAt": "2026-12-29T17:01:22.919Z",
+   "lockedAt": "2026-12-29T17:16:27.859Z",
    "provisional": true
   },
   "401874426": {
@@ -61,7 +61,7 @@
    "total_play": false,
    "spread": -4.5,
    "total": 60.5,
-   "lockedAt": "2026-12-29T17:01:22.919Z",
+   "lockedAt": "2026-12-29T17:16:27.859Z",
    "provisional": true
   }
  },
@@ -3428,12 +3428,12 @@
     "ours": "SC -12.3 · total 46.9",
     "score": "ECU 17.3 – SC 29.6",
     "market": "SC -14.0 · total 46.5",
-    "lockedAt": "2026-12-29T17:01:22.955Z",
+    "lockedAt": "2026-12-29T17:16:27.906Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-29T19:00Z",
     "big": true,
-    "savedAt": 1798563682955
+    "savedAt": 1798564587906
    }
   ],
   "cfbHit": [
@@ -3664,6 +3664,36 @@
     "big": true,
     "savedAt": 1797368499182,
     "by": "Won by 6"
+   },
+   {
+    "key": "slate:2026-12-29",
+    "week": 18,
+    "day": "2026-12-29",
+    "league": "cfbHit",
+    "id": "401874426",
+    "game": "HOU VS ORE",
+    "kind": "Moneyline",
+    "line": "ORE ML -190",
+    "hitPct": 65,
+    "why": "Oregon just has to win. Our model gives them 65% and has them winning by 5.6; on our team ratings alone they're 10.2 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Second pick · Tuesday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -190,
+    "book": "BetMGM",
+    "bookPct": 63,
+    "ev": -0.008,
+    "ours": "ORE -4.8 · total 60.5",
+    "score": "HOU 27.9 – ORE 32.6",
+    "market": "ORE -4.5 · total 60.5",
+    "lockedAt": "2026-12-29T17:16:27.909Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-30T02:00Z",
+    "big": true,
+    "savedAt": 1798564587909
    }
   ]
  },
@@ -3740,7 +3770,7 @@
    }
   ]
  },
- "updated": "2026-12-29T17:01:22.919Z",
+ "updated": "2026-12-29T17:16:27.859Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12643,12 +12673,34 @@
    "kick": "2026-12-30T16:30Z",
    "line": 3.5,
    "mainLine": 14,
-   "price": 230,
+   "price": 280,
    "book": "FanDuel",
-   "win": 0.3249,
-   "mwin": 0.3138,
-   "ev": 0.072,
-   "mev": 0.0355,
+   "win": 0.2912,
+   "mwin": 0.2801,
+   "ev": 0.1066,
+   "mev": 0.0645,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874427|tot|over",
+   "gid": "401874427",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 60.5",
+   "game": "LOU VS AUB",
+   "kick": "2026-12-30T16:30Z",
+   "line": 60.5,
+   "mainLine": 49.5,
+   "price": 299,
+   "book": "DraftKings",
+   "win": 0.2582,
+   "mwin": 0.2582,
+   "ev": 0.0301,
+   "mev": 0.0301,
    "src": "mkt",
    "result": null,
    "final": null,
