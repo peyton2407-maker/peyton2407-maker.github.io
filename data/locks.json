@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -6,
    "total": 60.5,
-   "lockedAt": "2026-12-29T22:16:37.214Z",
+   "lockedAt": "2026-12-29T22:26:39.581Z",
    "provisional": true
   }
  },
@@ -3695,12 +3695,12 @@
     "ours": "ORE -5.7 · total 60.5",
     "score": "HOU 27.4 – ORE 33.1",
     "market": "ORE -6.0 · total 60.5",
-    "lockedAt": "2026-12-29T22:16:37.259Z",
+    "lockedAt": "2026-12-29T22:26:39.615Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-30T02:00Z",
     "big": true,
-    "savedAt": 1798582597259
+    "savedAt": 1798583199615
    }
   ]
  },
@@ -3777,7 +3777,7 @@
    }
   ]
  },
- "updated": "2026-12-29T22:16:37.214Z",
+ "updated": "2026-12-29T22:26:39.581Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6242,9 +6242,9 @@
    "kick": "2027-01-04T01:20Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "bet365",
-   "win": 0.7297,
-   "bookWin": 0.7163,
+   "book": null,
+   "win": 0.7528,
+   "bookWin": 0.7528,
    "total": 38.5,
    "result": null,
    "final": null
@@ -12776,9 +12776,9 @@
    "mainLine": 3.5,
    "price": 255,
    "book": "ESPN BET",
-   "win": 0.284,
+   "win": 0.2841,
    "mwin": 0.2577,
-   "ev": 0.0824,
+   "ev": 0.0826,
    "mev": -0.0141,
    "src": "proj",
    "result": null,
@@ -12852,6 +12852,28 @@
    "units": null
   },
   {
+   "id": "401873161|sp|home",
+   "gid": "401873161",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "MIA +9",
+   "game": "BUF @ MIA",
+   "kick": "2027-01-03T18:00Z",
+   "line": 9,
+   "mainLine": 17.5,
+   "price": 240,
+   "book": "BetMGM",
+   "win": 0.3039,
+   "mwin": 0.2974,
+   "ev": 0.0427,
+   "mev": 0.0203,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401873170|sp|home",
    "gid": "401873170",
    "league": "nfl",
@@ -12869,28 +12891,6 @@
    "ev": 0.0303,
    "mev": 0.0305,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873157|sp|home",
-   "gid": "401873157",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "NE -4.5",
-   "game": "DEN @ NE",
-   "kick": "2027-01-04T01:20Z",
-   "line": -4.5,
-   "mainLine": 3,
-   "price": 280,
-   "book": "FanDuel",
-   "win": 0.2729,
-   "mwin": 0.2597,
-   "ev": 0.0369,
-   "mev": -0.013,
-   "src": "proj",
    "result": null,
    "final": null,
    "units": null
@@ -13993,9 +13993,9 @@
    "book": "Fanatics",
    "books": 6,
    "ours": 0,
-   "mkt": 0.4501,
-   "win": 0.5631,
-   "ev": 0.075,
+   "mkt": 0.4609,
+   "win": 0.5819,
+   "ev": 0.1109,
    "rule": "likely",
    "result": null,
    "final": null,
