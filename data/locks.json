@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -14,
    "total": 47.5,
-   "lockedAt": "2026-12-29T12:16:33.451Z",
+   "lockedAt": "2026-12-29T13:01:22.142Z",
    "provisional": true
   },
   "401874425": {
@@ -40,7 +40,7 @@
    "total_play": false,
    "spread": -3,
    "total": 49.5,
-   "lockedAt": "2026-12-29T12:16:33.451Z",
+   "lockedAt": "2026-12-29T13:01:22.142Z",
    "provisional": true
   }
  },
@@ -3407,12 +3407,12 @@
     "ours": "SC -12.3 · total 47.5",
     "score": "ECU 17.6 – SC 29.9",
     "market": "SC -14.0 · total 47.5",
-    "lockedAt": "2026-12-29T12:16:33.487Z",
+    "lockedAt": "2026-12-29T13:01:22.176Z",
     "locked": false,
     "provisional": true,
     "kick": "2026-12-29T19:00Z",
     "big": true,
-    "savedAt": 1798546593487
+    "savedAt": 1798549282176
    }
   ],
   "cfbHit": [
@@ -3719,7 +3719,7 @@
    }
   ]
  },
- "updated": "2026-12-29T12:16:33.451Z",
+ "updated": "2026-12-29T13:01:22.142Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13885,9 +13885,9 @@
    "win": 0.7969,
    "ev": 0.0815,
    "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "2 TDs",
+   "units": 0.3571
   },
   {
    "key": "401873156|4362238",
@@ -22531,9 +22531,9 @@
    "lockedAt": "2026-12-28T00:06:56.854Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "3 catches",
+   "units": 0.8,
    "key": "pp|401873155|4430027|rec",
    "lane": "under|rec",
    "gid": "401873155",
@@ -25285,8 +25285,8 @@
    "pos": "QB",
    "game": "NYG @ DET",
    "kick": "2026-12-29T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "37 passing yards",
    "lockedAt": "2026-12-28T23:46:30.607Z"
   },
   {
@@ -25306,8 +25306,8 @@
    "pos": "RB",
    "game": "NYG @ DET",
    "kick": "2026-12-29T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "24 rushing yards",
    "lockedAt": "2026-12-28T23:46:30.607Z"
   },
   {
@@ -25327,8 +25327,8 @@
    "pos": "RB",
    "game": "NYG @ DET",
    "kick": "2026-12-29T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "9 rushing yards",
    "lockedAt": "2026-12-28T23:46:30.607Z"
   }
  ],
@@ -27111,7 +27111,9 @@
      "line": 25,
      "p": 0.86,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "HIT",
+     "final": "37 passing yards"
     },
     {
      "gid": "401873155",
@@ -27122,12 +27124,14 @@
      "line": 10,
      "p": 0.7959,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "HIT",
+     "final": "24 rushing yards"
     }
    ],
    "kick": "2026-12-29T01:15Z",
    "lockedAt": "2026-12-28T23:46:30.607Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-28|three",
@@ -27144,7 +27148,9 @@
      "line": 10,
      "p": 0.7959,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "HIT",
+     "final": "24 rushing yards"
     },
     {
      "gid": "401873155",
@@ -27155,7 +27161,9 @@
      "line": 1,
      "p": 0.7535,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "HIT",
+     "final": "1 catches"
     },
     {
      "gid": "401873155",
@@ -27166,12 +27174,14 @@
      "line": 40,
      "p": 0.6917,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "MISS",
+     "final": "37 passing yards"
     }
    ],
    "kick": "2026-12-29T01:15Z",
    "lockedAt": "2026-12-28T23:46:30.607Z",
-   "result": null
+   "result": "MISS"
   },
   {
    "key": "2026-12-28|big",
@@ -27188,7 +27198,9 @@
      "line": 1,
      "p": 0.6043,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "HIT",
+     "final": "2 catches"
     },
     {
      "gid": "401873155",
@@ -27199,7 +27211,9 @@
      "line": 50,
      "p": 0.5948,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "MISS",
+     "final": "37 passing yards"
     },
     {
      "gid": "401873155",
@@ -27210,7 +27224,9 @@
      "line": 5,
      "p": 0.5604,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "HIT",
+     "final": "9 receiving yards"
     },
     {
      "gid": "401873155",
@@ -27221,12 +27237,14 @@
      "line": 10,
      "p": 0.5597,
      "game": "NYG @ DET",
-     "kick": "2026-12-29T01:15Z"
+     "kick": "2026-12-29T01:15Z",
+     "result": "HIT",
+     "final": "10 receiving yards"
     }
    ],
    "kick": "2026-12-29T01:15Z",
    "lockedAt": "2026-12-28T23:46:30.607Z",
-   "result": null
+   "result": "MISS"
   }
  ],
  "altLadder": [
