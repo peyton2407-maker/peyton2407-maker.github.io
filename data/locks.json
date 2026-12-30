@@ -71,10 +71,10 @@
    "total": 60.5,
    "lockedAt": "2026-12-30T00:31:47.700Z",
    "close_spread": -6.5,
-   "close_total": 60.5,
-   "closeAt": "2026-12-30T01:01:27.723Z",
+   "close_total": 59.5,
+   "closeAt": "2026-12-30T01:16:21.696Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": -1
   }
  },
  "potd": {
@@ -3781,7 +3781,7 @@
    }
   ]
  },
- "updated": "2026-12-30T01:01:27.723Z",
+ "updated": "2026-12-30T01:16:21.696Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12658,6 +12658,28 @@
    "units": null
   },
   {
+   "id": "401874426|tot|over",
+   "gid": "401874426",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 71.5",
+   "game": "HOU VS ORE",
+   "kick": "2026-12-30T02:00Z",
+   "line": 71.5,
+   "mainLine": 59.5,
+   "price": 285,
+   "book": "FanDuel",
+   "win": 0.2687,
+   "mwin": 0.2687,
+   "ev": 0.0343,
+   "mev": 0.0343,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401874427|sp|away",
    "gid": "401874427",
    "league": "cfb",
@@ -12696,28 +12718,6 @@
    "mwin": 0.2687,
    "ev": 0.042,
    "mev": 0.0343,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401874299|sp|home",
-   "gid": "401874299",
-   "league": "cfb",
-   "kind": "sp",
-   "side": "home",
-   "label": "UTAH -8.5",
-   "game": "MIA VS UTAH",
-   "kick": "2026-12-31T00:30Z",
-   "line": -8.5,
-   "mainLine": 1.5,
-   "price": 273,
-   "book": "DraftKings",
-   "win": 0.2771,
-   "mwin": 0.2771,
-   "ev": 0.0335,
-   "mev": 0.0334,
    "src": "mkt",
    "result": null,
    "final": null,
