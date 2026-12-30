@@ -10,16 +10,16 @@
    "away": "MIA",
    "date": "2026-12-31T00:30Z",
    "pick": "MIA",
-   "pick_line": "MIA -1.5",
+   "pick_line": "MIA +1.5",
    "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": -1.65,
+   "our_margin": 0.3,
    "our_total": 61.5,
    "confidence": null,
    "total_play": false,
-   "spread": 1.5,
+   "spread": -1.5,
    "total": 61.5,
-   "lockedAt": "2026-12-30T20:16:41.679Z",
+   "lockedAt": "2026-12-30T21:01:24.283Z",
    "provisional": true
   },
   "401874424": {
@@ -3853,7 +3853,7 @@
    }
   ]
  },
- "updated": "2026-12-30T20:16:41.679Z",
+ "updated": "2026-12-30T21:01:24.283Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12784,6 +12784,28 @@
    "mwin": 0.2861,
    "ev": 0.0727,
    "mev": 0.0472,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874299|sp|away",
+   "gid": "401874299",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "MIA -9.5",
+   "game": "MIA VS UTAH",
+   "kick": "2026-12-31T00:30Z",
+   "line": -9.5,
+   "mainLine": 1.5,
+   "price": 300,
+   "book": "ESPN BET",
+   "win": 0.2592,
+   "mwin": 0.2574,
+   "ev": 0.037,
+   "mev": 0.0297,
    "src": "mkt",
    "result": null,
    "final": null,
