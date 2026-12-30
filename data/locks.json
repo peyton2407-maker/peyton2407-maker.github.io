@@ -11,15 +11,15 @@
    "date": "2026-12-31T00:30Z",
    "pick": "MIA",
    "pick_line": "MIA +1.5",
-   "total_pick": "UNDER 61.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
    "our_margin": 0.3,
-   "our_total": 62.2,
+   "our_total": 61.5,
    "confidence": null,
    "total_play": false,
    "spread": -1.5,
    "total": 61.5,
-   "lockedAt": "2026-12-30T18:31:31.397Z",
+   "lockedAt": "2026-12-30T18:46:28.316Z",
    "provisional": true
   },
   "401874424": {
@@ -3848,7 +3848,7 @@
    }
   ]
  },
- "updated": "2026-12-30T18:31:31.397Z",
+ "updated": "2026-12-30T18:46:28.316Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12807,6 +12807,28 @@
    "units": null
   },
   {
+   "id": "401874396|tot|under",
+   "gid": "401874396",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 38.5",
+   "game": "SMU VS UCLA",
+   "kick": "2026-12-31T19:00Z",
+   "line": 38.5,
+   "mainLine": 48.5,
+   "price": 300,
+   "book": "FanDuel",
+   "win": 0.2576,
+   "mwin": 0.2576,
+   "ev": 0.0305,
+   "mev": 0.0305,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
    "id": "401874430|sp|away",
    "gid": "401874430",
    "league": "cfb",
@@ -12907,9 +12929,9 @@
    "mainLine": 3.5,
    "price": 255,
    "book": "ESPN BET",
-   "win": 0.2825,
+   "win": 0.2826,
    "mwin": 0.2561,
-   "ev": 0.077,
+   "ev": 0.0775,
    "mev": -0.0197,
    "src": "proj",
    "result": null,
