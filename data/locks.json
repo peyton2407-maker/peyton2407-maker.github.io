@@ -94,7 +94,7 @@
    "total_play": false,
    "spread": -14,
    "total": 50.5,
-   "lockedAt": "2026-12-30T05:31:35.758Z",
+   "lockedAt": "2026-12-30T05:46:25.370Z",
    "provisional": true
   }
  },
@@ -3710,9 +3710,9 @@
     "hitPct": 69,
     "why": "Oregon just has to win. Our model gives them 69% and has them winning by 7.2; on our team ratings alone they're 10.2 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Second pick · Tuesday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "HOU 16 – ORE 38",
+    "resultWhy": "It hit. ORE ML -230 cashed. Final was HOU 16 – ORE 38.",
     "units": 1,
     "price": -230,
     "book": "DraftKings",
@@ -3725,7 +3725,8 @@
     "locked": true,
     "kick": "2026-12-30T02:00Z",
     "big": true,
-    "savedAt": 1798590707744
+    "savedAt": 1798590707744,
+    "by": "Won by 22"
    }
   ]
  },
@@ -3802,7 +3803,7 @@
    }
   ]
  },
- "updated": "2026-12-30T05:31:35.758Z",
+ "updated": "2026-12-30T05:46:25.370Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -20894,7 +20895,10 @@
    "ours": 6,
    "market": 6.5,
    "label": "HOU +6.5",
-   "lockedAt": "2026-12-30T00:31:47.700Z"
+   "lockedAt": "2026-12-30T00:31:47.700Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "HOU 16, ORE 38"
   }
  ],
  "q1": [
