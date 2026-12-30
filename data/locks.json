@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -1.5,
    "total": 61.5,
-   "lockedAt": "2026-12-30T19:49:08.891Z",
+   "lockedAt": "2026-12-30T20:01:58.045Z",
    "provisional": true
   },
   "401874424": {
@@ -3853,7 +3853,7 @@
    }
   ]
  },
- "updated": "2026-12-30T19:49:08.891Z",
+ "updated": "2026-12-30T20:01:58.045Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12763,9 +12763,9 @@
    "ev": 0.1032,
    "mev": 0.0607,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "LOU 17, AUB 61",
+   "units": -1
   },
   {
    "id": "401874428|sp|away",
@@ -12846,9 +12846,9 @@
    "mainLine": 8.5,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.274,
+   "win": 0.275,
    "mwin": 0.2675,
-   "ev": 0.0551,
+   "ev": 0.0588,
    "mev": 0.0298,
    "src": "mkt",
    "result": null,
@@ -12868,9 +12868,9 @@
    "mainLine": 3.5,
    "price": 279,
    "book": "DraftKings",
-   "win": 0.2746,
+   "win": 0.2755,
    "mwin": 0.2687,
-   "ev": 0.0407,
+   "ev": 0.044,
    "mev": 0.0182,
    "src": "mkt",
    "result": null,
@@ -20980,7 +20980,10 @@
    "ours": 8.1,
    "market": 14.5,
    "label": "LOU +14.5",
-   "lockedAt": "2026-12-30T15:01:57.014Z"
+   "lockedAt": "2026-12-30T15:01:57.014Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "LOU 17, AUB 61"
   },
   {
    "id": "401874428",
