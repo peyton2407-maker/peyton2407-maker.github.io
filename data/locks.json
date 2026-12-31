@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -10,
    "total": 48.5,
-   "lockedAt": "2026-12-31T08:46:36.340Z",
+   "lockedAt": "2026-12-31T09:16:40.687Z",
    "provisional": true
   },
   "401874424": {
@@ -190,7 +190,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 47.5,
-   "lockedAt": "2026-12-31T08:46:36.340Z",
+   "lockedAt": "2026-12-31T09:16:40.687Z",
    "provisional": true
   },
   "401874430": {
@@ -211,7 +211,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 68.5,
-   "lockedAt": "2026-12-31T08:46:36.340Z",
+   "lockedAt": "2026-12-31T09:16:40.687Z",
    "provisional": true
   }
  },
@@ -3920,7 +3920,7 @@
    }
   ]
  },
- "updated": "2026-12-31T08:46:36.340Z",
+ "updated": "2026-12-31T09:16:40.687Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6354,8 +6354,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7601,
-   "bookWin": 0.7522,
+   "win": 0.7605,
+   "bookWin": 0.7528,
    "total": 38.5,
    "result": null,
    "final": null
@@ -6370,8 +6370,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7522,
-   "bookWin": 0.7522,
+   "win": 0.7528,
+   "bookWin": 0.7528,
    "total": 45.5,
    "result": null,
    "final": null
@@ -6402,8 +6402,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7524,
-   "bookWin": 0.7522,
+   "win": 0.7528,
+   "bookWin": 0.7528,
    "total": 38.5,
    "result": null,
    "final": null
@@ -12901,50 +12901,6 @@
    "units": null
   },
   {
-   "id": "401873156|tot|under",
-   "gid": "401873156",
-   "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 44.5",
-   "game": "BAL @ CIN",
-   "kick": "2027-01-01T01:15Z",
-   "line": 44.5,
-   "mainLine": 51.5,
-   "price": 230,
-   "book": "FanDuel",
-   "win": 0.3158,
-   "mwin": 0.3104,
-   "ev": 0.042,
-   "mev": 0.0244,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401873156|sp|home",
-   "gid": "401873156",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "CIN -17.5",
-   "game": "BAL @ CIN",
-   "kick": "2027-01-01T01:15Z",
-   "line": -17.5,
-   "mainLine": -11.5,
-   "price": 195,
-   "book": "ESPN BET",
-   "win": 0.3506,
-   "mwin": 0.3453,
-   "ev": 0.0342,
-   "mev": 0.0187,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401874320|sp|away",
    "gid": "401874320",
    "league": "cfb",
@@ -13137,6 +13093,28 @@
    "mwin": 0.3217,
    "ev": 0.0541,
    "mev": 0.0281,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873163|sp|home",
+   "gid": "401873163",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "NYJ -3.5",
+   "game": "MIN @ NYJ",
+   "kick": "2027-01-03T18:00Z",
+   "line": -3.5,
+   "mainLine": 4.5,
+   "price": 300,
+   "book": "Caesars",
+   "win": 0.2601,
+   "mwin": 0.2525,
+   "ev": 0.0403,
+   "mev": 0.01,
    "src": "mkt",
    "result": null,
    "final": null,
