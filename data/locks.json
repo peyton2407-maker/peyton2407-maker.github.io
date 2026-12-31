@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -11.5,
    "total": 51.5,
-   "lockedAt": "2026-12-31T16:01:18.540Z",
+   "lockedAt": "2026-12-31T16:16:26.991Z",
    "provisional": true
   },
   "401874299": {
@@ -57,15 +57,15 @@
    "date": "2026-12-31T19:00Z",
    "pick": "SMU",
    "pick_line": "SMU +10.5",
-   "total_pick": "OVER 49.5",
+   "total_pick": "NO PLAY",
    "side_play": true,
    "our_margin": 7.9,
-   "our_total": 49.1,
+   "our_total": 48.5,
    "confidence": 51,
    "total_play": false,
    "spread": -10.5,
-   "total": 49.5,
-   "lockedAt": "2026-12-31T16:01:18.540Z",
+   "total": 48.5,
+   "lockedAt": "2026-12-31T16:16:26.991Z",
    "provisional": true
   },
   "401874424": {
@@ -213,8 +213,8 @@
    "total": 47.5,
    "lockedAt": "2026-12-31T15:32:01.015Z",
    "close_spread": 1.5,
-   "close_total": 47.5,
-   "closeAt": "2026-12-31T16:01:18.540Z",
+   "close_total": 48.5,
+   "closeAt": "2026-12-31T16:16:26.991Z",
    "clv_side": 0,
    "clv_total": null
   },
@@ -236,7 +236,7 @@
    "total_play": false,
    "spread": -6,
    "total": 69.5,
-   "lockedAt": "2026-12-31T16:01:18.540Z",
+   "lockedAt": "2026-12-31T16:16:26.991Z",
    "provisional": true
   },
   "401874431": {
@@ -257,7 +257,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 44.5,
-   "lockedAt": "2026-12-31T16:01:18.540Z",
+   "lockedAt": "2026-12-31T16:16:26.991Z",
    "provisional": true
   }
  },
@@ -2577,12 +2577,12 @@
     "ours": "CIN -13.0 · total 50.3",
     "score": "BAL 18.7 – CIN 31.6",
     "market": "CIN -11.5 · total 51.5",
-    "lockedAt": "2026-12-31T16:01:18.570Z",
+    "lockedAt": "2026-12-31T16:16:27.026Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-01T01:15Z",
     "big": false,
-    "savedAt": 1798732878570
+    "savedAt": 1798733787026
    }
   ],
   "cfb": [
@@ -3666,6 +3666,36 @@
     "big": true,
     "savedAt": 1798565507892,
     "by": "Won by 8"
+   },
+   {
+    "key": "slate:2026-12-31",
+    "week": 18,
+    "day": "2026-12-31",
+    "league": "cfb",
+    "id": "401874430",
+    "game": "USC VS MISS",
+    "kind": "Moneyline",
+    "line": "MISS ML -220",
+    "hitPct": 65,
+    "why": "Ole Miss just has to win. Our model gives them 65% and has them winning by 5.8; on our team ratings alone they're 5.2 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Surest winner · Thursday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -220,
+    "book": "bet365",
+    "bookPct": 66,
+    "ev": -0.05,
+    "ours": "MISS -4.5 · total 69.5",
+    "score": "USC 32.5 – MISS 37.0",
+    "market": "MISS -6.0 · total 69.5",
+    "lockedAt": "2026-12-31T16:16:27.030Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2026-12-31T20:45Z",
+    "big": true,
+    "savedAt": 1798733787030
    }
   ],
   "cfbHit": [
@@ -4002,7 +4032,7 @@
    }
   ]
  },
- "updated": "2026-12-31T16:01:18.540Z",
+ "updated": "2026-12-31T16:16:26.991Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12944,39 +12974,39 @@
    "league": "cfb",
    "kind": "sp",
    "side": "away",
-   "label": "SMU +1.5",
+   "label": "SMU +4.5",
    "game": "SMU VS UCLA",
    "kick": "2026-12-31T19:00Z",
-   "line": 1.5,
+   "line": 4.5,
    "mainLine": 10.5,
-   "price": 285,
+   "price": 196,
    "book": "FanDuel",
-   "win": 0.269,
-   "mwin": 0.2631,
-   "ev": 0.0356,
-   "mev": 0.0131,
+   "win": 0.3546,
+   "mwin": 0.3478,
+   "ev": 0.0496,
+   "mev": 0.0295,
    "src": "mkt",
    "result": null,
    "final": null,
    "units": null
   },
   {
-   "id": "401873156|tot|under",
-   "gid": "401873156",
-   "league": "nfl",
+   "id": "401874396|tot|under",
+   "gid": "401874396",
+   "league": "cfb",
    "kind": "tot",
    "side": "under",
-   "label": "Under 44.5",
-   "game": "BAL @ CIN",
-   "kick": "2027-01-01T01:15Z",
-   "line": 44.5,
-   "mainLine": 51.5,
-   "price": 240,
-   "book": "ESPN BET",
-   "win": 0.3163,
-   "mwin": 0.311,
-   "ev": 0.0755,
-   "mev": 0.0573,
+   "label": "Under 38.5",
+   "game": "SMU VS UCLA",
+   "kick": "2026-12-31T19:00Z",
+   "line": 38.5,
+   "mainLine": 48.5,
+   "price": 300,
+   "book": "FanDuel",
+   "win": 0.2576,
+   "mwin": 0.2576,
+   "ev": 0.0305,
+   "mev": 0.0305,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -13044,6 +13074,28 @@
    "ev": 0.0492,
    "mev": -0.0207,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873158|sp|away",
+   "gid": "401873158",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "away",
+   "label": "KC -17",
+   "game": "KC @ LAC",
+   "kick": "2027-01-03T01:00Z",
+   "line": -17,
+   "mainLine": -7.5,
+   "price": 300,
+   "book": "ESPN BET",
+   "win": 0.2492,
+   "mwin": 0.2492,
+   "ev": 0.0312,
+   "mev": 0.0312,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -23232,7 +23284,7 @@
    "chance": 0.5912,
    "ev": 0.0922,
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T16:01:18.540Z",
+   "lockedAt": "2026-12-31T16:16:26.991Z",
    "provisional": true
   },
   {
@@ -23260,7 +23312,7 @@
    "mainLine": 1.5,
    "def": "",
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T16:01:18.540Z",
+   "lockedAt": "2026-12-31T16:16:26.991Z",
    "provisional": true
   }
  ],
@@ -29719,7 +29771,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-31T16:01:18.540Z"
+   "lockedAt": "2026-12-31T16:16:26.991Z"
   }
  ]
 }
