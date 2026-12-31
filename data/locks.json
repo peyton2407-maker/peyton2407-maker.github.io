@@ -19,8 +19,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 51.5,
-   "lockedAt": "2026-12-31T23:31:48.553Z",
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   },
   "401874299": {
    "id": "401874299",
@@ -4019,7 +4018,7 @@
    }
   ]
  },
- "updated": "2026-12-31T23:31:48.553Z",
+ "updated": "2026-12-31T23:46:23.091Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6469,8 +6468,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7522,
-   "bookWin": 0.7522,
+   "win": 0.7524,
+   "bookWin": 0.7524,
    "total": 45.5,
    "result": null,
    "final": null
@@ -13066,28 +13065,6 @@
    "units": null
   },
   {
-   "id": "401873160|sp|home",
-   "gid": "401873160",
-   "league": "nfl",
-   "kind": "sp",
-   "side": "home",
-   "label": "JAX -15.5",
-   "game": "WSH @ JAX",
-   "kick": "2027-01-02T21:30Z",
-   "line": -15.5,
-   "mainLine": -6.5,
-   "price": 290,
-   "book": "Fanatics",
-   "win": 0.2717,
-   "mwin": 0.2534,
-   "ev": 0.0595,
-   "mev": -0.0118,
-   "src": "proj",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401873158|sp|home",
    "gid": "401873158",
    "league": "nfl",
@@ -14342,28 +14319,6 @@
    "mkt": 0.4342,
    "win": 0.5912,
    "ev": 0.1287,
-   "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "key": "401873170|3117251",
-   "gid": "401873170",
-   "pid": "3117251",
-   "name": "Christian McCaffrey",
-   "pos": "RB",
-   "team": "SF",
-   "opp": "PHI",
-   "game": "PHI @ SF",
-   "kick": "2027-01-03T21:25Z",
-   "price": -245,
-   "book": "BetRivers",
-   "books": 6,
-   "ours": 0.5936,
-   "mkt": 0.503,
-   "win": 0.728,
-   "ev": 0.0251,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -21302,6 +21257,22 @@
    "market": 3.5,
    "label": "BAY +3.5",
    "lockedAt": "2026-12-31T23:01:56.678Z"
+  },
+  {
+   "id": "401873156",
+   "league": "nfl",
+   "gid": "401873156",
+   "side": "home",
+   "team": "CIN",
+   "game": "BAL @ CIN",
+   "kick": "2027-01-01T01:15Z",
+   "line": -11,
+   "price": -105,
+   "book": "BetMGM",
+   "ours": -12.3,
+   "market": -10.5,
+   "label": "CIN -11",
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   }
  ],
  "q1": [
@@ -22383,8 +22354,7 @@
    "sideResult": null,
    "ouResult": null,
    "final": null,
-   "lockedAt": "2026-12-31T16:31:24.756Z",
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   }
  ],
  "system": [
@@ -23259,8 +23229,7 @@
    "chance": 0.5912,
    "ev": 0.1287,
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T23:31:48.553Z",
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   },
   {
    "result": null,
@@ -23287,8 +23256,7 @@
    "mainLine": 3.5,
    "def": "",
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T23:31:48.553Z",
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   }
  ],
  "q1p": [
@@ -26083,8 +26051,7 @@
    "kick": "2027-01-01T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-31T13:16:28.345Z",
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   },
   {
    "key": "401873156|3043078",
@@ -26105,8 +26072,7 @@
    "kick": "2027-01-01T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-31T13:16:28.345Z",
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   },
   {
    "key": "401873156|4362628",
@@ -26127,8 +26093,7 @@
    "kick": "2027-01-01T01:15Z",
    "result": null,
    "final": null,
-   "lockedAt": "2026-12-31T13:16:28.345Z",
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   }
  ],
  "q1x": [
@@ -28075,9 +28040,8 @@
     }
    ],
    "kick": "2027-01-01T01:15Z",
-   "lockedAt": "2026-12-31T13:16:28.345Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z",
+   "result": null
   },
   {
    "key": "2026-12-31|three",
@@ -28120,9 +28084,8 @@
     }
    ],
    "kick": "2027-01-01T01:15Z",
-   "lockedAt": "2026-12-31T13:16:28.345Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z",
+   "result": null
   },
   {
    "key": "2026-12-31|big",
@@ -28176,9 +28139,8 @@
     }
    ],
    "kick": "2027-01-01T01:15Z",
-   "lockedAt": "2026-12-31T13:16:28.345Z",
-   "result": null,
-   "provisional": true
+   "lockedAt": "2026-12-31T23:46:23.091Z",
+   "result": null
   }
  ],
  "altLadder": [
@@ -29744,9 +29706,9 @@
    ],
    "result": null,
    "units": null,
-   "locked": false,
-   "provisional": true,
-   "lockedAt": "2026-12-31T23:31:48.553Z"
+   "locked": true,
+   "provisional": false,
+   "lockedAt": "2026-12-31T23:46:23.091Z"
   }
  ]
 }
