@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 51.5,
-   "lockedAt": "2026-12-31T23:16:41.397Z",
+   "lockedAt": "2026-12-31T23:31:48.553Z",
    "provisional": true
   },
   "401874299": {
@@ -265,7 +265,12 @@
    "total_play": false,
    "spread": -3.5,
    "total": 46.5,
-   "lockedAt": "2026-12-31T23:01:56.678Z"
+   "lockedAt": "2026-12-31T23:01:56.678Z",
+   "close_spread": -3.5,
+   "close_total": 46.5,
+   "closeAt": "2026-12-31T23:31:48.553Z",
+   "clv_side": 0,
+   "clv_total": 0
   }
  },
  "potd": {
@@ -4014,7 +4019,7 @@
    }
   ]
  },
- "updated": "2026-12-31T23:16:41.397Z",
+ "updated": "2026-12-31T23:31:48.553Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13209,6 +13214,28 @@
    "mwin": 0.3151,
    "ev": 0.0474,
    "mev": 0.0399,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873170|sp|home",
+   "gid": "401873170",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "SF -24.5",
+   "game": "PHI @ SF",
+   "kick": "2027-01-03T21:25Z",
+   "line": -24.5,
+   "mainLine": -15.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2738,
+   "mwin": 0.2663,
+   "ev": 0.0406,
+   "mev": 0.0119,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -23232,7 +23259,7 @@
    "chance": 0.5912,
    "ev": 0.1287,
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T23:16:41.397Z",
+   "lockedAt": "2026-12-31T23:31:48.553Z",
    "provisional": true
   },
   {
@@ -23260,7 +23287,7 @@
    "mainLine": 3.5,
    "def": "",
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T23:16:41.397Z",
+   "lockedAt": "2026-12-31T23:31:48.553Z",
    "provisional": true
   }
  ],
@@ -29719,7 +29746,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-31T23:16:41.397Z"
+   "lockedAt": "2026-12-31T23:31:48.553Z"
   }
  ]
 }
