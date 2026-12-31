@@ -3857,7 +3857,7 @@
    }
   ]
  },
- "updated": "2026-12-30T23:47:01.637Z",
+ "updated": "2026-12-31T00:01:57.892Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12789,9 +12789,9 @@
    "ev": 0.0727,
    "mev": 0.0472,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "HIT",
+   "final": "PSU 27, UK 20",
+   "units": 2.66
   },
   {
    "id": "401874429|tot|over",
@@ -21047,7 +21047,10 @@
    "ours": 0.6,
    "market": 2.5,
    "label": "PSU +2.5",
-   "lockedAt": "2026-12-30T18:31:31.397Z"
+   "lockedAt": "2026-12-30T18:31:31.397Z",
+   "result": "HIT",
+   "units": 1,
+   "final": "PSU 27, UK 20"
   },
   {
    "id": "401874299",
