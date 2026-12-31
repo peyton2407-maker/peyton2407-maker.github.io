@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -11.5,
    "total": 51.5,
-   "lockedAt": "2026-12-31T14:01:42.920Z",
+   "lockedAt": "2026-12-31T14:16:24.122Z",
    "provisional": true
   },
   "401874299": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 48.5,
-   "lockedAt": "2026-12-31T14:01:42.920Z",
+   "lockedAt": "2026-12-31T14:16:24.122Z",
    "provisional": true
   },
   "401874424": {
@@ -211,7 +211,7 @@
    "total_play": false,
    "spread": 2.5,
    "total": 47.5,
-   "lockedAt": "2026-12-31T14:01:42.920Z",
+   "lockedAt": "2026-12-31T14:16:24.122Z",
    "provisional": true
   },
   "401874430": {
@@ -232,7 +232,7 @@
    "total_play": false,
    "spread": -4,
    "total": 69.5,
-   "lockedAt": "2026-12-31T14:01:42.920Z",
+   "lockedAt": "2026-12-31T14:16:24.122Z",
    "provisional": true
   },
   "401874431": {
@@ -253,7 +253,7 @@
    "total_play": false,
    "spread": -2.5,
    "total": 43.5,
-   "lockedAt": "2026-12-31T14:01:42.920Z",
+   "lockedAt": "2026-12-31T14:16:24.122Z",
    "provisional": true
   }
  },
@@ -2573,12 +2573,12 @@
     "ours": "CIN -12.3 · total 50.3",
     "score": "BAL 19.0 – CIN 31.3",
     "market": "CIN -11.5 · total 51.5",
-    "lockedAt": "2026-12-31T14:01:42.954Z",
+    "lockedAt": "2026-12-31T14:16:24.161Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-01T01:15Z",
     "big": false,
-    "savedAt": 1798725702954
+    "savedAt": 1798726584161
    }
   ],
   "cfb": [
@@ -3998,7 +3998,7 @@
    }
   ]
  },
- "updated": "2026-12-31T14:01:42.920Z",
+ "updated": "2026-12-31T14:16:24.122Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12935,22 +12935,22 @@
    "units": 2.66
   },
   {
-   "id": "401874429|tot|under",
+   "id": "401874429|sp|home",
    "gid": "401874429",
    "league": "cfb",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 38.5",
+   "kind": "sp",
+   "side": "home",
+   "label": "NEB -6.5",
    "game": "FLA VS NEB",
    "kick": "2026-12-31T17:00Z",
-   "line": 38.5,
-   "mainLine": 47.5,
-   "price": 250,
-   "book": "FanDuel",
-   "win": 0.2956,
-   "mwin": 0.2956,
-   "ev": 0.0348,
-   "mev": 0.0348,
+   "line": -6.5,
+   "mainLine": 2.5,
+   "price": 247,
+   "book": "DraftKings",
+   "win": 0.2969,
+   "mwin": 0.2946,
+   "ev": 0.0301,
+   "mev": 0.0221,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -12967,12 +12967,12 @@
    "kick": "2026-12-31T19:00Z",
    "line": 1.5,
    "mainLine": 10.5,
-   "price": 280,
+   "price": 285,
    "book": "FanDuel",
-   "win": 0.2748,
-   "mwin": 0.269,
-   "ev": 0.0442,
-   "mev": 0.0221,
+   "win": 0.269,
+   "mwin": 0.2631,
+   "ev": 0.0356,
+   "mev": 0.0131,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -13010,12 +13010,12 @@
    "game": "IOWA VS ND",
    "kick": "2027-01-01T17:00Z",
    "line": 1.5,
-   "mainLine": 10,
+   "mainLine": 10.5,
    "price": 300,
    "book": "ESPN BET",
-   "win": 0.2582,
+   "win": 0.2596,
    "mwin": 0.2567,
-   "ev": 0.0328,
+   "ev": 0.0385,
    "mev": 0.0268,
    "src": "mkt",
    "result": null,
@@ -13318,12 +13318,12 @@
    "game": "DET @ CHI",
    "kick": "2027-01-03T21:25Z",
    "line": 43.5,
-   "mainLine": 50.5,
+   "mainLine": 49.5,
    "price": 225,
    "book": "ESPN BET",
-   "win": 0.3228,
+   "win": 0.3216,
    "mwin": 0.3179,
-   "ev": 0.0491,
+   "ev": 0.0451,
    "mev": 0.0333,
    "src": "mkt",
    "result": null,
@@ -23234,7 +23234,7 @@
    "chance": 0.5912,
    "ev": 0.0922,
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T14:01:42.920Z",
+   "lockedAt": "2026-12-31T14:16:24.122Z",
    "provisional": true
   },
   {
@@ -23262,7 +23262,7 @@
    "mainLine": 1.5,
    "def": "",
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T14:01:42.920Z",
+   "lockedAt": "2026-12-31T14:16:24.122Z",
    "provisional": true
   }
  ],
