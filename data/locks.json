@@ -19,7 +19,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 51.5,
-   "lockedAt": "2026-12-31T19:46:36.108Z",
+   "lockedAt": "2026-12-31T20:16:20.069Z",
    "provisional": true
   },
   "401874299": {
@@ -242,10 +242,10 @@
    "total": 70.5,
    "lockedAt": "2026-12-31T19:17:02.352Z",
    "close_spread": -7.5,
-   "close_total": 70.5,
-   "closeAt": "2026-12-31T19:46:36.108Z",
+   "close_total": 71.5,
+   "closeAt": "2026-12-31T20:16:20.069Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": 1
   },
   "401874431": {
    "id": "401874431",
@@ -265,7 +265,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 45.5,
-   "lockedAt": "2026-12-31T19:46:36.108Z",
+   "lockedAt": "2026-12-31T20:16:20.069Z",
    "provisional": true
   }
  },
@@ -2585,12 +2585,12 @@
     "ours": "CIN -12.3 · total 50.3",
     "score": "BAL 19.0 – CIN 31.3",
     "market": "CIN -10.5 · total 51.5",
-    "lockedAt": "2026-12-31T19:46:36.136Z",
+    "lockedAt": "2026-12-31T20:16:20.108Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-01T01:15Z",
     "big": false,
-    "savedAt": 1798746396136
+    "savedAt": 1798748180108
    }
   ],
   "cfb": [
@@ -4014,7 +4014,7 @@
    }
   ]
  },
- "updated": "2026-12-31T19:46:36.108Z",
+ "updated": "2026-12-31T20:16:20.069Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5454,7 +5454,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-31T19:46:36.108Z"
+   "lockedAt": "2026-12-31T20:16:20.069Z"
   }
  ],
  "teasers": [
@@ -6526,7 +6526,7 @@
    "kick": "2027-01-03T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "FanDuel",
+   "book": "bet365",
    "win": 0.7017,
    "bookWin": 0.7163,
    "total": 53.5,
@@ -13014,6 +13014,28 @@
    "mwin": 0.3275,
    "ev": 0.0525,
    "mev": 0.0316,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874430|sp|home",
+   "gid": "401874430",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "MISS -20.5",
+   "game": "USC VS MISS",
+   "kick": "2026-12-31T20:45Z",
+   "line": -20.5,
+   "mainLine": -7.5,
+   "price": 300,
+   "book": "FanDuel",
+   "win": 0.2579,
+   "mwin": 0.2647,
+   "ev": 0.0318,
+   "mev": 0.0587,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -23279,7 +23301,7 @@
    "chance": 0.5912,
    "ev": 0.1053,
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T19:46:36.108Z",
+   "lockedAt": "2026-12-31T20:16:20.069Z",
    "provisional": true
   },
   {
@@ -23307,7 +23329,7 @@
    "mainLine": 3.5,
    "def": "",
    "day": "2026-12-31",
-   "lockedAt": "2026-12-31T19:46:36.108Z",
+   "lockedAt": "2026-12-31T20:16:20.069Z",
    "provisional": true
   }
  ],
@@ -29766,7 +29788,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2026-12-31T19:46:36.108Z"
+   "lockedAt": "2026-12-31T20:16:20.069Z"
   }
  ]
 }
