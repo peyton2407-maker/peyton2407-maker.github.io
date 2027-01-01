@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 44.5,
-   "lockedAt": "2027-01-01T13:46:32.317Z",
+   "lockedAt": "2027-01-01T14:16:43.583Z",
    "provisional": true
   },
   "401874321": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 44.5,
-   "lockedAt": "2027-01-01T13:46:32.317Z",
+   "lockedAt": "2027-01-01T14:16:43.583Z",
    "provisional": true
   },
   "401874342": {
@@ -111,7 +111,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 49.5,
-   "lockedAt": "2027-01-01T13:46:32.317Z",
+   "lockedAt": "2027-01-01T14:16:43.583Z",
    "provisional": true
   },
   "401874396": {
@@ -3797,16 +3797,16 @@
     "price": -390,
     "book": "Caesars",
     "bookPct": 77,
-    "ev": -0.019,
+    "ev": -0.017,
     "ours": "ND -9.5 · total 44.5",
     "score": "IOWA 17.5 – ND 27.0",
     "market": "ND -10.5 · total 44.5",
-    "lockedAt": "2027-01-01T13:46:32.353Z",
+    "lockedAt": "2027-01-01T14:16:43.624Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-01T17:00Z",
     "big": true,
-    "savedAt": 1798811192353
+    "savedAt": 1798813003624
    }
   ],
   "cfbHit": [
@@ -4117,7 +4117,7 @@
    }
   ]
  },
- "updated": "2027-01-01T13:46:32.317Z",
+ "updated": "2027-01-01T14:16:43.583Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13156,6 +13156,50 @@
    "result": "MISS",
    "final": "BAL 30, CIN 37",
    "units": -1
+  },
+  {
+   "id": "401874320|tot|under",
+   "gid": "401874320",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 35.5",
+   "game": "IOWA VS ND",
+   "kick": "2027-01-01T17:00Z",
+   "line": 35.5,
+   "mainLine": 44.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2776,
+   "mwin": 0.2776,
+   "ev": 0.055,
+   "mev": 0.055,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874320|sp|away",
+   "gid": "401874320",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "away",
+   "label": "IOWA +3.5",
+   "game": "IOWA VS ND",
+   "kick": "2027-01-01T17:00Z",
+   "line": 3.5,
+   "mainLine": 10.5,
+   "price": 220,
+   "book": "FanDuel",
+   "win": 0.3221,
+   "mwin": 0.319,
+   "ev": 0.0308,
+   "mev": 0.0209,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
   },
   {
    "id": "401874432|sp|home",
