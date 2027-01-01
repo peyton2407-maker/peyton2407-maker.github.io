@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 44.5,
-   "lockedAt": "2027-01-01T10:16:25.157Z",
+   "lockedAt": "2027-01-01T12:16:54.164Z",
    "provisional": true
   },
   "401874342": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 49.5,
-   "lockedAt": "2027-01-01T10:16:25.157Z",
+   "lockedAt": "2027-01-01T12:16:54.164Z",
    "provisional": true
   },
   "401874396": {
@@ -3780,12 +3780,12 @@
     "ours": "ND -9.5 · total 44.1",
     "score": "IOWA 17.3 – ND 26.8",
     "market": "ND -10.5 · total 44.5",
-    "lockedAt": "2027-01-01T10:16:25.200Z",
+    "lockedAt": "2027-01-01T12:16:54.200Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-01T17:00Z",
     "big": true,
-    "savedAt": 1798798585200
+    "savedAt": 1798805814200
    }
   ],
   "cfbHit": [
@@ -4096,7 +4096,7 @@
    }
   ]
  },
- "updated": "2027-01-01T10:16:25.157Z",
+ "updated": "2027-01-01T12:16:54.164Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13291,23 +13291,23 @@
    "units": null
   },
   {
-   "id": "401873168|tot|under",
-   "gid": "401873168",
+   "id": "401873170|sp|home",
+   "gid": "401873170",
    "league": "nfl",
-   "kind": "tot",
-   "side": "under",
-   "label": "Under 38",
-   "game": "LV @ ARI",
-   "kick": "2027-01-03T21:05Z",
-   "line": 38,
-   "mainLine": 46.5,
-   "price": 280,
-   "book": "Fanatics",
-   "win": 0.2665,
-   "mwin": 0.2551,
-   "ev": 0.0379,
-   "mev": -0.006,
-   "src": "proj",
+   "kind": "sp",
+   "side": "home",
+   "label": "SF -21",
+   "game": "PHI @ SF",
+   "kick": "2027-01-03T21:25Z",
+   "line": -21,
+   "mainLine": -15.5,
+   "price": 190,
+   "book": "ESPN BET",
+   "win": 0.3442,
+   "mwin": 0.3356,
+   "ev": 0.0328,
+   "mev": 0.0077,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
