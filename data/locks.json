@@ -4024,7 +4024,7 @@
    }
   ]
  },
- "updated": "2027-01-01T02:18:10.554Z",
+ "updated": "2027-01-01T04:16:22.397Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13022,9 +13022,9 @@
    "ev": 0.0506,
    "mev": 0.0749,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "BAY 28, MIZ 31",
+   "units": -1
   },
   {
    "id": "401873156|sp|home",
@@ -21331,7 +21331,10 @@
    "ours": 2.3,
    "market": 3.5,
    "label": "BAY +3.5",
-   "lockedAt": "2026-12-31T23:01:56.678Z"
+   "lockedAt": "2026-12-31T23:01:56.678Z",
+   "result": "HIT",
+   "units": 0.9091,
+   "final": "BAY 28, MIZ 31"
   },
   {
    "id": "401873156",
