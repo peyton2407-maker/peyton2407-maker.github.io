@@ -51,6 +51,27 @@
    "clv_side": 3,
    "clv_total": 0
   },
+  "401874320": {
+   "id": "401874320",
+   "league": "cfb",
+   "week": 18,
+   "short": "IOWA VS ND",
+   "home": "ND",
+   "away": "IOWA",
+   "date": "2027-01-01T17:00Z",
+   "pick": "IOWA",
+   "pick_line": "IOWA +10.5",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 9.5,
+   "our_total": 43.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -10.5,
+   "total": 43.5,
+   "lockedAt": "2027-01-01T05:01:38.258Z",
+   "provisional": true
+  },
   "401874396": {
    "id": "401874396",
    "league": "cfb",
@@ -3714,6 +3735,36 @@
     "savedAt": 1798740087663,
     "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
     "by": "Won by 11"
+   },
+   {
+    "key": "slate:2027-01-01",
+    "week": 18,
+    "day": "2027-01-01",
+    "league": "cfb",
+    "id": "401874320",
+    "game": "IOWA VS ND",
+    "kind": "Moneyline",
+    "line": "ND ML -380",
+    "hitPct": 78,
+    "why": "Notre Dame just has to win. Our model gives them 78% and has them winning by 11.5; on our team ratings alone they're 15.4 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Surest winner · Friday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -380,
+    "book": "Caesars",
+    "bookPct": 77,
+    "ev": -0.014,
+    "ours": "ND -9.5 · total 43.5",
+    "score": "IOWA 17.0 – ND 26.5",
+    "market": "ND -10.5 · total 43.5",
+    "lockedAt": "2027-01-01T05:01:38.301Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2027-01-01T17:00Z",
+    "big": true,
+    "savedAt": 1798779698301
    }
   ],
   "cfbHit": [
@@ -4024,7 +4075,7 @@
    }
   ]
  },
- "updated": "2027-01-01T04:46:32.627Z",
+ "updated": "2027-01-01T05:01:38.258Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
