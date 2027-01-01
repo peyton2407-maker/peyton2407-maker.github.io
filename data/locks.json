@@ -61,15 +61,15 @@
    "date": "2027-01-01T17:00Z",
    "pick": "IOWA",
    "pick_line": "IOWA +10.5",
-   "total_pick": "NO PLAY",
+   "total_pick": "OVER 44.5",
    "side_play": false,
    "our_margin": 9.5,
-   "our_total": 43.5,
+   "our_total": 44.1,
    "confidence": null,
    "total_play": false,
    "spread": -10.5,
-   "total": 43.5,
-   "lockedAt": "2027-01-01T05:01:38.258Z",
+   "total": 44.5,
+   "lockedAt": "2027-01-01T05:16:42.546Z",
    "provisional": true
   },
   "401874396": {
@@ -2597,9 +2597,9 @@
     "hitPct": 56,
     "why": "We project Samaje Perine for 1.5 receptions against a line of 1.5. Our checked chance on the under is 56%; the books' own chance is 53%. At -124 (DraftKings) that is 0.8% better than the price. BAL is middle of the pack here: 16th of 32 in receptions allowed to RBs (4.3 a game; league average 4.3). The under hit in 4 of his last 8 games at this line.",
     "label": "Thursday · next game",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "MISS",
+    "final": "Samaje Perine: 3 receptions",
+    "resultWhy": "It missed. Samaje Perine under 1.5 receptions did not cash.",
     "units": 0.25,
     "prop": {
      "pid": "3116389",
@@ -2616,11 +2616,11 @@
     "market": "CIN -10.5 · total 51.5",
     "lockedAt": "2026-12-31T23:01:56.709Z",
     "locked": true,
-    "provisional": false,
     "kick": "2027-01-01T01:15Z",
     "big": false,
     "savedAt": 1798758116709,
-    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
+    "by": "1.5 over 1.5"
    }
   ],
   "cfb": [
@@ -3756,15 +3756,15 @@
     "book": "Caesars",
     "bookPct": 77,
     "ev": -0.014,
-    "ours": "ND -9.5 · total 43.5",
-    "score": "IOWA 17.0 – ND 26.5",
-    "market": "ND -10.5 · total 43.5",
-    "lockedAt": "2027-01-01T05:01:38.301Z",
+    "ours": "ND -9.5 · total 44.1",
+    "score": "IOWA 17.3 – ND 26.8",
+    "market": "ND -10.5 · total 44.5",
+    "lockedAt": "2027-01-01T05:16:42.578Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-01T17:00Z",
     "big": true,
-    "savedAt": 1798779698301
+    "savedAt": 1798780602578
    }
   ],
   "cfbHit": [
@@ -4075,7 +4075,7 @@
    }
   ]
  },
- "updated": "2027-01-01T05:01:38.258Z",
+ "updated": "2027-01-01T05:16:42.546Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6508,7 +6508,7 @@
    "kick": "2027-01-03T18:00Z",
    "from": 2.5,
    "to": 8.5,
-   "book": "DraftKings",
+   "book": "bet365",
    "win": 0.7375,
    "bookWin": 0.7163,
    "total": 38.5,
@@ -13110,12 +13110,12 @@
    "kick": "2027-01-02T17:00Z",
    "line": -6.5,
    "mainLine": 2.5,
-   "price": 278,
+   "price": 285,
    "book": "DraftKings",
-   "win": 0.2847,
-   "mwin": 0.2824,
-   "ev": 0.0761,
-   "mev": 0.0674,
+   "win": 0.2864,
+   "mwin": 0.2842,
+   "ev": 0.1025,
+   "mev": 0.0943,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -13132,12 +13132,12 @@
    "kick": "2027-01-02T17:00Z",
    "line": -8.5,
    "mainLine": -2.5,
-   "price": 279,
+   "price": 281,
    "book": "DraftKings",
-   "win": 0.2793,
-   "mwin": 0.2816,
-   "ev": 0.0585,
-   "mev": 0.0672,
+   "win": 0.2736,
+   "mwin": 0.2757,
+   "ev": 0.0425,
+   "mev": 0.0505,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -23364,9 +23364,9 @@
    "lockedAt": "2026-12-31T23:46:23.091Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "HIT",
+   "final": "2 catches",
+   "units": 1.06,
    "key": "pp|401873156|4870847|rec",
    "lane": "under|rec",
    "gid": "401873156",
@@ -29743,7 +29743,9 @@
       "line": 19.5,
       "name": "Ja'Kobi Lane"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 26,
+     "final": "Ja'Kobi Lane: 26 rec yds"
     },
     {
      "id": "401873156|pp|4429615|rec|over",
@@ -29773,7 +29775,9 @@
       "line": 3.5,
       "name": "Zay Flowers"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 7,
+     "final": "Zay Flowers: 7 receptions"
     },
     {
      "id": "401873156|pp|3116365|rec|over",
@@ -29803,7 +29807,9 @@
       "line": 1.5,
       "name": "Mark Andrews"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 2,
+     "final": "Mark Andrews: 2 receptions"
     },
     {
      "id": "401873156|pp|4038441|rec|over",
@@ -29833,14 +29839,17 @@
       "line": 1.5,
       "name": "Justice Hill"
      },
-     "result": null
+     "result": "HIT",
+     "actual": 6,
+     "final": "Justice Hill: 6 receptions"
     }
    ],
-   "result": null,
-   "units": null,
+   "result": "HIT",
+   "units": 0.837,
    "locked": true,
    "provisional": false,
-   "lockedAt": "2026-12-31T23:46:23.091Z"
+   "lockedAt": "2026-12-31T23:46:23.091Z",
+   "paidDec": 1.8369
   }
  ]
 }
