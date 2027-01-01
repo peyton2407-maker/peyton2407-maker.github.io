@@ -2594,11 +2594,12 @@
     "score": "BAL 19.0 – CIN 31.3",
     "market": "CIN -10.5 · total 51.5",
     "lockedAt": "2026-12-31T23:01:56.709Z",
-    "locked": false,
-    "provisional": true,
+    "locked": true,
+    "provisional": false,
     "kick": "2027-01-01T01:15Z",
     "big": false,
-    "savedAt": 1798758116709
+    "savedAt": 1798758116709,
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
    }
   ],
   "cfb": [
@@ -4023,7 +4024,7 @@
    }
   ]
  },
- "updated": "2027-01-01T01:01:20.604Z",
+ "updated": "2027-01-01T01:16:34.404Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
