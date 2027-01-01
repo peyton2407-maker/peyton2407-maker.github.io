@@ -115,7 +115,12 @@
    "total_play": false,
    "spread": -17.5,
    "total": 49.5,
-   "lockedAt": "2027-01-01T19:31:20.478Z"
+   "lockedAt": "2027-01-01T19:31:20.478Z",
+   "close_spread": -18.5,
+   "close_total": 49.5,
+   "closeAt": "2027-01-01T20:01:29.573Z",
+   "clv_side": -1,
+   "clv_total": null
   },
   "401874396": {
    "id": "401874396",
@@ -4119,7 +4124,7 @@
    }
   ]
  },
- "updated": "2027-01-01T19:48:50.073Z",
+ "updated": "2027-01-01T20:01:29.573Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13235,12 +13240,12 @@
    "game": "TEX VS WAKE",
    "kick": "2027-01-02T21:00Z",
    "line": 38.5,
-   "mainLine": 50.5,
+   "mainLine": 49.5,
    "price": 200,
    "book": "FanDuel",
-   "win": 0.3511,
+   "win": 0.346,
    "mwin": 0.3352,
-   "ev": 0.0532,
+   "ev": 0.038,
    "mev": 0.0056,
    "src": "mkt",
    "result": null,
