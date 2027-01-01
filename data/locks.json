@@ -69,7 +69,7 @@
    "total_play": false,
    "spread": -10.5,
    "total": 44.5,
-   "lockedAt": "2027-01-01T13:01:21.823Z",
+   "lockedAt": "2027-01-01T13:16:29.065Z",
    "provisional": true
   },
   "401874321": {
@@ -90,7 +90,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 43.5,
-   "lockedAt": "2027-01-01T13:01:21.823Z",
+   "lockedAt": "2027-01-01T13:16:29.065Z",
    "provisional": true
   },
   "401874342": {
@@ -111,7 +111,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 49.5,
-   "lockedAt": "2027-01-01T13:01:21.823Z",
+   "lockedAt": "2027-01-01T13:16:29.065Z",
    "provisional": true
   },
   "401874396": {
@@ -3797,16 +3797,16 @@
     "price": -390,
     "book": "Caesars",
     "bookPct": 77,
-    "ev": -0.02,
+    "ev": -0.019,
     "ours": "ND -9.5 · total 44.1",
     "score": "IOWA 17.3 – ND 26.8",
     "market": "ND -10.5 · total 44.5",
-    "lockedAt": "2027-01-01T13:01:21.855Z",
+    "lockedAt": "2027-01-01T13:16:29.112Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-01T17:00Z",
     "big": true,
-    "savedAt": 1798808481855
+    "savedAt": 1798809389112
    }
   ],
   "cfbHit": [
@@ -4117,7 +4117,7 @@
    }
   ]
  },
- "updated": "2027-01-01T13:01:21.823Z",
+ "updated": "2027-01-01T13:16:29.065Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -14435,9 +14435,9 @@
    "win": 0.5912,
    "ev": 0.1542,
    "rule": "likely",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "No TD",
+   "units": -1
   },
   {
    "key": "401873169|4429795",
@@ -14454,8 +14454,8 @@
    "books": 6,
    "ours": 0.5455,
    "mkt": 0.5502,
-   "win": 0.7111,
-   "ev": 0.0497,
+   "win": 0.7062,
+   "ev": 0.0425,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -23337,9 +23337,9 @@
    "lockedAt": "2026-12-28T23:46:30.607Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "MISS",
+   "final": "No TD",
+   "units": -1,
    "key": "td|401873156|4362238",
    "lane": "td",
    "gid": "401873156",
@@ -26173,8 +26173,8 @@
    "pos": "QB",
    "game": "BAL @ CIN",
    "kick": "2027-01-01T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "69 passing yards",
    "lockedAt": "2026-12-31T23:46:23.091Z"
   },
   {
@@ -26194,8 +26194,8 @@
    "pos": "RB",
    "game": "BAL @ CIN",
    "kick": "2027-01-01T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "19 rushing yards",
    "lockedAt": "2026-12-31T23:46:23.091Z"
   },
   {
@@ -26215,8 +26215,8 @@
    "pos": "WR",
    "game": "BAL @ CIN",
    "kick": "2027-01-01T01:15Z",
-   "result": null,
-   "final": null,
+   "result": "HIT",
+   "final": "1 catches",
    "lockedAt": "2026-12-31T23:46:23.091Z"
   }
  ],
@@ -28149,7 +28149,9 @@
      "line": 25,
      "p": 0.8839,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "69 passing yards"
     },
     {
      "gid": "401873156",
@@ -28160,12 +28162,14 @@
      "line": 1,
      "p": 0.816,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "1 catches"
     }
    ],
    "kick": "2027-01-01T01:15Z",
    "lockedAt": "2026-12-31T23:46:23.091Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-31|three",
@@ -28182,7 +28186,9 @@
      "line": 5,
      "p": 0.7752,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "13 receiving yards"
     },
     {
      "gid": "401873156",
@@ -28193,7 +28199,9 @@
      "line": 40,
      "p": 0.7441,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "69 passing yards"
     },
     {
      "gid": "401873156",
@@ -28204,12 +28212,14 @@
      "line": 5,
      "p": 0.714,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "6 rushing yards"
     }
    ],
    "kick": "2027-01-01T01:15Z",
    "lockedAt": "2026-12-31T23:46:23.091Z",
-   "result": null
+   "result": "HIT"
   },
   {
    "key": "2026-12-31|big",
@@ -28226,7 +28236,9 @@
      "line": 50,
      "p": 0.6259,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "69 passing yards"
     },
     {
      "gid": "401873156",
@@ -28237,7 +28249,9 @@
      "line": 1,
      "p": 0.6244,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "2 catches"
     },
     {
      "gid": "401873156",
@@ -28248,7 +28262,9 @@
      "line": 15,
      "p": 0.5813,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "MISS",
+     "final": "13 receiving yards"
     },
     {
      "gid": "401873156",
@@ -28259,12 +28275,14 @@
      "line": 5,
      "p": 0.5448,
      "game": "BAL @ CIN",
-     "kick": "2027-01-01T01:15Z"
+     "kick": "2027-01-01T01:15Z",
+     "result": "HIT",
+     "final": "8 rushing yards"
     }
    ],
    "kick": "2027-01-01T01:15Z",
    "lockedAt": "2026-12-31T23:46:23.091Z",
-   "result": null
+   "result": "MISS"
   }
  ],
  "altLadder": [
