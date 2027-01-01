@@ -266,10 +266,10 @@
    "total": 46.5,
    "lockedAt": "2026-12-31T23:01:56.678Z",
    "close_spread": -3.5,
-   "close_total": 46.5,
-   "closeAt": "2026-12-31T23:31:48.553Z",
+   "close_total": 45.5,
+   "closeAt": "2027-01-01T00:01:26.438Z",
    "clv_side": 0,
-   "clv_total": 0
+   "clv_total": -1
   }
  },
  "potd": {
@@ -4018,7 +4018,7 @@
    }
   ]
  },
- "updated": "2026-12-31T23:46:23.091Z",
+ "updated": "2027-01-01T00:01:26.438Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6468,8 +6468,8 @@
    "from": 2.5,
    "to": 8.5,
    "book": null,
-   "win": 0.7524,
-   "bookWin": 0.7524,
+   "win": 0.7522,
+   "bookWin": 0.7522,
    "total": 45.5,
    "result": null,
    "final": null
@@ -13060,6 +13060,28 @@
    "ev": 0.0585,
    "mev": 0.0672,
    "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873160|sp|home",
+   "gid": "401873160",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "JAX -15.5",
+   "game": "WSH @ JAX",
+   "kick": "2027-01-02T21:30Z",
+   "line": -15.5,
+   "mainLine": -6.5,
+   "price": 290,
+   "book": "Fanatics",
+   "win": 0.2717,
+   "mwin": 0.2534,
+   "ev": 0.0595,
+   "mev": -0.0118,
+   "src": "proj",
    "result": null,
    "final": null,
    "units": null
