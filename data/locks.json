@@ -4024,7 +4024,7 @@
    }
   ]
  },
- "updated": "2027-01-01T04:31:28.677Z",
+ "updated": "2027-01-01T04:46:32.627Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13044,9 +13044,9 @@
    "ev": 0.0421,
    "mev": 0.0135,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "BAL 30, CIN 37",
+   "units": -1
   },
   {
    "id": "401874432|sp|home",
@@ -21350,7 +21350,10 @@
    "ours": -12.3,
    "market": -10.5,
    "label": "CIN -11",
-   "lockedAt": "2026-12-31T23:46:23.091Z"
+   "lockedAt": "2026-12-31T23:46:23.091Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "BAL 30, CIN 37"
   }
  ],
  "q1": [
