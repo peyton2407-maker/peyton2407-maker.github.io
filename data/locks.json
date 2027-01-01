@@ -3695,9 +3695,9 @@
     "hitPct": 66,
     "why": "Ole Miss just has to win. Our model gives them 66% and has them winning by 6.2; on our team ratings alone they're 5.2 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Surest winner · Thursday",
-    "result": null,
-    "final": null,
-    "resultWhy": "",
+    "result": "HIT",
+    "final": "USC 24 – MISS 35",
+    "resultWhy": "It hit. MISS ML -225 cashed. Final was USC 24 – MISS 35.",
     "units": 1,
     "price": -225,
     "book": "DraftKings",
@@ -3708,11 +3708,11 @@
     "market": "MISS -7.5 · total 69.5",
     "lockedAt": "2026-12-31T18:01:27.663Z",
     "locked": true,
-    "provisional": false,
     "kick": "2026-12-31T20:45Z",
     "big": true,
     "savedAt": 1798740087663,
-    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff."
+    "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
+    "by": "Won by 11"
    }
   ],
   "cfbHit": [
@@ -4023,7 +4023,7 @@
    }
   ]
  },
- "updated": "2027-01-01T00:16:42.777Z",
+ "updated": "2027-01-01T00:31:47.589Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -12999,9 +12999,9 @@
    "ev": 0.0318,
    "mev": 0.0587,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "USC 24, MISS 35",
+   "units": -1
   },
   {
    "id": "401874431|sp|home",
@@ -21289,7 +21289,10 @@
    "ours": 5.5,
    "market": 7.5,
    "label": "USC +7.5",
-   "lockedAt": "2026-12-31T19:17:02.352Z"
+   "lockedAt": "2026-12-31T19:17:02.352Z",
+   "result": "MISS",
+   "units": -1,
+   "final": "USC 24, MISS 35"
   },
   {
    "id": "401874431",
