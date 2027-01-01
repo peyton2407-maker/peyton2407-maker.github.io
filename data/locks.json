@@ -86,15 +86,15 @@
    "date": "2027-01-02T01:00Z",
    "pick": "WAKE",
    "pick_line": "WAKE +3.5",
-   "total_pick": "OVER 45.5",
+   "total_pick": "UNDER 44.5",
    "side_play": false,
    "our_margin": -1.9,
-   "our_total": 45.1,
-   "confidence": null,
-   "total_play": false,
+   "our_total": 42.5,
+   "confidence": 51,
+   "total_play": true,
    "spread": 3.5,
-   "total": 45.5,
-   "lockedAt": "2027-01-01T16:16:25.771Z",
+   "total": 44.5,
+   "lockedAt": "2027-01-01T16:21:43.452Z",
    "provisional": true
   },
   "401874342": {
@@ -115,7 +115,7 @@
    "total_play": false,
    "spread": -17.5,
    "total": 49.5,
-   "lockedAt": "2027-01-01T16:16:25.771Z",
+   "lockedAt": "2027-01-01T16:21:43.452Z",
    "provisional": true
   },
   "401874396": {
@@ -4120,7 +4120,7 @@
    }
   ]
  },
- "updated": "2027-01-01T16:16:25.771Z",
+ "updated": "2027-01-01T16:21:43.452Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13177,6 +13177,28 @@
    "mwin": 0.3325,
    "ev": 0.0309,
    "mev": 0.0309,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874321|tot|under",
+   "gid": "401874321",
+   "league": "cfb",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 38.5",
+   "game": "TEX VS WAKE",
+   "kick": "2027-01-02T01:00Z",
+   "line": 38.5,
+   "mainLine": 44.5,
+   "price": 200,
+   "book": "FanDuel",
+   "win": 0.3477,
+   "mwin": 0.3352,
+   "ev": 0.0432,
+   "mev": 0.0056,
    "src": "mkt",
    "result": null,
    "final": null,
