@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   },
   "401873160": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   },
   "401874299": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   },
   "401874342": {
@@ -182,7 +182,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 53.5,
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   },
   "401874396": {
@@ -428,7 +428,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 38.5,
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   },
   "401874433": {
@@ -449,7 +449,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 54.5,
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   },
   "401923399": {
@@ -470,7 +470,7 @@
    "total_play": false,
    "spread": -10,
    "total": 43.5,
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   }
  },
@@ -2827,12 +2827,12 @@
     "ours": "JAX -7.6 · total 43.5",
     "score": "WSH 17.9 – JAX 25.6",
     "market": "JAX -6.5 · total 43.5",
-    "lockedAt": "2027-01-02T13:01:31.058Z",
+    "lockedAt": "2027-01-02T13:16:31.623Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-02T21:30Z",
     "big": false,
-    "savedAt": 1798894891058
+    "savedAt": 1798895791623
    }
   ],
   "cfb": [
@@ -4001,12 +4001,12 @@
     "ours": "LSU -8.3 · total 53.5",
     "score": "ISU 22.6 – LSU 30.9",
     "market": "LSU -6.5 · total 53.5",
-    "lockedAt": "2027-01-02T13:01:31.062Z",
+    "lockedAt": "2027-01-02T13:16:31.632Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T00:30Z",
     "big": true,
-    "savedAt": 1798894891062
+    "savedAt": 1798895791632
    }
   ],
   "cfbHit": [
@@ -4317,7 +4317,7 @@
    }
   ]
  },
- "updated": "2027-01-02T13:01:31.028Z",
+ "updated": "2027-01-02T13:16:31.582Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5722,9 +5722,9 @@
    "size": 1,
    "american": -115,
    "dec": 1.8696,
-   "chance": 0.5651,
+   "chance": 0.5633,
    "breakEven": 0.5349,
-   "ev": 0.0565,
+   "ev": 0.0532,
    "firstKick": "2027-01-03T01:00:00.000Z",
    "legs": [
     {
@@ -5737,11 +5737,11 @@
      "kick": "2027-01-03T01:00Z",
      "price": -115,
      "line": 25.5,
-     "win": 0.5651,
-     "bookWin": 0.5253,
-     "value": 0.0565,
+     "win": 0.5633,
+     "bookWin": 0.5234,
+     "value": 0.0532,
      "cat": "prop",
-     "why": "We project 23 rush yds against 25.5; our checked chance on the under is 56%, the books' 53%. KC is middle of the pack here: 17th of 32 in rush yds allowed to QBs (16 a game; league average 16).",
+     "why": "We project 23 rush yds against 25.5; our checked chance on the under is 56%, the books' 52%. KC is middle of the pack here: 17th of 32 in rush yds allowed to QBs (16 a game; league average 16).",
      "alt": null,
      "prop": {
       "pid": "4038941",
@@ -5757,7 +5757,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T13:01:31.028Z"
+   "lockedAt": "2027-01-02T13:16:31.582Z"
   }
  ],
  "teasers": [
@@ -13411,44 +13411,22 @@
    "units": -1
   },
   {
-   "id": "401874432|sp|home",
+   "id": "401874432|tot|over",
    "gid": "401874432",
    "league": "cfb",
-   "kind": "sp",
-   "side": "home",
-   "label": "WIS -6.5",
+   "kind": "tot",
+   "side": "over",
+   "label": "Over 47.5",
    "game": "OU VS WIS",
    "kick": "2027-01-02T17:00Z",
-   "line": -6.5,
-   "mainLine": 1.5,
-   "price": 255,
-   "book": "DraftKings",
-   "win": 0.308,
-   "mwin": 0.308,
-   "ev": 0.0933,
-   "mev": 0.0933,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401874432|sp|away",
-   "gid": "401874432",
-   "league": "cfb",
-   "kind": "sp",
-   "side": "away",
-   "label": "OU -7.5",
-   "game": "OU VS WIS",
-   "kick": "2027-01-02T17:00Z",
-   "line": -7.5,
-   "mainLine": -1.5,
-   "price": 275,
-   "book": "DraftKings",
-   "win": 0.2816,
-   "mwin": 0.2816,
-   "ev": 0.056,
-   "mev": 0.056,
+   "line": 47.5,
+   "mainLine": 38.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.276,
+   "mwin": 0.276,
+   "ev": 0.049,
+   "mev": 0.049,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -13548,17 +13526,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "LAC +1.5",
+   "label": "LAC +2.5",
    "game": "KC @ LAC",
    "kick": "2027-01-03T01:00Z",
-   "line": 1.5,
+   "line": 2.5,
    "mainLine": 7,
-   "price": 285,
+   "price": 250,
    "book": "FanDuel",
-   "win": 0.283,
-   "mwin": 0.2744,
-   "ev": 0.0895,
-   "mev": 0.0564,
+   "win": 0.3046,
+   "mwin": 0.2957,
+   "ev": 0.066,
+   "mev": 0.035,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -23829,28 +23807,28 @@
    "result": null,
    "final": null,
    "units": null,
-   "key": "pp|401873160|4575131|rec_yds",
-   "lane": "over|rec_yds",
+   "key": "pp|401873160|4360310|rush_yds",
+   "lane": "under|rush_yds",
    "gid": "401873160",
-   "pid": "4575131",
-   "stat": "rec_yds",
-   "side": "over",
-   "line": 2.5,
-   "label": "Jacory Croskey-Merritt over 2.5 rec yds",
+   "pid": "4360310",
+   "stat": "rush_yds",
+   "side": "under",
+   "line": 12.5,
+   "label": "Trevor Lawrence under 12.5 rush yds",
    "game": "WSH @ JAX",
-   "opp": "JAX",
+   "opp": "WSH",
    "kick": "2027-01-02T21:30Z",
-   "price": -109,
-   "book": "DraftKings",
-   "chance": 0.5461,
-   "books": 0.5,
-   "ev": 0.0471,
-   "last": "5 of 6",
-   "form": 0.6039,
-   "mainLine": 2.5,
+   "price": -115,
+   "book": "BetRivers",
+   "chance": 0.5584,
+   "books": 0.529,
+   "ev": 0.044,
+   "last": "4 of 7",
+   "form": null,
+   "mainLine": 12.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   },
   {
@@ -23870,15 +23848,15 @@
    "kick": "2027-01-03T01:00Z",
    "price": -115,
    "book": "DraftKings",
-   "chance": 0.5638,
-   "books": 0.5259,
-   "ev": 0.054,
+   "chance": 0.562,
+   "books": 0.524,
+   "ev": 0.0508,
    "last": "4 of 7",
    "form": null,
    "mainLine": 25.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "lockedAt": "2027-01-02T13:16:31.582Z",
    "provisional": true
   }
  ],
@@ -30639,9 +30617,9 @@
    "sgpCut": 0.85,
    "american": -119,
    "dec": 1.8407,
-   "chance": 0.6301,
+   "chance": 0.6269,
    "breakEven": 0.5433,
-   "ev": 0.1598,
+   "ev": 0.154,
    "firstKick": "2027-01-02T21:30:00.000Z",
    "legs": [
     {
@@ -30654,8 +30632,8 @@
      "kick": "2027-01-02T21:30Z",
      "price": -650,
      "line": 19.5,
-     "win": 0.9084,
-     "bookWin": 0.9208,
+     "win": 0.906,
+     "bookWin": 0.9182,
      "mean": 40,
      "hist": {
       "hits": 7,
@@ -30663,7 +30641,7 @@
      },
      "def": "WSH is middle of the pack here: 20th of 32 in rec yds allowed to WRs (151 a game; league average 147).",
      "alt": true,
-     "value": 0.0482,
+     "value": 0.0453,
      "cat": "prop",
      "prop": {
       "pid": "3916433",
@@ -30684,8 +30662,8 @@
      "kick": "2027-01-02T21:30Z",
      "price": -400,
      "line": 9.5,
-     "win": 0.8321,
-     "bookWin": 0.815,
+     "win": 0.8302,
+     "bookWin": 0.8217,
      "mean": 30.9,
      "hist": {
       "hits": 6,
@@ -30693,7 +30671,7 @@
      },
      "def": "WSH is middle of the pack here: 20th of 32 in rec yds allowed to WRs (151 a game; league average 147).",
      "alt": true,
-     "value": 0.0402,
+     "value": 0.0377,
      "cat": "prop",
      "prop": {
       "pid": "4879194",
@@ -30769,7 +30747,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T13:01:31.028Z"
+   "lockedAt": "2027-01-02T13:16:31.582Z"
   }
  ]
 }
