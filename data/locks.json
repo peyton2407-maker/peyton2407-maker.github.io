@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   },
   "401873160": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   },
   "401874299": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   },
   "401874342": {
@@ -182,7 +182,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 54.5,
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   },
   "401874396": {
@@ -428,7 +428,12 @@
    "total_play": false,
    "spread": -2.5,
    "total": 38.5,
-   "lockedAt": "2027-01-02T15:31:36.967Z"
+   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "close_spread": -3,
+   "close_total": 38.5,
+   "closeAt": "2027-01-02T16:01:45.661Z",
+   "clv_side": -0.5,
+   "clv_total": null
   },
   "401874433": {
    "id": "401874433",
@@ -448,7 +453,7 @@
    "total_play": false,
    "spread": 14,
    "total": 54.5,
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   },
   "401923399": {
@@ -460,16 +465,16 @@
    "away": "OHIO",
    "date": "2027-01-02T21:30Z",
    "pick": "OHIO",
-   "pick_line": "OHIO +10.0",
+   "pick_line": "OHIO +8.5",
    "total_pick": "UNDER 43.5",
    "side_play": false,
-   "our_margin": 9.1,
+   "our_margin": 8.12,
    "our_total": 41.5,
    "confidence": null,
    "total_play": false,
-   "spread": -10,
+   "spread": -8.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   }
  },
@@ -2826,12 +2831,12 @@
     "ours": "JAX -7.6 · total 43.5",
     "score": "WSH 17.9 – JAX 25.6",
     "market": "JAX -6.5 · total 43.5",
-    "lockedAt": "2027-01-02T15:31:36.999Z",
+    "lockedAt": "2027-01-02T16:01:45.705Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-02T21:30Z",
     "big": false,
-    "savedAt": 1798903896999
+    "savedAt": 1798905705705
    }
   ],
   "cfb": [
@@ -4000,12 +4005,12 @@
     "ours": "LSU -8.3 · total 54.1",
     "score": "ISU 22.9 – LSU 31.2",
     "market": "LSU -6.5 · total 54.5",
-    "lockedAt": "2027-01-02T15:31:37.005Z",
+    "lockedAt": "2027-01-02T16:01:45.713Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T00:50Z",
     "big": true,
-    "savedAt": 1798903897005
+    "savedAt": 1798905705713
    }
   ],
   "cfbHit": [
@@ -4316,7 +4321,7 @@
    }
   ]
  },
- "updated": "2027-01-02T15:31:36.967Z",
+ "updated": "2027-01-02T16:01:45.661Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5756,7 +5761,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T15:31:36.967Z"
+   "lockedAt": "2027-01-02T16:01:45.661Z"
   }
  ],
  "teasers": [
@@ -14792,10 +14797,10 @@
    "price": -210,
    "book": "FanDuel",
    "books": 6,
-   "ours": 0.5732,
-   "mkt": 0.5468,
-   "win": 0.7062,
-   "ev": 0.0425,
+   "ours": 0.5405,
+   "mkt": 0.5386,
+   "win": 0.6963,
+   "ev": 0.0279,
    "rule": "likely",
    "result": null,
    "final": null,
@@ -23843,7 +23848,7 @@
    "mainLine": 12.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   },
   {
@@ -23871,7 +23876,7 @@
    "mainLine": 25.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T15:31:36.967Z",
+   "lockedAt": "2027-01-02T16:01:45.661Z",
    "provisional": true
   }
  ],
@@ -30634,7 +30639,7 @@
    "dec": 1.8407,
    "chance": 0.6269,
    "breakEven": 0.5433,
-   "ev": 0.154,
+   "ev": 0.1539,
    "firstKick": "2027-01-02T21:30:00.000Z",
    "legs": [
     {
@@ -30762,7 +30767,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T15:31:36.967Z"
+   "lockedAt": "2027-01-02T16:01:45.661Z"
   }
  ]
 }
