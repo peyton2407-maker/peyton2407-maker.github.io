@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   },
   "401873160": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   },
   "401874299": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   },
   "401874342": {
@@ -182,7 +182,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 53.5,
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   },
   "401874396": {
@@ -418,17 +418,17 @@
    "home": "WIS",
    "away": "OU",
    "date": "2027-01-02T17:00Z",
-   "pick": "WIS",
-   "pick_line": "WIS +1.5",
-   "total_pick": "NO PLAY",
+   "pick": "OU",
+   "pick_line": "OU +1.5",
+   "total_pick": "UNDER 37.5",
    "side_play": false,
-   "our_margin": -1.1,
-   "our_total": 38.5,
+   "our_margin": 0.85,
+   "our_total": 37.9,
    "confidence": null,
    "total_play": false,
-   "spread": 1.5,
-   "total": 38.5,
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "spread": -1.5,
+   "total": 37.5,
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   },
   "401874433": {
@@ -449,7 +449,7 @@
    "total_play": false,
    "spread": 14,
    "total": 54.5,
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   },
   "401923399": {
@@ -470,7 +470,7 @@
    "total_play": false,
    "spread": -10,
    "total": 43.5,
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   }
  },
@@ -2827,12 +2827,12 @@
     "ours": "JAX -7.6 · total 43.5",
     "score": "WSH 17.9 – JAX 25.6",
     "market": "JAX -6.5 · total 43.5",
-    "lockedAt": "2027-01-02T14:36:02.641Z",
+    "lockedAt": "2027-01-02T15:16:41.193Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-02T21:30Z",
     "big": false,
-    "savedAt": 1798900562641
+    "savedAt": 1798903001193
    }
   ],
   "cfb": [
@@ -4001,12 +4001,12 @@
     "ours": "LSU -8.3 · total 53.5",
     "score": "ISU 22.6 – LSU 30.9",
     "market": "LSU -6.5 · total 53.5",
-    "lockedAt": "2027-01-02T14:36:02.649Z",
+    "lockedAt": "2027-01-02T15:16:41.201Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T00:50Z",
     "big": true,
-    "savedAt": 1798900562649
+    "savedAt": 1798903001201
    }
   ],
   "cfbHit": [
@@ -4317,7 +4317,7 @@
    }
   ]
  },
- "updated": "2027-01-02T14:36:02.597Z",
+ "updated": "2027-01-02T15:16:41.148Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5757,7 +5757,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T14:36:02.597Z"
+   "lockedAt": "2027-01-02T15:16:41.148Z"
   }
  ],
  "teasers": [
@@ -6781,7 +6781,7 @@
    "kick": "2027-01-03T01:00Z",
    "from": -7.5,
    "to": -1.5,
-   "book": "BetRivers",
+   "book": "FanDuel",
    "win": 0.7126,
    "bookWin": 0.7212,
    "total": 43.5,
@@ -13411,28 +13411,6 @@
    "units": -1
   },
   {
-   "id": "401874432|tot|over",
-   "gid": "401874432",
-   "league": "cfb",
-   "kind": "tot",
-   "side": "over",
-   "label": "Over 47.5",
-   "game": "OU VS WIS",
-   "kick": "2027-01-02T17:00Z",
-   "line": 47.5,
-   "mainLine": 38.5,
-   "price": 280,
-   "book": "FanDuel",
-   "win": 0.276,
-   "mwin": 0.276,
-   "ev": 0.049,
-   "mev": 0.049,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
    "id": "401874321|sp|home",
    "gid": "401874321",
    "league": "cfb",
@@ -13482,17 +13460,17 @@
    "league": "nfl",
    "kind": "sp",
    "side": "home",
-   "label": "JAX -15",
+   "label": "JAX -13.5",
    "game": "WSH @ JAX",
    "kick": "2027-01-02T21:30Z",
-   "line": -15,
+   "line": -13.5,
    "mainLine": -6.5,
-   "price": 280,
-   "book": "BetMGM",
-   "win": 0.2831,
-   "mwin": 0.265,
-   "ev": 0.0897,
-   "mev": 0.0206,
+   "price": 230,
+   "book": "FanDuel",
+   "win": 0.3245,
+   "mwin": 0.3051,
+   "ev": 0.0708,
+   "mev": 0.0068,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -13504,17 +13482,17 @@
    "league": "cfb",
    "kind": "sp",
    "side": "home",
-   "label": "LSU -18",
+   "label": "LSU -16",
    "game": "ISU VS LSU",
-   "kick": "2027-01-03T00:30Z",
-   "line": -18,
+   "kick": "2027-01-03T00:50Z",
+   "line": -16,
    "mainLine": -6.5,
-   "price": 290,
+   "price": 230,
    "book": "Fanatics",
-   "win": 0.2686,
-   "mwin": 0.2619,
-   "ev": 0.0642,
-   "mev": 0.0376,
+   "win": 0.3107,
+   "mwin": 0.3034,
+   "ev": 0.034,
+   "mev": 0.0096,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -13625,6 +13603,28 @@
    "mwin": 0.2493,
    "ev": 0.0548,
    "mev": 0.0019,
+   "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873168|tot|under",
+   "gid": "401873168",
+   "league": "nfl",
+   "kind": "tot",
+   "side": "under",
+   "label": "Under 37.5",
+   "game": "LV @ ARI",
+   "kick": "2027-01-03T21:05Z",
+   "line": 37.5,
+   "mainLine": 46.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.2731,
+   "mwin": 0.2616,
+   "ev": 0.0377,
+   "mev": -0.0058,
    "src": "proj",
    "result": null,
    "final": null,
@@ -23828,7 +23828,7 @@
    "mainLine": 12.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   },
   {
@@ -23856,7 +23856,7 @@
    "mainLine": 25.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T14:36:02.597Z",
+   "lockedAt": "2027-01-02T15:16:41.148Z",
    "provisional": true
   }
  ],
@@ -30747,7 +30747,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T14:36:02.597Z"
+   "lockedAt": "2027-01-02T15:16:41.148Z"
   }
  ]
 }
