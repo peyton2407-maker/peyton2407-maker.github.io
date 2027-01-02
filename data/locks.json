@@ -83,18 +83,18 @@
    "short": "TEX VS WAKE",
    "home": "WAKE",
    "away": "TEX",
-   "date": "2027-01-02T01:00Z",
+   "date": "2027-01-02T21:00Z",
    "pick": "WAKE",
    "pick_line": "WAKE +3.0",
    "total_pick": "OVER 45.5",
    "side_play": false,
-   "our_margin": -1.57,
-   "our_total": 45.1,
+   "our_margin": -1.9,
+   "our_total": 49.5,
    "confidence": null,
    "total_play": false,
-   "spread": 3,
-   "total": 45.5,
-   "lockedAt": "2027-01-01T18:16:32.428Z",
+   "spread": 3.5,
+   "total": 49.5,
+   "lockedAt": "2027-01-02T09:01:34.786Z",
    "provisional": true
   },
   "401874342": {
@@ -365,7 +365,28 @@
    "total_play": false,
    "spread": 1.5,
    "total": 38.5,
-   "lockedAt": "2027-01-02T08:16:34.837Z",
+   "lockedAt": "2027-01-02T09:01:34.786Z",
+   "provisional": true
+  },
+  "401874433": {
+   "id": "401874433",
+   "league": "cfb",
+   "week": 18,
+   "short": "MEM VS LT",
+   "home": "LT",
+   "away": "MEM",
+   "date": "2027-01-02T21:00Z",
+   "pick": "LT",
+   "pick_line": "LT +12.5",
+   "total_pick": "UNDER 54.5",
+   "side_play": true,
+   "our_margin": -9.15,
+   "our_total": 53.6,
+   "confidence": 51,
+   "total_play": false,
+   "spread": 13.5,
+   "total": 54.5,
+   "lockedAt": "2027-01-02T09:01:34.786Z",
    "provisional": true
   }
  },
@@ -4146,7 +4167,7 @@
    }
   ]
  },
- "updated": "2027-01-02T08:16:34.837Z",
+ "updated": "2027-01-02T09:01:34.786Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
