@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   },
   "401873160": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 42.5,
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   },
   "401874299": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   },
   "401874342": {
@@ -173,16 +173,16 @@
    "away": "ISU",
    "date": "2027-01-03T00:50Z",
    "pick": "LSU",
-   "pick_line": "LSU -6.5",
-   "total_pick": "NO PLAY",
+   "pick_line": "LSU -3.5",
+   "total_pick": "UNDER 52.5",
    "side_play": false,
-   "our_margin": 8.3,
-   "our_total": 53.5,
+   "our_margin": 6.35,
+   "our_total": 52.9,
    "confidence": null,
    "total_play": false,
-   "spread": -6.5,
-   "total": 53.5,
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "spread": -3.5,
+   "total": 52.5,
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   },
   "401874396": {
@@ -453,7 +453,7 @@
    "total_play": false,
    "spread": 16.5,
    "total": 52.5,
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   },
   "401923399": {
@@ -474,7 +474,7 @@
    "total_play": false,
    "spread": -7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   }
  },
@@ -2867,12 +2867,12 @@
     "ours": "KC -6.7 · total 42.9",
     "score": "KC 24.8 – LAC 18.1",
     "market": "KC -7.0 · total 43.5",
-    "lockedAt": "2027-01-02T17:46:40.890Z",
+    "lockedAt": "2027-01-02T18:01:20.354Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T01:00Z",
     "big": false,
-    "savedAt": 1798912000890
+    "savedAt": 1798912880354
    }
   ],
   "cfb": [
@@ -4036,17 +4036,17 @@
     "units": 1,
     "price": -245,
     "book": "BetRivers",
-    "bookPct": 69,
+    "bookPct": 62,
     "ev": 0.016,
-    "ours": "LSU -8.3 · total 53.5",
-    "score": "ISU 22.6 – LSU 30.9",
-    "market": "LSU -6.5 · total 53.5",
-    "lockedAt": "2027-01-02T17:46:40.897Z",
+    "ours": "LSU -6.3 · total 52.9",
+    "score": "ISU 23.3 – LSU 29.6",
+    "market": "LSU -3.5 · total 52.5",
+    "lockedAt": "2027-01-02T18:01:20.359Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T00:50Z",
     "big": true,
-    "savedAt": 1798912000897
+    "savedAt": 1798912880359
    }
   ],
   "cfbHit": [
@@ -4357,7 +4357,7 @@
    }
   ]
  },
- "updated": "2027-01-02T17:46:40.846Z",
+ "updated": "2027-01-02T18:01:20.314Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5797,7 +5797,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T17:46:40.846Z"
+   "lockedAt": "2027-01-02T18:01:20.314Z"
   }
  ],
  "teasers": [
@@ -13621,28 +13621,6 @@
    "mwin": 0.3118,
    "ev": 0.0381,
    "mev": 0.029,
-   "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
-  },
-  {
-   "id": "401874395|sp|home",
-   "gid": "401874395",
-   "league": "cfb",
-   "kind": "sp",
-   "side": "home",
-   "label": "LSU -16",
-   "game": "ISU VS LSU",
-   "kick": "2027-01-03T00:50Z",
-   "line": -16,
-   "mainLine": -6.5,
-   "price": 230,
-   "book": "Fanatics",
-   "win": 0.3107,
-   "mwin": 0.3034,
-   "ev": 0.034,
-   "mev": 0.0096,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -23702,9 +23680,9 @@
    "lockedAt": "2026-12-26T23:31:44.586Z"
   },
   {
-   "result": null,
-   "final": null,
-   "units": null,
+   "result": "VOID",
+   "final": "Didn't play",
+   "units": 0,
    "key": "pp|401873151|4831959|rec_yds",
    "lane": "over|rec_yds",
    "gid": "401873151",
@@ -23972,7 +23950,7 @@
    "mainLine": 2.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   },
   {
@@ -24000,7 +23978,7 @@
    "mainLine": 1.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T17:46:40.846Z",
+   "lockedAt": "2027-01-02T18:01:20.314Z",
    "provisional": true
   }
  ],
@@ -30891,7 +30869,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T17:46:40.846Z"
+   "lockedAt": "2027-01-02T18:01:20.314Z"
   }
  ]
 }
