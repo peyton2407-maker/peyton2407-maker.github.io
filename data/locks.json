@@ -85,8 +85,8 @@
    "away": "TEX",
    "date": "2027-01-02T21:00Z",
    "pick": "WAKE",
-   "pick_line": "WAKE +3.0",
-   "total_pick": "OVER 45.5",
+   "pick_line": "WAKE +3.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
    "our_margin": -1.9,
    "our_total": 49.5,
@@ -94,7 +94,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T09:01:34.786Z",
+   "lockedAt": "2027-01-02T09:16:32.020Z",
    "provisional": true
   },
   "401874342": {
@@ -365,7 +365,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 38.5,
-   "lockedAt": "2027-01-02T09:01:34.786Z",
+   "lockedAt": "2027-01-02T09:16:32.020Z",
    "provisional": true
   },
   "401874433": {
@@ -386,7 +386,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 54.5,
-   "lockedAt": "2027-01-02T09:01:34.786Z",
+   "lockedAt": "2027-01-02T09:16:32.020Z",
    "provisional": true
   }
  },
@@ -4167,7 +4167,7 @@
    }
   ]
  },
- "updated": "2027-01-02T09:01:34.786Z",
+ "updated": "2027-01-02T09:16:32.020Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13274,6 +13274,28 @@
    "mwin": 0.2652,
    "ev": 0.0763,
    "mev": 0.0449,
+   "src": "mkt",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401874433|sp|home",
+   "gid": "401874433",
+   "league": "cfb",
+   "kind": "sp",
+   "side": "home",
+   "label": "LT +3.5",
+   "game": "MEM VS LT",
+   "kick": "2027-01-02T21:00Z",
+   "line": 3.5,
+   "mainLine": 13.5,
+   "price": 280,
+   "book": "FanDuel",
+   "win": 0.286,
+   "mwin": 0.2793,
+   "ev": 0.0867,
+   "mev": 0.0615,
    "src": "mkt",
    "result": null,
    "final": null,
