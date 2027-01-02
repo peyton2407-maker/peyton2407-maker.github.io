@@ -26,6 +26,27 @@
    "clv_side": 1,
    "clv_total": -1
   },
+  "401873158": {
+   "id": "401873158",
+   "league": "nfl",
+   "week": 17,
+   "short": "KC @ LAC",
+   "home": "LAC",
+   "away": "KC",
+   "date": "2027-01-03T01:00Z",
+   "pick": "LAC",
+   "pick_line": "LAC +7.0",
+   "total_pick": "UNDER 43.5",
+   "side_play": false,
+   "our_margin": -6.65,
+   "our_total": 42.9,
+   "confidence": null,
+   "total_play": false,
+   "spread": 7,
+   "total": 43.5,
+   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "provisional": true
+  },
   "401873160": {
    "id": "401873160",
    "league": "nfl",
@@ -44,7 +65,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   },
   "401874299": {
@@ -115,7 +136,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   },
   "401874342": {
@@ -161,7 +182,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 53.5,
-   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   },
   "401874396": {
@@ -407,7 +428,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 38.5,
-   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   },
   "401874433": {
@@ -428,7 +449,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 54.5,
-   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   },
   "401923399": {
@@ -449,7 +470,7 @@
    "total_play": false,
    "spread": -10,
    "total": 43.5,
-   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   }
  },
@@ -2806,12 +2827,12 @@
     "ours": "JAX -7.6 · total 43.5",
     "score": "WSH 17.9 – JAX 25.6",
     "market": "JAX -6.5 · total 43.5",
-    "lockedAt": "2027-01-02T12:31:59.953Z",
+    "lockedAt": "2027-01-02T13:01:31.058Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-02T21:30Z",
     "big": false,
-    "savedAt": 1798893119953
+    "savedAt": 1798894891058
    }
   ],
   "cfb": [
@@ -3980,12 +4001,12 @@
     "ours": "LSU -8.3 · total 53.5",
     "score": "ISU 22.6 – LSU 30.9",
     "market": "LSU -6.5 · total 53.5",
-    "lockedAt": "2027-01-02T12:31:59.957Z",
+    "lockedAt": "2027-01-02T13:01:31.062Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T00:30Z",
     "big": true,
-    "savedAt": 1798893119957
+    "savedAt": 1798894891062
    }
   ],
   "cfbHit": [
@@ -4296,7 +4317,7 @@
    }
   ]
  },
- "updated": "2027-01-02T12:31:59.924Z",
+ "updated": "2027-01-02T13:01:31.028Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5690,6 +5711,53 @@
    "provisional": false,
    "lockedAt": "2026-12-27T20:01:23.485Z",
    "paidDec": 1.9259
+  },
+  {
+   "key": "ladder:2027-01-02",
+   "day": "2027-01-02",
+   "n": 1,
+   "book": "DraftKings",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "american": -115,
+   "dec": 1.8696,
+   "chance": 0.5651,
+   "breakEven": 0.5349,
+   "ev": 0.0565,
+   "firstKick": "2027-01-03T01:00:00.000Z",
+   "legs": [
+    {
+     "id": "401873158|pp|4038941|rush_yds|under",
+     "label": "Justin Herbert under 25.5 rush yds",
+     "kind": "pp",
+     "game_id": "401873158",
+     "game": "KC @ LAC",
+     "league": "nfl",
+     "kick": "2027-01-03T01:00Z",
+     "price": -115,
+     "line": 25.5,
+     "win": 0.5651,
+     "bookWin": 0.5253,
+     "value": 0.0565,
+     "cat": "prop",
+     "why": "We project 23 rush yds against 25.5; our checked chance on the under is 56%, the books' 53%. KC is middle of the pack here: 17th of 32 in rush yds allowed to QBs (16 a game; league average 16).",
+     "alt": null,
+     "prop": {
+      "pid": "4038941",
+      "stat": "rush_yds",
+      "side": "under",
+      "line": 25.5,
+      "name": "Justin Herbert"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2027-01-02T13:01:31.028Z"
   }
  ],
  "teasers": [
@@ -22833,6 +22901,27 @@
    "final": null,
    "lockedAt": "2027-01-02T09:31:46.961Z",
    "provisional": true
+  },
+  {
+   "id": "401873158",
+   "league": "nfl",
+   "week": 17,
+   "game": "KC @ LAC",
+   "kick": "2027-01-03T01:00Z",
+   "spread": 7,
+   "total": 43.5,
+   "side": "away",
+   "team": "KC",
+   "sideP": 0.6156,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5517,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -23761,7 +23850,35 @@
    "mainLine": 2.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "provisional": true
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873158|4038941|rush_yds",
+   "lane": "under|rush_yds",
+   "gid": "401873158",
+   "pid": "4038941",
+   "stat": "rush_yds",
+   "side": "under",
+   "line": 25.5,
+   "label": "Justin Herbert under 25.5 rush yds",
+   "game": "KC @ LAC",
+   "opp": "KC",
+   "kick": "2027-01-03T01:00Z",
+   "price": -115,
+   "book": "DraftKings",
+   "chance": 0.5638,
+   "books": 0.5259,
+   "ev": 0.054,
+   "last": "4 of 7",
+   "form": null,
+   "mainLine": 25.5,
+   "def": "",
+   "day": "2027-01-02",
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   }
  ],
@@ -26665,6 +26782,72 @@
    "result": null,
    "final": null,
    "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
+  },
+  {
+   "key": "401873158|4567048",
+   "gid": "401873158",
+   "pid": "4567048",
+   "name": "Kenneth Walker III",
+   "team": "KC",
+   "opp": "LAC",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8915,
+   "hits": 12,
+   "n": 12,
+   "def": 22,
+   "defn": 32,
+   "pos": "RB",
+   "game": "KC @ LAC",
+   "kick": "2027-01-03T01:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "provisional": true
+  },
+  {
+   "key": "401873158|4685382",
+   "gid": "401873158",
+   "pid": "4685382",
+   "name": "Omarion Hampton",
+   "team": "LAC",
+   "opp": "KC",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8259,
+   "hits": 14,
+   "n": 15,
+   "def": 8,
+   "defn": 32,
+   "pos": "RB",
+   "game": "KC @ LAC",
+   "kick": "2027-01-03T01:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2027-01-02T13:01:31.028Z",
+   "provisional": true
+  },
+  {
+   "key": "401873158|3139477",
+   "gid": "401873158",
+   "pid": "3139477",
+   "name": "Patrick Mahomes",
+   "team": "KC",
+   "opp": "LAC",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8076,
+   "hits": 10,
+   "n": 15,
+   "def": 23,
+   "defn": 32,
+   "pos": "QB",
+   "game": "KC @ LAC",
+   "kick": "2027-01-03T01:00Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2027-01-02T13:01:31.028Z",
    "provisional": true
   }
  ],
@@ -30586,7 +30769,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T12:31:59.924Z"
+   "lockedAt": "2027-01-02T13:01:31.028Z"
   }
  ]
 }
