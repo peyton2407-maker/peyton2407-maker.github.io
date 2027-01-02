@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   },
   "401873160": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   },
   "401874299": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   },
   "401874342": {
@@ -182,7 +182,7 @@
    "total_play": false,
    "spread": -3.5,
    "total": 52.5,
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   },
   "401874396": {
@@ -453,7 +453,7 @@
    "total_play": false,
    "spread": 16.5,
    "total": 52.5,
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   },
   "401923399": {
@@ -474,7 +474,7 @@
    "total_play": false,
    "spread": -7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   }
  },
@@ -2867,12 +2867,12 @@
     "ours": "KC -6.7 · total 42.9",
     "score": "KC 24.8 – LAC 18.1",
     "market": "KC -7.0 · total 43.5",
-    "lockedAt": "2027-01-02T18:31:30.453Z",
+    "lockedAt": "2027-01-02T19:16:40.072Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T01:00Z",
     "big": false,
-    "savedAt": 1798914690454
+    "savedAt": 1798917400072
    }
   ],
   "cfb": [
@@ -4026,27 +4026,27 @@
     "id": "401874395",
     "game": "ISU VS LSU",
     "kind": "Moneyline",
-    "line": "LSU ML -165",
+    "line": "LSU ML -172",
     "hitPct": 66,
-    "why": "LSU just has to win. Our model gives them 66% and has them winning by 6.0; on our team ratings alone they're 15.9 points better. In testing since 2022, picks like this won about 80%.",
+    "why": "LSU just has to win. Our model gives them 66% and has them winning by 5.8; on our team ratings alone they're 15.9 points better. In testing since 2022, picks like this won about 80%.",
     "label": "Surest winner · Saturday",
     "result": null,
     "final": null,
     "resultWhy": "",
     "units": 1,
-    "price": -165,
-    "book": "BetRivers",
+    "price": -172,
+    "book": "FanDuel",
     "bookPct": 62,
-    "ev": 0.062,
+    "ev": 0.041,
     "ours": "LSU -6.3 · total 52.9",
     "score": "ISU 23.3 – LSU 29.6",
     "market": "LSU -3.5 · total 52.5",
-    "lockedAt": "2027-01-02T18:31:30.461Z",
+    "lockedAt": "2027-01-02T19:16:40.079Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T00:50Z",
     "big": true,
-    "savedAt": 1798914690461
+    "savedAt": 1798917400079
    }
   ],
   "cfbHit": [
@@ -4357,7 +4357,7 @@
    }
   ]
  },
- "updated": "2027-01-02T18:31:30.406Z",
+ "updated": "2027-01-02T19:16:40.028Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5797,7 +5797,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T18:31:30.406Z"
+   "lockedAt": "2027-01-02T19:16:40.028Z"
   }
  ],
  "teasers": [
@@ -13549,12 +13549,12 @@
    "kick": "2027-01-02T21:00Z",
    "line": 6.5,
    "mainLine": 16.5,
-   "price": 285,
+   "price": 280,
    "book": "FanDuel",
-   "win": 0.2857,
-   "mwin": 0.2777,
-   "ev": 0.1,
-   "mev": 0.069,
+   "win": 0.2854,
+   "mwin": 0.2773,
+   "ev": 0.0843,
+   "mev": 0.0537,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -13595,10 +13595,10 @@
    "mainLine": -6.5,
    "price": 285,
    "book": "FanDuel",
-   "win": 0.2773,
-   "mwin": 0.2592,
-   "ev": 0.0676,
-   "mev": -0.002,
+   "win": 0.2726,
+   "mwin": 0.2545,
+   "ev": 0.0495,
+   "mev": -0.0201,
    "src": "proj",
    "result": null,
    "final": null,
@@ -13610,17 +13610,17 @@
    "league": "cfb",
    "kind": "sp",
    "side": "home",
-   "label": "NDSU -15.5",
+   "label": "NDSU -16.5",
    "game": "OHIO VS NDSU",
    "kick": "2027-01-02T21:30Z",
-   "line": -15.5,
+   "line": -16.5,
    "mainLine": -7,
-   "price": 230,
+   "price": 249,
    "book": "DraftKings",
-   "win": 0.3146,
-   "mwin": 0.3118,
-   "ev": 0.0381,
-   "mev": 0.029,
+   "win": 0.2977,
+   "mwin": 0.295,
+   "ev": 0.0391,
+   "mev": 0.0296,
    "src": "mkt",
    "result": null,
    "final": null,
@@ -23950,7 +23950,7 @@
    "mainLine": 4.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   },
   {
@@ -23978,7 +23978,7 @@
    "mainLine": 25.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T18:31:30.406Z",
+   "lockedAt": "2027-01-02T19:16:40.028Z",
    "provisional": true
   }
  ],
@@ -30869,7 +30869,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T18:31:30.406Z"
+   "lockedAt": "2027-01-02T19:16:40.028Z"
   }
  ]
 }
