@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T12:16:50.264Z",
+   "lockedAt": "2027-01-02T12:31:59.924Z",
    "provisional": true
   },
   "401874299": {
@@ -115,7 +115,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T12:16:50.264Z",
+   "lockedAt": "2027-01-02T12:31:59.924Z",
    "provisional": true
   },
   "401874342": {
@@ -142,6 +142,27 @@
    "closeAt": "2027-01-01T20:31:42.545Z",
    "clv_side": -1,
    "clv_total": null
+  },
+  "401874395": {
+   "id": "401874395",
+   "league": "cfb",
+   "week": 18,
+   "short": "ISU VS LSU",
+   "home": "LSU",
+   "away": "ISU",
+   "date": "2027-01-03T00:30Z",
+   "pick": "LSU",
+   "pick_line": "LSU -6.5",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 8.3,
+   "our_total": 53.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -6.5,
+   "total": 53.5,
+   "lockedAt": "2027-01-02T12:31:59.924Z",
+   "provisional": true
   },
   "401874396": {
    "id": "401874396",
@@ -386,7 +407,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 38.5,
-   "lockedAt": "2027-01-02T12:16:50.264Z",
+   "lockedAt": "2027-01-02T12:31:59.924Z",
    "provisional": true
   },
   "401874433": {
@@ -407,7 +428,7 @@
    "total_play": false,
    "spread": 13.5,
    "total": 54.5,
-   "lockedAt": "2027-01-02T12:16:50.264Z",
+   "lockedAt": "2027-01-02T12:31:59.924Z",
    "provisional": true
   },
   "401923399": {
@@ -428,7 +449,7 @@
    "total_play": false,
    "spread": -10,
    "total": 43.5,
-   "lockedAt": "2027-01-02T12:16:50.264Z",
+   "lockedAt": "2027-01-02T12:31:59.924Z",
    "provisional": true
   }
  },
@@ -2785,12 +2806,12 @@
     "ours": "JAX -7.6 · total 43.5",
     "score": "WSH 17.9 – JAX 25.6",
     "market": "JAX -6.5 · total 43.5",
-    "lockedAt": "2027-01-02T12:16:50.301Z",
+    "lockedAt": "2027-01-02T12:31:59.953Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-02T21:30Z",
     "big": false,
-    "savedAt": 1798892210301
+    "savedAt": 1798893119953
    }
   ],
   "cfb": [
@@ -3935,6 +3956,36 @@
     "big": true,
     "savedAt": 1798817500576,
     "by": "Won by 13"
+   },
+   {
+    "key": "slate:2027-01-02",
+    "week": 18,
+    "day": "2027-01-02",
+    "league": "cfb",
+    "id": "401874395",
+    "game": "ISU VS LSU",
+    "kind": "Moneyline",
+    "line": "LSU ML -245",
+    "hitPct": 72,
+    "why": "LSU just has to win. Our model gives them 72% and has them winning by 8.4; on our team ratings alone they're 15.9 points better. In testing since 2022, picks like this won about 80%.",
+    "label": "Surest winner · Saturday",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1,
+    "price": -245,
+    "book": "BetRivers",
+    "bookPct": 69,
+    "ev": 0.011,
+    "ours": "LSU -8.3 · total 53.5",
+    "score": "ISU 22.6 – LSU 30.9",
+    "market": "LSU -6.5 · total 53.5",
+    "lockedAt": "2027-01-02T12:31:59.957Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2027-01-03T00:30Z",
+    "big": true,
+    "savedAt": 1798893119957
    }
   ],
   "cfbHit": [
@@ -4245,7 +4296,7 @@
    }
   ]
  },
- "updated": "2027-01-02T12:16:50.264Z",
+ "updated": "2027-01-02T12:31:59.924Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -23710,7 +23761,7 @@
    "mainLine": 2.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T12:16:50.264Z",
+   "lockedAt": "2027-01-02T12:31:59.924Z",
    "provisional": true
   }
  ],
@@ -30535,7 +30586,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T12:16:50.264Z"
+   "lockedAt": "2027-01-02T12:31:59.924Z"
   }
  ]
 }
