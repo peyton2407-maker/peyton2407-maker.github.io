@@ -4125,7 +4125,7 @@
    }
   ]
  },
- "updated": "2027-01-02T00:16:48.386Z",
+ "updated": "2027-01-02T00:35:05.346Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -13167,9 +13167,9 @@
    "ev": 0.0741,
    "mev": 0.0542,
    "src": "mkt",
-   "result": null,
-   "final": null,
-   "units": null
+   "result": "MISS",
+   "final": "BYU 15, UGA 31",
+   "units": -1
   },
   {
    "id": "401873160|sp|home",
@@ -21445,7 +21445,10 @@
    "ours": 15.1,
    "market": 17.5,
    "label": "BYU +17.5",
-   "lockedAt": "2027-01-01T19:31:20.478Z"
+   "lockedAt": "2027-01-01T19:31:20.478Z",
+   "result": "HIT",
+   "units": 0.9615,
+   "final": "BYU 15, UGA 31"
   }
  ],
  "q1": [
