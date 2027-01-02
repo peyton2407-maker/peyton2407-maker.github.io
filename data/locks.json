@@ -4125,7 +4125,7 @@
    }
   ]
  },
- "updated": "2027-01-02T02:16:30.035Z",
+ "updated": "2027-01-02T03:17:06.219Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -6542,7 +6542,7 @@
    "kick": "2027-01-03T01:00Z",
    "from": -7.5,
    "to": -1.5,
-   "book": "FanDuel",
+   "book": "BetRivers",
    "win": 0.7126,
    "bookWin": 0.7212,
    "total": 43.5,
@@ -13228,11 +13228,11 @@
    "mainLine": 7,
    "price": 240,
    "book": "FanDuel",
-   "win": 0.303,
-   "mwin": 0.2941,
-   "ev": 0.0302,
-   "mev": 0,
-   "src": "proj",
+   "win": 0.3046,
+   "mwin": 0.2957,
+   "ev": 0.0356,
+   "mev": 0.0054,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
@@ -13343,6 +13343,28 @@
    "ev": 0.031,
    "mev": 0.003,
    "src": "proj",
+   "result": null,
+   "final": null,
+   "units": null
+  },
+  {
+   "id": "401873170|sp|home",
+   "gid": "401873170",
+   "league": "nfl",
+   "kind": "sp",
+   "side": "home",
+   "label": "SF -23.5",
+   "game": "PHI @ SF",
+   "kick": "2027-01-03T21:25Z",
+   "line": -23.5,
+   "mainLine": -15.5,
+   "price": 250,
+   "book": "Caesars",
+   "win": 0.2981,
+   "mwin": 0.2902,
+   "ev": 0.0435,
+   "mev": 0.0157,
+   "src": "mkt",
    "result": null,
    "final": null,
    "units": null
