@@ -26,6 +26,27 @@
    "clv_side": 1,
    "clv_total": -1
   },
+  "401873160": {
+   "id": "401873160",
+   "league": "nfl",
+   "week": 17,
+   "short": "WSH @ JAX",
+   "home": "JAX",
+   "away": "WSH",
+   "date": "2027-01-02T21:30Z",
+   "pick": "JAX",
+   "pick_line": "JAX -6.5",
+   "total_pick": "NO PLAY",
+   "side_play": false,
+   "our_margin": 7.61,
+   "our_total": 43.5,
+   "confidence": null,
+   "total_play": false,
+   "spread": -6.5,
+   "total": 43.5,
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
+  },
   "401874299": {
    "id": "401874299",
    "league": "cfb",
@@ -94,7 +115,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T09:16:32.020Z",
+   "lockedAt": "2027-01-02T09:31:46.961Z",
    "provisional": true
   },
   "401874342": {
@@ -365,7 +386,7 @@
    "total_play": false,
    "spread": 1.5,
    "total": 38.5,
-   "lockedAt": "2027-01-02T09:16:32.020Z",
+   "lockedAt": "2027-01-02T09:31:46.961Z",
    "provisional": true
   },
   "401874433": {
@@ -386,7 +407,28 @@
    "total_play": false,
    "spread": 13.5,
    "total": 54.5,
-   "lockedAt": "2027-01-02T09:16:32.020Z",
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
+  },
+  "401923399": {
+   "id": "401923399",
+   "league": "cfb",
+   "week": 18,
+   "short": "OHIO VS NDSU",
+   "home": "NDSU",
+   "away": "OHIO",
+   "date": "2027-01-02T21:30Z",
+   "pick": "OHIO",
+   "pick_line": "OHIO +10.0",
+   "total_pick": "UNDER 43.5",
+   "side_play": false,
+   "our_margin": 9.1,
+   "our_total": 42.6,
+   "confidence": null,
+   "total_play": false,
+   "spread": -10,
+   "total": 43.5,
+   "lockedAt": "2027-01-02T09:31:46.961Z",
    "provisional": true
   }
  },
@@ -2713,6 +2755,42 @@
     "savedAt": 1798758116709,
     "note": "No lock run landed in the 90 minutes before kickoff; this is the last play saved before kickoff.",
     "by": "1.5 over 1.5"
+   },
+   {
+    "key": "game:401873160",
+    "week": 17,
+    "day": "2027-01-02",
+    "league": "nfl",
+    "id": "401873160",
+    "game": "WSH @ JAX",
+    "kind": "Player prop",
+    "line": "Trevor Lawrence under 12.5 rush yds",
+    "hitPct": 56,
+    "why": "We project Trevor Lawrence for 15 rush yds against a line of 12.5. Our checked chance on the under is 56%; the books' own chance is 53%. At -115 (BetRivers) that is 4.4% better than the price. WSH is middle of the pack here: 15th of 32 in rush yds allowed to QBs (15 a game; league average 16). The under hit in 4 of his last 7 games at this line.",
+    "label": "Saturday · next game",
+    "result": null,
+    "final": null,
+    "resultWhy": "",
+    "units": 1.25,
+    "prop": {
+     "pid": "4360310",
+     "name": "Trevor Lawrence",
+     "stat": "rush_yds",
+     "side": "under",
+     "line": 12.5
+    },
+    "price": -115,
+    "book": "BetRivers",
+    "ev": 0.044,
+    "ours": "JAX -7.6 · total 43.5",
+    "score": "WSH 17.9 – JAX 25.6",
+    "market": "JAX -6.5 · total 43.5",
+    "lockedAt": "2027-01-02T09:31:47.015Z",
+    "locked": false,
+    "provisional": true,
+    "kick": "2027-01-02T21:30Z",
+    "big": false,
+    "savedAt": 1798882307015
    }
   ],
   "cfb": [
@@ -4167,7 +4245,7 @@
    }
   ]
  },
- "updated": "2027-01-02T09:16:32.020Z",
+ "updated": "2027-01-02T09:31:46.961Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -22683,6 +22761,27 @@
    "ouResult": "HIT",
    "final": "BAL 0, CIN 7",
    "lockedAt": "2026-12-31T23:46:23.091Z"
+  },
+  {
+   "id": "401873160",
+   "league": "nfl",
+   "week": 17,
+   "game": "WSH @ JAX",
+   "kick": "2027-01-02T21:30Z",
+   "spread": -6.5,
+   "total": 43.5,
+   "side": "home",
+   "team": "JAX",
+   "sideP": 0.6077,
+   "ou": "under",
+   "ouLine": 9.5,
+   "ouP": 0.5517,
+   "best": true,
+   "sideResult": null,
+   "ouResult": null,
+   "final": null,
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
   }
  ],
  "system": [
@@ -23585,6 +23684,34 @@
    "def": "",
    "day": "2026-12-31",
    "lockedAt": "2026-12-31T23:46:23.091Z"
+  },
+  {
+   "result": null,
+   "final": null,
+   "units": null,
+   "key": "pp|401873160|4575131|rec_yds",
+   "lane": "over|rec_yds",
+   "gid": "401873160",
+   "pid": "4575131",
+   "stat": "rec_yds",
+   "side": "over",
+   "line": 2.5,
+   "label": "Jacory Croskey-Merritt over 2.5 rec yds",
+   "game": "WSH @ JAX",
+   "opp": "JAX",
+   "kick": "2027-01-02T21:30Z",
+   "price": -109,
+   "book": "DraftKings",
+   "chance": 0.5461,
+   "books": 0.5,
+   "ev": 0.0471,
+   "last": "5 of 6",
+   "form": 0.6039,
+   "mainLine": 2.5,
+   "def": "",
+   "day": "2027-01-02",
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
   }
  ],
  "q1p": [
@@ -26422,6 +26549,72 @@
    "result": "HIT",
    "final": "1 catches",
    "lockedAt": "2026-12-31T23:46:23.091Z"
+  },
+  {
+   "key": "401873160|4882093",
+   "gid": "401873160",
+   "pid": "4882093",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
+   "opp": "WSH",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.8333,
+   "hits": 13,
+   "n": 13,
+   "def": 12,
+   "defn": 32,
+   "pos": "RB",
+   "game": "WSH @ JAX",
+   "kick": "2027-01-02T21:30Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
+  },
+  {
+   "key": "401873160|4360310",
+   "gid": "401873160",
+   "pid": "4360310",
+   "name": "Trevor Lawrence",
+   "team": "JAX",
+   "opp": "WSH",
+   "stat": "pass_yds",
+   "line": 25,
+   "p": 0.8157,
+   "hits": 12,
+   "n": 14,
+   "def": 31,
+   "defn": 32,
+   "pos": "QB",
+   "game": "WSH @ JAX",
+   "kick": "2027-01-02T21:30Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
+  },
+  {
+   "key": "401873160|4575131",
+   "gid": "401873160",
+   "pid": "4575131",
+   "name": "Jacory Croskey-Merritt",
+   "team": "WSH",
+   "opp": "JAX",
+   "stat": "rush_yds",
+   "line": 5,
+   "p": 0.7756,
+   "hits": 10,
+   "n": 11,
+   "def": 1,
+   "defn": 32,
+   "pos": "RB",
+   "game": "WSH @ JAX",
+   "kick": "2027-01-02T21:30Z",
+   "result": null,
+   "final": null,
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "provisional": true
   }
  ],
  "q1x": [
@@ -28487,6 +28680,141 @@
    "kick": "2027-01-01T01:15Z",
    "lockedAt": "2026-12-31T23:46:23.091Z",
    "result": "MISS"
+  },
+  {
+   "key": "2027-01-02|safe",
+   "day": "2027-01-02",
+   "kind": "safe",
+   "p": 0.7429,
+   "legs": [
+    {
+     "gid": "401873158",
+     "pid": "4567048",
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.8915,
+     "game": "KC @ LAC",
+     "kick": "2027-01-03T01:00Z"
+    },
+    {
+     "gid": "401873160",
+     "pid": "4882093",
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.8333,
+     "game": "WSH @ JAX",
+     "kick": "2027-01-02T21:30Z"
+    }
+   ],
+   "kick": "2027-01-02T21:30Z",
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2027-01-02|three",
+   "day": "2027-01-02",
+   "kind": "three",
+   "p": 0.4704,
+   "legs": [
+    {
+     "gid": "401873160",
+     "pid": "4575131",
+     "name": "Jacory Croskey-Merritt",
+     "team": "WSH",
+     "stat": "rush_yds",
+     "line": 5,
+     "p": 0.7756,
+     "game": "WSH @ JAX",
+     "kick": "2027-01-02T21:30Z"
+    },
+    {
+     "gid": "401873158",
+     "pid": "4567048",
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "stat": "rush_yds",
+     "line": 10,
+     "p": 0.7718,
+     "game": "KC @ LAC",
+     "kick": "2027-01-03T01:00Z"
+    },
+    {
+     "gid": "401873158",
+     "pid": "3139477",
+     "name": "Patrick Mahomes",
+     "team": "KC",
+     "stat": "pass_yds",
+     "line": 30,
+     "p": 0.7698,
+     "game": "KC @ LAC",
+     "kick": "2027-01-03T01:00Z"
+    }
+   ],
+   "kick": "2027-01-02T21:30Z",
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "result": null,
+   "provisional": true
+  },
+  {
+   "key": "2027-01-02|big",
+   "day": "2027-01-02",
+   "kind": "big",
+   "p": 0.1602,
+   "legs": [
+    {
+     "gid": "401873158",
+     "pid": "4428331",
+     "name": "Rashee Rice",
+     "team": "KC",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6209,
+     "game": "KC @ LAC",
+     "kick": "2027-01-03T01:00Z"
+    },
+    {
+     "gid": "401873160",
+     "pid": "3916433",
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "stat": "rec",
+     "line": 1,
+     "p": 0.6135,
+     "game": "WSH @ JAX",
+     "kick": "2027-01-02T21:30Z"
+    },
+    {
+     "gid": "401873160",
+     "pid": "4432620",
+     "name": "Parker Washington",
+     "team": "JAX",
+     "stat": "rec_yds",
+     "line": 10,
+     "p": 0.5613,
+     "game": "WSH @ JAX",
+     "kick": "2027-01-02T21:30Z"
+    },
+    {
+     "gid": "401873160",
+     "pid": "4360310",
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "stat": "pass_yds",
+     "line": 50,
+     "p": 0.5566,
+     "game": "WSH @ JAX",
+     "kick": "2027-01-02T21:30Z"
+    }
+   ],
+   "kick": "2027-01-02T21:30Z",
+   "lockedAt": "2027-01-02T09:31:46.961Z",
+   "result": null,
+   "provisional": true
   }
  ],
  "altLadder": [
@@ -30064,6 +30392,150 @@
    "provisional": false,
    "lockedAt": "2026-12-31T23:46:23.091Z",
    "paidDec": 1.8369
+  },
+  {
+   "key": "altl:2027-01-02",
+   "day": "2027-01-02",
+   "n": 4,
+   "book": "FanDuel",
+   "tier": "value",
+   "stake": 1,
+   "size": 1,
+   "sgp": true,
+   "sgpCut": 0.85,
+   "american": -119,
+   "dec": 1.8407,
+   "chance": 0.6301,
+   "breakEven": 0.5433,
+   "ev": 0.1598,
+   "firstKick": "2027-01-02T21:30:00.000Z",
+   "legs": [
+    {
+     "id": "401873160|pp|3916433|rec_yds|over",
+     "label": "Jakobi Meyers 20+ rec yds",
+     "kind": "pp",
+     "game_id": "401873160",
+     "game": "WSH @ JAX",
+     "league": "nfl",
+     "kick": "2027-01-02T21:30Z",
+     "price": -650,
+     "line": 19.5,
+     "win": 0.9084,
+     "bookWin": 0.9208,
+     "mean": 40,
+     "hist": {
+      "hits": 7,
+      "n": 8
+     },
+     "def": "WSH is middle of the pack here: 20th of 32 in rec yds allowed to WRs (151 a game; league average 147).",
+     "alt": true,
+     "value": 0.0482,
+     "cat": "prop",
+     "prop": {
+      "pid": "3916433",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 19.5,
+      "name": "Jakobi Meyers"
+     },
+     "result": null
+    },
+    {
+     "id": "401873160|pp|4879194|rec_yds|over",
+     "label": "Josh Cameron 10+ rec yds",
+     "kind": "pp",
+     "game_id": "401873160",
+     "game": "WSH @ JAX",
+     "league": "nfl",
+     "kick": "2027-01-02T21:30Z",
+     "price": -400,
+     "line": 9.5,
+     "win": 0.8321,
+     "bookWin": 0.815,
+     "mean": 30.9,
+     "hist": {
+      "hits": 6,
+      "n": 7
+     },
+     "def": "WSH is middle of the pack here: 20th of 32 in rec yds allowed to WRs (151 a game; league average 147).",
+     "alt": true,
+     "value": 0.0402,
+     "cat": "prop",
+     "prop": {
+      "pid": "4879194",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 9.5,
+      "name": "Josh Cameron"
+     },
+     "result": null
+    },
+    {
+     "id": "401873158|pp|4912218|rec_yds|over",
+     "label": "Cyrus Allen 5+ rec yds",
+     "kind": "pp",
+     "game_id": "401873158",
+     "game": "KC @ LAC",
+     "league": "nfl",
+     "kick": "2027-01-03T01:00Z",
+     "price": -500,
+     "line": 4.5,
+     "win": 0.9241,
+     "bookWin": 0.8971,
+     "mean": 30.4,
+     "hist": {
+      "hits": 7,
+      "n": 8
+     },
+     "def": "LAC is middle of the pack here: 21st of 32 in rec yds allowed to WRs (152 a game; league average 147).",
+     "alt": true,
+     "value": 0.1089,
+     "cat": "prop",
+     "prop": {
+      "pid": "4912218",
+      "stat": "rec_yds",
+      "side": "over",
+      "line": 4.5,
+      "name": "Cyrus Allen"
+     },
+     "result": null
+    },
+    {
+     "id": "401873158|pp|4685382|rec|over",
+     "label": "Omarion Hampton 1+ receptions",
+     "kind": "pp",
+     "game_id": "401873158",
+     "game": "KC @ LAC",
+     "league": "nfl",
+     "kick": "2027-01-03T01:00Z",
+     "price": -670,
+     "line": 0.5,
+     "win": 0.902,
+     "bookWin": 0.9107,
+     "mean": 1.7,
+     "hist": {
+      "hits": 6,
+      "n": 8
+     },
+     "def": "KC is middle of the pack here: 15th of 32 in receptions allowed to RBs (4.2 a game; league average 4.3).",
+     "alt": true,
+     "value": 0.0366,
+     "cat": "prop",
+     "prop": {
+      "pid": "4685382",
+      "stat": "rec",
+      "side": "over",
+      "line": 0.5,
+      "name": "Omarion Hampton"
+     },
+     "result": null
+    }
+   ],
+   "result": null,
+   "units": null,
+   "locked": false,
+   "provisional": true,
+   "lockedAt": "2027-01-02T09:31:46.961Z"
   }
  ]
 }
