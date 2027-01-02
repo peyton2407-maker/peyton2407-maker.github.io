@@ -44,7 +44,7 @@
    "total_play": false,
    "spread": 7,
    "total": 43.5,
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   },
   "401873160": {
@@ -65,7 +65,7 @@
    "total_play": false,
    "spread": -6.5,
    "total": 43.5,
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   },
   "401874299": {
@@ -136,7 +136,7 @@
    "total_play": false,
    "spread": 3.5,
    "total": 49.5,
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   },
   "401874342": {
@@ -174,15 +174,15 @@
    "date": "2027-01-03T00:50Z",
    "pick": "LSU",
    "pick_line": "LSU -6.5",
-   "total_pick": "NO PLAY",
+   "total_pick": "OVER 54.5",
    "side_play": false,
    "our_margin": 8.3,
-   "our_total": 53.5,
+   "our_total": 54.1,
    "confidence": null,
    "total_play": false,
    "spread": -6.5,
-   "total": 53.5,
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "total": 54.5,
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   },
   "401874396": {
@@ -419,17 +419,16 @@
    "away": "OU",
    "date": "2027-01-02T17:00Z",
    "pick": "OU",
-   "pick_line": "OU +1.5",
-   "total_pick": "UNDER 37.5",
+   "pick_line": "OU +2.5",
+   "total_pick": "NO PLAY",
    "side_play": false,
-   "our_margin": 0.85,
-   "our_total": 37.9,
+   "our_margin": 1.5,
+   "our_total": 38.5,
    "confidence": null,
    "total_play": false,
-   "spread": -1.5,
-   "total": 37.5,
-   "lockedAt": "2027-01-02T15:16:41.148Z",
-   "provisional": true
+   "spread": -2.5,
+   "total": 38.5,
+   "lockedAt": "2027-01-02T15:31:36.967Z"
   },
   "401874433": {
    "id": "401874433",
@@ -449,7 +448,7 @@
    "total_play": false,
    "spread": 14,
    "total": 54.5,
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   },
   "401923399": {
@@ -465,12 +464,12 @@
    "total_pick": "UNDER 43.5",
    "side_play": false,
    "our_margin": 9.1,
-   "our_total": 42.6,
+   "our_total": 41.5,
    "confidence": null,
    "total_play": false,
    "spread": -10,
    "total": 43.5,
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   }
  },
@@ -2827,12 +2826,12 @@
     "ours": "JAX -7.6 · total 43.5",
     "score": "WSH 17.9 – JAX 25.6",
     "market": "JAX -6.5 · total 43.5",
-    "lockedAt": "2027-01-02T15:16:41.193Z",
+    "lockedAt": "2027-01-02T15:31:36.999Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-02T21:30Z",
     "big": false,
-    "savedAt": 1798903001193
+    "savedAt": 1798903896999
    }
   ],
   "cfb": [
@@ -3996,17 +3995,17 @@
     "units": 1,
     "price": -245,
     "book": "BetRivers",
-    "bookPct": 69,
+    "bookPct": 70,
     "ev": 0.011,
-    "ours": "LSU -8.3 · total 53.5",
-    "score": "ISU 22.6 – LSU 30.9",
-    "market": "LSU -6.5 · total 53.5",
-    "lockedAt": "2027-01-02T15:16:41.201Z",
+    "ours": "LSU -8.3 · total 54.1",
+    "score": "ISU 22.9 – LSU 31.2",
+    "market": "LSU -6.5 · total 54.5",
+    "lockedAt": "2027-01-02T15:31:37.005Z",
     "locked": false,
     "provisional": true,
     "kick": "2027-01-03T00:50Z",
     "big": true,
-    "savedAt": 1798903001201
+    "savedAt": 1798903897005
    }
   ],
   "cfbHit": [
@@ -4317,7 +4316,7 @@
    }
   ]
  },
- "updated": "2027-01-02T15:16:41.148Z",
+ "updated": "2027-01-02T15:31:36.967Z",
  "ladder": [
   {
    "key": "ladder:2026-11-03",
@@ -5757,7 +5756,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T15:16:41.148Z"
+   "lockedAt": "2027-01-02T15:31:36.967Z"
   }
  ],
  "teasers": [
@@ -21776,6 +21775,22 @@
    "result": "HIT",
    "units": 0.9615,
    "final": "BYU 15, UGA 31"
+  },
+  {
+   "id": "401874432",
+   "league": "cfb",
+   "gid": "401874432",
+   "side": "away",
+   "team": "OU",
+   "game": "OU VS WIS",
+   "kick": "2027-01-02T17:00Z",
+   "line": 1,
+   "price": -115,
+   "book": "Caesars",
+   "ours": 1.5,
+   "market": 2.5,
+   "label": "OU +1",
+   "lockedAt": "2027-01-02T15:31:36.967Z"
   }
  ],
  "q1": [
@@ -23828,7 +23843,7 @@
    "mainLine": 12.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   },
   {
@@ -23856,7 +23871,7 @@
    "mainLine": 25.5,
    "def": "",
    "day": "2027-01-02",
-   "lockedAt": "2027-01-02T15:16:41.148Z",
+   "lockedAt": "2027-01-02T15:31:36.967Z",
    "provisional": true
   }
  ],
@@ -30747,7 +30762,7 @@
    "units": null,
    "locked": false,
    "provisional": true,
-   "lockedAt": "2027-01-02T15:16:41.148Z"
+   "lockedAt": "2027-01-02T15:31:36.967Z"
   }
  ]
 }
